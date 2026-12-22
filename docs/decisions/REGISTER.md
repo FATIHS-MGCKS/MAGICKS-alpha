@@ -1,0 +1,177 @@
+# Entscheidungsregister (REGISTER)
+
+**Stand:** Konzept P4.11 · **2026-12-22** (konsolidiert in diesem Repository)
+Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
+
+**Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
+
+---
+
+## DEC-P0-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P0-001 |
+| **Status** | **ERSETZT** (frühere Empfehlung) / **BESCHLOSSEN** (neu) |
+| **Datum** | 2026-12-22 (Checkpoint) |
+| **Titel** | KVM 4 und VPS-Mitnutzung |
+| **Grund** | SYNQDRIVE-Infrastruktur trennen; Audit-Empfehlung VPS-Mitnutzung wirtschaftlich/organisatorisch aufgehoben |
+| **Konsequenz** | KVM 4 **ausschließlich** SYNQDRIVE; MAGICKS-alpha ohne VPS-Mitnutzung planen |
+| **Quelle** | Checkpoint P0; [P0-Bestand.md](../concept/P0-Bestand.md) |
+| **Ersetzt** | Frühere Empfehlung MAGICKS-VPS-Mitnutzung |
+
+---
+
+## DEC-P3-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P3-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 (P3.13) |
+| **Titel** | Insights statt kostenlosem Monatsbericht |
+| **Grund** | Günstige Mietpreise halten; aufwendige Auswertung als Add-on |
+| **Konsequenz** | Grundangebot = Hilfe + Wartung; MAGICKS Insights 14,90 €/Monat (Startwert) separat |
+| **Quelle** | [P3-Kundenreise.md](../concept/P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote) |
+| **Ersetzt** | Früherer Vorschlag kostenloser Monatsbericht + drei Betreuungsmodi |
+
+---
+
+## DEC-P4-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-3-001 |
+| **Status** | **BESCHLOSSEN** / Bibliothek **SPÄTER** |
+| **Datum** | 2026-12-22 |
+| **Titel** | Keine visuelle Komponenten-Bibliothek zum Start |
+| **Grund** | Amortisation, Wartung, Vielfalt zweifelhaft |
+| **Konsequenz** | Kein Aufbau 100–325-Komponenten-Bibliothek/R&D-Team zum Marktstart; individuelle Gestaltung + technische Funktionen |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt) |
+| **Ersetzt** | P4.3-Konzept große wiederverwendbare Designbibliothek mit Quoten/Team |
+
+---
+
+## DEC-P4-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | Akquise-Vorschau und Bestelllogik (P4.7.1) |
+| **Grund** | Missbrauch, unbezahlte Iterationen, Akquisekosten je Kunde |
+| **Konsequenz** | Verifizierung vor Generierung; nur **Bildentwürfe** Startseite vor Bestellung; Programmierung erst nach Bestellung und Prüfung des **hinterlegten Zahlungsmittels** (noch keine Website-Mietabrechnung); Gründer-Ausnahme; Budget/Reservierung serverseitig |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) |
+| **Ersetzt** | [P3.1](../concept/P3-Kundenreise.md#p31--erstkontakt-vor-der-registrierung), [P3.8](../concept/P3-Kundenreise.md#p38--kostenlose-vorschau), [P3.9](../concept/P3-Kundenreise.md#p39--korrekturen-vor-bestellung); abhängige Aussagen Paketwahl/Logo/Prüffälle überprüft |
+
+---
+
+## DEC-P4-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | SEO/GEO Grundausstattung alle Pakete |
+| **Grund** | Professioneller Mindeststandard; Missverständnis „erweitert“ in P2.2 |
+| **Konsequenz** | Gleiche Grundausstattung Start; keine Ranking-Garantie; Premium-SEO **SPÄTER** |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) |
+| **Ersetzt** | Interpretation „erweitert“ = laufende Premium-SEO-Leistung |
+
+---
+
+## DEC-P4-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | Unabhängige QA und Vier-Augen-Freigabe |
+| **Grund** | Qualität, Haftung, Kostenkontrolle |
+| **Konsequenz** | PASS/MINOR/MAJOR/CRITICAL; Entwickler nie allein final; max. 2 Auto-Korrekturrunden (Start); Master-Admin-Steuerung |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-9-001 |
+| **Status** | **PLANWERT** (Budget) + **BESCHLOSSEN** (Trennung) |
+| **Datum** | 2026-12-22 |
+| **Titel** | Produktionsbildbudget vs. Akquisevorschau |
+| **Grund** | Kostensteuerung Erstellung |
+| **Konsequenz** | 1 / 2,50 / 5 € intern pro Website (ONE/BUSINESS/PRO) — kein garantiertes Kontingent; getrennt von Akquise-KI |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p49--inhalte-medien-profile) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | „Überrasch mich“ ohne vierte Gratisvariante |
+| **Grund** | Fairness, Kosten |
+| **Konsequenz** | Delegierte Stilwahl paketübergreifend; drei Bildkonzepte |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-GEM-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-GEM-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | Keine Übernahme alter Gemini-Integration |
+| **Grund** | Alt-CRM magicks.de |
+| **Konsequenz** | Neue Plattform ohne Legacy-Gemini-Pfad |
+| **Quelle** | [P0-Bestand.md](../concept/P0-Bestand.md) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-GEM-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-GEM-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 |
+| **Titel** | Mietbeginn nur nach Live-Veröffentlichung Kundendomain |
+| **Grund** | Kundenschutz bei Verzögerung/HTTPS-Fehlern |
+| **Konsequenz** | Vorschau-Subdomains ohne Miete; erste Mietperiode im Voraus **erst** nach erfolgreicher Veröffentlichung; P3.10/P3.12/P4.7.1 Ziff. 6 |
+| **Quelle** | [P3-Kundenreise.md](../concept/P3-Kundenreise.md#p310--bestellung-und-abrechnung), [P3.12](../concept/P3-Kundenreise.md#p312--veröffentlichung-und-übergabe) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-GEM-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-GEM-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 (Remediation) |
+| **Titel** | Zahlungsmittelprüfung ≠ Website-Mietabrechnung |
+| **Grund** | Missverständliche Formulierung „geprüfte Zahlung“ |
+| **Konsequenz** | Vor Programmierung/Bestellung nur **Prüfung des hinterlegten Zahlungsmittels**; **keine** vorzeitige Belastung der Website-Miete |
+| **Quelle** | [P3.10](../concept/P3-Kundenreise.md#p310--bestellung-und-abrechnung), [P4.7.1](../concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39), [AGENTS.md](../../AGENTS.md) |
+| **Ersetzt** | Unpräzise Kurzformulierungen „geprüfte Zahlung“ |
+
+---
+
+## Pflege
+
+Neue Beschlüsse: neue `DEC-…` ID, Datum, Quelle, ggf. `Ersetzt`-Verweis. Agenten ändern BESCHLOSSEN nur mit Owner-Auftrag ([AGENTS.md](../../AGENTS.md)).

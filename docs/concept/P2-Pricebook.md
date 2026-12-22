@@ -1,0 +1,256 @@
+# P2 · Pakete, Preise und Monetarisierung
+
+**Status:** Konzept **abgeschlossen** (P2.1–P2.11)  
+**Version Planungstext:** 1.0 · 21.12.2026  
+
+**Leseschlüssel:** *Startwert* = vereinbarte, änderbare Einstellung · *Vorschlag* = noch zu prüfen · *Offen* = ausstehend · Beträge **netto EUR**, sofern nicht anders angegeben.
+
+**Hinweis P4.10:** Spalte „SEO“ in P2.2 ist **inhaltlich** durch [P4.10](P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) präzisiert — professionelle Grundausstattung in allen Paketen; „erweitert“ begründet **keine** laufende Premiumleistung. Weitere Tarifunterschiede SEO **OFFEN**.
+
+---
+
+## P2.1 · Tarifstruktur und Abrechnungseinheit
+
+**BESCHLOSSEN:** Ein Konto verwaltet mehrere Unternehmen/Organisationen. **Jede eigenständige Website** hat ein eigenes Abo. Drei Haupttarife mit **gleichem Designqualitätsanspruch**. **Kein** MICRO-Tarif.
+
+| Startwert pro Website | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Monatspreis | 29,90 € | 49,90 € | 89,90 € |
+| Vertragsrhythmus (Monatsmodell) | monatlich | monatlich | monatlich |
+| Einmalige Ablöse | 699 € | 1.199 € | 2.199 € |
+
+**BESCHLOSSEN:** Hosting, eine Standarddomain, HTTPS und KI-Betreuung in allen Mietpaketen vorgesehen. Monatsmodell zum Periodenende kündbar.
+
+**OFFEN:** welche internationalen Domainendungen der Grundpreis abdeckt.
+
+## P2.2 · Paketumfang und Leistungsgrenzen
+
+| Startkonfiguration | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Inhaltsseiten | 1 | 5 | 15 |
+| Sprachen | 1 | 2 | 5 |
+| Kontaktformulare | 1 | 3 | 10 |
+| Bilder insgesamt | 20 | 100 | 500 |
+| Katalogeinträge | – | 50 | 500 |
+| Katalogkategorien | – | 5 | 30 |
+| mobile.de (vorbehaltlich Freigabe) | – | Zusatzleistung | inklusive |
+| SEO (Tabelle — siehe P4.10) | Basis | erweitert* | erweitert* |
+| Besucherstatistiken | Basis | erweitert | erweitert |
+| Versionshistorie im aktiven Abo | 7 Tage | 30 Tage | 90 Tage |
+
+\* *Interpretation: siehe [DEC-P4-10-001](../decisions/REGISTER.md#dec-p4-10-001)*
+
+**BESCHLOSSEN:** Impressum und Datenschutz **zusätzlich** zu Inhaltsseitenlimit. Galerien, WhatsApp, Karten, Social-Links, externe Terminbuchung für alle Pakete. Keine MAGICKS-Werbung auf Kundenwebsites.
+
+**OFFEN:** Zählweise Produktdetailseiten und übersetzte Seiten (P4/P4C). mobile.de erst nach technischer/wirtschaftlicher/lizenzlicher Freigabe sichtbar.
+
+Versionshistorie unabhängig von 90-Tage-Wiederherstellung nach Vertragsende (P1.7).
+
+## P2.3 · Erstellungskosten und laufende Marge
+
+| Je Website | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Zielkosten Ersterstellung | 5 € | 10 € | 20 € |
+| Harte Obergrenze Ersterstellung | 10 € | 20 € | 35 € |
+| Laufende Direktkosten/Monat (80-%-Zielmarge) | 5,98 € | 9,98 € | 17,98 € |
+| Deckungsbeitrag zum Listenpreis | 23,92 € | 39,92 € | 71,92 € |
+
+**PLANWERT:** 80 % Marge vor Akquise/Fixkosten. Direktkosten inkl. Zahlung, Domainanteil, Hosting, Support. Nur Rest für laufende KI-Aufträge.
+
+**BESCHLOSSEN:** Vor kostenpflichtigen Schritten Budget prüfen und reservieren (auch parallel). Agenten erhöhen Limits nicht selbst; bei Überschreitung Eskalation; interne Fehlkalkulation löst keine Zusatzbuchung aus.
+
+Warnschwellen/Modelle: **P6**, **P7**.
+
+## P2.4 · KI-Verbrauch und Änderungskontingente
+
+| Monatliche Leistung | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Einfache Änderungen | Fair Use | Fair Use | Fair Use |
+| Standardänderungen | 10 | 30 | 60 |
+| Umfangreiche Änderungen | 2 | 5 | 10 |
+| KI-Content-Service | 24/7 | 24/7 | 24/7 |
+
+**BESCHLOSSEN:** MAGICKS-Fehler verbrauchen kein Kundenkontingent. Kein separates öffentliches KI-Bildkontingent. Komplettes Redesign = kostenpflichtige Einzelleistung.
+
+**OFFEN (P5):** Fair-Use-Grenzen, Sammelaufträge, Verfall, Nachbuchung, Redesign-Abgrenzung. Kunde soll vor Bestätigung sehen, welche Leistungsart verbraucht wird.
+
+## P2.5 · Zusatzleistungen
+
+**Vorschlag — einzeln konfigurierbar, rabattierbar, tarifabhängig:**
+
+| Leistung | Preis | Abrechnung |
+| --- | ---: | --- |
+| Weitere Inhaltsseite | 2,90 € | monatlich |
+| Weitere Sprache | 4,90 € | monatlich |
+| Weitere 50 Katalogeinträge | 4,90 € | monatlich |
+| Weitere Domain | 1,90 € | monatlich |
+| Weiteres Kontaktformular | 0,99 € | monatlich |
+| mobile.de für BUSINESS | 9,90 € | monatlich, bedingt |
+| 10 Standardänderungen | 4,90 € | einmalig |
+| 5 umfangreiche Änderungen | 9,90 € | einmalig |
+| Redesign ONE / BUSINESS / PRO | 29,90 € / 49,90 € / 89,90 € | einmalig |
+
+**BESCHLOSSEN:** Website beim Redesign bis Freigabe online. Zusatzkauf nur mit Zustimmung; bei Grenzüberschreitung Optionen mit Preis zeigen.
+
+## P2.6 · Internationale Preise
+
+**BESCHLOSSEN — Priorität:**
+
+1. Individuelle Vertrags-/Kundenkondition  
+2. Länderpreis  
+3. Regionaler Preis  
+4. Globaler Standardpreis  
+
+Master Admin steuert Märkte, Währungen, Umrechnung, Mindestpreise. UI-Sprache allein ≠ Vertragsmarkt. Bestandsverträge bei regulären Preisänderungen geschützt.
+
+**OFFEN:** Markt-Zuordnung, Steuer, Rundung.
+
+## P2.7 · Rabatte, Empfehlungen, Jahreszahlung
+
+**BESCHLOSSEN (Rahmen):** Prozent-/Festrabatte, zeitlich begrenzt/dauerhaft, Codes, Serien, Kampagnen mit Historie — konfigurierbar (Zielgruppe, Land, Paket, Kombinierbarkeit).
+
+**Empfehlungsprogramm (Marktstart angestrebt):** Link/Code, Guthaben, Missbrauchsschutz, Auswertung. **PLANWERT:** 20 € Guthaben Werbender + 20 % Nachlass erster Monat; Freigabe Prämie nach 3 bezahlten Monaten **Vorschlag**.
+
+**OFFEN:** Jahreszahlung, Erstattung, Rückbuchung.
+
+**Jahreszahlung (2 Gratismonate — PLANWERT):**
+
+| Jahresmodell | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Vorauszahlung | 299 € | 499 € | 899 € |
+| Ersparnis vs. 12 Monatsraten | 59,80 € | 99,80 € | 179,80 € |
+
+**OFFEN vor Veröffentlichung:** Wirkung von Kündigung, Pause, Ablöse, Erstattung, Tarifwechsel auf vorausbezahlte Zeit.
+
+## P2.8 · Pause und Reaktivierung
+
+**Startwert:** 9,90 € je Monat bei unbegrenzter Pausendauer und monatlicher Kündbarkeit **während der Pause**.
+
+**BESCHLOSSEN — Pause ≠ Kündigung:**
+
+| Zustand | Bedeutung |
+| --- | --- |
+| **Pause** | Reduzierte Pausengebühr; Projektstand, Domain, SSL, Backup, Portal bleiben; KI-Bearbeitung und externe Synchronisierung **ruhen** |
+| **Kündigung** | Vertragsende; Website offline nach bezahlter Laufzeit; **90-Tage-Wiederherstellungsfenster** gemäß P1.7 — das sind **keine** Kündigungsfrist und **kein** Pausenersatz |
+
+**BESCHLOSSEN:** Reaktivierung aus der Pause jederzeit **ohne Wiederherstellungsgebühr**.
+
+Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) oder Saisonseite (Datum/Countdown). Beginn und Ende planbar, auch jährlich wiederkehrend. Vor dem Wechsel des Pausenmodus: **Benachrichtigung**.
+
+**PLANWERT — Beispiel:** fünf volle Pausenmonate → 49,50 € Pausengebühr.
+
+**BESCHLOSSEN:** Bei **Kündigung** endet das vereinbarte Wiederherstellungsfenster nach **90 Tagen ab Vertragsende** (nicht unbegrenzt wie bei Pause).
+
+**OFFEN:** taggenaue Abrechnung, Zeitzone, Zusatzabos während Pause, Jahresguthaben, Neustart externer Synchronisierungen.
+
+## P2.9 · Ablöse und optionales Hosting
+
+**BESCHLOSSEN:** Feste Ablösepreise aus P2.1 schützen das Mietmodell. **Bisherige Mietdauer senkt die Ablöse nicht automatisch.** Individuelle Nachlässe sind möglich.
+
+**PLANWERT:** Optionaler Kalkulationsfaktor von etwa **24 Monatsmieten** darf die festgelegten Ablösepreise **nicht unbemerkt überschreiben**.
+
+**BESCHLOSSEN:** Kauf während der Laufzeit und innerhalb von **90 Tagen nach Vertragsende**.
+
+**BESCHLOSSEN — unabhängig von Ablöse:**
+
+- **Eigene Kundendomain** und **selbst bereitgestellte Inhalte** erhält der Kunde auch **ohne** Kauf der Website zurück (P1.6).
+- Mit Ablöse: übertragbare Website-Dateien und vereinbarte Nutzungsrechte.
+- **Ausgeschlossen** von Ablöse: Plattform, KI-Betreuung, Website Engine.
+
+**BESCHLOSSEN:** Vor dem Kauf ausweisen, welche Formulare, Lizenzen und Katalogintegrationen nach Hosterwechsel weiter funktionieren.
+
+| Optionaler Anschlussbetrieb (Vorschlag) | Preis pro Monat | Leistungsentwurf |
+| --- | ---: | --- |
+| HOST | 7,90 € | Hosting, Standarddomain, HTTPS, Backups, Basisüberwachung |
+| HOST PLUS | 14,90 € | Zusätzlich Kontaktformularbetrieb und erweiterte Überwachung |
+
+## P2.10 · Wirtschaftlichkeit und Wachstum
+
+**BESCHLOSSEN:** Im Master Admin einstellbares Amortisationsziel von höchstens **sechs Monaten** für aggressives Wachstum. Weitere Profilvorschläge: zwei Monate (Profitabilität), drei Monate (ausgewogenes Wachstum) sowie frei gewählte Werte. Das Profil allein **autorisiert keine Werbeausgaben**.
+
+### Belastungsrechnung je Website
+
+**Berechnungsannahmen (PLANWERT):**
+
+- Durchgehende Nutzung über den betrachteten Zeitraum
+- Volle monatliche Direktkosten gemäß P2.3
+- **Maximale** Ersterstellung (harte Obergrenze P2.3)
+- Die ersten beiden Tabellenzeilen unten enthalten **keine** allgemeine Akquisekosten
+- Zeile „Erster Monat mit 20 % Nachlass und 20 € Prämie“ simuliert **sofortige volle Belastung** durch Empfehlungs-/Rabattprogramm (P2.7)
+
+**Nicht in den Tabellen enthalten — separat abzuziehen:**
+
+- Domainrestkosten
+- Speicherung nach Kündigung
+- Fixkosten des Betriebs
+- Kosten nicht konvertierter Vorschauen
+- Zurechenbarer Vertriebsaufwand je gewonnenem Kunden
+
+| Ergebnis | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Erster Monat nach Ersterstellung | 13,92 € | 19,92 € | 36,92 € |
+| Erster Monat mit 20 % Nachlass und 20 € Prämie | −12,06 € | −10,06 € | −1,06 € |
+| Zwölf reguläre Monatsraten nach Erstellung | 277,04 € | 459,04 € | 828,04 € |
+| Jahresmodell mit zwei Gratismonaten nach Erstellung | 217,24 € | 359,24 € | 648,24 € |
+
+**Wirtschaftliches Risiko:** Frühkündigungen, Rabatte und Prämien können Ergebnisse verschlechtern; Grenzen sind Rechenwerte **vor** weiteren Abzügen.
+
+### Maximale Akquisekosten bei sechs Monaten
+
+**Formel (PLANWERT):** Rechnerische Grenze = in sechs Monaten verdienter Nettoerlös abzüglich sechs Monatsdirektkosten und Ersterstellung.
+
+**Jahresmodell:** Für sechs Monate wird **die Hälfte des Jahrespreises** als Erlös angesetzt. Die Vorauszahlung verbessert die Liquidität; der verbleibende Leistungszeitraum verursacht weiter Kosten.
+
+| Akquise je Website | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Monatsmodell, rechnerische Grenze | 133,52 € | 219,52 € | 396,52 € |
+| Monatsmodell, vorgeschlagener Richtwert | 120 € | 200 € | 350 € |
+| Jahresmodell, rechnerische Grenze | 103,62 € | 169,62 € | 306,62 € |
+
+### Zwölfmonatige und Jahreszahlungslogik
+
+**PLANWERT:** Bei unveränderten Kosten und zehn bezahlten Monatsraten für zwölf Monate beträgt die laufende Marge **76 %**.
+
+**PLANWERT:** Für **80 %** Zielmarge dürfte der laufende Aufwand im Jahresmodell im Mittel höchstens **ein Sechzigstel des Jahrespreises pro Monat** betragen.
+
+**Hinweis:** Die Akquise-Richtwerte des Monatsmodells sind für das Jahresmodell **zu hoch** — getrennt kalkulieren.
+
+### Weitere wirtschaftliche Prüfungen
+
+**OFFEN / später:** Nach Markt, Tarif, Kanal und Startmonat realisierte Beiträge inkl. Abwanderung prüfen. Bei mehreren Websites pro Kunde gemeinsame Werbekosten nur **einmal** zuordnen.
+
+**P5 und P7** prüfen zusätzlich, ob versprochene Kontingente bei hoher Nutzung in die direkten Kosten passen.
+
+**OFFENE Belastungstests:** häufiger Katalogwechsel; Übergabe einer Website mit externen Diensten.
+
+## P2.11 · Master Admin und Pricebook
+
+**BESCHLOSSEN:** Der Master Admin verwaltet Produkte, Pakete, Preise, **Leistungsberechtigungen**, Add-ons, Rabatte, Verträge, Abrechnung, KI-Budgets, Wachstumsziele, Empfehlungen, Rentabilität und **Änderungshistorie**. Kommerzielle Grenzen müssen **ohne Codeänderung** bearbeitbar sein.
+
+### Vertragsversionierung und Bestandskundenschutz
+
+**BESCHLOSSEN:**
+
+- Für die Ausführung zählt die jeweils **wirksame Vertragsversion** (inkl. Zusatzleistungen und Sonderkonditionen).
+- Preisseite und Checkout verwenden das **gültige Angebot** für Neukunden.
+- Portal, Abrechnung und KI verwenden die **wirksame Vertragsversion** des Kunden.
+- **Bestandsverträge** wechseln bei Angebotsänderungen **nur** über eine gezielte, zulässige **Migration** — keine stillschweigende Verschlechterung oder automatische Preiserhöhung auf laufende Perioden.
+
+### Veröffentlichungsprozess einer Pricebook-Änderung
+
+1. **Entwurf** anlegen; Felder, Übersetzungen, Reihenfolge, Sichtbarkeit sowie technische Berechtigungen prüfen.
+2. In der **Vorschau** betroffene Verträge, **Umsatzwirkung**, **Kostenrisiken** und Konflikte zeigen.
+3. Zielgruppe, Gültigkeitsbeginn und bei Bedarf Aktionsende festlegen.
+4. **Rollenrechte** prüfen; kritische Änderungen zusätzlich bestätigen; neue Version veröffentlichen.
+5. Live-Systeme: Checkout/Preisseite → gültiges Angebot; Portal/Abrechnung/KI → Vertragsversion.
+6. **Zahlungsanbieter abgleichen**; Abweichungen sichtbar machen; Änderungen mit Verantwortlichem und Zeitpunkt protokollieren — Korrekturen **historisch nachvollziehbar**.
+
+### Prüffälle für die spätere Umsetzung
+
+- **BUSINESS** steigt von fünf auf acht Seiten im Angebot. Ein Altvertrag mit fünf Seiten bleibt bis zur wirksamen Umstellung begrenzt. Danach darf der Agent eine sechste Seite erstellen.
+- Ein Kunde hat das **Seitenlimit** erreicht. Der Agent zeigt Optionen. Ohne Bestätigung entstehen weder Zusatzkosten noch zusätzliche Rechte.
+- Eine **Preisänderung nur für Neukunden** verändert keine laufende Rechnung. Der neue Preis erscheint erst zum festgelegten Zeitpunkt.
+- **Während der Pause** zeigt das Portal den vereinbarten Zustand; Agenten führen **keine kostenpflichtige Inhaltsänderung** aus.
+- Bei **Kündigung nach einem Monat** bleibt der Projektstand **90 Tage wiederherstellbar**. Eine nicht verdiente Empfehlungsprämie bleibt gesperrt, sofern die vorgeschlagene Wartefrist (drei bezahlte Monate) beschlossen wird.
+
+Siehe auch [REGISTER](../decisions/REGISTER.md).
