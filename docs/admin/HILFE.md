@@ -66,9 +66,13 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 **Admin:** Abrechnungsereignisse getrennt im Pricebook prüfen.
 
-### Fall: Erstveröffentlichung — HTTPS-Test scheitert
+### Fall: Erstveröffentlichung — HTTPS- oder Funktionsfehler
 
-**Regel:** **Kein** Mietbeginn; Wiederherstellung oder Fehlerbearbeitung ([P3.12](../concept/P3-Kundenreise.md#p312--veröffentlichung-und-übergabe), Prüffall PF-06).
+**Regel** ([P3.12](../concept/P3-Kundenreise.md#p312--veröffentlichung-und-übergabe), Prüffall PF-06):
+
+- Vor Veröffentlichung wurde der **vorherige Stand gesichert**.
+- Bei **kritischen Fehlern** nach Go-Live: **Rollback** auf den letzten funktionsfähigen Stand, sofern vorhanden, **oder** Veröffentlichung stoppen und beheben — **danach erneut prüfen**.
+- **Fehlgeschlagene Erstveröffentlichung** → **keine** Mietperiode. Spätere erfolgreiche Updates starten **keinen** neuen „ersten“ Abrechnungsbeginn.
 
 **Admin:** Keine erste Mietperiode manuell auslösen.
 
@@ -121,7 +125,11 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 ### Fall: Domain-Verlängerung vs. neu registrieren
 
-**Regel:** Erstbestellung und **jährliche Verlängerung** getrennt prüfen und abrechnen (P3.11). Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
+**Regel:** Erstbestellung und **jährliche Verlängerung** werden intern **kostentechnisch getrennt** geprüft und kalkuliert (P3.11).
+
+**Regel:** Die im Mietpaket **enthaltene Standarddomain** wird dem Kunden **nicht zusätzlich** berechnet. Weitere Kosten nur gemäß Pricebook und nach **Kundenbestätigung**.
+
+Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ---
 
@@ -132,7 +140,7 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 **Prüfen:** Ist **MAGICKS Insights** aktiv? ([DEC-P3-13-001](../decisions/REGISTER.md#dec-p3-13-001))
 
 - **Nein:** Grundangebot = MIA + Wartung — **kein** inkludierter Monatsbericht.
-- **Ja:** Berichtszeitraum und Messdaten prüfen; fehlende Daten **nicht** erfinden.
+- **Ja:** Automatischer Bericht Portal + E-Mail; Berichtszeitraum und Messdaten prüfen; fehlende Daten **transparent** ausweisen — **nicht** erfinden. Keine Auto-Umsetzung oder Buchung aus Empfehlungen.
 
 ### Fall: Interne Potenzialanalyse empfiehlt WhatsApp Business
 
@@ -142,7 +150,7 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 **Regel:** Sperrfrist greift für Vertrieb; Betrieb/Wartung läuft weiter.
 
-**Admin:** Zentraler Schalter Vertriebsnachrichten beachten.
+**Admin:** Zentraler **Vertriebsschalter** (unabhängig von technischen Systemnachrichten) und **Sperrfristen** beachten. Enthaltene Leistungen nicht erneut anbieten; Erlöse vs. Analysekosten in Auswertungen gegenüberstellen.
 
 ---
 

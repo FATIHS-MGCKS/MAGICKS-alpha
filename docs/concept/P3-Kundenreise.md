@@ -109,32 +109,37 @@ Korrekturen **nach** Bestellung: **P5** (OFFEN).
 | --- | --- |
 | Vor Bestellung | **Verfügbarkeit** prüfen |
 | Nach Bestellung | **Kostenpflichtige Registrierung** erst nach verbindlicher Bestellung und **Prüfung des hinterlegten Zahlungsmittels** |
-| Laufend | **Registrierung** und **reguläre Verlängerung** sind **getrennt** zu prüfen und abzurechnen |
+| Laufend | **Registrierung** und **reguläre Verlängerung** werden intern **kostentechnisch getrennt** geprüft und kalkuliert |
+
+**BESCHLOSSEN — Abrechnung gegenüber dem Kunden:**
+
+- Eine im **Mietpaket enthaltene Standarddomain** wird dem Kunden **nicht zusätzlich** berechnet.
+- **Zusätzliche Kosten** (z. B. Premium-Endungen, weitere Domains, Aufpreise) entstehen **ausschließlich** gemäß gültigem **Pricebook** und **nach erforderlicher Kundenbestätigung**.
 
 **BESCHLOSSEN:** Bei **Verfügbarkeits- oder Preisänderung** ist **erneut** zu fragen und die **Kundenbestätigung** einzuholen.
 
 **BESCHLOSSEN:** **MAGICKS-Subdomains** ausschließlich für **Vorschauen** — lösen **keine** Website-Miete aus.
 
-| Internes Jahresbudget (Startwert) | ONE | BUSINESS | PRO |
+| Internes Jahresbudget (Startwert, Kostenkalkulation) | ONE | BUSINESS | PRO |
 | --- | ---: | ---: | ---: |
 | Standarddomain | 15 € | 15 € | 25 € |
 
-Startwerte administrativ änderbar. Aufpreise für teure Endungen und Premiumdomains: **vorherige Preisbestätigung**. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. Anbietervergleich und Sonderfälle: **P8**.
+Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer automatischen Zusatzrechnung für die enthaltene Standarddomain. Startwerte administrativ änderbar. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. Anbietervergleich und Sonderfälle: **P8**.
 
 ## P3.12 · Veröffentlichung und Übergabe
 
-**BESCHLOSSEN:** Standard = manuelle Kundenfreigabe; optional automatische Veröffentlichung nach bestandener QA wenn Kunde wählt.
+**BESCHLOSSEN:** Standard = manuelle Kundenfreigabe; optional automatische Veröffentlichung nach bestandener Qualitätsprüfung, wenn der Kunde dies ausdrücklich wählt.
 
-Ablauf (Kurz):
+**BESCHLOSSEN — Ablauf:**
 
-1. QA mehrerer Viewports; Links, Formulare, SEO, Barrierefreiheit, Medien  
-2. Korrekturen im Budget oder Eskalation  
-3. Freigabemodus, Backup, Veröffentlichung auf Kundendomain  
-4. Live/HTTPS prüfen; bei kritischem Fehler kein Mietbeginn  
-5. Erste Veröffentlichung = **einmaliger** Abrechnungsbeginn  
-6. Übergabe Link, Portal, Domain, Kurzanleitung durch MIA  
-
-Rechtstexte: Vorhandensein prüfen, **keine** Rechtsberatung.
+1. Vollständige Website auf mehreren Bildschirmgrößen prüfen. Links, Formularzustellung, Texte, Medien, Ladezeit, Barrierefreiheit, SEO und vereinbarte Inhalte kontrollieren. Die Prüfung rechtlicher Seiten auf **Vorhandensein** ist keine rechtliche Freigabe.
+2. Fehler innerhalb des Budgets korrigieren und erneut testen. Bei ungelösten kritischen Fehlern stoppen und eskalieren.
+3. Freigabemodus prüfen, **vorherigen Stand sichern**, auf der vereinbarten Domain veröffentlichen.
+4. **Nach Veröffentlichung:** Live-Erreichbarkeit, **HTTPS** und wesentliche Funktionen prüfen. Bei **kritischen Fehlern:** vorherigen **funktionsfähigen Stand wiederherstellen**, sofern vorhanden, **oder** Veröffentlichung stoppen und Fehler beheben.
+5. **Anschließend erneut prüfen.**
+6. Eine **fehlgeschlagene Erstveröffentlichung** startet **keine** Mietperiode.
+7. Die **erste erfolgreiche Veröffentlichung** erfasst **einmalig** den Abrechnungsbeginn der Website-Miete. **Spätere Updates** erzeugen **keinen** erneuten erstmaligen Abrechnungsbeginn.
+8. MIA übergibt Website-Link, Portalzugang, Domain- und Vertragsinformationen sowie eine kurze Anleitung für Änderungen.
 
 **Ergänzung P4.11:** unabhängige QA vor Kundenpräsentation — Entwickler dürfen nicht allein final freigeben.
 
@@ -149,7 +154,23 @@ Rechtstexte: Vorhandensein prüfen, **keine** Rechtsberatung.
 | MAGICKS Insights | Add-on **14,90 €** netto/Monat (Startwert), monatlich kündbar |
 | Zusatzangebote | nur freigegebene Kanäle, gültiger Preis, Einwilligungen/Sperrfristen |
 
-Insights: keine erfundenen Zahlen; Empfehlung ≠ automatische Änderung. Einfacher WhatsApp-Link **inklusive**; Business-Anbindung **SPÄTER**.
+**BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):**
+
+- **Automatischer Monatsbericht** im Kundenportal und per E-Mail.
+- Inhalt je nach Datenlage: **Besucherentwicklung**, **Kontaktinteraktionen**, **Monatsvergleich**, **SEO-** und **Leistungsanalyse**.
+- **Priorisierte Verbesserungsvorschläge.**
+- **Fehlende Messwerte** werden **transparent** gekennzeichnet — keine erfundenen Zahlen oder Veränderungsraten.
+- Eine Empfehlung führt **allein zu keiner** Umsetzung oder **automatischen Buchung**; Umsetzung nur mit Kundenfreigabe, bestehenden Kontingenten und ggf. separat bestätigtem Preis.
+- **Bereits enthaltene Leistungen** werden **nicht erneut verkauft.**
+- Zusatzangebote und Empfehlungen nur für **tatsächlich verfügbare** Leistungen (Beispiele: zusätzliche Sprachen, größere Kataloge, Redesign, Insights).
+
+**BESCHLOSSEN — Steuerung (Master Admin):**
+
+- Zielgruppen, Intervalle, Regeln, Kosten, zulässige Kanäle, Häufigkeit, **Sperrfristen** nach Ablehnung und Kampagnen.
+- **Zentraler Vertriebsschalter** deaktiviert Vertriebsangebote **unabhängig** von technischen Benachrichtigungen.
+- Auswertungen stellen **zusätzliche Erlöse** den **Analysekosten** gegenüber.
+
+Einfacher WhatsApp-Link **inklusive** im Grundangebot; erweiterte WhatsApp-Business-Anbindung **SPÄTER** (Kandidat).
 
 ## Master-Admin-Hilfe (Auszug P3)
 
