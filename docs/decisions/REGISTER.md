@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Checkpoint P4.11 · **2026-12-22**  
+**Stand:** Konzept P4.11 · **2026-12-22** (konsolidiert in diesem Repository)
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -61,7 +61,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-22 |
 | **Titel** | Akquise-Vorschau und Bestelllogik (P4.7.1) |
 | **Grund** | Missbrauch, unbezahlte Iterationen, Akquisekosten je Kunde |
-| **Konsequenz** | Verifizierung vor Generierung; nur **Bildentwürfe** Startseite vor Bestellung; Programmierung erst nach Bestellung/Zahlung; Gründer-Ausnahme; Budget/Reservierung serverseitig |
+| **Konsequenz** | Verifizierung vor Generierung; nur **Bildentwürfe** Startseite vor Bestellung; Programmierung erst nach Bestellung und Prüfung des **hinterlegten Zahlungsmittels** (noch keine Website-Mietabrechnung); Gründer-Ausnahme; Budget/Reservierung serverseitig |
 | **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) |
 | **Ersetzt** | [P3.1](../concept/P3-Kundenreise.md#p31--erstkontakt-vor-der-registrierung), [P3.8](../concept/P3-Kundenreise.md#p38--kostenlose-vorschau), [P3.9](../concept/P3-Kundenreise.md#p39--korrekturen-vor-bestellung); abhängige Aussagen Paketwahl/Logo/Prüffälle überprüft |
 
@@ -151,9 +151,24 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-22 |
 | **Titel** | Mietbeginn nur nach Live-Veröffentlichung Kundendomain |
 | **Grund** | Kundenschutz bei Verzögerung/HTTPS-Fehlern |
-| **Konsequenz** | Vorschau-Subdomains ohne Miete; P3.10/P3.12/P4.7.1 Ziff. 6 |
+| **Konsequenz** | Vorschau-Subdomains ohne Miete; erste Mietperiode im Voraus **erst** nach erfolgreicher Veröffentlichung; P3.10/P3.12/P4.7.1 Ziff. 6 |
 | **Quelle** | [P3-Kundenreise.md](../concept/P3-Kundenreise.md#p310--bestellung-und-abrechnung), [P3.12](../concept/P3-Kundenreise.md#p312--veröffentlichung-und-übergabe) |
 | **Ersetzt** | — |
+
+---
+
+## DEC-GEM-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-GEM-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-22 (Remediation) |
+| **Titel** | Zahlungsmittelprüfung ≠ Website-Mietabrechnung |
+| **Grund** | Missverständliche Formulierung „geprüfte Zahlung“ |
+| **Konsequenz** | Vor Programmierung/Bestellung nur **Prüfung des hinterlegten Zahlungsmittels**; **keine** vorzeitige Belastung der Website-Miete |
+| **Quelle** | [P3.10](../concept/P3-Kundenreise.md#p310--bestellung-und-abrechnung), [P4.7.1](../concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39), [AGENTS.md](../../AGENTS.md) |
+| **Ersetzt** | Unpräzise Kurzformulierungen „geprüfte Zahlung“ |
 
 ---
 

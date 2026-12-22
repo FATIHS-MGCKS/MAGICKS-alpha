@@ -77,8 +77,8 @@ Siehe Abschnitt „Prüffälle“ in [P4-Website-Engine.md](concept/P4-Website-E
 
 | Feld | Wert |
 | --- | --- |
-| Checkpoint-Operation | `MAGICKS_CONCEPT_CHECKPOINT_P4_11` |
+| Dokumentations-Operation | `MAGICKS_CONCEPT_CHECKPOINT_P4_11` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Quelle | Owner-Checkpoint `MAGICKS_Cursor_Checkpoint_P1-P4.11.md` (2026-12-22) |
+| Maßgebliche Quelle im Repo | [decisions/REGISTER.md](decisions/REGISTER.md) + [concept/](concept/) — Herkunft Owner-Planung 22.12.2026 |
 
 *Implementierung, Merge und Deploy aus diesem Stand: **NEIN**.*

@@ -1,11 +1,20 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
-**Repository:** `FATIHS-MGCKS/MAGICKS-alpha`  
-**Modus:** Nur Planung und Dokumentation (Stand P4.11, 2026-12-22)
+**Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
+**Modus:** Nur Planung und Dokumentation (Stand P4.11, Entscheidungsdatum 2026-12-22)
+
+## Maßgebliche Arbeitsgrundlage (self-contained)
+
+Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dateien** lesbar. Verbindliche interne Quellen:
+
+1. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — Kursänderungen und stabile IDs
+2. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+3. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) — ungeklärte Punkte
+4. [docs/MASTERPLAN.md](docs/MASTERPLAN.md) — Übersicht und Wiedereinstieg
+
+Historische Planungsphasen (P1–P3 Ursprungstexte, Owner-Checkpoint vom 22.12.2026) dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
 ## Lesereihenfolge
-
-Lies in dieser Reihenfolge, bevor du inhaltlich arbeitest:
 
 1. Diese Datei (`AGENTS.md`)
 2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
@@ -28,17 +37,23 @@ Lies in dieser Reihenfolge, bevor du inhaltlich arbeitest:
 
 ## Quellenpriorität bei Konflikten
 
-1. **Checkpoint-Änderungsblock** und Einträge in [REGISTER.md](docs/decisions/REGISTER.md) (höchste Priorität)
-2. Konsolidierte Kapitel `docs/concept/P1`–`P4`
-3. Historische Planungstexte (nur als Herkunft in REGISTER zitiert — **nicht** als parallele gültige Fassung im Repo)
+1. Einträge in [REGISTER.md](docs/decisions/REGISTER.md) und explizite **ERSETZT**-Markierungen in den Konzeptkapiteln
+2. Konsolidierte Kapitel `docs/concept/P0`–`P4`
+3. [OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md), wenn zwei gleichwertige Regeln ohne REGISTER-Eintrag kollidieren
 
-Wenn zwei Regeln widersprüchlich sind und keine REGISTER-Zuordnung existiert: **beide Fundstellen** in [OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) mit konkreter Frage dokumentieren; **nicht** selbst entscheiden.
+Wenn zwei Regeln widersprüchlich sind und keine REGISTER-Zuordnung existiert: **beide Fundstellen** in OPEN-QUESTIONS mit konkreter Frage dokumentieren; **nicht** selbst entscheiden.
 
 ## Statussprache
 
 - Unterscheide **Zielprodukt (beschlossen)**, **Machbarkeit (offen)** und **Implementierung (nicht gestartet)**.
 - Tabellen mit Preisen, Budgets und Kontingenten sind **PLANWERTE**, sofern nicht explizit als BESCHLOSSEN markiert.
 - Anbieterlisten (Supabase, Metronic, Hostinger, Zahlungsanbieter, KI-Modelle) sind **Kandidaten**, keine Beschaffungsfreigabe.
+
+## Zahlungs- und Mietterminologie (verbindlich in Doku)
+
+- **Prüfung des hinterlegten Zahlungsmittels** = Validierung vor Programmierung/Bestellabschluss — **nicht** gleichbedeutend mit Belastung der Website-Miete.
+- **Website-Miete / erste Mietperiode** beginnt erst mit **erfolgreicher Veröffentlichung** auf der vereinbarten **Kundendomain** (siehe P3.10, DEC-GEM-002).
+- Vorschau-Subdomains: **keine** Miete.
 
 ## Änderungen an Entscheidungen
 
@@ -54,7 +69,7 @@ Agenten dürfen **nicht**:
 - Implementierung, Kauf, Migration oder Deployment aus diesem Repo ableiten
 - Secrets, interne Tokens, Kundenbeispiele oder Serveradressen aus Audits übernehmen
 
-## Freigabegrenzen (aus Checkpoint)
+## Freigabegrenzen (Planungsstand P4.11)
 
 ```
 IMPLEMENTATION=FORBIDDEN
@@ -67,7 +82,7 @@ Ein Dokumentations-PR **erstellt und aktualisiert** nur die vereinbarten Markdow
 
 ## Nachweis bei Doku-PRs
 
-- Relative Links prüfen
+- Relative Links und Anker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
 - Abdeckung P1.1–10, P2.1–11, P3.1–13 (inkl. ERSETZT-Hinweise), P4.1–11 (inkl. P4.3.1, P4.7.1)
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`

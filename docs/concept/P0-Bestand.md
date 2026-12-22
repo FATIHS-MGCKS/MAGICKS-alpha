@@ -1,6 +1,6 @@
 # P0 · Bestand und Auditgrenzen
 
-**Quelle:** Audits vom **21.12.2026** · in Checkpoint P4.11 konsolidiert  
+**Quelle:** Audits vom **21.12.2026** · in Konzeptstand P4.11 konsolidiert
 **Status:** **BESCHLOSSEN** (Abgrenzung und Vorsichtsregeln)
 
 ## Trennung der Welten

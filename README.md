@@ -7,7 +7,7 @@
 | Kennzahl | Wert |
 | --- | --- |
 | **Konzeptstand** | P1–P3 abgeschlossen; **P4 bis einschließlich P4.11** besprochen (Engine & Qualität) |
-| **Entscheidungsdatum (Checkpoint)** | 2026-12-22 |
+| **Entscheidungsdatum (Konzeptstand)** | 2026-12-22 |
 | **Nächster Gesprächspunkt** | P4.12 Versionsverwaltung und Wiederherstellung |
 | **Implementierung** | **Nicht freigegeben** — siehe [AGENTS.md](AGENTS.md) |
 

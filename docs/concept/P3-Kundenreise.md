@@ -5,7 +5,7 @@
 
 **Geltung:** Gewünschtes Zielprodukt — keine Implementierungsfreigabe. Bei Überschneidung mit P1/P2 gelten **ausdrückliche Präzisierungen** hier und in [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39).
 
-**Wichtig:** Abschnitte **P3.1, P3.8, P3.9** sind durch Checkpoint **ersetzt** → [DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001).
+**Wichtig:** Abschnitte **P3.1, P3.8, P3.9** sind **ersetzt** durch [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) → [DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001).
 
 ---
 
@@ -70,34 +70,56 @@ Empfehlungen: günstigste passende Lösung / Wachstumsoption; identische Optione
 - Nach Freigabe: **drei Bildentwürfe nur Startseite** (Desktop + Smartphone, je oberes/mittleres/unteres Segment → bis 18 Ansichten)
 - **Keine** interaktive Programmierung vor Bestellung
 - Vorschau geschützt, nicht indexiert, ~14 Tage; **keine** Miete
-- Interaktive Startseite **erst nach** verbindlicher Bestellung und geprüfter Zahlungsmethode
+- Interaktive Startseite **erst nach** verbindlicher Bestellung und erfolgreicher **Prüfung des hinterlegten Zahlungsmittels** (noch **keine** Website-Mietabrechnung)
 
 ## P3.9 · Korrekturen vor Bestellung
 
 > **ERSETZT** durch [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39).  
 > Frühere zwei Korrekturschleifen über **interaktive** Entwürfe vor Bestellung entfallen.
 
-**BESCHLOSSEN (neu):** **Zwei gebündelte Bildkorrekturrunden insgesamt** (Startwert) für die Akquise-Bildentwürfe; keine Vervielfachung pro Ansicht; MAGICKS-Fehler nicht zulasten Kunde; keine unbegrenzten Neuentwürfe. Kostenannahmen in **P7** neu validieren.
+**BESCHLOSSEN (neu):** **Zwei gebündelte Bildkorrekturrunden insgesamt** (Startwert) für die Akquise-Bildentwürfe; keine Vervielfachung pro Ansicht; MAGICKS-Fehler nicht zulasten Kunde; keine unbegrenzten Neuentwürfe.
+
+**PLANWERT / zu prüfen in P7:** Frühere interne Kostenannahmen (0,25 € vor Registrierung, zusätzlich 2,50 € danach) sind mit dem neuen Vorschauumfang **nicht** mehr gültig — in **P7** neu validieren; **keine** zugesicherten Produktionskosten. Vorschaugrenzen im Master Admin konfigurierbar.
 
 Korrekturen **nach** Bestellung: **P5** (OFFEN).
 
 ## P3.10 · Bestellung und Abrechnung
 
-**BESCHLOSSEN:** Bestellung verbindlich; Zahlungsmittel prüfen; Checkout mit wiederkehrend/einmalig, Steuern, Kündigung transparent.
+**BESCHLOSSEN:** Die Bestellung ist verbindlich. Das **Zahlungsmittel wird hinterlegt und geprüft** — das bedeutet die technische/vertragliche **Zahlungsmittelfähigkeit**, **nicht** die sofortige Belastung der Website-Miete.
 
-**BESCHLOSSEN:** Erste Mietperiode beginnt mit **erfolgreicher Veröffentlichung** auf vereinbarter Kundendomain — nicht automatisch nach 7 Tagen bei fehlender Freigabe. Logo kann unabhängig fällig werden. Auslöser je Leistung im Pricebook.
+**BESCHLOSSEN:** Der Checkout weist wiederkehrende und einmalige Positionen, Abrechnungsperiode, Rabatte, Steuern, Fälligkeit und Kündigungsbedingungen **getrennt** aus. Solange das Veröffentlichungsdatum offen ist, wird der **Auslöser der Miete** erklärt.
 
-**SPÄTER:** P11/P12 — Zahlungsfehler, Mitwirkung, Landesverträge. Master Admin: durchsuchbare Hilfe mit Entscheidungsgründen (Ziel P10B).
+**BESCHLOSSEN — Mietbeginn (Website-Abo):**
+
+- Die **erste Mietperiode** beginnt erst mit **erfolgreicher Veröffentlichung** auf der **vereinbarten Kundendomain**.
+- Die jeweilige Periode wird **dann im Voraus** abgerechnet.
+- Bei ausstehender Freigabe gibt es **keinen** automatischen Mietstart nach sieben Tagen.
+- Ein angenommenes und übergebenes **Logo** kann **unabhängig** davon fällig werden.
+- Der Kunde soll **keine Mietzeit** durch Erstellung oder verzögerte Umstellung verlieren.
+
+**BESCHLOSSEN:** Auslöser werden je Leistung im Pricebook verwaltet. Für bestehende Vereinbarungen gilt ihre **wirksame Vertragsversion**.
+
+**SPÄTER:** P11/P12 — Zahlungsfehler, fehlende Mitwirkung, landesspezifische Vertragsbedingungen. Master Admin: durchsuchbare Hilfe mit Entscheidungsgründen (Ziel P10B).
 
 ## P3.11 · Domain und Einrichtung
 
-**BESCHLOSSEN:** Neue Domain, verbinden oder transferieren; neue Domains auf Kunden registriert; Verfügbarkeit vor Bestellung; Registrierung nach Bestellung + Zahlungsprüfung. **MAGICKS-Subdomains nur Vorschau** — lösen **keine** Miete aus.
+**BESCHLOSSEN:** Kunden wählen neue Domain, verbinden eine vorhandene oder transferieren sie. Neue Domains werden **auf den Kunden** registriert.
+
+| Phase | Regel |
+| --- | --- |
+| Vor Bestellung | **Verfügbarkeit** prüfen |
+| Nach Bestellung | **Kostenpflichtige Registrierung** erst nach verbindlicher Bestellung und **Prüfung des hinterlegten Zahlungsmittels** |
+| Laufend | **Registrierung** und **reguläre Verlängerung** sind **getrennt** zu prüfen und abzurechnen |
+
+**BESCHLOSSEN:** Bei **Verfügbarkeits- oder Preisänderung** ist **erneut** zu fragen und die **Kundenbestätigung** einzuholen.
+
+**BESCHLOSSEN:** **MAGICKS-Subdomains** ausschließlich für **Vorschauen** — lösen **keine** Website-Miete aus.
 
 | Internes Jahresbudget (Startwert) | ONE | BUSINESS | PRO |
 | --- | ---: | ---: | ---: |
 | Standarddomain | 15 € | 15 € | 25 € |
 
-Premium-Endungen: vorherige Preisbestätigung. DNS/HTTPS automatisiert; Mail beim Wechsel beachten. Anbieter **P8**.
+Startwerte administrativ änderbar. Aufpreise für teure Endungen und Premiumdomains: **vorherige Preisbestätigung**. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. Anbietervergleich und Sonderfälle: **P8**.
 
 ## P3.12 · Veröffentlichung und Übergabe
 

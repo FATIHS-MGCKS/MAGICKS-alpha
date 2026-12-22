@@ -52,11 +52,13 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 ## Bestellung, Zahlung, Mietbeginn
 
-### Fall: Kunde hat bestellt, Zahlung steht
+### Fall: Kunde hat bestellt — wann darf gebaut werden?
 
-**Regel:** Programmierung erst nach **verbindlicher Bestellung** und **geprüfter Zahlungsmethode**.
+**Regel:** Programmierung erst nach **verbindlicher Bestellung** und erfolgreicher **Prüfung des hinterlegten Zahlungsmittels**.
 
-**Admin:** Bestellstatus und Zahlungsprüfung vor Freigabe „Build starten“.
+**Wichtig:** Das ist **nicht** die Belastung der Website-Miete. Die Miete beginnt erst nach Live-Veröffentlichung auf der Kundendomain ([DEC-GEM-002](../decisions/REGISTER.md#dec-gem-002)).
+
+**Admin:** Bestellstatus und Zahlungsmittel-Prüfung vor Freigabe „Build starten“.
 
 ### Fall: Logo abgenommen, Domain/HTTPS noch nicht live
 
@@ -106,10 +108,20 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 | Thema | Kurzregel | Referenz |
 | --- | --- | --- |
-| Pause | 9,90 €/Monat Startwert; Domain/Stand bleibt | P2.8 |
-| Kündigung | 90 Tage Wiederherstellung/Ablöse-Fenster | P1.7, P2.9 |
-| Ablöse | Feste Preise P2.1; keine auto-Rabatt durch Mietdauer | P2.9 |
+| **Pause** | 9,90 €/Monat Startwert; Domain/SSL/Stand/Portal bleiben; **kein** Ersatz für Kündigung | P2.8 |
+| **Kündigung** | Nach Vertragsende Website offline; **90 Tage Wiederherstellung** (keine Kündigungsfrist!) | P1.7 |
+| **Ablöse** | Feste Preise P2.1; Mietdauer senkt Preis nicht auto; Domain/Eigeninhalte auch ohne Kauf | P2.9, P1.6 |
 | Jahreszahlung | Wirkung Kündigung/Pause auf Vorauszahlung **OFFEN** | OQ-20 |
+
+### Fall: Kunde verwechselt Pause und Kündigung
+
+**Pause:** laufender Vertrag mit reduzierter Gebühr — Projekt bleibt erhalten, keine aktive Website-Bearbeitung.
+
+**Kündigung:** Vertragsende → **90 Tage** Reaktivierung oder Ablöse ab **Vertragsende**, danach Löschung geplant.
+
+### Fall: Domain-Verlängerung vs. neu registrieren
+
+**Regel:** Erstbestellung und **jährliche Verlängerung** getrennt prüfen und abrechnen (P3.11). Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ---
 

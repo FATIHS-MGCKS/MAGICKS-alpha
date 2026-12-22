@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** Checkpoint P4.11 · **2026-12-22**  
+**Stand:** Konzept P4.11 · **2026-12-22**
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -29,6 +29,6 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## Bekannte Konfliktprüfung
 
-Checkpoint verlangt Abgleich **P3.1/3.8/3.9** mit **P4.7.1** — in REGISTER und P3 als **ERSETZT** dokumentiert. Keine weiteren ungelösten Widersprüche zwischen REGISTER und konsolidierten Kapiteln erfasst.
+Abgleich **P3.1/3.8/3.9** mit **P4.7.1** — in REGISTER und P3 als **ERSETZT** dokumentiert.
 
 Neue Konflikte: hier eintragen mit beiden Fundstellen und Owner-Frage.

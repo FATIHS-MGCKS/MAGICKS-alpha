@@ -55,18 +55,31 @@ Preise, technische Architektur, Anbieter und Implementierung bleiben gesonderten
 
 **BESCHLOSSEN:**
 
-- Ohne Ablöse endet Nutzung der von MAGICKS erstellten Website; Domain und eigene Inhalte gehen zurück
-- Mit einmaliger Ablöse kann der Kunde die Website übernehmen; weiteres Hosting bei MAGICKS optional
+- Ohne Ablöse endet die Nutzung der von MAGICKS erstellten Website.
+- Der Kunde erhält **seine Domain** und **selbst bereitgestellte Inhalte** unabhängig vom Kauf der Website zurück.
+- Mit einmaliger Ablöse kann er die fertige Website übernehmen; weiteres Hosting bei MAGICKS ist optional.
 
-**OFFEN vor Vertrag:** Exportumfang, Rechte an generierten Inhalten/Schriften/Drittmaterial; welche Funktionen nach Hosterwechsel weiterlaufen; Domaintransfer/HTTPS/E-Mail-Übergabe.
+**BESCHLOSSEN (geplant):** Übergabe der übertragbaren Website-Dateien mit vereinbarten Nutzungsrechten. Plattform, interne Agenten und Website Engine bleiben bei MAGICKS.
+
+**OFFEN vor Vertrag:** Exportumfang und Rechte an generierten Inhalten, Schriften und Drittmaterial; welche Funktionen nach Hosterwechsel weiterlaufen (Formulare, Kataloge); eigener Übergabeablauf für Domaintransfer, HTTPS und E-Mail.
 
 Details: **P2.9**, **P4.13** (Ausblick).
 
 ## P1.7 · Wiederherstellung
 
-**BESCHLOSSEN:** Bis Ende bezahlter Laufzeit Website aktiv; danach offline. Ab Vertragsende **90 Tage** für Reaktivierung oder nachträgliche Ablöse; anschließend Projektlöschung nach noch festzulegendem Löschkonzept.
+**BESCHLOSSEN:**
 
-**Separat zu regeln (OFFEN):** Domainverlängerung, E-Mail-Dienste, Erinnerungen, Backups, Rechnungsaufbewahrung.
+- Bis zum **Ende der bezahlten Laufzeit** bleibt die Website aktiv.
+- **Danach** geht sie offline.
+- Ab **Vertragsende** bleiben **90 Tage** für Reaktivierung oder nachträgliche Ablöse.
+- Anschließend ist die Projektlöschung nach einem noch festzulegenden Löschkonzept vorgesehen.
+
+**BESCHLOSSEN — Abgrenzung:**
+
+- Die **90 Tage** sind eine **Wiederherstellungsfrist** für den Website-**Projektstand** — **keine** Kündigungsfrist und **kein** Ersatz für die **Pause** (siehe P2.8).
+- Die Frist beginnt **nach Vertragsende** (Kündigung), nicht während einer aktiven Mietperiode.
+
+**Separat zu regeln (OFFEN):** Domainverlängerung, laufende E-Mail-Dienste, Erinnerungen, Sicherungskopien, Aufbewahrung von Rechnungsdaten.
 
 ## P1.8 · Support und Automatisierung
 

@@ -124,45 +124,133 @@ Master Admin steuert Märkte, Währungen, Umrechnung, Mindestpreise. UI-Sprache 
 
 ## P2.8 · Pause und Reaktivierung
 
-**Startwert:** 9,90 €/Monat, unbegrenzte Pausendauer, monatlich kündbar während Pause.
+**Startwert:** 9,90 € je Monat bei unbegrenzter Pausendauer und monatlicher Kündbarkeit **während der Pause**.
 
-**BESCHLOSSEN:** Reaktivierung ohne Wiederherstellungsgebühr; Domain, SSL, Projektstand, Backup, Portal bleiben. KI-Bearbeitung und externe Sync ruhen.
+**BESCHLOSSEN — Pause ≠ Kündigung:**
 
-Kunden wählen: Website aus / Hinweisseite / Saisonseite (planbar, ggf. jährlich wiederkehrend).
+| Zustand | Bedeutung |
+| --- | --- |
+| **Pause** | Reduzierte Pausengebühr; Projektstand, Domain, SSL, Backup, Portal bleiben; KI-Bearbeitung und externe Synchronisierung **ruhen** |
+| **Kündigung** | Vertragsende; Website offline nach bezahlter Laufzeit; **90-Tage-Wiederherstellungsfenster** gemäß P1.7 — das sind **keine** Kündigungsfrist und **kein** Pausenersatz |
 
-**OFFEN:** taggenaue Abrechnung, Zeitzone, Zusatzabos, Jahresguthaben, Neustart Sync.
+**BESCHLOSSEN:** Reaktivierung aus der Pause jederzeit **ohne Wiederherstellungsgebühr**.
 
-Bei **Kündigung** endet 90-Tage-Wiederherstellung wie P1.7 (nicht unbegrenzte Pause).
+Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) oder Saisonseite (Datum/Countdown). Beginn und Ende planbar, auch jährlich wiederkehrend. Vor dem Wechsel des Pausenmodus: **Benachrichtigung**.
+
+**PLANWERT — Beispiel:** fünf volle Pausenmonate → 49,50 € Pausengebühr.
+
+**BESCHLOSSEN:** Bei **Kündigung** endet das vereinbarte Wiederherstellungsfenster nach **90 Tagen ab Vertragsende** (nicht unbegrenzt wie bei Pause).
+
+**OFFEN:** taggenaue Abrechnung, Zeitzone, Zusatzabos während Pause, Jahresguthaben, Neustart externer Synchronisierungen.
 
 ## P2.9 · Ablöse und optionales Hosting
 
-**BESCHLOSSEN:** Feste Ablösepreise P2.1; Mietdauer senkt Ablöse nicht automatisch. Kauf während Laufzeit und innerhalb 90 Tage nach Ende.
+**BESCHLOSSEN:** Feste Ablösepreise aus P2.1 schützen das Mietmodell. **Bisherige Mietdauer senkt die Ablöse nicht automatisch.** Individuelle Nachlässe sind möglich.
 
-Ohne Kauf: Domain + eigene Inhalte zurück. Mit Kauf: übertragbare Website-Dateien + vereinbarte Rechte; Plattform/Engine/KI ausgeschlossen.
+**PLANWERT:** Optionaler Kalkulationsfaktor von etwa **24 Monatsmieten** darf die festgelegten Ablösepreise **nicht unbemerkt überschreiben**.
 
-| Anschlussbetrieb (Vorschlag) | €/Monat | Entwurf |
+**BESCHLOSSEN:** Kauf während der Laufzeit und innerhalb von **90 Tagen nach Vertragsende**.
+
+**BESCHLOSSEN — unabhängig von Ablöse:**
+
+- **Eigene Kundendomain** und **selbst bereitgestellte Inhalte** erhält der Kunde auch **ohne** Kauf der Website zurück (P1.6).
+- Mit Ablöse: übertragbare Website-Dateien und vereinbarte Nutzungsrechte.
+- **Ausgeschlossen** von Ablöse: Plattform, KI-Betreuung, Website Engine.
+
+**BESCHLOSSEN:** Vor dem Kauf ausweisen, welche Formulare, Lizenzen und Katalogintegrationen nach Hosterwechsel weiter funktionieren.
+
+| Optionaler Anschlussbetrieb (Vorschlag) | Preis pro Monat | Leistungsentwurf |
 | --- | ---: | --- |
-| HOST | 7,90 € | Hosting, Domain, HTTPS, Backups, Basisüberwachung |
-| HOST PLUS | 14,90 € | + Formularbetrieb, erweiterte Überwachung |
+| HOST | 7,90 € | Hosting, Standarddomain, HTTPS, Backups, Basisüberwachung |
+| HOST PLUS | 14,90 € | Zusätzlich Kontaktformularbetrieb und erweiterte Überwachung |
 
 ## P2.10 · Wirtschaftlichkeit und Wachstum
 
-**BESCHLOSSEN:** Im Master Admin einstellbares Amortisationsziel **max. 6 Monate** (aggressives Wachstum). Weitere Profile als Vorschlag (2 / 3 Monate). Profil allein autorisiert keine Werbeausgaben.
+**BESCHLOSSEN:** Im Master Admin einstellbares Amortisationsziel von höchstens **sechs Monaten** für aggressives Wachstum. Weitere Profilvorschläge: zwei Monate (Profitabilität), drei Monate (ausgewogenes Wachstum) sowie frei gewählte Werte. Das Profil allein **autorisiert keine Werbeausgaben**.
 
-Belastungsrechnung, Akquisegrenzen und Hinweise: siehe Checkpoint-Anlage P2.10 (Tabellen **PLANWERTE**).
+### Belastungsrechnung je Website
 
-**OFFEN:** Abwanderung, Kanal-/Marktvergleich, Katalogwechsel-Belastung, Übergabe mit externen Diensten.
+**Berechnungsannahmen (PLANWERT):**
+
+- Durchgehende Nutzung über den betrachteten Zeitraum
+- Volle monatliche Direktkosten gemäß P2.3
+- **Maximale** Ersterstellung (harte Obergrenze P2.3)
+- Die ersten beiden Tabellenzeilen unten enthalten **keine** allgemeine Akquisekosten
+- Zeile „Erster Monat mit 20 % Nachlass und 20 € Prämie“ simuliert **sofortige volle Belastung** durch Empfehlungs-/Rabattprogramm (P2.7)
+
+**Nicht in den Tabellen enthalten — separat abzuziehen:**
+
+- Domainrestkosten
+- Speicherung nach Kündigung
+- Fixkosten des Betriebs
+- Kosten nicht konvertierter Vorschauen
+- Zurechenbarer Vertriebsaufwand je gewonnenem Kunden
+
+| Ergebnis | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Erster Monat nach Ersterstellung | 13,92 € | 19,92 € | 36,92 € |
+| Erster Monat mit 20 % Nachlass und 20 € Prämie | −12,06 € | −10,06 € | −1,06 € |
+| Zwölf reguläre Monatsraten nach Erstellung | 277,04 € | 459,04 € | 828,04 € |
+| Jahresmodell mit zwei Gratismonaten nach Erstellung | 217,24 € | 359,24 € | 648,24 € |
+
+**Wirtschaftliches Risiko:** Frühkündigungen, Rabatte und Prämien können Ergebnisse verschlechtern; Grenzen sind Rechenwerte **vor** weiteren Abzügen.
+
+### Maximale Akquisekosten bei sechs Monaten
+
+**Formel (PLANWERT):** Rechnerische Grenze = in sechs Monaten verdienter Nettoerlös abzüglich sechs Monatsdirektkosten und Ersterstellung.
+
+**Jahresmodell:** Für sechs Monate wird **die Hälfte des Jahrespreises** als Erlös angesetzt. Die Vorauszahlung verbessert die Liquidität; der verbleibende Leistungszeitraum verursacht weiter Kosten.
+
+| Akquise je Website | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Monatsmodell, rechnerische Grenze | 133,52 € | 219,52 € | 396,52 € |
+| Monatsmodell, vorgeschlagener Richtwert | 120 € | 200 € | 350 € |
+| Jahresmodell, rechnerische Grenze | 103,62 € | 169,62 € | 306,62 € |
+
+### Zwölfmonatige und Jahreszahlungslogik
+
+**PLANWERT:** Bei unveränderten Kosten und zehn bezahlten Monatsraten für zwölf Monate beträgt die laufende Marge **76 %**.
+
+**PLANWERT:** Für **80 %** Zielmarge dürfte der laufende Aufwand im Jahresmodell im Mittel höchstens **ein Sechzigstel des Jahrespreises pro Monat** betragen.
+
+**Hinweis:** Die Akquise-Richtwerte des Monatsmodells sind für das Jahresmodell **zu hoch** — getrennt kalkulieren.
+
+### Weitere wirtschaftliche Prüfungen
+
+**OFFEN / später:** Nach Markt, Tarif, Kanal und Startmonat realisierte Beiträge inkl. Abwanderung prüfen. Bei mehreren Websites pro Kunde gemeinsame Werbekosten nur **einmal** zuordnen.
+
+**P5 und P7** prüfen zusätzlich, ob versprochene Kontingente bei hoher Nutzung in die direkten Kosten passen.
+
+**OFFENE Belastungstests:** häufiger Katalogwechsel; Übergabe einer Website mit externen Diensten.
 
 ## P2.11 · Master Admin und Pricebook
 
-**BESCHLOSSEN:** Kommerzielle Grenzen ohne Codeänderung editierbar. Veröffentlichungsworkflow (Entwurf → Vorschau → Gültigkeit → Rollen → Live → Abgleich Zahlungsanbieter → Protokoll).
+**BESCHLOSSEN:** Der Master Admin verwaltet Produkte, Pakete, Preise, **Leistungsberechtigungen**, Add-ons, Rabatte, Verträge, Abrechnung, KI-Budgets, Wachstumsziele, Empfehlungen, Rentabilität und **Änderungshistorie**. Kommerzielle Grenzen müssen **ohne Codeänderung** bearbeitbar sein.
 
-### Prüffälle (spätere Umsetzung)
+### Vertragsversionierung und Bestandskundenschutz
 
-- Altvertrag 5 Seiten vs. neues Angebot 8 Seiten  
-- Limit erreicht ohne Zustimmung → keine Kosten/Rechte  
-- Preis nur Neukunden → laufende Rechnung unverändert bis Stichtag  
-- Pause → kein kostenpflichtiger Content durch Agenten  
-- Kündigung nach 1 Monat → 90 Tage Wiederherstellung; Empfehlungsprämie ggf. gesperrt  
+**BESCHLOSSEN:**
+
+- Für die Ausführung zählt die jeweils **wirksame Vertragsversion** (inkl. Zusatzleistungen und Sonderkonditionen).
+- Preisseite und Checkout verwenden das **gültige Angebot** für Neukunden.
+- Portal, Abrechnung und KI verwenden die **wirksame Vertragsversion** des Kunden.
+- **Bestandsverträge** wechseln bei Angebotsänderungen **nur** über eine gezielte, zulässige **Migration** — keine stillschweigende Verschlechterung oder automatische Preiserhöhung auf laufende Perioden.
+
+### Veröffentlichungsprozess einer Pricebook-Änderung
+
+1. **Entwurf** anlegen; Felder, Übersetzungen, Reihenfolge, Sichtbarkeit sowie technische Berechtigungen prüfen.
+2. In der **Vorschau** betroffene Verträge, **Umsatzwirkung**, **Kostenrisiken** und Konflikte zeigen.
+3. Zielgruppe, Gültigkeitsbeginn und bei Bedarf Aktionsende festlegen.
+4. **Rollenrechte** prüfen; kritische Änderungen zusätzlich bestätigen; neue Version veröffentlichen.
+5. Live-Systeme: Checkout/Preisseite → gültiges Angebot; Portal/Abrechnung/KI → Vertragsversion.
+6. **Zahlungsanbieter abgleichen**; Abweichungen sichtbar machen; Änderungen mit Verantwortlichem und Zeitpunkt protokollieren — Korrekturen **historisch nachvollziehbar**.
+
+### Prüffälle für die spätere Umsetzung
+
+- **BUSINESS** steigt von fünf auf acht Seiten im Angebot. Ein Altvertrag mit fünf Seiten bleibt bis zur wirksamen Umstellung begrenzt. Danach darf der Agent eine sechste Seite erstellen.
+- Ein Kunde hat das **Seitenlimit** erreicht. Der Agent zeigt Optionen. Ohne Bestätigung entstehen weder Zusatzkosten noch zusätzliche Rechte.
+- Eine **Preisänderung nur für Neukunden** verändert keine laufende Rechnung. Der neue Preis erscheint erst zum festgelegten Zeitpunkt.
+- **Während der Pause** zeigt das Portal den vereinbarten Zustand; Agenten führen **keine kostenpflichtige Inhaltsänderung** aus.
+- Bei **Kündigung nach einem Monat** bleibt der Projektstand **90 Tage wiederherstellbar**. Eine nicht verdiente Empfehlungsprämie bleibt gesperrt, sofern die vorgeschlagene Wartefrist (drei bezahlte Monate) beschlossen wird.
 
 Siehe auch [REGISTER](../decisions/REGISTER.md).

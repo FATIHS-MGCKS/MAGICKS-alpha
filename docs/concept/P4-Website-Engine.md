@@ -1,7 +1,7 @@
 # P4 · Website Engine und Designqualität
 
-**Status:** **Besprochen bis P4.11** — Planung offen fortsetzbar  
-**Checkpoint:** 2026-12-22  
+**Status:** **Besprochen bis P4.11** — Planung offen fortsetzbar
+**Konzeptstand:** 2026-12-22
 
 Dieses Kapitel bündelt P4.1–P4.11 inkl. **P4.3.1** und **P4.7.1**. Technische Umsetzung **nicht freigegeben**.
 
@@ -63,13 +63,13 @@ Siehe **P4.7.1** — zentrale Kursänderung zu P3.
 
 **BESCHLOSSEN** ([DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001)): Frühere anonyme Bildgenerierung, zwei interaktive Gratisentwürfe und **jede kostenlose Programmierung vor Bestellung** sind **aufgehoben** (Missbrauch, unbezahlte Wiederholungen, Akquisekosten).
 
-1. **Beratung** MIA oder Formular/E-Mail → Datenerfassung → Registrierung + **E-Mail-Verifizierung** → **keine** Vorschau vor Prüfung  
-2. **Missbrauch:** günstige Checks zuerst; Art Director recherchiert; bestehende Unternehmen brauchen plausiblen Treffer + Berechtigung (Treffer allein ≠ Vertretungsbefugnis); unklar → Rückfrage, sonst keine Generierung  
-3. **Gründer-Ausnahme:** Registrierung + Verifizierung + plausible Idee + Schutzprüfungen **ohne** Register-/Postfach-/Dokumentpflicht; kreativer Name ≠ Missbrauch; Unplausibilität → Nachfrage, sonst Stopp  
-4. **Schutz:** Bots, Wegwerfmail, Mehrfachanmeldungen, Risikoscore; **keine** Sperre allein wegen gemeinsamer IP; vor jedem kostenpflichtigen KI-Aufruf Berechtigung, Doppelverarbeitung, Budget **serverseitig** reservieren; Interessenten-/Tages-/Monatsgrenzen; Agenten erhöhen nichts eigenmächtig; Wiederverwendung vorhandener Vorschauen; Wiederholung Gratisgeneration nach 90 Tagen nur **zu prüfender Vorschlag** (≠ 90-Tage-Regel nach Kündigung P1.7)  
-5. **Nach Freigabe:** drei **Bildentwürfe nur Startseite**; Desktop + Smartphone × (oben/mitte/unten) → bis **18 Ansichten**; Modellaufrufe und 6-Gesamtbilder vs. Einzelbilder in **P7** testen; Vorschau 14 Tage, nicht indexiert; **zwei gebündelte Bildkorrekturrunden** gesamt; MAGICKS-Fehler nicht beim Kunden; alte Kostenannahmen neu validieren  
-6. **Nach Auswahl:** **erst nach verbindlicher Bestellung + geprüfter Zahlung** Programmierung; dann interaktive Startseite, Korrekturen, Fertigstellung inkl. Unterseiten; Korrekturen post-order **P5**; Vorschau-Subdomains **keine Miete**; Mietbeginn bei Veröffentlichung Kundendomain (P3.10/P3.12); Logo P3.6; Abbruch/Mitwirkung **Klärungsfälle**  
-7. **Responsive:** jeder Tarif; Smartphone bis Ultrawide; Touch, Navigation, Formulare, Safari/Chrome/Firefox/Edge; Testbreiten **Beispiele** 320, 375, 390, 430, 768, 1024, 1280, 1440, 1920, 2560 px — technische Browserprüfungen bevorzugt, visuelle KI gezielt  
+1. **Beratung** MIA oder Formular/E-Mail → Datenerfassung → Registrierung + **E-Mail-Verifizierung** → **keine** Vorschau vor Prüfung
+2. **Missbrauch:** günstige Checks zuerst; Art Director recherchiert; bestehende Unternehmen brauchen plausiblen Treffer + Berechtigung (Treffer allein ≠ Vertretungsbefugnis); unklar → Rückfrage, sonst keine Generierung
+3. **Gründer-Ausnahme:** Registrierung + Verifizierung + plausible Idee + Schutzprüfungen **ohne** Register-/Postfach-/Dokumentpflicht; kreativer Name ≠ Missbrauch; Unplausibilität → Nachfrage, sonst Stopp
+4. **Schutz:** Bots, Wegwerfmail, Mehrfachanmeldungen, Risikoscore; **keine** Sperre allein wegen gemeinsamer IP; vor jedem kostenpflichtigen KI-Aufruf Berechtigung, Doppelverarbeitung, Budget **serverseitig** reservieren; Interessenten-/Tages-/Monatsgrenzen; Agenten erhöhen nichts eigenmächtig; Wiederverwendung vorhandener Vorschauen; Wiederholung Gratisgeneration nach 90 Tagen nur **zu prüfender Vorschlag** (≠ 90-Tage-Regel nach Kündigung P1.7)
+5. **Nach Freigabe:** drei **Bildentwürfe nur Startseite**; Desktop + Smartphone × (oben/mitte/unten) → bis **18 Ansichten**; Modellaufrufe und 6-Gesamtbilder vs. Einzelbilder in **P7** testen; Vorschau 14 Tage, nicht indexiert; **zwei gebündelte Bildkorrekturrunden** gesamt; MAGICKS-Fehler nicht beim Kunden; alte Kostenannahmen neu validieren
+6. **Nach Auswahl:** **erst nach verbindlicher Bestellung** und **Prüfung des hinterlegten Zahlungsmittels** beginnt die Programmierung (**keine** vorzeitige Website-Mietabrechnung); dann interaktive Startseite, Korrekturen, Fertigstellung inkl. Unterseiten; Korrekturen post-order **P5**; Vorschau-Subdomains **keine Miete**; **Mietbeginn** erst bei erfolgreicher Veröffentlichung auf Kundendomain (P3.10/P3.12); Logo P3.6; Abbruch/Mitwirkung **Klärungsfälle**
+7. **Responsive:** jeder Tarif; Smartphone bis Ultrawide; Touch, Navigation, Formulare, Safari/Chrome/Firefox/Edge; Testbreiten **Beispiele** 320, 375, 390, 430, 768, 1024, 1280, 1440, 1920, 2560 px — technische Browserprüfungen bevorzugt, visuelle KI gezielt
 
 ## P4.8 · Motion-Stufen Essential / Dynamic / Immersive
 
@@ -125,7 +125,7 @@ Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
 
 ## Prüffälle (Konzept — für spätere Tests)
 
-**BESCHLOSSEN dokumentiert** als geplante Tests (Checkpoint + P3):
+**BESCHLOSSEN dokumentiert** als geplante Tests (konsolidiert mit P3):
 
 | # | Fall | Erwartung |
 | --- | --- | --- |
@@ -142,5 +142,5 @@ Weitere Tabellen: [P3-Kundenreise.md](P3-Kundenreise.md#prüfbeispiele-für-die-
 
 ## P4B / P4C · Verweise (SPÄTER)
 
-- **P4B:** Skills, Dokumente, Agentenanweisungen, QA, Versionierung, Freigabe. Art Direction + QA-Skills priorisieren. Externe Repos nur **Prüfkandidaten** (Lizenz, Sicherheit, Version): u. a. `batuhankarasakal/Skills`, `Jakubantalik/Libraries.dev`, `Leonxlnx/taste-skill`, `emilkowalski/skills`, `jakubkrehel` — **keine** Übernahme ohne Prüfung  
-- **P4C:** Kataloge und bedingte Integrationen  
+- **P4B:** Skills, Dokumente, Agentenanweisungen, QA, Versionierung, Freigabe. Art Direction + QA-Skills priorisieren. Externe Repos nur **Prüfkandidaten** (Lizenz, Sicherheit, Version): u. a. `batuhankarasakal/Skills`, `Jakubantalik/Libraries.dev`, `Leonxlnx/taste-skill`, `emilkowalski/skills`, `jakubkrehel` — **keine** Übernahme ohne Prüfung
+- **P4C:** Kataloge und bedingte Integrationen
