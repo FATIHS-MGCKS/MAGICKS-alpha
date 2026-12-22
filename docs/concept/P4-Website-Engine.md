@@ -1,0 +1,146 @@
+# P4 · Website Engine und Designqualität
+
+**Status:** **Besprochen bis P4.11** — Planung offen fortsetzbar  
+**Checkpoint:** 2026-12-22  
+
+Dieses Kapitel bündelt P4.1–P4.11 inkl. **P4.3.1** und **P4.7.1**. Technische Umsetzung **nicht freigegeben**.
+
+---
+
+## P4.1 · Individuelle Erstellung mit vorgefertigten Funktionen
+
+**BESCHLOSSEN:**
+
+- Individuelle **visuelle** Website-Erstellung mit **vorgefertigten, getesteten, versionierten** technischen Funktionen
+- Konkrete Technologie-Stackwahl: **OFFEN**
+- Nur benötigte Funktionen einbinden
+- Gemeinsame Plattformlogik u. a. für Formulare, Mail, Spam, Einwilligungen, SEO, Medien, Sprachen, Kataloge, Schnittstellen, optionale Analyse, Domains, SSL, Veröffentlichung, Wiederherstellung, Monitoring, Sicherheit, Barrierefreiheit, Performance
+- **Trennung:** Plattformfunktionen ≠ ausgelieferte Website-Instanz
+- Funktionsliste **erzwingt keine** einzelnen Anbieter/Dienste
+
+## P4.2 · Stilwahl und Bildkonzepte
+
+**BESCHLOSSEN:**
+
+- **Classic, Creative, Signature** und **„Überrasch mich“** als delegierte Stilwahl — **paketübergreifend**
+- **Drei** individuelle Bildkonzepte (nicht vier bei „Überrasch mich“ — keine vierte Gratisvariante)
+- Gleiche Art Direction und strukturierte Designvorgaben für Bild und spätere Entwicklung; anschließend visuell vergleichen
+- Modelle und Skills: **OFFEN** (P4B/P7)
+
+## P4.3 · Wirtschaftlichkeit und Standardisierung
+
+**BESCHLOSSEN (Richtung):** Vorgefertigte technische Funktionen + zentrale Skills; **individuelle** visuelle Gestaltung. Keine zusätzlichen Lizenzkosten für eingesetzte Komponenten; Rechte/Weitergabe bei Ablöse vor Nutzung prüfen. Kosten, Fehler, Dauer, Korrekturen messen. Weitere Standardisierung erst bei **belegtem** Nutzen — **keine** behauptete Einsparquote.
+
+### P4.3.1 · Komponenten-Bibliothek zurückgestellt
+
+**BESCHLOSSEN / ERSETZT:** Die frühere Bibliothek mit 100–325 visuellen Komponenten, Such-/Freigabesystem, Wiederverwendungsquoten und eigenständigem Design-R&D-Team ist **zurückgestellt** ([DEC-P4-3-001](../decisions/REGISTER.md#dec-p4-3-001)).
+
+**Grund:** Amortisationszweifel, Wartung, gestalterische Vielfalt. **Kein** Bibliotheksaufbau zum Start.
+
+## P4.4 · Branchenanalyse
+
+**BESCHLOSSEN:** Universelle Analyse mit Spezialisierung bei Bedarf. Ableitung: Ziele, Zielgruppe, Markt, Region, Sprache, Funktionen, Vertrauen, Differenzierung. Branchenannahmen mit Kunde abgleichen — **keine erfundenen Fakten.**
+
+Art Director recherchiert vor Bildgenerierung das Unternehmen (auch Input für P4.7.1).
+
+## P4.5 · Designprofil
+
+**BESCHLOSSEN:** Pro Website ein **verbindliches, versioniertes Designprofil**: Logo-Vorgaben, Farben, Typografie, Raster, Abstände, Buttons, Schatten, Rundungen, Bildsprache, Bewegung, Ausschlüsse, Änderungsverlauf.
+
+**BESCHLOSSEN:** Keine zusätzlichen Schrift-/Designlizenzen **einplanen**. Spätere Änderungen aktualisieren das Profil.
+
+**OFFEN:** exakte Datenstruktur (P4.9 erwähnt gemeinsame Profile Business/Design/Technik).
+
+## P4.6 · Struktur vor Bildentwürfen
+
+**BESCHLOSSEN:** Seiten, Navigation, Nutzerführung, Handlungsziele innerhalb Tarif **vor** Bildentwürfen planen. Kunde kann übernehmen, ändern oder delegieren. Kontingente nicht künstlich füllen. Mehrkosten nur nach Zustimmung. Rechtstexte **außerhalb** Inhaltsseitenlimit.
+
+## P4.7 · Akquise, Missbrauch, Budget (Überschrift)
+
+Siehe **P4.7.1** — zentrale Kursänderung zu P3.
+
+### P4.7.1 · Akquise-Vorschau (ersetzt P3.1, P3.8, P3.9)
+
+**BESCHLOSSEN** ([DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001)): Frühere anonyme Bildgenerierung, zwei interaktive Gratisentwürfe und **jede kostenlose Programmierung vor Bestellung** sind **aufgehoben** (Missbrauch, unbezahlte Wiederholungen, Akquisekosten).
+
+1. **Beratung** MIA oder Formular/E-Mail → Datenerfassung → Registrierung + **E-Mail-Verifizierung** → **keine** Vorschau vor Prüfung  
+2. **Missbrauch:** günstige Checks zuerst; Art Director recherchiert; bestehende Unternehmen brauchen plausiblen Treffer + Berechtigung (Treffer allein ≠ Vertretungsbefugnis); unklar → Rückfrage, sonst keine Generierung  
+3. **Gründer-Ausnahme:** Registrierung + Verifizierung + plausible Idee + Schutzprüfungen **ohne** Register-/Postfach-/Dokumentpflicht; kreativer Name ≠ Missbrauch; Unplausibilität → Nachfrage, sonst Stopp  
+4. **Schutz:** Bots, Wegwerfmail, Mehrfachanmeldungen, Risikoscore; **keine** Sperre allein wegen gemeinsamer IP; vor jedem kostenpflichtigen KI-Aufruf Berechtigung, Doppelverarbeitung, Budget **serverseitig** reservieren; Interessenten-/Tages-/Monatsgrenzen; Agenten erhöhen nichts eigenmächtig; Wiederverwendung vorhandener Vorschauen; Wiederholung Gratisgeneration nach 90 Tagen nur **zu prüfender Vorschlag** (≠ 90-Tage-Regel nach Kündigung P1.7)  
+5. **Nach Freigabe:** drei **Bildentwürfe nur Startseite**; Desktop + Smartphone × (oben/mitte/unten) → bis **18 Ansichten**; Modellaufrufe und 6-Gesamtbilder vs. Einzelbilder in **P7** testen; Vorschau 14 Tage, nicht indexiert; **zwei gebündelte Bildkorrekturrunden** gesamt; MAGICKS-Fehler nicht beim Kunden; alte Kostenannahmen neu validieren  
+6. **Nach Auswahl:** **erst nach verbindlicher Bestellung + geprüfter Zahlung** Programmierung; dann interaktive Startseite, Korrekturen, Fertigstellung inkl. Unterseiten; Korrekturen post-order **P5**; Vorschau-Subdomains **keine Miete**; Mietbeginn bei Veröffentlichung Kundendomain (P3.10/P3.12); Logo P3.6; Abbruch/Mitwirkung **Klärungsfälle**  
+7. **Responsive:** jeder Tarif; Smartphone bis Ultrawide; Touch, Navigation, Formulare, Safari/Chrome/Firefox/Edge; Testbreiten **Beispiele** 320, 375, 390, 430, 768, 1024, 1280, 1440, 1920, 2560 px — technische Browserprüfungen bevorzugt, visuelle KI gezielt  
+
+## P4.8 · Motion-Stufen Essential / Dynamic / Immersive
+
+**BESCHLOSSEN:** **Essential, Dynamic, Immersive** in **allen** Tarifen verfügbar. Art Director wählt nach Branche, Markt, Zielgruppe, Wunsch, Budget. Immersive **inklusive**, wenn MAGICKS es vorsieht — nur ausdrückliche Sonderentwicklung außerhalb Leistungsumfang nach Preiszustimmung.
+
+Motion Briefing im Designprofil; ruhige Variante, `prefers-reduced-motion`, Mobile, Performance beachten.
+
+## P4.9 · Inhalte, Medien, Profile
+
+**BESCHLOSSEN:**
+
+- MIA fragt knapp; Stichpunkte ok; Formular-/E-Mail-Alternative gleichwertig
+- Authentische Ersttexte **inklusive**; Übersetzungen im Tarif
+- Keine erfundenen Nachweise/Personen/Ergebnisse/Angebote
+- Medienpriorität: Kundeneigenes → autorisiertes Unternehmensmaterial → frei nutzbare Stock → passende KI-Bilder; **kein** Vortäuschen echter Unternehmensfotos; Herkunft/Rechte dokumentieren; Optimierung + Alternativtexte
+- Logo gemäß P3.6
+
+**PLANWERT:** internes einmaliges Produktionsbildbudget **1 € / 2,50 € / 5 €** (ONE/BUSINESS/PRO) innerhalb Erstellungsgrenzen — **getrennt** von Akquisevorschau, **ohne** garantiertes Kontingent. Zusatzproduktion laut Pricebook.
+
+**OFFEN:** Datenstruktur Business-/Design-/Technikprofil (Designprofil beschlossen, Schema offen).
+
+## P4.10 · SEO und GEO Grundausstattung
+
+**BESCHLOSSEN** (präzisiert P2.2 — [DEC-P4-10-001](../decisions/REGISTER.md#dec-p4-10-001)):
+
+Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, Metadaten, strukturierte Daten, semantische Texte, eindeutige Unternehmensangaben, relevante Fragen, interne Links, Sitemap, robots.txt, Canonicals, Bild-/Performanceoptimierung, lokal/mehrsprachig soweit passend.
+
+**BESCHLOSSEN:** Keine Ranking- oder KI-Erwähnungsgarantie. Spalte „erweitert“ in P2.2 ≠ laufende Premiumpflege.
+
+**SPÄTER:** bezahlte Vertiefung, Monitoring, Content, Berichte; Bündel mit Insights — **Ideen**, heute nicht umsetzen.
+
+Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
+
+## P4.11 · Qualitätssicherung und Freigabe
+
+**BESCHLOSSEN** (Strategie bestätigt):
+
+| Element | Regel |
+| --- | --- |
+| Rollen | Technische Selbstprüfung + **unabhängige** Gegenprüfung mit eigenem Briefing |
+| Freigabe | Entwicklerrolle darf **nie** allein final freigeben |
+| Prüffelder | Funktion, Responsive, Gestaltung, Abgleich freigegebenem Entwurf, Inhalte, SEO/GEO, Sicherheit, Performance, Barrierefreiheit |
+| Reihenfolge | Automatisierte Tests **vor** gezielten KI-Prüfungen |
+| Bewertung | PASS → Kundenpräsentation; MINOR korrigieren; MAJOR nacharbeiten; CRITICAL sperren |
+| Nach Korrektur | erneut prüfen; bei Budgetende/relevanten Fehlern eskalieren |
+| Auto-Korrektur | zunächst **max. zwei** automatische Korrekturrunden (unabhängig von Kundenänderungen) |
+| Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin |
+| Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
+
+## P4.12 · Ausblick (nicht festgelegt)
+
+**Nächster Gesprächspunkt:** Versionsverwaltung und Wiederherstellung. Anschließend **P4.13** Portabilität, Export, Ablöse. Noch **keine** Verfahren beschließen.
+
+## Prüffälle (Konzept — für spätere Tests)
+
+**BESCHLOSSEN dokumentiert** als geplante Tests (Checkpoint + P3):
+
+| # | Fall | Erwartung |
+| --- | --- | --- |
+| PF-01 | Plausibler Gründer ohne Register-Treffer | Gründer-Ausnahme P4.7.1 Ziff. 3; Generierung nach Prüfung möglich |
+| PF-02 | Unplausible Angaben | Nachfrage; anhaltende Unplausibilität → **keine** Generierung |
+| PF-03 | Fremdes Unternehmen | Berechtigung nicht geklärt → **keine** Generierung |
+| PF-04 | Parallele Budgetanfragen | Reservierung verhindert Doppelkosten |
+| PF-05 | Designwechsel vor Bestellung | Nur innerhalb Bildkorrektur-/Entwurfslogik, keine Gratis-Programmierung |
+| PF-06 | HTTPS-Test scheitert bei Erstveröffentlichung | **Kein** Mietbeginn (P3.12) |
+| PF-07 | Doppelte Startmeldung | Genau **eine** erste Mietperiode |
+| PF-08 | QA CRITICAL / gesperrte Freigabe | Keine Kundenpräsentation bis Klärung (P4.11) |
+
+Weitere Tabellen: [P3-Kundenreise.md](P3-Kundenreise.md#prüfbeispiele-für-die-spätere-umsetzung), [P2-Pricebook.md](P2-Pricebook.md#p211--master-admin-und-pricebook).
+
+## P4B / P4C · Verweise (SPÄTER)
+
+- **P4B:** Skills, Dokumente, Agentenanweisungen, QA, Versionierung, Freigabe. Art Direction + QA-Skills priorisieren. Externe Repos nur **Prüfkandidaten** (Lizenz, Sicherheit, Version): u. a. `batuhankarasakal/Skills`, `Jakubantalik/Libraries.dev`, `Leonxlnx/taste-skill`, `emilkowalski/skills`, `jakubkrehel` — **keine** Übernahme ohne Prüfung  
+- **P4C:** Kataloge und bedingte Integrationen  
