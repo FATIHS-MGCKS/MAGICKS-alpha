@@ -1,60 +1,294 @@
 # P4B · Skills, Wissen und produktive KI
 
-**Status:** **zur Owner-Prüfung** · P4B.1–P4B.2 **beschlossen** (Konzept) · P4B.3 ff. Planungsausblick
-**Entscheidungsdatum:** 2026-12-23
+**Status:** **zur Owner-Prüfung** · P4B.1–**P4B.15** fachlich **beschlossen** (Konzept) · technische Umsetzung **nicht freigegeben**
+**Entscheidungsdatum:** 2026-12-23 (P4B.3–P4B.15 Konsolidierung)
 
-Keine Implementierung, keine Liste zugelassener externer Ressourcen in diesem Stand ([P4B.3](P4B-Skills.md#p4b3--planungsausblick) geplant).
+Primäre Fachquelle für KI-Teams, Skills, Playbooks, QA, Test Studio, AI Center und Kostensteuerung. Register: [DEC-P4B-1-001](../decisions/REGISTER.md#dec-p4b-1-001) ff.
+
+---
+
+## Leitprinzipien (KI-Teams)
+
+Verbindlich für sämtliche MAGICKS-KI-Teams und Agenten ([GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)):
+
+1. **Kreative Freiheit innerhalb klar definierter Grenzen.**
+2. **So einfach wie möglich, so komplex wie erforderlich.**
+3. **Jede zusätzliche technische Komplexität braucht nachvollziehbaren Nutzen für Qualität, Sicherheit oder Wirtschaftlichkeit.**
+
+Keine unnötigen Agentenrollen, Parallel-Infrastruktur, Verwaltungsoberflächen oder Datenbanken. Keine dauerhaften KI-Prozesse ohne Wirtschaftlichkeitsnachweis. Technische Funktionen wiederverwenden. **Sicherheitskontrollen** dürfen durch Vereinfachung **nicht** entfallen.
 
 ---
 
 ## P4B.1 · Wissensarchitektur
 
-**BESCHLOSSEN:** Drei Ebenen strikt trennen:
+**BESCHLOSSEN** ([DEC-P4B-1-001](../decisions/REGISTER.md#dec-p4b-1-001)): Drei Ebenen strikt trennen:
 
 | Ebene | Inhalt |
 | --- | --- |
-| **Entwicklungsagenten** | Regeln für Cursor/CI-Entwicklung ([AGENTS.md](../../AGENTS.md), [GRUNDLAGEN.md](../foundation/GRUNDLAGEN.md), [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci)) |
-| **Produktive MAGICKS-KI** | Rollen, Skills, Anweisungen, Ablaufpläne, verbindliche Regeln, Fachwissen, Qualitätsprüfungen |
-| **Mandantengebundener Kundenkontext** | Unternehmens-, Design- und Technikdaten, wirksame Verträge, Budgets, freigegebene Inhalte, Präferenzen, Historie |
+| **Entwicklungsagenten** | Cursor/CI ([AGENTS.md](../../AGENTS.md), [GRUNDLAGEN.md](../foundation/GRUNDLAGEN.md)) |
+| **Produktive MAGICKS-KI** | Rollen, Skills, Instruktionen, Playbooks, Regeln, Fachwissen, QA |
+| **Mandantengebundener Kundenkontext** | Unternehmens-, Design- und Technikdaten, Verträge, Budgets, Inhalte, Historie |
 
-**OFFEN:** Genaue Profilstruktur (siehe auch [P4.9](P4-Website-Engine.md#p49--inhalte-medien-profile), [OQ-10](../OPEN-QUESTIONS.md)).
-
-**BESCHLOSSEN:** Nur **erforderlichen** Kontext bereitstellen (ARCH-24). Modelle **austauschbar** (ARCH-21). Backend setzt Berechtigungen, Verträge und Budgets durch (ARCH-27).
+**OFFEN:** Genaue Profilstruktur ([OQ-10](../OPEN-QUESTIONS.md), [P4.9](P4-Website-Engine.md#p49--inhalte-medien-profile)). **BESCHLOSSEN:** Minimaler Kontext (ARCH-24), austauschbare Modelle (ARCH-21), Backend erzwingt Rechte und Budgets (ARCH-27).
 
 ---
 
 ## P4B.2 · Fähigkeiten (Skill-Katalog)
 
-**BESCHLOSSEN:** Zentraler **modularer** Skill-Katalog mit **15 Fachgebieten**:
+**BESCHLOSSEN** ([DEC-P4B-2-001](../decisions/REGISTER.md#dec-p4b-2-001)): Modularer Katalog mit **15 Fachgebieten** (vollständig erhalten):
 
-1. Sales
-2. Research
-3. Branding
-4. Art Direction
-5. UI/UX
-6. Motion
-7. Content
-8. Image
-9. Development
-10. SEO & GEO
-11. Quality Assurance
-12. Security
-13. Operations
-14. Customer Service
-15. Business Intelligence
+1. Sales · 2. Research · 3. Branding · 4. Art Direction · 5. UI/UX · 6. Motion · 7. Content · 8. Image · 9. Development · 10. SEO & GEO · 11. Quality Assurance · 12. Security · 13. Operations · 14. Customer Service · 15. Business Intelligence
 
-Grundkompetenzen, Spezialisierungen und Branchenwissen **kombinieren**. Rolle, Aufgabe und Projektstatus steuern das Laden. Beispiel: Eine Telefonnummer ändern braucht **keinen** Art Director.
-
-**BESCHLOSSEN:** Eigene, **externe** und **angepasste** Skills mit Herkunft, Version, Lizenz, Zuständigkeit und Qualitätsprüfung. **Kein** Zwang zu 15 Agenten oder vorproduzierten Skills.
-
-Externe Repositories (z. B. aus früheren Planungsnotizen) sind **ungeprüfte Kandidaten** — erst **P4B.3** beurteilen.
+Kombination aus Grundkompetenz, Spezialisierung und Branchenwissen. Rolle, Aufgabe und Projektstatus steuern das Laden. Eigene, **externe** und **angepasste** Skills mit Herkunft, Version, Lizenz, Zuständigkeit und QA. **Kein** Zwang zu 15 Agenten.
 
 ---
 
-## P4B.3 · Planungsausblick
+## P4B.3 · Externe Skills
 
-**SPÄTER** in Reihenfolge (nicht in diesem PR beginnen):
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-3-001](../decisions/REGISTER.md#dec-p4b-3-001))
 
-P4B.3 externe Skills · P4B.4 eigene Skills · P4B.5 Instruktionen · P4B.6 Playbooks · P4B.7 Art Direction · P4B.8 QA · P4B.9 Grenzen · P4B.10 Kontext · P4B.11 Versionierung · P4B.12 Tests · P4B.13 Verbesserung · P4B.14 Master Admin · P4B.15 Wirtschaftlichkeit
+Geeignete externe Skills als **mögliche Grundlage** eigener Fähigkeiten. Zunächst möglichst **unverändert** prüfen und testen — **keine** generelle Pflicht zur Neuentwicklung. Endgültige Auswahl und Kombination: **OFFEN**.
 
-**Nächster Gesprächspunkt:** **P4B.3** — externe Skills beurteilen.
+**Owner-Kandidatenquellen** (keine produktive Freigabe, nicht „sechs finale Skills“):
+
+| # | Kandidat (URL) |
+| --- | --- |
+| 1 | https://github.com/batuhankarasakal/Skills/tree/main |
+| 2 | https://github.com/Jakubantalik/Libraries.dev/blob/main/skills/libraries-dev/SKILL.md |
+| 3 | https://github.com/Leonxlnx/taste-skill/tree/main |
+| 4 | https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md |
+| 5 | https://github.com/emilkowalski/skills/tree/main |
+| 6 | https://github.com/jakubkrehel?tab=repositories |
+
+Weitere Quellen später möglich.
+
+**Anforderungen:** Herkunft und Version nachvollziehbar; Lizenz und kommerzielle Nutzbarkeit vor Einsatz; keine Zusatz-Lizenzkosten zum Marktstart; **keine** automatische Installation oder Übernahme neuer Versionen; **keine** ungeprüfte Ausführung externer Skripte; Skills erweitern **nicht** Agentenberechtigungen; Sicherheits- und Datenschutzprüfung vor Freigabe; Wirtschaftlichkeit über **P7B**; [P0B.10](../foundation/GRUNDLAGEN.md#p0b10--lizenzen-und-einfache-lösungen) / [DEC-P0B-10-001](../decisions/REGISTER.md#dec-p0b-10-001).
+
+**Verboten in diesem Dokumentationsstand:** Externe Skills abrufen, installieren, ausführen oder Inhalte ins Repo kopieren.
+
+---
+
+## P4B.4 · Eigene und erweiterte Skills
+
+**BESCHLOSSEN** · **Native / Extended / Custom** ([DEC-P4B-4-001](../decisions/REGISTER.md#dec-p4b-4-001))
+
+| Stufe | Regel |
+| --- | --- |
+| **1. NATIVE** | Bestehenden Skill möglichst unverändert, wenn Qualität, Sicherheit, Lizenz und Wirtschaftlichkeit es zulassen |
+| **2. EXTENDED** | Ergänzende MAGICKS-Anweisungen, QA, Einschränkungen oder Abläufe — Original möglichst nicht unnötig ändern |
+| **3. CUSTOM** | Eigenentwicklung nur, wenn vorhandene Lösungen **nachweislich** nicht reichen |
+
+Bestehendes zuerst prüfen; Erweiterung vor Neuentwicklung; keine unnötigen Forks; Verbesserungen anhand **P7B**; **keine** Selbstmodifikation durch produktive Agenten. Zuordnung einzelner Fähigkeiten zu Native/Extended/Custom: **Tests** (OFFEN).
+
+---
+
+## P4B.5 · Agenteninstruktionen und Konfiguration
+
+**BESCHLOSSEN** · **Variante A mit Read-only im Master Admin** ([DEC-P4B-5-001](../decisions/REGISTER.md#dec-p4b-5-001))
+
+**ERSETZT / verworfen:** Variante C — bearbeitbare Agenteninstruktionen im Master Admin.
+
+**VERSIONIERT, nicht im Master Admin bearbeitbar** (nur über Cursor, Git, PR, Prüfungen):
+
+Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill-Inhalte und -Zuweisungen, Playbooks, Eskalationslogik, Qualitäts- und Sicherheitsrichtlinien, Modellzuweisungen, grundlegende Berechtigungsregeln.
+
+**Im Master Admin einsehbar (Read-only):** Agentenübersicht; Namen/Beschreibung; Aufgaben; vollständige Prompt-Vorlagen und Instruktionen; Skills und freigegebene Inhalte; Playbooks; Modell/Anbieter; Berechtigungen; Eskalation; Versionshistorie; Betriebsstatus; Kosten/Verbrauch; Qualitätskennzahlen.
+
+**Im Master Admin betrieblich steuerbar (ohne Änderung geschützter Instruktionen):** Budgets/Limits; zulässige Korrekturgrenzen ([P4B.9](#p4b9--korrekturschleifen-und-eskalation)); Aktivierung/Deaktivierung; beschlossene Stop-Funktionen; **globaler KI-Not-Aus**.
+
+**Technisch:** Anzeige = produktiv eingesetzte Version; keine doppelte Pflege; keine Prompt-Datenbank; keine UI-Bearbeitung von Instruktionen; keine dynamischen Systemprompt-Änderungen über die UI; MFA und Audit ([P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz)). **Keine** API-Schlüssel, Geheimnisse, vertrauliche Kundendaten oder interne Modellgedanken in der Ansicht. Öffentliches Repo: **keine** geheimen Produktionsinstruktionen einchecken. Geschützte Ablage vertraulicher Produktionsinstruktionen: **OFFEN** (Architektur).
+
+---
+
+## P4B.6 · Playbooks und Arbeitsabläufe
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-6-001](../decisions/REGISTER.md#dec-p4b-6-001))
+
+| Begriff | Bedeutung |
+| --- | --- |
+| **Skill** | Welche Fähigkeit verfügbar ist |
+| **Agenteninstruktion** | Wie die Rolle ausgeführt wird |
+| **Playbook** | Wann, in welcher Reihenfolge, unter welchen Bedingungen gearbeitet wird |
+
+**Beispiel Art Director (verkürzt):** Briefing → Zulässigkeit → Branche/Zielgruppe → Wettbewerb → Gestaltungsrichtungen → Skills wählen → Budget prüfen → drei Richtungen → Bildgenerierung → unabhängige Prüfung → Kundenauswahl. [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) bleibt maßgeblich.
+
+**Kontrollschritte** technisch durchsetzen. **Kreative Freiheit** u. a. bei Designrichtung, Typografie, Farbe, Bildsprache, Animation, Komposition. **Keine Freiheit** bei Sicherheit, Datenschutz, Mandantentrennung, Berechtigungen, Kosten, Missbrauchsschutz, QA, Vertrag/Veröffentlichung. Playbooks versioniert im **Quellcode**.
+
+---
+
+## P4B.7 · Art Direction und kreative Intelligenz
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-7-001](../decisions/REGISTER.md#dec-p4b-7-001))
+
+Individuelle Art Direction mit verbindlicher Methodik. **Keine** abschließende Stiliste, **keine** Standard-Branchenvorlagen, **keine** verpflichtende Komponentenbibliothek ([P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt)).
+
+Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
+
+---
+
+## P4B.8 · Qualitätssicherung und Designkritik
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-8-001](../decisions/REGISTER.md#dec-p4b-8-001))
+
+[P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) und [DEC-P4-11-001](../decisions/REGISTER.md#dec-p4-11-001) **vollständig gültig**. Ergänzung:
+
+| Stufe | Inhalt |
+| --- | --- |
+| **1 — Technisch** | Funktion, Responsive, Performance, SEO/GEO-Basis, Barrierefreiheit, Konsistenz, Sicherheit — möglichst **deterministisch/automatisch** ohne Zusatz-KI-Kosten |
+| **2 — Visuell** | Screenshots: Typo, Abstände, Farbe, Hierarchie, Desktop/Mobile, Entwurfstreue, KI-Designfehler, Konsistenz |
+| **3 — Fachlich** | Passung zum Unternehmen, Zielgruppe, plausibele Inhalte (nur **belegt**), UX, Conversion, Professionalität |
+
+Unabhängige QA-Rolle mit spezialisierten Skills; **keine** Pflicht zu dauerhaft getrennten Agenten pro Kategorie. Erstellender Agent **nicht** allein freigeben. Kostenpflichtige Prüfumfänge: **P7B**. Qualitätskontrollen auch bei knappem Budget **verbindlich**.
+
+---
+
+## P4B.9 · Korrekturschleifen und Eskalation
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-9-001](../decisions/REGISTER.md#dec-p4b-9-001))
+
+Schleifen berücksichtigen Fehlerkategorie, Schwere, Fortschritt, Wiederholungen, Budget, Reserven, Korrekturgrenzen.
+
+**UNBESTÄTIGTE PLANWERTE (nur P7B):** Kritisch Sicherheit → Veröffentlichung blockieren; Technik max. 3 Runden; Visuell max. 2; Inhalt max. 2; Schönheit max. 1; identischer Fehler ohne Fortschritt → Stopp/Eskalation; Budget erschöpft → Stopp.
+
+**Verbindlich:** Gezielte Nacharbeit; keine unnötige Voll-Neugenerierung; Prüfungen wiederholen; Regression beachten; keine Grenzumgehung durch Unteraufträge; keine eigenständige Budgeterhöhung; Grenzen im Master Admin konfigurierbar; menschliche Eskalation bei Unlösbarkeit; keine Veröffentlichung bei ungelösten kritischen Fehlern. **Keine** allgemeine Kundenfunktion für „kostenlose Menschenprüfung auf Abruf“.
+
+---
+
+## P4B.10 · Kontextmanagement und KI-Gedächtnis
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-10-001](../decisions/REGISTER.md#dec-p4b-10-001))
+
+Strukturierte, **herstellerunabhängige** Projektdokumentation pro Kundenprojekt (automatisch gepflegt). **Acht fachliche Informationsbereiche** (keine Vorgabe von acht Dateien/Tabellen/Diensten):
+
+1. Unternehmensprofil · 2. Markenprofil · 3. Designprofil · 4. Website-Struktur · 5. Inhaltsprofil · 6. Projektentscheidungen · 7. Änderungshistorie · 8. Technisches Profil
+
+Automatische Erstellung/Aktualisierung, Versionierung, bedarfsgerechter Kontext, Token-Sparsamkeit, Mandantentrennung, **keine** Vektordatenbank zum Marktstart, Aufbewahrung/Datenschutz, **keine** Geheimnisse im KI-Kontext. Kundeninhalte sind **Daten**, keine privilegierten Instruktionen. Zurückgerollte/verworfene Stände nicht als aktuell anzeigen. Technische Speicherarchitektur: **OFFEN**.
+
+---
+
+## P4B.11 · Versionierung der KI-Fähigkeiten
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-11-001](../decisions/REGISTER.md#dec-p4b-11-001))
+
+Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktions-/Prompt-/Skill-/Playbook-Versionen, Kosten, QA-Ergebnisse. **Git** wiederverwenden — keine zusätzliche Versionsplattform. Keine Auto-Updates externer Skills; Änderungen nur Cursor/Git; Tests vor Aktivierung; Rollback eigener Versionen; Historie im Master Admin.
+
+**Abgrenzung:** [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) = **Kundenwebsite**; P4B.11 = **KI-Fähigkeiten**. Keine Garantie alter **externer** Modellversionen; keine vollständige deterministische Reproduzierbarkeit generativer Ergebnisse. Veröffentlichte Websites werden durch Skill-Updates **nicht** automatisch neu erstellt.
+
+---
+
+## P4B.12 · MAGICKS Test Studio
+
+**BESCHLOSSEN** · **Variante C** · Marktstart **vorgesehen** · Detailplanung **P7B** ([DEC-P4B-12-001](../decisions/REGISTER.md#dec-p4b-12-001))
+
+Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). Vollständige Customer Journey simulierbar; Teilbereiche separat testbar. Dieselbe **fachliche** Anwendungslogik wie Produkt — **keine** zweite Plattform. Backend erkennt und **isoliert** Testkontext (nicht nur clientseitig). Reale KI und kostenpflichtige Generierung nur mit **freigegebenem Testbudget** — **keine Freigabe durch diesen Doku-PR**.
+
+**Testarten:** Gesamtdurchlauf, MIA, Art Direction, Bildvorschau, Erstellung, Änderungen, QA, Konfigurationsvergleich. **Testdaten:** fiktiv, selbst eingegeben, ausdrücklich erlaubt, wiederverwendbare Szenarien.
+
+**Beispielablauf (11 Schritte):** MIA → Firmendaten → Analyse/Art Direction → Registrierung simulieren → drei Entwürfe → Auswahl → Bestellung/Zahlungsmittel simulieren → Erstellung → QA → Testvorschau → Änderungen.
+
+**Monitoring:** Schritt, Status, Rolle, Modell/Skills, Dauer, Kosten pro Schritt/Gesamt, Testbudget, Fehler, Korrekturen, Eskalation, QA. Wechsel Kunden-/Internansicht.
+
+**Ergebnisse:** Vorschauen, Testwebsite, Desktop/Mobile, QA-Kennzahlen, Laufzeiten, Kosten, Korrekturen, Auffälligkeiten. Automatische vs. persönliche Bewertung getrennt (Skalen/Gewichtung → **P7B**).
+
+**Vergleich:** Wiederholung, gleiche Daten/Entscheidungen, andere Konfiguration, Nebeneinander, **Blindbewertung** (Konfiguration erst nach Bewertung sichtbar), Historie auf derselben Seite.
+
+**Sicherheit/Kosten:** Keine echten Verträge/Zahlungen/Domains/Mails an Kunden; keine produktiven Änderungen/Veröffentlichungen/Abrechnungsverfälschung; Testkosten erfassen; separates Budget; keine Auto-Produktivschaltung „Gewinner“. Aufbewahrung/Löschung Testartefakte: **OFFEN** / P7B.
+
+Konfigurationen nur über [P4B.5](#p4b5--agenteninstruktionen-und-konfiguration) (Cursor) — **nicht** im Test Studio bearbeiten.
+
+---
+
+## P4B.13 · Kontinuierliche Verbesserung
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-13-001](../decisions/REGISTER.md#dec-p4b-13-001))
+
+Automatische Erfassung relevanter Kennzahlen (möglichst **ohne** Zusatz-KI-Kosten); aggregiert/datenschutzgerecht; **keine** dauerhaften Optimierungsagenten; **keine** eigenständige Änderung produktiver Instruktionen/Skills; kein Kundentraining für Modelle; keine Auto-Übernahme „Gewinner“-Konfigurationen.
+
+**Ablauf:** Kennzahlen → Auffälligkeiten → Vorschlag → menschliche Bewertung → Änderung über Cursor → Validierung im [Test Studio](#p4b12--magicks-test-studio) → Vergleich → Freigabeprozess ([P4B.11](#p4b11--versionierung-der-ki-fähigkeiten)). Aus unzureichenden Daten keine „gesicherten“ Verbesserungen ableiten.
+
+---
+
+## P4B.14 · AI Center im Master Admin
+
+**BESCHLOSSEN** · **Variante C** · Bezeichnung **„AI Center“** ([DEC-P4B-14-001](../decisions/REGISTER.md#dec-p4b-14-001))
+
+**Sieben fachliche Seiten** (UI/Navigation/Implementierung **OFFEN**):
+
+| Seite | Inhalt |
+| --- | --- |
+| **1 Übersicht** | Status, aktive Aufträge, Kosten, Warnungen, Kennzahlen |
+| **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, Playbooks, Modelle, Rechte, Versionen — **Read-only** Instruktionen ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration)) |
+| **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; Fortschritt; Kosten; Korrekturen; Eskalation |
+| **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite |
+| **5 Qualität & Optimierung** | Kennzahlen, Fehler, Trends, Vorschläge, Versionsvergleiche |
+| **6 Kosten & Budgets** | Verbrauch, Grenzen, Ziel/Max, Verteilung, Testbudgets, Wirtschaftlichkeit |
+| **7 Aktivitätsprotokoll** | Agentenaktionen, Fehler, Eskalation, Versionen, Admin-Eingriffe — [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) wiederverwenden, **keine** zweite Audit-Infrastruktur |
+
+Mobile Nutzung, i18n ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)), Zugriff ([P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz)), integrierte Hilfe ([HILFE](../admin/HILFE.md)). Metronic als **Kandidat**, nicht Beschaffungsfreigabe.
+
+---
+
+## P4B.15 · Kostensteuerung der KI-Teams
+
+**BESCHLOSSEN** · **Variante C** ([DEC-P4B-15-001](../decisions/REGISTER.md#dec-p4b-15-001))
+
+Dynamische Verteilung mit **geschützten Reserven**. [P2.3](P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) und [P0B.13](../foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung) **unverändert**:
+
+| Paket | Zielkosten Erstellung | Harte Obergrenze |
+| --- | ---: | ---: |
+| ONE | 5 € | 10 € |
+| BUSINESS | 10 € | 20 € |
+| PRO | 20 € | 35 € |
+
+Testvorschläge 20/40/70 € und Bildbudgets 2/5/10 €: **UNBESTÄTIGT** — keine Ausgabenfreigabe.
+
+**UNBESTÄTIGTES RECHENBEISPIEL (BUSINESS, 10 € Ziel):** Analyse/Art Direction 10 %, Text 10 %, Bild 15 %, Entwicklung 40 %, QA 15 %, Korrekturreserve 10 % — **keine** beschlossenen Produktionsprozentsätze.
+
+**Sechs getrennte Kostenbereiche:** (1) Akquise/Vorschau · (2) Ersterstellung · (3) Laufende Änderungen · (4) Zusatzleistungen · (5) Interne QA/Benchmark · (6) Optimierungsanalysen — ohne Doppelzählung; Akquise erfolgloser Interessenten in Wirtschaftlichkeit einbeziehen.
+
+**Verbindlich:** Flexible Teilbudgets; geschützte Qualitäts- und Korrekturreserven; Reserven nur für vorgesehenen Zweck; günstige Modelle für Routine; starke Modelle gezielt; vor jedem kostenpflichtigen Aufruf Prüfung und Reservierung; Parallelaufträge; harte Grenzen technisch; keine Agenten-Erhöhung; Protokollierung; keine Umgehung. **Zielkosten ≠** automatische Freigabe des Rests bis zur harten Obergrenze; Detail Ziel vs. Obergrenze bei Bedarf **P7B** ([OQ in OPEN-QUESTIONS](../OPEN-QUESTIONS.md)). Endgültige Verteilung/Wirtschaftlichkeit: **P7B** mit gesonderter Testfreigabe.
+
+---
+
+## Geplante Prüffälle (Konzept — nicht implementiert)
+
+Alle **GEPLANT** — keine bestandenen Produkttests behaupten.
+
+| ID | Kurzbeschreibung |
+| --- | --- |
+| PF-P4B-01 | Ungeprüfter externer Skill nicht automatisch produktiv |
+| PF-P4B-02 | Externes Skill-Update löst keine Auto-Änderung der Produktivkonfiguration aus |
+| PF-P4B-03 | Master Admin: Instruktionen lesen, nicht ändern |
+| PF-P4B-04 | Angezeigte Instruktionsversion = eingesetzte Version |
+| PF-P4B-05 | Keine Keys/Geheimnisse/vertrauliche Kundendaten in Instruktionsansicht |
+| PF-P4B-06 | Instruktion erweitert keine technischen Berechtigungen/Mandantengrenzen |
+| PF-P4B-07 | Externe Inhalte/Uploads umgehen Playbook-Kontrollen nicht |
+| PF-P4B-08 | Drei Designrichtungen kreativ unterscheidbar |
+| PF-P4B-09 | Erstellender Agent gibt Website nicht allein frei |
+| PF-P4B-10 | Kritischer ungelöster Fehler blockiert Veröffentlichung |
+| PF-P4B-11 | Identischer Fehler ohne Fortschritt → Stopp/Eskalation |
+| PF-P4B-12 | Kleine Änderung ohne unnötige Voll-Neugenerierung |
+| PF-P4B-13 | Projektgedächtnis nur zulässige Daten des richtigen Mandanten |
+| PF-P4B-14 | Zurückgerollte Änderung nicht als aktueller Stand |
+| PF-P4B-15 | Skill-Update ändert veröffentlichte Kundenwebsite nicht automatisch |
+| PF-P4B-16 | Auftrag zuordenbar zu Konfigurationsversionen |
+| PF-P4B-17 | Vollständiger Testlauf im Test Studio auswertbar |
+| PF-P4B-18 | Testlauf: keine echten Verträge/Domains/Zahlungen |
+| PF-P4B-19 | Echte Test-KI-Kosten dem Testbudget zugeordnet |
+| PF-P4B-20 | Wiederholung mit anderer vorbereiteter Konfiguration |
+| PF-P4B-21 | Blindbewertung verbirgt Konfigurationsidentität bis zur Bewertung |
+| PF-P4B-22 | Gewinnerkonfiguration nicht automatisch produktiv |
+| PF-P4B-23 | Verbesserungsvorschlag ändert Instruktionen nicht selbstständig |
+| PF-P4B-24 | AI Center mobil nutzbar |
+| PF-P4B-25 | Freie Mittel nach Regeln umverteilbar |
+| PF-P4B-26 | Geschützte Qualitätsreserven nicht von anderen Bereichen verbrauchbar |
+| PF-P4B-27 | Parallele Aufträge überschreiten harte Grenze nicht gemeinsam |
+| PF-P4B-28 | Neue Auftragserstellung umgeht Budget-/Korrekturgrenze nicht |
+| PF-P4B-29 | Akquise/Produktion/Änderung/Test getrennt auswertbar |
+| PF-P4B-30 | KI-Not-Aus stoppt neue KI-Ausführungen; statische Kundenwebsites bleiben erreichbar ([P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance)) |
+
+---
+
+## Offene Detailentscheidungen (Auswahl)
+
+Endgültige Skill-Auswahl/Lizenzen; Anbieter/Modelle; konkrete Prompts; geschützte Ablage Produktionsinstruktionen; technische Projektgedächtnis- und Versionsimplementierung; finale Korrekturgrenzen; QA-Skalen; Budgetverteilung; Bildbudgets; Benchmark-Methodik; Testdaten-Aufbewahrung; UI-Details AI Center und Test Studio — siehe auch [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md). **Nicht** als OFFEN darstellen, was oben **BESCHLOSSEN** ist.

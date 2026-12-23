@@ -1,99 +1,66 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P4B.2, Entscheidungsdatum 2026-12-23)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P0B_16_CONSOLIDATION`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P4B.15, Entscheidungsdatum 2026-12-23)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P4B_15_CONSOLIDATION`)
 
 ## Maßgebliche Arbeitsgrundlage (self-contained)
 
-Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dateien** lesbar. Verbindliche interne Quellen:
-
 1. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — Kursänderungen und stabile IDs
-2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B-Querschnitt inkl. **35 ARCH-***-Prinzipien und [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) Risikoablauf
-3. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-4. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-5. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
-
-Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
+2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — ARCH-Prinzipien, Leitprinzipien, P0B.15
+3. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — **Primäre Fachquelle** produktive KI (P4B.1–P4B.15)
+4. Weitere Kapitel unter [docs/concept/](docs/concept/)
+5. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+6. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 ## Lesereihenfolge
 
-1. Diese Datei (`AGENTS.md`)
-2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
-3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — bei Architektur-, i18n-, Budget- und Agentenregeln
-4. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
-5. Relevante Kapitel unter `docs/concept/`
-6. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-7. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
+1. Diese Datei
+2. [MASTERPLAN](docs/MASTERPLAN.md)
+3. [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md) · [P4B-Skills](docs/concept/P4B-Skills.md) bei KI-/Skill-Themen
+4. [REGISTER](docs/decisions/REGISTER.md) bei Konflikten
+5. [OPEN-QUESTIONS](docs/OPEN-QUESTIONS.md) · [HILFE](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** [P4B.3](docs/concept/P4B-Skills.md#p4b3--planungsausblick) — externe Skills beurteilen.
+**Nächster Gesprächspunkt (nicht starten):** **P5** — Änderungen nach Bestellung.
+
+## P4B-Grundregeln für Agenten
+
+- **Kreative Freiheit innerhalb klar definierter Grenzen** ([P4B](docs/concept/P4B-Skills.md#leitprinzipien-ki-teams), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
+- **Keine** eigenständige Modifikation produktiver Skills, Playbooks oder Agenteninstruktionen — Änderungen nur über Git/PR ([DEC-P4B-5-001](docs/decisions/REGISTER.md#dec-p4b-5-001)).
+- **Keine** Umgehung von Sicherheits-, Mandanten-, Budget- und Missbrauchsregeln ([P0B.7](docs/foundation/GRUNDLAGEN.md#p0b7--ki-governance), [P4.7.1](docs/concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39)).
+- **Keine** ungeprüften externen Skills installieren, ausführen oder Inhalte ins Repo kopieren ([P4B.3](docs/concept/P4B-Skills.md#p4b3--externe-skills)).
+- **Keine** automatischen Updates externer Skill-Quellen ([P4B.11](docs/concept/P4B-Skills.md#p4b11--versionierung-der-ki-fähigkeiten)).
+- **Keine** kostenpflichtigen Tests oder API-Aufrufe ohne gesonderte Owner-Freigabe ([P4B.12](docs/concept/P4B-Skills.md#p4b12--magicks-test-studio), P7B).
 
 ## Projektgrenzen
 
-| Erlaubt | Verboten (ohne gesonderte Owner-Freigabe) |
+| Erlaubt | Verboten (ohne Owner-Freigabe) |
 | --- | --- |
-| Markdown-Dokumentation in diesem Repo | Produktcode, Pakete, CI-Workflows, Infrastruktur |
-| Korrekturen und Konsolidierung der Konzeptdoku | Autonomes Merge auf `main` |
-| Neue **OFFEN**-Einträge bei erkannten Lücken | Neue **BESCHLOSSEN**-Produktentscheidungen |
-| Verweise auf externe Prüfkandidaten (Skills) | Einbindung externer Skills ohne Lizenzprüfung ([P4B.3](docs/concept/P4B-Skills.md#p4b3--planungsausblick)) |
-| Dokumentation von Prüffällen für spätere Tests | Behauptete Implementierung, Deploy, Benchmark-**Ausführung** |
+| Markdown-Dokumentation | Produktcode, Pakete, CI, Infrastruktur, Skill-Installation |
+| Konsolidierung laut Owner-Auftrag | Neue BESCHLOSSEN-Entscheidungen; autonomer Merge |
+| Prüffälle dokumentieren | Implementierung, Deploy, bezahlte Tests |
 
-**Nicht anfassen:** `FATIHS-MGCKS/magicks` (laufender Agenturauftritt), SYNQDRIVE, KVM 4, Fremdkundenprojekte.
+**Nicht anfassen:** `FATIHS-MGCKS/magicks`, SYNQDRIVE, KVM 4, Fremdkundenprojekte.
 
-## Quellenpriorität bei Konflikten
-
-1. Einträge in [REGISTER.md](docs/decisions/REGISTER.md) und explizite **ERSETZT**-Markierungen
-2. [GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) für ARCH- und P0B-Querschnittsregeln
-3. Konsolidierte Kapitel `docs/concept/`
-4. [OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md), wenn zwei gleichwertige Regeln ohne REGISTER-Eintrag kollidieren
-
-## Statussprache
-
-- Unterscheide **BESCHLOSSEN**, **PLANWERT** / **Startwert**, **Vorschlag**, **UNBESTÄTIGTE VORSCHLÄGE**, **OFFEN**, **SPÄTER**, **ERSETZT**.
-- Tabellen mit Preisen, Budgets und Kontingenten sind **PLANWERTE**, sofern nicht explizit als BESCHLOSSEN markiert.
-- Anbieterlisten sind **Kandidaten**, keine Beschaffungsfreigabe.
-
-## Zahlungs- und Mietterminologie (verbindlich in Doku)
-
-- **Prüfung des hinterlegten Zahlungsmittels** ≠ Belastung der Website-Miete ([DEC-GEM-003](docs/decisions/REGISTER.md#dec-gem-003)).
-- **Website-Miete** beginnt erst mit erfolgreicher Veröffentlichung auf der Kundendomain ([DEC-GEM-002](docs/decisions/REGISTER.md#dec-gem-002)).
-- Vorschau-Subdomains: **keine** Miete.
-
-## Risikobasierter Ablauf (P0B.15)
-
-Vor jeder inhaltlichen Änderung: Umfang und Risikoklasse (**LOW** / **MEDIUM** / **HIGH**) einschätzen; bei **HIGH** unabhängige Gegenprüfung einplanen. Details: [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci).
-
-## Änderungen an Entscheidungen
-
-Änderungen am Status **BESCHLOSSEN** nur nach **ausdrücklichem Owner-Beschluss**. Agenten dürfen Tippfehler, Links, Konsolidierung und OFFEN-Präzisierung; nicht Tarife, Freigabeabläufe oder QA-Schwellen eigenständig ändern.
-
-## Freigabegrenzen (Planungsstand)
+## Freigabegrenzen
 
 ```
 DOCUMENTATION_ONLY=YES
 IMPLEMENTATION=FORBIDDEN
+SKILL_INSTALLATION=FORBIDDEN
+EXTERNAL_API_EXECUTION=FORBIDDEN
+PAID_TESTS=FORBIDDEN
 AUTONOMOUS_MERGE=FORBIDDEN
 DEPLOY=FORBIDDEN
-INFRASTRUCTURE_CHANGES=FORBIDDEN
-NEXT_PHASE_START=FORBIDDEN   # z. B. Implementierung, P4B.3-Umsetzung, Benchmark-Läufe
-STOP=AWAIT_OWNER_REVIEW        # nach Doku-PR
+NEXT_PHASE_START=FORBIDDEN
+STOP=AWAIT_OWNER_REVIEW
 ```
-
-Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 
 ## Nachweis bei Doku-PRs
 
-- `git diff --check` (kein trailing whitespace)
-- Relative Links und Überschriftenanker prüfen
-- REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–2
-- **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2
-- Trennung prüfen: P0B.8 ≠ P8B Mail; P0B.12 ≠ P12B Recht; P0B.4 Zugriff ≠ P4B Skills
-- Commit nur Dokumentationsdateien; Titelschema: `docs: …`
-
-## Cursor-Arbeitsweise (Zielbild)
-
-- **Cursor Cloud Agents:** abgegrenzte Aufträge (Doku; später Implementierung nur nach Freigabe)
-- **Cursor Projects:** koordinierte Ausführung erst nach gesonderter Freigabe (z. B. P16)
-
-Produktive KI-Team-Regeln: [P0B.7](docs/foundation/GRUNDLAGEN.md#p0b7--ki-governance) und [P4B](docs/concept/P4B-Skills.md) — nicht aus SYNQDRIVE übernehmen.
+- `git diff --check`
+- REGISTER für P4B.3–P4B.15 ([DEC-P4B-3-001](docs/decisions/REGISTER.md#dec-p4b-3-001) ff.)
+- P4B.5 **Variante A** maßgeblich; Variante C verworfen
+- 35 ARCH-IDs, 9 Sprachen, 15 Skill-Fachgebiete erhalten
+- 30 geplante Prüffälle PF-P4B in [P4B-Skills](docs/concept/P4B-Skills.md#geplante-prüffälle-konzept--nicht-implementiert)
+- P2-Pricebook-Werte unverändert

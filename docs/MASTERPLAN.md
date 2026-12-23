@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P4B.2 · **2026-12-23** · **zur Owner-Prüfung**
+**Stand:** P0B–P4B.15 · **2026-12-23** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -13,14 +13,15 @@
 | **P2** | Pakete, Preise, Monetarisierung | Konzept abgeschlossen (inkl. P2.12 Portal/Mail) |
 | **P3** | Kundenreise & Onboarding | Konzept abgeschlossen (Teile durch P4.7.1 **ersetzt**) |
 | **P4** | Website Engine & Designqualität | **P4.1–P4.13** beschlossen (Konzeptdoku) |
-| **P4B** | Skills & Wissensarchitektur | **P4B.1–P4B.2** beschlossen; P4B.3+ Planung |
+| **P4B** | Skills, KI-Teams, Test Studio, AI Center | **P4B.1–P4B.15** fachlich beschlossen; Umsetzung **OFFEN** |
+| **P5** | Änderungen nach Bestellung | **Nächster Gesprächspunkt** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten |
 | **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
 | **P12B** | Rechtstexte | Planung — siehe unten |
-| **P5–P16** | siehe Roadmap unten | SPÄTER |
+| **P6–P16** | siehe Roadmap unten | SPÄTER |
 
-**Nächster Gesprächspunkt:** [P4B.3](concept/P4B-Skills.md#p4b3--planungsausblick) — externe Skills beurteilen
+**Nächster Gesprächspunkt:** **P5** — Änderungen nach Bestellung (keine P5-Entscheidung in diesem Stand)
 **Nicht automatisch starten** ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
@@ -33,7 +34,7 @@
 | [concept/P2-Pricebook.md](concept/P2-Pricebook.md) | P2.1–P2.12 |
 | [concept/P3-Kundenreise.md](concept/P3-Kundenreise.md) | P3.1–P3.13 |
 | [concept/P4-Website-Engine.md](concept/P4-Website-Engine.md) | P4.1–P4.13 |
-| [concept/P4B-Skills.md](concept/P4B-Skills.md) | P4B.1–P4.2 |
+| [concept/P4B-Skills.md](concept/P4B-Skills.md) | P4B.1–P4B.15 inkl. Prüffälle PF-P4B |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf) |
@@ -45,6 +46,8 @@
 Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung, Responsive, QA, Wiederholungen, Änderungen und Übersetzungen **getrennt** betrachten. Modell, Qualität, Kosten, Zeit, Fehlläufe, Ausreißer und Gesamtkosten je gewonnenem Kunden.
 
 **PLANWERT:** 10 / 30 / 50 / 100 Websites als unverbindliche Teststufen (Technik, Modelle, Branchen, Wirtschaftlichkeit). Weder Gesamtumfang noch Ausgaben freigegeben. Höhere Testbudgets sind **UNBESTÄTIGTE VORSCHLÄGE** — keine Testfreigabe aus diesem Stand.
+
+**Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
@@ -72,7 +75,7 @@ Impressum und Datenschutzerklärung im Standardumfang vorgesehen. Eigene Texte z
 P0 Bestand → P0B Grundlagen
   → P1 Produkt → P2 Pricebook → P3 Kundenreise
   → P4 Website Engine (P4.1–P4.13)
-      → P4B Skills (P4B.3+ offen)
+      → P4B Skills (P4B.1–P4B.15 beschlossen, Konzept)
       → P4C Kataloge
   → P5 Änderungen
   → P6 KI-Rollen & Governance (ergänzt P0B.7)
@@ -106,9 +109,8 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P0B_16_CONSOLIDATION` |
+| Dokumentations-Operation | `MAGICKS_P4B_15_CONSOLIDATION` (folgt auf PR #1, #2) |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Basis-Commit (PR #1) | `e103121bd6187084ad073913deb129a1e7b3b270` |
 | Entscheidungs-Snapshot | 2026-12-23 |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
