@@ -172,6 +172,21 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 ---
 
+## DEC-P0B-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P0B-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-23 (P0B.10) |
+| **Titel** | Vereinfachte Lizenzstrategie (Variante A) |
+| **Grund** | Wirtschaftlichkeit und Vermeidung unnötiger Komplexität |
+| **Konsequenz** | Keine umfangreiche Lizenzmanagement-Plattform zum Start; kostenfrei geeignete Ressourcen; einfache dokumentierte Ressourcenfreigabe (Quellenliste); spätere zentral erworbene Ressourcen nach Prüfung möglich; kein Agenten-Premium-Einkauf, kein Lizenz-Upsell, keine Prüf-KI |
+| **Quelle** | [GRUNDLAGEN.md](../foundation/GRUNDLAGEN.md#p0b10--lizenzen-und-einfache-lösungen) |
+| **Ersetzt** | Entwurf umfangreiches zentrales Lizenzmanagement |
+
+---
+
 ## DEC-P4-12-001
 
 | Feld | Inhalt |

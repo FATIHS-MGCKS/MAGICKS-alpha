@@ -273,12 +273,14 @@ Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklic
 
 ### MAGICKS Mail (Zusatzprodukt)
 
-**PLANWERT / Ziel zum Marktstart** — Details und Anbieter in [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung):
+**BESCHLOSSEN — administrativ konfigurierbare Startpreise** (Pricebook / Master Admin):
 
 | Leistung | Startpreis (netto) |
 | --- | ---: |
-| Erstes Postfach je Unternehmensdomain | 9,99 € / Monat |
-| Jedes weitere Postfach derselben Domain | 4,99 € / Monat |
+| Erstes Postfach je Unternehmensdomain | 9,99 € monatlich |
+| Jedes weitere Postfach derselben Domain | 4,99 € monatlich |
+
+**OFFEN:** Anbieter, Speichergröße, Einkaufskosten und technische Umsetzung — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung).
 
 Aliasse und Einrichtung **inklusive**. Kontaktformular-Weiterleitung **inklusive** (Grundangebot Website). **Portalzugänge** und **Mailboxen** getrennt berechnen.
 

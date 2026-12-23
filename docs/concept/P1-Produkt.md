@@ -61,9 +61,9 @@ Preise, technische Architektur, Anbieter und Implementierung bleiben gesonderten
 
 **BESCHLOSSEN (geplant):** Übergabe der übertragbaren Website-Dateien mit vereinbarten Nutzungsrechten. Plattform, interne Agenten und Website Engine bleiben bei MAGICKS.
 
-**OFFEN vor Vertrag:** Exportumfang und Rechte an generierten Inhalten, Schriften und Drittmaterial; welche Funktionen nach Hosterwechsel weiterlaufen (Formulare, Kataloge); eigener Übergabeablauf für Domaintransfer, HTTPS und E-Mail.
+**OFFEN vor Vertrag / bei Umsetzung:** Detailrechte an generierten Inhalten, Schriften und Drittmaterial; welche Funktionen nach Hosterwechsel weiterlaufen (Formulare, Live-Kataloge, externe Anbindungen); Übergabetechnik für Domaintransfer, HTTPS und E-Mail — siehe [OQ-16](../OPEN-QUESTIONS.md).
 
-Details: **P2.9**, **P4.13** (Ausblick).
+**BESCHLOSSEN (Rahmen):** Statische Exportierbarkeit, Ablösepreise und Übergabe-/Ausschlusslisten gemäß [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität) und [DEC-P4-13-001](../decisions/REGISTER.md#dec-p4-13-001). Ergänzend: [P2.9](P2-Pricebook.md#p29--ablöse-und-optionales-hosting).
 
 ## P1.7 · Wiederherstellung
 
