@@ -177,5 +177,5 @@ Weitere Tabellen: [P3-Kundenreise.md](P3-Kundenreise.md#prüfbeispiele-für-die-
 
 ## P4B / P4C · Verweise
 
-- **P4B:** [P4B-Skills.md](P4B-Skills.md) (P4B.1–P4B.2 beschlossen; **P4B.3** nächster Schritt)
+- **P4B:** [P4B-Skills.md](P4B-Skills.md) (P4B.1–P4B.15 beschlossen; Umsetzung OFFEN)
 - **P4C:** Kataloge und bedingte Integrationen — **SPÄTER**

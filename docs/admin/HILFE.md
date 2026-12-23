@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P4B.2 · **2026-12-23** · zur Owner-Prüfung
+**Stand:** P0B–P4B.15 · **2026-12-23** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -207,6 +207,56 @@ Bezahlte Vertiefung: **SPÄTER** (P4.10).
 **Admin:** Keine manuelle Limit-Erhöhung ohne dokumentierte Owner-Freigabe.
 
 **Parallelanfragen (PF-04):** Systemlog auf doppelte Reservierung prüfen.
+
+---
+
+## KI-Teams, AI Center und Test Studio (geplant)
+
+*Geplante Master-Admin-Funktionen — **noch nicht** als live Produkt behaupten.* Fachquelle: [P4B-Skills.md](../concept/P4B-Skills.md).
+
+### Was sind Agenten und Skills?
+
+**Agenten** sind KI-Rollen mit Aufgabe und Verantwortung (z. B. Art Director). **Skills** sind modulare Fachfähigkeiten aus dem [15-Gebiete-Katalog](../concept/P4B-Skills.md#p4b2--fähigkeiten-skill-katalog). Ein Agent lädt nur die Skills, die die Aufgabe braucht.
+
+### Was sind Playbooks?
+
+**Playbooks** legen fest, **wann** und in **welcher Reihenfolge** gearbeitet wird (Kontrollschritte). **Agenteninstruktionen** beschreiben **wie** die Rolle arbeitet. Kreative Freiheit gilt in Design — **nicht** bei Sicherheit, Kosten oder Mandantentrennung ([P4B.6](../concept/P4B-Skills.md#p4b6--playbooks-und-arbeitsabläufe)).
+
+### Warum sind Instruktionen nur lesbar?
+
+**BESCHLOSSEN ([DEC-P4B-5-001](../decisions/REGISTER.md#dec-p4b-5-001)):** Inhalte von Prompts, Skills und Playbooks werden in **Git** gepflegt (Cursor, PR, Prüfungen). Das **AI Center** zeigt die **produktiv eingesetzte Version** vollständig zum Lesen — **ohne** Bearbeitung in der UI. Änderungen gezielt über Entwicklungsprozess, nicht über eine zweite Prompt-Plattform.
+
+### Projektgedächtnis
+
+Pro Website ein automatisch gepflegtes, strukturiertes Gedächtnis (acht **fachliche** Bereiche: Unternehmen, Marke, Design, Struktur, Inhalte, Entscheidungen, Historie, Technik). Agenten erhalten nur **benötigten** Kontext des **richtigen** Mandanten ([P4B.10](../concept/P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis)).
+
+### Qualitätssicherung und Korrekturen
+
+[P4.11](../concept/P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) plus technische/visuelle/fachliche Stufen ([P4B.8](../concept/P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik)). Der **erstellende** Agent darf **nicht** allein freigeben. Korrekturschleifen stoppen bei Budget oder wiederholtem gleichen Fehler; **kritische** Fehler blockieren Veröffentlichung ([P4B.9](../concept/P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation)). Numerische Grenzwerte: **Planwerte für P7B**, nicht finale Produktion.
+
+### Menschliche Eskalation
+
+Interne Entscheidung bei unlösbaren Problemen — **keine** allgemeine Kunden-Schaltfläche für kostenlose Menschprüfung.
+
+### Versionen von KI-Konfigurationen
+
+Jeder Auftrag soll Modell-, Instruktions-, Skill- und Playbook-Versionen zuordenbar machen ([P4B.11](../concept/P4B-Skills.md#p4b11--versionierung-der-ki-fähigkeiten)). **Website-Versionen** für Kunden sind [P4.12](../concept/P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) — getrennt.
+
+### MAGICKS Test Studio
+
+Eine **zentrale** Master-Admin-Seite für End-to-End-Simulation der Customer Journey und Teiltests ([P4B.12](../concept/P4B-Skills.md#p4b12--magicks-test-studio)). **Isolierte Testvorschau** — keine öffentliche Veröffentlichung von Testwebsites; keine Auswirkung auf produktive Kundenabrechnung oder Geschäftskennzahlen. Live-Monitoring zeigt u. a. **verbleibendes Testbudget** und **Kosten je Arbeitsschritt**. Keine echten Verträge/Zahlungen/Domains/E-Mails an Kunden; kostenpflichtige KI nur mit **freigegebenem Testbudget**. Konfigurationen **nicht** im Studio bearbeiten — nur über Cursor ([P4B.5](../concept/P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration)). Bewertung: automatisch und persönlich **getrennt**; Sie können Anmerkungen und Verbesserungsvorschläge hinterlegen. **Sieben Kategorien:** Design, Individualität, Mobile Darstellung, Benutzerfreundlichkeit, Entwurfstreue, Gesamteindruck, Technische Qualität (Skalen → **P7B**). **Blindbewertung:** Konfiguration erst nach Ihrer Bewertung sichtbar. **Keine** automatische Gewinnerübernahme in Produktion. Vergleich und Historie auf derselben Seite.
+
+### AI Center
+
+Sieben Bereiche: Übersicht, KI-Teams, Aufträge, Test Studio, Qualität/Optimierung, Kosten/Budgets, Aktivitätsprotokoll ([P4B.14](../concept/P4B-Skills.md#p4b14--ai-center-im-master-admin)). Mobiltauglichkeit vorgesehen.
+
+### Zielkosten, Obergrenzen, Reserven
+
+[P2.3](../concept/P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) und [P4B.15](../concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams): **Zielkosten** und **harte Obergrenze** sind getrennt. **Geschützte** Qualitäts- und Korrekturreserven dürfen nicht für beliebige andere Aufgaben verbraucht werden. Agenten dürfen Budgets **nicht** selbst erhöhen. Prozent-Verteilungsbeispiele: nur **P7B**, nicht Produktion.
+
+### Aktivierung, Deaktivierung, Not-Aus
+
+Betrieblich: Agenten/Aufgaben aktivieren oder stoppen, Budgets anpassen (ohne Instruktionsinhalt zu ändern), **globaler KI-Not-Aus** für neue KI-Ausführungen — veröffentlichte **statische** Kundenwebsites sollen erreichbar bleiben ([P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), PF-P4B-30).
 
 ---
 

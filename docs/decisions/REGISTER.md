@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P4B.2 · **2026-12-23** (Nachtrag nach PR #1)
+**Stand:** Konzept P0B–P4B.15 · **2026-12-23** (P4B.3–P4B.15 Konsolidierung)
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -244,6 +244,253 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Aufgabensteuerung lädt passende Skills; eigene/externe/angepasste Skills mit Herkunft und QA; **P4B.3** vor externer Einbindung |
 | **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b2--fähigkeiten-skill-katalog) |
 | **Ersetzt** | Ungeprüfte Repository-Listen als verbindliche Quellen |
+
+---
+
+## DEC-P4B-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — externe Skills als Prüfgrundlage möglich |
+| **Datum** | 2026-12-23 (P4B.3) |
+| **Geltungsbereich** | Produktive KI-Fähigkeiten, Skill-Beschaffung |
+| **Grund** | Wirtschaftliche Nutzung vorhandener Arbeit; Qualität durch Prüfung statt Pflicht-Neubau |
+| **Konsequenz** | Kandidaten-URLs dokumentiert; keine Auto-Installation/Updates; Lizenz/Sicherheit vor Freigabe; P7B für Wirtschaftlichkeit; P0B.10 beachten; finale Auswahl **OFFEN** |
+| **Relevante Alternativen** | Vollständige Eigenentwicklung; blindes Übernehmen externer Repos — **nicht** beschlossen |
+| **Abgrenzungen** | Kein Produktcode/Skill-Inhalt in diesem Repo; P4B.4 Native/Extended/Custom |
+| **Offene Details** | Endgültige Skill-Auswahl; Einzellizenzfreigaben |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b3--externe-skills) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Reihenfolge **Native → Extended → Custom** |
+| **Datum** | 2026-12-23 (P4B.4) |
+| **Geltungsbereich** | Skill-Entwicklung und -Pflege |
+| **Grund** | Wiederverwendung vor Komplexität |
+| **Konsequenz** | Erweiterung vor Neuentwicklung; keine Agenten-Selbstmodifikation; P7B-Vergleich |
+| **Relevante Alternativen** | Immer Custom; sofortiges Forken — **nicht** bevorzugt |
+| **Abgrenzungen** | P4B.3 externe Quellen; P4B.11 Versionierung |
+| **Offene Details** | Konkrete Zuordnung je Fähigkeit nach Tests |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b4--eigene-und-erweiterte-skills) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante A mit Read-only im Master Admin** |
+| **Datum** | 2026-12-23 (P4B.5) |
+| **Geltungsbereich** | Agenteninstruktionen, Prompts, Playbooks (Inhalt) |
+| **Grund** | Owner nutzt Cursor; Bearbeitungs-UI erhöht Aufwand, Fehler und Angriffsfläche; Lesen auch mobil |
+| **Konsequenz** | Versioniert in Git/Quellcode; Master Admin nur Lesen + betriebliche Steuerung ohne Instruktionsänderung |
+| **Relevante Alternativen** | **Variante C (bearbeitbar im Master Admin) — verworfen** |
+| **Abgrenzungen** | Pricebook/Geschäftsregeln weiterhin im Master Admin änderbar (P2.11); keine Secrets in öffentlicher Doku |
+| **Offene Details** | Geschützte Ablage vertraulicher Produktionsinstruktionen |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration) |
+| **Ersetzt** | Variante C bearbeitbare Agenteninstruktionen im Master Admin |
+
+---
+
+## DEC-P4B-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Playbooks mit Kontrollschritten und kreativen Freiheiten |
+| **Datum** | 2026-12-23 (P4B.6) |
+| **Geltungsbereich** | Alle KI-Teams |
+| **Grund** | Qualität und Missbrauchsschutz bei individueller Gestaltung |
+| **Konsequenz** | Skill/Instruktion/Playbook getrennt; P4.7.1 maßgeblich; Playbooks versioniert im Code |
+| **Relevante Alternativen** | Freie Abläufe ohne Kontrollen — **abgelehnt** |
+| **Abgrenzungen** | P4.7.1 Akquise; P4B.8 QA |
+| **Offene Details** | Konkrete Playbook-Dateien je Rolle |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b6--playbooks-und-arbeitsabläufe) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — individuelle Art Direction, drei unterscheidbare Richtungen |
+| **Datum** | 2026-12-23 (P4B.7) |
+| **Geltungsbereich** | Art Director, Akquise und Erstellung |
+| **Grund** | Produktversprechen Individualität ohne Stil-Bibliothek |
+| **Konsequenz** | Keine abschließende Liste fester Designstile/Komponentenbibliothek; P7B für Modellmix; keine Anbieterfestlegung jetzt |
+| **Relevante Alternativen** | Standard-Branchenvorlagen; eine generische Variante — **nicht** beschlossen |
+| **Abgrenzungen** | P4.3.1 Bibliothek zurückgestellt; P4.7.1 Vorschau |
+| **Offene Details** | Konkrete Skill-/Prompt-Kombination |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — mehrstufige QA (technisch/visuell/fachlich) |
+| **Datum** | 2026-12-23 (P4B.8) |
+| **Geltungsbereich** | Veröffentlichungsfreigabe |
+| **Grund** | P4.11 erweitern ohne Qualität bei Budgetdruck zu lockern |
+| **Konsequenz** | P4.11 unverändert gültig; Vier-Augen; deterministische Checks bevorzugt |
+| **Relevante Alternativen** | Nur automatische Checks; ein Agent allein — **ausgeschlossen** |
+| **Abgrenzungen** | P4.11; P4B.9 Korrekturen |
+| **Offene Details** | Umfang kostenpflichtiger KI-QA in P7B |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Korrekturschleifen mit Budget und Grenzen |
+| **Datum** | 2026-12-23 (P4B.9) |
+| **Geltungsbereich** | QA-Nacharbeit bis Veröffentlichung |
+| **Grund** | Kostenkontrolle bei Qualität |
+| **Konsequenz** | Gezielte Fixes; keine Grenzumgehung; Master-Admin-Konfiguration; Eskalation intern |
+| **Relevante Alternativen** | Unbegrenzte Korrekturen — **nicht** beschlossen |
+| **Abgrenzungen** | P4.11; P4B.15 Budget; P0B.7 A4 |
+| **Offene Details** | Numerische Grenzen (Planwerte P7B) |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — strukturiertes Projektgedächtnis, 8 Informationsbereiche |
+| **Datum** | 2026-12-23 (P4B.10) |
+| **Geltungsbereich** | Kundenprojekte, KI-Kontext |
+| **Grund** | Herstellerunabhängigkeit, Kosten, Mandantentrennung |
+| **Konsequenz** | Auto-Pflege; keine Vektordatenbank zum Start; kein Geheimnis im Kontext |
+| **Relevante Alternativen** | Roher Chat-Verlauf; getrennte Profile-DB ohne Konzept — **nicht** beschlossen |
+| **Abgrenzungen** | P0B.11 Aufbewahrung; OQ-10 Profilstruktur technisch |
+| **Offene Details** | Technische Speicher-/Kontextarchitektur |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Git-basierte Versionierung KI-Fähigkeiten |
+| **Datum** | 2026-12-23 (P4B.11) |
+| **Geltungsbereich** | Skills, Instruktionen, Playbooks, Modellreferenzen |
+| **Grund** | Nachvollziehbarkeit ohne Zusatzplattform |
+| **Konsequenz** | Keine Auto-Updates externer Skills; sichtbar im Master Admin; P4.12 Website getrennt |
+| **Relevante Alternativen** | Separate Versions-DB; Silent Updates — **abgelehnt** |
+| **Abgrenzungen** | P4.12 Kundenwebsite-Versionen |
+| **Offene Details** | Technische Referenzspeicherung |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b11--versionierung-der-ki-fähigkeiten) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-12-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) + Detail **P7B** |
+| **Entscheidung** | **Variante C** — MAGICKS Test Studio, eine zentrale Seite |
+| **Datum** | 2026-12-23 (P4B.12) |
+| **Geltungsbereich** | Master Admin, interne Tests |
+| **Grund** | Customer Journey und Benchmarks vor Produktionsfestlegung |
+| **Konsequenz** | Isolierter Testkontext; Monitoring; Blindbewertung; keine Auto-Produktivschaltung; kostenpflichtige Tests nur mit Budgetfreigabe |
+| **Relevante Alternativen** | Verteilte Testseiten; reine Mock-KI — **nicht** Endziel |
+| **Abgrenzungen** | P7B Methodik; P4B.5 keine Instruktionsbearbeitung im Studio |
+| **Offene Details** | UI-Architektur; Aufbewahrung Testdaten |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b12--magicks-test-studio) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — datengestützte Verbesserung mit menschlicher Freigabe |
+| **Datum** | 2026-12-23 (P4B.13) |
+| **Geltungsbereich** | Produkt- und KI-Optimierung |
+| **Grund** | Lernen ohne autonome Selbstmodifikation |
+| **Konsequenz** | Vorschläge only; Änderung via Cursor/Test Studio/Freigabe; kein Kundentraining |
+| **Relevante Alternativen** | Selbstoptimierende Agenten — **ausgeschlossen** |
+| **Abgrenzungen** | P4B.5; P4B.12 |
+| **Offene Details** | Konkrete KPIs und Intervalle |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b13--kontinuierliche-verbesserung) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-14-001 |
+| **Status** | **BESCHLOSSEN** (funktional) + UI **OFFEN** |
+| **Entscheidung** | **Variante C** — **AI Center** mit 7 Seiten |
+| **Datum** | 2026-12-23 (P4B.14) |
+| **Geltungsbereich** | Master Admin KI-Betrieb |
+| **Grund** | Zentrale Steuerung ohne redundante Oberflächen |
+| **Konsequenz** | Test Studio auf Seite 4; Read-only Instruktionen; P0B.12 Audit wiederverwenden |
+| **Relevante Alternativen** | Verstreute KI-Menüs — **nicht** beschlossen |
+| **Abgrenzungen** | P10 Portal; keine zweite Audit-Plattform |
+| **Offene Details** | Navigation, Datenmodelle, Komponenten |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b14--ai-center-im-master-admin) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — dynamische Budgets mit geschützten Reserven |
+| **Datum** | 2026-12-23 (P4B.15) |
+| **Geltungsbereich** | KI-Teams Erstellung und Änderung |
+| **Grund** | P2/P0B.13 respektieren; Qualität nicht an Kosten scheitern lassen |
+| **Konsequenz** | Sechs Kostenbereiche; keine Pricebook-Änderung; Prozentbeispiel nur P7B; keine Agenten-Erhöhung |
+| **Relevante Alternativen** | Starre Einzelbudgets ohne Reserve; 20/40/70-Testwerte als Produktion — **nicht** freigegeben |
+| **Abgrenzungen** | P2.3; P0B.13; P4.7.1 Akquise getrennt |
+| **Offene Details** | Finale Verteilung; Ziel vs. Obergrenze Detailregel |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams) |
+| **Ersetzt** | — |
 
 ---
 

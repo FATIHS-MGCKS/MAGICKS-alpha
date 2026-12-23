@@ -1,11 +1,23 @@
 # P0B · Übergreifende Grundlagen
 
-**Status:** **zur Owner-Prüfung** (Dokumentationsstand nach PR #1, Nachtrag P0B–P4B.2, **2026-12-23**)
+**Status:** **zur Owner-Prüfung** (P0B–P4B.15 Konzeptstand **2026-12-23**)
 **Geltung:** Architektur- und Querschnittsregeln für Marketing, Portale, Backend, KI, Automatisierung, Kundenwebsites, Integrationen, Zahlung und künftige Apps — je nach Betroffenheit.
 
 Leseschlüssel MUST / SHOULD / MAY: **MUST** blockiert bei Verstoß; **SHOULD** verlangt bei Abweichung eine Begründung; **MAY** ist optional. Die **konkrete Zuordnung** jeder ARCH-ID zu Modulen ist **OFFEN**. Keine ausgedachten Freigaben.
 
 **Abgrenzung:** [P0B.4](#p0b4--zugriffsschutz) = Plattform-Zugriff. [P4B-Skills](../concept/P4B-Skills.md) = produktive KI-Fähigkeiten. [P12B](../MASTERPLAN.md#p12b--rechtstexte-planung) = Rechtstexte (Planung).
+
+---
+
+## Leitprinzipien (KI und Produktentwicklung)
+
+Ergänzen die ARCH-Prinzipien; ausführlich in [P4B-Skills](../concept/P4B-Skills.md#leitprinzipien-ki-teams):
+
+1. **Kreative Freiheit innerhalb klar definierter Grenzen** — für alle MAGICKS-KI-Teams.
+2. **So einfach wie möglich, so komplex wie erforderlich.**
+3. **Zusätzliche Komplexität nur mit nachvollziehbarem Nutzen** für Qualität, Sicherheit oder Wirtschaftlichkeit.
+
+Keine unnötigen Agentenrollen, Parallel-Infrastruktur, Verwaltungsoberflächen oder Datenbanken. Keine dauerhaften KI-Prozesse ohne Wirtschaftlichkeitsnachweis. Wiederverwendung vor Neubau. **Sicherheitskontrollen** dürfen durch Vereinfachung **nicht** entfallen ([P4B.3–P4B.15](../concept/P4B-Skills.md)).
 
 ---
 
@@ -269,7 +281,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P4B.3** — externe Skills beurteilen (nicht automatisch starten).
+**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P5** — Änderungen nach Bestellung (nicht automatisch starten).
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
