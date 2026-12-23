@@ -1,7 +1,7 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P4.11 · **2026-12-22**  
-**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).  
+**Stand:** P0B–P4B.2 · **2026-12-23** · zur Owner-Prüfung
+**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
 Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
@@ -12,7 +12,8 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 
 1. Wirksame **Vertragsversion** der Website (Pricebook, Add-ons, Sonderkonditionen)
 2. **Status** Vorschau / Bestellung / Veröffentlichung / Pause / Kündigung
-3. Register-Einträge zu Akquise ([DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001)), Mietbeginn ([DEC-GEM-002](../decisions/REGISTER.md#dec-gem-002)), QA ([DEC-P4-11-001](../decisions/REGISTER.md#dec-p4-11-001))
+3. Register-Einträge zu Akquise ([DEC-P4-7-001](../decisions/REGISTER.md#dec-p4-7-001)), Mietbeginn ([DEC-GEM-002](../decisions/REGISTER.md#dec-gem-002)), QA ([DEC-P4-11-001](../decisions/REGISTER.md#dec-p4-11-001)), Versionen ([DEC-P4-12-001](../decisions/REGISTER.md#dec-p4-12-001)), Ablöse ([DEC-P4-13-001](../decisions/REGISTER.md#dec-p4-13-001))
+4. Querschnitt: [GRUNDLAGEN.md](../foundation/GRUNDLAGEN.md) (Budget P0B.13, Pause vs. Kündigung, Portalbenutzer P2.12)
 
 ---
 
@@ -130,6 +131,20 @@ Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
 **Regel:** Die im Mietpaket **enthaltene Standarddomain** wird dem Kunden **nicht zusätzlich** berechnet. Weitere Kosten nur gemäß Pricebook und nach **Kundenbestätigung**.
 
 Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
+
+### Fall: Wiederherstellung einer älteren Veröffentlichung (aktives Abo)
+
+**Regel:** Innerhalb der tariflichen Historie (ONE 7 / BUSINESS 30 / PRO 90 Tage) — vollständige Wiederherstellung **inklusive**, **ohne** Änderungskontingent; Ergebnis = neue **rücknehmbare** Version. Operative Daten (Kontaktanfragen, Vertrag, Domain, externe Katalogstände) bleiben ([DEC-P4-12-001](../decisions/REGISTER.md#dec-p4-12-001), [P4.12](../concept/P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung)).
+
+**Abgrenzung:** 90-Tage-Fenster **nach Kündigung** betrifft **Projektstand/Ablöse** — **nicht** die aktive Versionshistorie verlängern.
+
+### Fall: Ablöse und Export
+
+**Regel:** Vor Kauf Abhängigkeiten und fortbestehende Funktionen offenlegen; nach Zahlung statischer Export und geschützte Übergabe ([DEC-P4-13-001](../decisions/REGISTER.md#dec-p4-13-001), [P4.13](../concept/P4-Website-Engine.md#p413--ablöse-und-portabilität)). Formulare/Live-Kataloge: Anschlussbedarf ausweisen (**OFFEN** OQ-16).
+
+### Fall: Zusätzlicher Portalbenutzer oder Mail-Postfach
+
+**Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat nach Bestätigung ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung). Website-Pause: Mail kann weiterlaufen.
 
 ---
 

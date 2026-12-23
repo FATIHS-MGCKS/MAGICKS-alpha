@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P4.11 · **2026-12-22** (konsolidiert in diesem Repository)
+**Stand:** Konzept P0B–P4B.2 · **2026-12-23** (Nachtrag nach PR #1)
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -169,6 +169,81 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Vor Programmierung/Bestellung nur **Prüfung des hinterlegten Zahlungsmittels**; **keine** vorzeitige Belastung der Website-Miete |
 | **Quelle** | [P3.10](../concept/P3-Kundenreise.md#p310--bestellung-und-abrechnung), [P4.7.1](../concept/P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39), [AGENTS.md](../../AGENTS.md) |
 | **Ersetzt** | Unpräzise Kurzformulierungen „geprüfte Zahlung“ |
+
+---
+
+## DEC-P0B-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P0B-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-23 (P0B.10) |
+| **Titel** | Vereinfachte Lizenzstrategie (Variante A) |
+| **Grund** | Wirtschaftlichkeit und Vermeidung unnötiger Komplexität |
+| **Konsequenz** | Keine umfangreiche Lizenzmanagement-Plattform zum Start; kostenfrei geeignete Ressourcen; einfache dokumentierte Ressourcenfreigabe (Quellenliste); spätere zentral erworbene Ressourcen nach Prüfung möglich; kein Agenten-Premium-Einkauf, kein Lizenz-Upsell, keine Prüf-KI |
+| **Quelle** | [GRUNDLAGEN.md](../foundation/GRUNDLAGEN.md#p0b10--lizenzen-und-einfache-lösungen) |
+| **Ersetzt** | Entwurf umfangreiches zentrales Lizenzmanagement |
+
+---
+
+## DEC-P4-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-23 (P4.12) |
+| **Titel** | Versionsverwaltung und Wiederherstellung im aktiven Abo |
+| **Grund** | Betriebssicherheit, Kundenschutz bei Fehlern |
+| **Konsequenz** | Version je Veröffentlichung; Historie 7/30/90 Tage (ONE/BUSINESS/PRO); vollständige Wiederherstellung inklusive ohne Kontingent; 90-Tage-Fenster nach Vertragsende ≠ aktive Historie |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) |
+| **Ersetzt** | Ausblick „P4.12 nicht festgelegt“ |
+
+---
+
+## DEC-P4-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4-13-001 |
+| **Status** | **BESCHLOSSEN** (Rahmen) + **OFFEN** (Detailrechte/Technik) |
+| **Datum** | 2026-12-23 (P4.13) |
+| **Titel** | Statische Ablöse und Portabilität |
+| **Grund** | Vertrauen, klare Grenzen zu Plattform und Laufzeitdiensten |
+| **Konsequenz** | Export planbar; Ablösepreise P2.1; HOST/HOST PLUS Vorschläge; Übergabe- und Ausschlusslisten; Domain und Kundeninhalte auch ohne Kauf |
+| **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p413--ablöse-und-portabilität), [P2.9](../concept/P2-Pricebook.md#p29--ablöse-und-optionales-hosting) |
+| **Ersetzt** | Ausblick „P4.13 danach“ ohne Verfahren |
+
+---
+
+## DEC-P4B-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-23 (P4B.1) |
+| **Titel** | Drei Ebenen Wissensarchitektur |
+| **Grund** | Kontamination und Kosten vermeiden |
+| **Konsequenz** | Trennung Entwicklungsagenten / produktive MAGICKS-KI / Mandantenkontext; minimaler Kontext; Backend erzwingt Rechte und Budgets |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b1--wissensarchitektur) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P4B-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P4B-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Datum** | 2026-12-23 (P4B.2) |
+| **Titel** | Modularer Skill-Katalog (15 Fachgebiete) |
+| **Grund** | Skalierbare Rollen ohne Agenten-Zwang |
+| **Konsequenz** | Aufgabensteuerung lädt passende Skills; eigene/externe/angepasste Skills mit Herkunft und QA; **P4B.3** vor externer Einbindung |
+| **Quelle** | [P4B-Skills.md](../concept/P4B-Skills.md#p4b2--fähigkeiten-skill-katalog) |
+| **Ersetzt** | Ungeprüfte Repository-Listen als verbindliche Quellen |
 
 ---
 

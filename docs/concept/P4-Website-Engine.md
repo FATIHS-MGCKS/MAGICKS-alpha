@@ -1,9 +1,9 @@
 # P4 · Website Engine und Designqualität
 
-**Status:** **Besprochen bis P4.11** — Planung offen fortsetzbar
-**Konzeptstand:** 2026-12-22
+**Status:** P4.1–**P4.13** beschlossen (Konzeptdoku) · **zur Owner-Prüfung** (2026-12-23)
+**Konzeptstand:** 2026-12-23 (Nachtrag P4.12–P4.13 nach PR #1)
 
-Dieses Kapitel bündelt P4.1–P4.11 inkl. **P4.3.1** und **P4.7.1**. Technische Umsetzung **nicht freigegeben**.
+Dieses Kapitel bündelt P4.1–P4.13 inkl. **P4.3.1** und **P4.7.1**. Technische Umsetzung **nicht freigegeben**.
 
 ---
 
@@ -119,9 +119,44 @@ Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
 | Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin |
 | Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
 
-## P4.12 · Ausblick (nicht festgelegt)
+## P4.12 · Versionsverwaltung und Wiederherstellung
 
-**Nächster Gesprächspunkt:** Versionsverwaltung und Wiederherstellung. Anschließend **P4.13** Portabilität, Export, Ablöse. Noch **keine** Verfahren beschließen.
+**BESCHLOSSEN** ([DEC-P4-12-001](../decisions/REGISTER.md#dec-p4-12-001)):
+
+Jede **erfolgreiche Veröffentlichung** erzeugt eine nachvollziehbare **Version**: Website-Code, Inhalte, Medienreferenzen, Designprofil und technische Konfiguration mit Änderungsbeschreibung, Auslöser, Zeitpunkt, Freigabestatus und Vorschau. Medien wiederverwenden. Technische Sicherungen **getrennt** führen. Ältere Stände nach Frist bereinigen; weiter benötigte Dateien erhalten.
+
+**Im aktiven Abo:** ONE **7**, BUSINESS **30**, PRO **90** Tage (wie P2.2 Versionshistorie). Kunde wählt über Portal oder MIA, sieht Vorschau und Auswirkungen, **bestätigt**.
+
+**BESCHLOSSEN — Wiederherstellung:**
+
+- Vollständige Wiederherstellung innerhalb der Frist **inklusive**, **ohne** Kontingentverbrauch oder neue KI-Programmierung.
+- Wiederherstellung ergibt eine neue **rücknehmbare** Version.
+- **Bleiben erhalten:** aktuelle Sicherheitsupdates, Kontaktanfragen, Konto, Zugang, Vertrag, Zahlungen, Domainzuordnung, aktuelle externe Katalogdaten.
+- Selektive Wiederherstellung je nach Aufwand als Standard- oder umfangreiche Änderung gemäß **P5**.
+- MAGICKS-Fehler ohne Kontingentabzug.
+- Reaktivierung aus **Pause** ohne Wiederherstellungsgebühr (P2.8).
+
+**Abgrenzung:** Das separate **90-Tage-Fenster nach Vertragsende** (P1.7) betrifft **Projektstand** und **Ablöse** — **keine** Verlängerung der aktiven Versionshistorie daraus ableiten.
+
+## P4.13 · Ablöse und Portabilität
+
+**BESCHLOSSEN** ([DEC-P4-13-001](../decisions/REGISTER.md#dec-p4-13-001)):
+
+- Jede Website grundsätzlich **statisch exportierbar** planen.
+- Kunde behält unabhängig von Ablöse **Domain** und **eigene Inhalte** (eigene Bilder, Dokumente, Katalogdaten, exportierbare Geschäftsdaten).
+- Ohne Kauf endet Website-Nutzung nach bezahlter Laufzeit. **P1.6/1.7** und **P2.9** gelten weiter.
+- Einmalige Ablöse: ONE **699 €**, BUSINESS **1.199 €**, PRO **2.199 €** netto (P2.1).
+- Optionales HOST **7,90 €** und HOST PLUS **14,90 €** monatlich bleiben **Vorschläge**.
+
+**Vor Kauf:** Abhängigkeiten und fortbestehende Funktionen offenlegen.
+
+**Nach gesicherter Ablösezahlung:** Stand sichern → Rechte und Abhängigkeiten prüfen → interne Verbindungen und Zugangsdaten entfernen → statische Dateien zusammenstellen → unabhängig testen → geschützt bereitstellen → Domaintransfer oder Anschluss-Hosting koordinieren.
+
+**Übergabe umfasst:** HTML/CSS/JavaScript, responsive Gestaltung und Animationen, übertragbare Texte, Bilder und Schriften, SEO/GEO-Struktur, Sprachen, statischen Katalogstand, Installationsanleitung, technische Dokumentation, Lizenzhinweise.
+
+**Ausgeschlossen:** Portal, interne Engine, Skills, Agenten, Versionshistorie, laufende Dienste.
+
+**OFFEN:** Formulare, Live-Kataloge, externe Anbindungen — Anschlussbedarf ausweisen; Rechte im Detail und Übergabetechnik in **P8/P12/P14**.
 
 ## Prüffälle (Konzept — für spätere Tests)
 
@@ -140,7 +175,7 @@ Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
 
 Weitere Tabellen: [P3-Kundenreise.md](P3-Kundenreise.md#prüfbeispiele-für-die-spätere-umsetzung), [P2-Pricebook.md](P2-Pricebook.md#p211--master-admin-und-pricebook).
 
-## P4B / P4C · Verweise (SPÄTER)
+## P4B / P4C · Verweise
 
-- **P4B:** Skills, Dokumente, Agentenanweisungen, QA, Versionierung, Freigabe. Art Direction + QA-Skills priorisieren. Externe Repos nur **Prüfkandidaten** (Lizenz, Sicherheit, Version): u. a. `batuhankarasakal/Skills`, `Jakubantalik/Libraries.dev`, `Leonxlnx/taste-skill`, `emilkowalski/skills`, `jakubkrehel` — **keine** Übernahme ohne Prüfung
-- **P4C:** Kataloge und bedingte Integrationen
+- **P4B:** [P4B-Skills.md](P4B-Skills.md) (P4B.1–P4B.2 beschlossen; **P4B.3** nächster Schritt)
+- **P4C:** Kataloge und bedingte Integrationen — **SPÄTER**

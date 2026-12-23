@@ -6,19 +6,21 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzeptstand** | P1–P3 abgeschlossen; **P4 bis einschließlich P4.11** besprochen (Engine & Qualität) |
-| **Entscheidungsdatum (Konzeptstand)** | 2026-12-22 |
-| **Nächster Gesprächspunkt** | P4.12 Versionsverwaltung und Wiederherstellung |
+| **Konzeptstand** | P1–P3 abgeschlossen; **P4 bis P4.13**; **P0B Grundlagen**; **P4B.1–P4B.2** |
+| **Entscheidungsdatum** | 2026-12-23 (Nachtrag nach gemergtem PR #1) |
+| **Doku-Status** | **zur Owner-Prüfung** (`MAGICKS_P0B_16_CONSOLIDATION`) |
+| **Nächster Gesprächspunkt** | [P4B.3](docs/concept/P4B-Skills.md#p4b3--planungsausblick) — externe Skills beurteilen |
 | **Implementierung** | **Nicht freigegeben** — siehe [AGENTS.md](AGENTS.md) |
 
 ## Wiedereinstieg (Lesereihenfolge)
 
-1. [AGENTS.md](AGENTS.md) — Grenzen, Quellenpriorität, Umgang mit Agenten
-2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md) — Übersicht, Phasenfolge, Links
-3. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — verbindliche Kursänderungen und IDs
-4. Fachkapitel unter [docs/concept/](docs/concept/)
-5. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) — offene Klärungen
-6. [docs/admin/HILFE.md](docs/admin/HILFE.md) — Entwurf Master-Admin-Hilfe
+1. [AGENTS.md](AGENTS.md) — Grenzen, Risikoablauf, Quellenpriorität
+2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md) — Übersicht, Phasenfolge
+3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B inkl. 35 Architekturprinzipien
+4. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — verbindliche Kursänderungen
+5. Fachkapitel unter [docs/concept/](docs/concept/)
+6. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+7. [docs/admin/HILFE.md](docs/admin/HILFE.md) — Entwurf Master-Admin-Hilfe
 
 ## Abgrenzung
 
@@ -31,9 +33,10 @@
 | Kennzeichnung | Bedeutung |
 | --- | --- |
 | **BESCHLOSSEN** | Owner-bestätigte Regel für das Zielprodukt |
-| **PLANWERT** / **Startwert** / **Vorschlag** | Arbeitshypothese, im Master Admin änderbar — keine Zusage |
+| **PLANWERT** / **Startwert** / **Vorschlag** | Arbeitshypothese, im Master Admin änderbar |
+| **UNBESTÄTIGTE VORSCHLÄGE** | Explizit nicht freigegeben (z. B. Testbudgets P7B) |
 | **OFFEN** | Noch zu klären oder zu prüfen |
-| **SPÄTER** | Vorgemerkt für spätere Planungsphasen — heute nicht umsetzen |
-| **ERSETZT** | Durch neuere Entscheidung obsolet; Fundstelle im [REGISTER](docs/decisions/REGISTER.md) |
+| **SPÄTER** | Vorgemerkt für spätere Planungsphasen |
+| **ERSETZT** | Durch neuere Entscheidung obsolet; siehe [REGISTER](docs/decisions/REGISTER.md) |
 
 *Your business. Our magic.*
