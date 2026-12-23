@@ -1,7 +1,7 @@
 # P2 · Pakete, Preise und Monetarisierung
 
-**Status:** Konzept **abgeschlossen** (P2.1–P2.11)  
-**Version Planungstext:** 1.0 · 21.12.2026  
+**Status:** Konzept **abgeschlossen** (P2.1–P2.12)
+**Version Planungstext:** 1.0 · 21.12.2026
 
 **Leseschlüssel:** *Startwert* = vereinbarte, änderbare Einstellung · *Vorschlag* = noch zu prüfen · *Offen* = ausstehend · Beträge **netto EUR**, sofern nicht anders angegeben.
 
@@ -96,10 +96,10 @@ Warnschwellen/Modelle: **P6**, **P7**.
 
 **BESCHLOSSEN — Priorität:**
 
-1. Individuelle Vertrags-/Kundenkondition  
-2. Länderpreis  
-3. Regionaler Preis  
-4. Globaler Standardpreis  
+1. Individuelle Vertrags-/Kundenkondition
+2. Länderpreis
+3. Regionaler Preis
+4. Globaler Standardpreis
 
 Master Admin steuert Märkte, Währungen, Umrechnung, Mindestpreise. UI-Sprache allein ≠ Vertragsmarkt. Bestandsverträge bei regulären Preisänderungen geschützt.
 
@@ -254,3 +254,36 @@ Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) od
 - Bei **Kündigung nach einem Monat** bleibt der Projektstand **90 Tage wiederherstellbar**. Eine nicht verdiente Empfehlungsprämie bleibt gesperrt, sofern die vorgeschlagene Wartefrist (drei bezahlte Monate) beschlossen wird.
 
 Siehe auch [REGISTER](../decisions/REGISTER.md).
+
+## P2.12 · Portalbenutzer und MAGICKS Mail
+
+### Portalbenutzer je Website-Abo
+
+**BESCHLOSSEN** ([P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer)):
+
+| Paket | Inklusive Benutzer (Owner zählt als bestätigte Startkonfiguration) |
+| --- | ---: |
+| ONE | 1 |
+| BUSINESS | 3 |
+| PRO | 10 |
+
+Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklicher Kostenbestätigung**. Pricebook konfigurierbar. Interner Support zählt nicht. **Keine** zusätzlichen KI- oder Änderungskontingente durch Zusatznutzer.
+
+**Beispiel (Abnahme P0B.16):** ONE mit Owner plus einer weiteren Person → 1,99 € monatlich zusätzlich nach Zustimmung, **gleiches** Website-Kontingent. BUSINESS mit Owner plus zwei weiteren Personen → **drei Plätze enthalten**.
+
+### MAGICKS Mail (Zusatzprodukt)
+
+**PLANWERT / Ziel zum Marktstart** — Details und Anbieter in [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung):
+
+| Leistung | Startpreis (netto) |
+| --- | ---: |
+| Erstes Postfach je Unternehmensdomain | 9,99 € / Monat |
+| Jedes weitere Postfach derselben Domain | 4,99 € / Monat |
+
+Aliasse und Einrichtung **inklusive**. Kontaktformular-Weiterleitung **inklusive** (Grundangebot Website). **Portalzugänge** und **Mailboxen** getrennt berechnen.
+
+**BESCHLOSSEN — Preislogik:** Bei Wegfall des ersten Postfachs einer Domain rückt eines der verbleibenden zum **Grundpreis** (9,99 €) nach. Vor jeder Änderung Preisfolge transparent zeigen.
+
+**Beispiele (Abnahme P0B.16):** Drei Postfächer einer Domain → 19,97 € monatlich; nach Wegfall des ersten zwei verbleibende → 14,98 €. Zwei Domains mit je einem Postfach → zusammen 19,98 € monatlich.
+
+Mail bei Website-**Pause** weiter aktiv möglich; bei Kündigung, Ablöse und Hostingwechsel **separat** weiterbestehen, sofern Domain und Mailrouting sichergestellt ([P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung)).
