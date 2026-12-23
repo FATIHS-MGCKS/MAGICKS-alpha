@@ -333,7 +333,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-23 (P4B.7) |
 | **Geltungsbereich** | Art Director, Akquise und Erstellung |
 | **Grund** | Produktversprechen Individualität ohne Stil-Bibliothek |
-| **Konsequenz** | Keine feste Stiliste/Komponentenbibliothek; P7B für Modellmix; keine Anbieterfestlegung jetzt |
+| **Konsequenz** | Keine abschließende Liste fester Designstile/Komponentenbibliothek; P7B für Modellmix; keine Anbieterfestlegung jetzt |
 | **Relevante Alternativen** | Standard-Branchenvorlagen; eine generische Variante — **nicht** beschlossen |
 | **Abgrenzungen** | P4.3.1 Bibliothek zurückgestellt; P4.7.1 Vorschau |
 | **Offene Details** | Konkrete Skill-/Prompt-Kombination |

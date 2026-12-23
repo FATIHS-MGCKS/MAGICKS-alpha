@@ -244,7 +244,7 @@ Jeder Auftrag soll Modell-, Instruktions-, Skill- und Playbook-Versionen zuorden
 
 ### MAGICKS Test Studio
 
-Eine **zentrale** Master-Admin-Seite für End-to-End-Simulation der Customer Journey und Teiltests ([P4B.12](../concept/P4B-Skills.md#p4b12--magicks-test-studio)). Keine echten Verträge/Zahlungen/Domains; Testkosten nur mit **freigegebenem Testbudget**. Konfigurationen werden **nicht** im Studio bearbeitet, sondern über Cursor vorbereitet. **Blindbewertung:** Konfigurationsnamen erst nach Ihrer Bewertung sichtbar. Vergleich wiederholbarer Läufe auf derselben Seite.
+Eine **zentrale** Master-Admin-Seite für End-to-End-Simulation der Customer Journey und Teiltests ([P4B.12](../concept/P4B-Skills.md#p4b12--magicks-test-studio)). **Isolierte Testvorschau** — keine öffentliche Veröffentlichung von Testwebsites; keine Auswirkung auf produktive Kundenabrechnung oder Geschäftskennzahlen. Live-Monitoring zeigt u. a. **verbleibendes Testbudget** und **Kosten je Arbeitsschritt**. Keine echten Verträge/Zahlungen/Domains/E-Mails an Kunden; kostenpflichtige KI nur mit **freigegebenem Testbudget**. Konfigurationen **nicht** im Studio bearbeiten — nur über Cursor ([P4B.5](../concept/P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration)). Bewertung: automatisch und persönlich **getrennt**; Sie können Anmerkungen und Verbesserungsvorschläge hinterlegen. **Sieben Kategorien:** Design, Individualität, Mobile Darstellung, Benutzerfreundlichkeit, Entwurfstreue, Gesamteindruck, Technische Qualität (Skalen → **P7B**). **Blindbewertung:** Konfiguration erst nach Ihrer Bewertung sichtbar. **Keine** automatische Gewinnerübernahme in Produktion. Vergleich und Historie auf derselben Seite.
 
 ### AI Center
 

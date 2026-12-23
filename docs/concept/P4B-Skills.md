@@ -120,7 +120,7 @@ Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-7-001](../decisions/REGISTER.md#dec-p4b-7-001))
 
-Individuelle Art Direction mit verbindlicher Methodik. **Keine** abschließende Stiliste, **keine** Standard-Branchenvorlagen, **keine** verpflichtende Komponentenbibliothek ([P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt)).
+Individuelle Art Direction mit verbindlicher Methodik. **Keine** abschließende Liste **fester Designstile**, **keine** Standard-Branchenvorlagen, **keine** verpflichtende Komponentenbibliothek ([P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt)).
 
 Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
 
@@ -136,7 +136,7 @@ Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung
 | --- | --- |
 | **1 — Technisch** | Funktion, Responsive, Performance, SEO/GEO-Basis, Barrierefreiheit, Konsistenz, Sicherheit — möglichst **deterministisch/automatisch** ohne Zusatz-KI-Kosten |
 | **2 — Visuell** | Screenshots: Typo, Abstände, Farbe, Hierarchie, Desktop/Mobile, Entwurfstreue, KI-Designfehler, Konsistenz |
-| **3 — Fachlich** | Passung zum Unternehmen, Zielgruppe, plausibele Inhalte (nur **belegt**), UX, Conversion, Professionalität |
+| **3 — Fachlich** | Passung zum Unternehmen, Zielgruppe, plausible Inhalte (nur **belegt**), UX, Conversion, Professionalität |
 
 Unabhängige QA-Rolle mit spezialisierten Skills; **keine** Pflicht zu dauerhaft getrennten Agenten pro Kategorie. Erstellender Agent **nicht** allein freigeben. Kostenpflichtige Prüfumfänge: **P7B**. Qualitätskontrollen auch bei knappem Budget **verbindlich**.
 
@@ -148,9 +148,28 @@ Unabhängige QA-Rolle mit spezialisierten Skills; **keine** Pflicht zu dauerhaft
 
 Schleifen berücksichtigen Fehlerkategorie, Schwere, Fortschritt, Wiederholungen, Budget, Reserven, Korrekturgrenzen.
 
-**UNBESTÄTIGTE PLANWERTE (nur P7B):** Kritisch Sicherheit → Veröffentlichung blockieren; Technik max. 3 Runden; Visuell max. 2; Inhalt max. 2; Schönheit max. 1; identischer Fehler ohne Fortschritt → Stopp/Eskalation; Budget erschöpft → Stopp.
+**BESCHLOSSEN — Stopp- und Sicherheitsregeln:**
 
-**Verbindlich:** Gezielte Nacharbeit; keine unnötige Voll-Neugenerierung; Prüfungen wiederholen; Regression beachten; keine Grenzumgehung durch Unteraufträge; keine eigenständige Budgeterhöhung; Grenzen im Master Admin konfigurierbar; menschliche Eskalation bei Unlösbarkeit; keine Veröffentlichung bei ungelösten kritischen Fehlern. **Keine** allgemeine Kundenfunktion für „kostenlose Menschenprüfung auf Abruf“.
+- **Kritische** Fehler (insbesondere Sicherheit) **blockieren** die Veröffentlichung.
+- **Erschöpftes** zulässiges Budget stoppt **weitere kostenpflichtige** Ausführung.
+- **Wiederholte identische** Fehler **ohne Fortschritt** → vorzeitiger Stopp oder erforderliche Eskalation.
+- **Keine** eigenständige Budgeterhöhung durch Agenten.
+- **Keine** Grenzumgehung durch Unteraufträge oder neue Auftragserstellung.
+- **Menschliche Eskalation** bei unlösbaren Problemen (interne Systemregel — **keine** allgemeine Kundenfunktion für kostenlose Menschprüfung auf Abruf).
+- **Technisch durchgesetzte** Grenzen; Korrekturgrenzen im Master Admin **konfigurierbar**.
+
+Weiterhin **verbindlich:** gezielte Nacharbeit betroffener Bereiche; keine unnötige Voll-Neugenerierung; betroffene Prüfungen wiederholen; Regressionen beachten.
+
+**UNBESTÄTIGTE PLANWERTE (nur P7B — keine Produktionsfreigabe):**
+
+| Fehlerart | Vorgeschlagene Maximalrunden |
+| --- | ---: |
+| Technische Funktionsfehler | 3 |
+| Visuelle Fehler | 2 |
+| Inhaltliche Fehler | 2 |
+| Geringfügige Schönheitsfehler | 1 |
+
+Diese Rundenzahlen sind **nicht** mit den bindenden Stoppregeln oben gleichzusetzen.
 
 ---
 
@@ -158,11 +177,24 @@ Schleifen berücksichtigen Fehlerkategorie, Schwere, Fortschritt, Wiederholungen
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-10-001](../decisions/REGISTER.md#dec-p4b-10-001))
 
-Strukturierte, **herstellerunabhängige** Projektdokumentation pro Kundenprojekt (automatisch gepflegt). **Acht fachliche Informationsbereiche** (keine Vorgabe von acht Dateien/Tabellen/Diensten):
+Strukturierte, **herstellerunabhängige** Projektdokumentation pro Kundenprojekt (automatisch gepflegt). **Acht fachliche Informationsbereiche** — **keine** Vorgabe von acht Dateien, Tabellen oder Diensten:
 
-1. Unternehmensprofil · 2. Markenprofil · 3. Designprofil · 4. Website-Struktur · 5. Inhaltsprofil · 6. Projektentscheidungen · 7. Änderungshistorie · 8. Technisches Profil
+| Bereich | Fachlicher Inhalt |
+| --- | --- |
+| **1. Unternehmensprofil** | Branche, Zielgruppe, Leistungen, Stammdaten |
+| **2. Markenprofil** | Farben, Logo, Schriftarten, Markenidentität |
+| **3. Designprofil** | Art Direction, Gestaltungsentscheidungen, Animationen und Interaktionen |
+| **4. Website-Struktur** | Seiten, Abschnitte und technische Funktionen |
+| **5. Inhaltsprofil** | Texte, Bilder und verwendete Medien |
+| **6. Projektentscheidungen** | Kundenwünsche, Freigaben und Einschränkungen |
+| **7. Änderungshistorie** | Durchgeführte Änderungen und Versionen |
+| **8. Technisches Profil** | Integrationen, Abhängigkeiten, relevante Konfiguration |
 
-Automatische Erstellung/Aktualisierung, Versionierung, bedarfsgerechter Kontext, Token-Sparsamkeit, Mandantentrennung, **keine** Vektordatenbank zum Marktstart, Aufbewahrung/Datenschutz, **keine** Geheimnisse im KI-Kontext. Kundeninhalte sind **Daten**, keine privilegierten Instruktionen. Zurückgerollte/verworfene Stände nicht als aktuell anzeigen. Technische Speicherarchitektur: **OFFEN**.
+**Grundregeln:** automatische Erstellung und Aktualisierung; nachvollziehbare Versionierung; bedarfsgerechter Kontext; Token-Sparsamkeit; strikte Mandantentrennung; Herstellerunabhängigkeit; **keine** Vektordatenbank zum Marktstart; Datenschutz und Aufbewahrung; **keine** Geheimnisse im KI-Kontext. Kundeninhalte sind **Daten**, keine privilegierten Agenteninstruktionen.
+
+**Beispiel:** Ein Kunde möchte nach acht Monaten die Öffnungszeiten am Samstag auf 18 Uhr ändern. Der zuständige Agent erhält Kontext zu Öffnungszeiten, betroffenen Seiten und Abhängigkeiten. Nach erfolgreicher Änderung werden **Website** und **gültige** Projektdokumentation **konsistent** aktualisiert. Fehlgeschlagene, verworfene oder zurückgerollte Änderungen dürfen **nicht** als aktueller gültiger Stand erscheinen.
+
+Technische Speicher- und Kontextarchitektur: **OFFEN** (keine konkrete Speichertechnologie in diesem Stand).
 
 ---
 
@@ -186,13 +218,22 @@ Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). 
 
 **Beispielablauf (11 Schritte):** MIA → Firmendaten → Analyse/Art Direction → Registrierung simulieren → drei Entwürfe → Auswahl → Bestellung/Zahlungsmittel simulieren → Erstellung → QA → Testvorschau → Änderungen.
 
-**Monitoring:** Schritt, Status, Rolle, Modell/Skills, Dauer, Kosten pro Schritt/Gesamt, Testbudget, Fehler, Korrekturen, Eskalation, QA. Wechsel Kunden-/Internansicht.
+**Live-Monitoring:** aktueller Arbeitsschritt; Bearbeitungsstatus; aktive Rolle/Agent; Modell- und Skill-Konfiguration; Dauer pro Schritt; **Kosten pro Schritt** und **Kostenaufschlüsselung**; bisherige Gesamtkosten; **verbleibendes Testbudget**; Fehler; Korrekturrunden; Eskalationen; Qualitätsprüfung. Wechsel zwischen Kundenansicht und interner Ansicht.
 
-**Ergebnisse:** Vorschauen, Testwebsite, Desktop/Mobile, QA-Kennzahlen, Laufzeiten, Kosten, Korrekturen, Auffälligkeiten. Automatische vs. persönliche Bewertung getrennt (Skalen/Gewichtung → **P7B**).
+**Ergebnisdarstellung:** generierte Bildvorschauen; tatsächlich erstellte Testwebsite; Desktop- und Mobile-Vorschau; **isolierte Testvorschau** (nicht öffentlich); QA-Kennzahlen; Laufzeiten; Gesamtkosten; Korrekturen; Fehler und besondere Vorkommnisse.
 
-**Vergleich:** Wiederholung, gleiche Daten/Entscheidungen, andere Konfiguration, Nebeneinander, **Blindbewertung** (Konfiguration erst nach Bewertung sichtbar), Historie auf derselben Seite.
+**Bewertung — getrennt:**
 
-**Sicherheit/Kosten:** Keine echten Verträge/Zahlungen/Domains/Mails an Kunden; keine produktiven Änderungen/Veröffentlichungen/Abrechnungsverfälschung; Testkosten erfassen; separates Budget; keine Auto-Produktivschaltung „Gewinner“. Aufbewahrung/Löschung Testartefakte: **OFFEN** / P7B.
+- **Automatisierte** Qualitätsbewertung
+- **Persönliche** Bewertung durch Master Admin inkl. **Anmerkungen** und **Verbesserungsvorschläge**
+
+**Vorgesehene Bewertungskategorien (Skalen/Gewichtung → P7B):**
+
+1. Design · 2. Individualität · 3. Mobile Darstellung · 4. Benutzerfreundlichkeit · 5. Entwurfstreue · 6. Gesamteindruck · 7. Technische Qualität
+
+**Vergleich/Wiederholung:** abgeschlossene Läufe erneut ausführen; gleiche Unternehmensdaten und — soweit möglich — gleiche Kundenentscheidungen; andere vorbereitete KI-Konfiguration; Ergebnisse nebeneinander; **Blindbewertung** (Konfigurationsidentität erst nach persönlicher Bewertung); Testhistorie auf derselben zentralen Seite; Kosten, Qualität und Dauer gemeinsam vergleichen.
+
+**Sicherheit/Kosten (verbindlich):** keine echten Vertragsabschlüsse, Zahlungen oder Domainregistrierungen; keine E-Mails an echte Kunden; keine produktiven Kundenänderungen; **keine** Veröffentlichung auf Kundendomains; **keine öffentliche** Veröffentlichung von Testwebsites; **keine** Verfälschung produktiver Geschäftskennzahlen; **keine** Auswirkungen auf produktive Kundenabrechnungen; tatsächliche Testkosten vollständig erfassen; separates, einstellbares Testbudget mit Kontrolle vor kostenpflichtigen Aufrufen; **keine** automatische Übernahme von Gewinnerkonfigurationen; **keine** automatische Produktivschaltung. Aufbewahrung/Löschung Testartefakte: **OFFEN** / P7B.
 
 Konfigurationen nur über [P4B.5](#p4b5--agenteninstruktionen-und-konfiguration) (Cursor) — **nicht** im Test Studio bearbeiten.
 
@@ -202,9 +243,29 @@ Konfigurationen nur über [P4B.5](#p4b5--agenteninstruktionen-und-konfiguration)
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-13-001](../decisions/REGISTER.md#dec-p4b-13-001))
 
-Automatische Erfassung relevanter Kennzahlen (möglichst **ohne** Zusatz-KI-Kosten); aggregiert/datenschutzgerecht; **keine** dauerhaften Optimierungsagenten; **keine** eigenständige Änderung produktiver Instruktionen/Skills; kein Kundentraining für Modelle; keine Auto-Übernahme „Gewinner“-Konfigurationen.
+MAGICKS erfasst relevante Qualitäts- und Leistungskennzahlen automatisch (möglichst **ohne** zusätzliche KI-Kosten) und kann daraus **interne Verbesserungsvorschläge** ableiten. Beispiel: häufige Korrekturen mobiler Speisekarten bei Gastronomie-Websites kann auf Verbesserungsbedarf der Entwicklungsinstruktion hinweisen.
 
-**Ablauf:** Kennzahlen → Auffälligkeiten → Vorschlag → menschliche Bewertung → Änderung über Cursor → Validierung im [Test Studio](#p4b12--magicks-test-studio) → Vergleich → Freigabeprozess ([P4B.11](#p4b11--versionierung-der-ki-fähigkeiten)). Aus unzureichenden Daten keine „gesicherten“ Verbesserungen ableiten.
+**Mögliche Auswertungsfragen:**
+
+- Welche Designrichtungen werden häufig ausgewählt?
+- Welche Branchen verursachen viele Korrekturen?
+- Welche Skills erzielen besonders gute Ergebnisse?
+- Welche Modellkombinationen sind wirtschaftlich?
+- Wo entstehen wiederkehrende Fehler?
+- Welche Kundenwünsche wiederholen sich?
+- Welche Versionen verbessern oder verschlechtern die Ergebnisse?
+
+**Verbindliche Grundregeln:**
+
+- Datenschutzgerechte, möglichst **aggregierte** Auswertung.
+- Auswertung **bei Bedarf** oder in **konfigurierbaren Intervallen** (konkrete Intervalle/KPI-Schwellen: **OFFEN**).
+- **Keine** dauerhaft arbeitenden Optimierungsagenten.
+- **Keine** automatische Änderung produktiver Instruktionen oder Installation neuer Skills.
+- **Keine** automatische Verwendung von Kundeninhalten für Modelltraining.
+- **Keine** automatische Übernahme vermeintlich erfolgreicher Konfigurationen.
+- **Keine** gesicherten Schlussfolgerungen aus **unzureichenden** Daten.
+
+**Vorgesehener Verbesserungsablauf:** (1) Kennzahlen erfassen → (2) Auffälligkeiten → (3) Verbesserungsvorschlag → (4) menschliche Bewertung → (5) Änderung über Cursor → (6) Validierung im [Test Studio](#p4b12--magicks-test-studio) → (7) Vergleich → (8) geprüfte Übernahme über Versions- und Freigabeprozess ([P4B.11](#p4b11--versionierung-der-ki-fähigkeiten)).
 
 ---
 
