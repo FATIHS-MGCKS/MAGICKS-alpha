@@ -288,7 +288,7 @@ Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website m
 | **PF-P5-07** | Fertigstellung, keine Freigabe, keine Vorabautorisierung | 14 Tage Schweigen | Ruhend, **keine** Veröffentlichung, **keine** Miete |
 | **PF-P5-08** | Neukunde Bestellung | Checkout | 0 € Einrichtung; Zahlungsmittel geprüft; Miete erst nach Live-Domain |
 | **PF-P5-09** | Modus **Standard**, Preisänderung | Auftrag | **Manuelle** Veröffentlichungsfreigabe (nicht automatisch). **Grenzfall maximal:** ohne explizite Admin-Freigabe für Preise → **kein** Auto-Veröffentlichen; **Rechtstext** in **jedem** Modus → verpflichtende Freigabe |
-| **PF-P5-10** | Weihnachtsbanner mit Enddatum | Planen | Einmal vorbereitet; Fälligkeit ohne erneuten kostenpflichtigen KI-Aufruf; **kein** zusätzlicher Kontingentabzug für den Ablauf; andere Inhalte bleiben |
+| **PF-P5-10** | Weihnachtsbanner mit Enddatum | Planen | Möglichst ohne erneuten kostenpflichtigen KI-Aufruf ausführen. Keine Garantie vollständig kostenfreier technischer Ausführung. **Kein** zusätzlicher Kundenkontingentverbrauch für den vereinbarten automatischen Ablauf. Unabhängige zwischenzeitliche Änderungen bleiben erhalten. |
 | **PF-P5-11** | Öffnungszeit in „Meine Inhalte“ | Speichern | Ohne Kontingent; QA/Versionierung wie beschlossen |
 | **PF-P5-12** | BUSINESS 24 Monate Miete | Redesign anfragen | 50 % Treuerabatt auf Planpreis 149 €; alte Site bleibt online |
 | **PF-P5-13** | Rücknahme letzter Standardänderung | Bestätigen | Warnung bei Zwischenänderungen; Fair-Use-Rücknahme |
