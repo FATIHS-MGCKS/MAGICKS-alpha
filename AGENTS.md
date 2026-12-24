@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P4B.15, Entscheidungsdatum 2026-12-23)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P4B_15_CONSOLIDATION`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P5.20, Entscheidungsdatum 2026-12-24)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P5_20_CONSOLIDATION`)
 
 ## Maßgebliche Arbeitsgrundlage (self-contained)
 
@@ -11,9 +11,10 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 1. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — Kursänderungen und stabile IDs
 2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B-Querschnitt inkl. **35 ARCH-***-Prinzipien, Leitprinzipien und [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) Risikoablauf
 3. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — **Primäre Fachquelle** produktive KI (P4B.1–P4B.15)
-4. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-5. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-6. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
+5. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+6. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+7. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -23,12 +24,13 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — bei Architektur-, i18n-, Budget- und Agentenregeln
 4. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — bei KI-Teams, Skills, Test Studio, AI Center
-5. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
-6. Relevante Kapitel unter `docs/concept/`
-7. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-8. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
+5. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — bei Änderungen, Kontingenten, Pause, Kündigung
+6. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
+7. Relevante Kapitel unter `docs/concept/`
+8. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+9. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P5** — Änderungen nach Bestellung.
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P6** — KI-Rollen und Governance.
 
 ## Projektgrenzen
 
@@ -109,7 +111,7 @@ PAID_TESTS=FORBIDDEN
 INFRASTRUCTURE_CHANGES=FORBIDDEN
 AUTONOMOUS_MERGE=FORBIDDEN
 DEPLOY=FORBIDDEN
-NEXT_PHASE_START=FORBIDDEN   # z. B. P5, Implementierung, Benchmark-Läufe
+NEXT_PHASE_START=FORBIDDEN   # z. B. P6, Implementierung, Benchmark-Läufe
 STOP=AWAIT_OWNER_REVIEW        # nach Doku-PR
 ```
 
@@ -120,7 +122,7 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - `git diff --check` (kein trailing whitespace)
 - Relative Links und Überschriftenanker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15
+- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20
 - **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`

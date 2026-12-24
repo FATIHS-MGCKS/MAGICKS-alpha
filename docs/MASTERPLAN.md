@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P4B.15 · **2026-12-23** · **zur Owner-Prüfung**
+**Stand:** P0B–P5.20 · **2026-12-24** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -14,14 +14,14 @@
 | **P3** | Kundenreise & Onboarding | Konzept abgeschlossen (Teile durch P4.7.1 **ersetzt**) |
 | **P4** | Website Engine & Designqualität | **P4.1–P4.13** beschlossen (Konzeptdoku) |
 | **P4B** | Skills, KI-Teams, Test Studio, AI Center | **P4B.1–P4B.15** fachlich beschlossen; Umsetzung **OFFEN** |
-| **P5** | Änderungen nach Bestellung | **Nächster Gesprächspunkt** |
+| **P5** | Änderungen nach Bestellung & Vertragsende | **P5.1–P5.20** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten |
 | **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P6–P16** | siehe Roadmap unten | SPÄTER |
 
-**Nächster Gesprächspunkt:** **P5** — Änderungen nach Bestellung (keine P5-Entscheidung in diesem Stand)
+**Nächster Gesprächspunkt:** **P6** — KI-Rollen und Governance (ergänzt P0B.7)
 **Nicht automatisch starten** ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
@@ -35,6 +35,7 @@
 | [concept/P3-Kundenreise.md](concept/P3-Kundenreise.md) | P3.1–P3.13 |
 | [concept/P4-Website-Engine.md](concept/P4-Website-Engine.md) | P4.1–P4.13 |
 | [concept/P4B-Skills.md](concept/P4B-Skills.md) | P4B.1–P4B.15 inkl. Prüffälle PF-P4B |
+| [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf) |
@@ -47,7 +48,7 @@ Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung
 
 **PLANWERT:** 10 / 30 / 50 / 100 Websites als unverbindliche Teststufen (Technik, Modelle, Branchen, Wirtschaftlichkeit). Weder Gesamtumfang noch Ausgaben freigegeben. Höhere Testbudgets sind **UNBESTÄTIGTE VORSCHLÄGE** — keine Testfreigabe aus diesem Stand.
 
-**Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
+**Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). **Aus P5:** Fair-Use-Zahlen, Post-Order-Runden, Ruhe-Fristen, Treuestaffel Redesign — **Planwerte**, Kalibrierung P7B. Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
@@ -65,7 +66,7 @@ Preise gebündelt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-ma
 
 Impressum und Datenschutzerklärung im Standardumfang vorgesehen. Eigene Texte zulassen; Änderungen der Dienste erkennen; Aktualisierungsbedarf anzeigen; Kundenbestätigung vor Veröffentlichung.
 
-**OFFEN:** Anwendbarkeit, Zulässigkeit, Prüfkosten, Länderabdeckung vor kommerzieller Freigabe; Zusammenspiel mit optionaler automatischer Veröffentlichung.
+**OFFEN:** Anwendbarkeit, Zulässigkeit, Prüfkosten, Länderabdeckung vor kommerzieller Freigabe; Zusammenspiel mit optionaler automatischer Veröffentlichung ([P5.9](concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen)).
 
 **Abgrenzung:** [P0B.12](foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) Ereignisprotokoll ≠ Rechtstextprodukt.
 
@@ -77,7 +78,7 @@ P0 Bestand → P0B Grundlagen
   → P4 Website Engine (P4.1–P4.13)
       → P4B Skills (P4B.1–P4B.15 beschlossen, Konzept)
       → P4C Kataloge
-  → P5 Änderungen
+  → P5 Änderungen (P5.1–P5.20 beschlossen, Konzept)
   → P6 KI-Rollen & Governance (ergänzt P0B.7)
   → P7 Modelle & Kostenvergleich · P7B Benchmarking
   → P8 Hosting / Domains / Deployment · P8B Mail
@@ -99,8 +100,9 @@ P0 Bestand → P0B Grundlagen
 | --- | --- |
 | 35 Architekturprinzipien | [GRUNDLAGEN P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) |
 | Agenten- und CI-Risiko | [P0B.15](foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci), [AGENTS.md](../AGENTS.md) |
-| Versionen & Wiederherstellung | P4.12, [DEC-P4-12-001](decisions/REGISTER.md#dec-p4-12-001) |
-| Ablöse & Export | P4.13, [DEC-P4-13-001](decisions/REGISTER.md#dec-p4-13-001) |
+| Versionen & Wiederherstellung | P4.12, [DEC-P4-12-001](decisions/REGISTER.md#dec-p4-12-001); Änderungshistorie P5.13 |
+| Ablöse & Export | P4.13, [DEC-P4-13-001](decisions/REGISTER.md#dec-p4-13-001); Vertragsende P5.20 |
+| Kontingente & Fair Use | P2.4, [P5](concept/P5-Aenderungen.md) |
 | Skills & Kontext | P4B, [DEC-P4B-1-001](decisions/REGISTER.md#dec-p4b-1-001) |
 | Portalbenutzer & Mailpreise | P2.12, P8B |
 | Akquise-Vorschau | P4.7.1, [DEC-P4-7-001](decisions/REGISTER.md#dec-p4-7-001) |
@@ -109,8 +111,8 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P4B_15_CONSOLIDATION` (folgt auf PR #1, #2) |
+| Dokumentations-Operation | `MAGICKS_P5_20_CONSOLIDATION` (folgt auf PR #3) |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-23 |
+| Entscheidungs-Snapshot | 2026-12-24 |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

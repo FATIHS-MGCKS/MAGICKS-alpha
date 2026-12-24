@@ -494,6 +494,248 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 ---
 
+## DEC-P5-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Leistungskatalog + intelligente Einzelfallklassifizierung |
+| **Datum** | 2026-12-24 (P5.1) |
+| **Geltungsbereich** | Laufende Kundenänderungen |
+| **Grund** | Transparenz vor Bestätigung; P2.4-Kontingente sinnvoll zuordnen |
+| **Konsequenz** | MIA zeigt Kategorie/Verbrauch; Pricebook steuert; Logik nur Cursor/P4B.5; MAGICKS-Fehler kostenfrei |
+| **Abgrenzungen** | P2.4; P4B.5; Post-Order P5.6 |
+| **Offene Details** | Feintuning Beispielkatalog; P7B-Wirtschaftlichkeit |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p51--klassifizierung-von-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Fair Use mit konfigurierbaren Grenzen |
+| **Datum** | 2026-12-24 (P5.2) |
+| **Geltungsbereich** | Einfache Änderungen je Paket |
+| **Konsequenz** | Missbrauch begrenzen; technische Felder bevorzugen; QA verbindlich |
+| **Offene Details** | Konkrete Grenzwerte (P7B) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p52--fair-use-und-kostengünstige-bearbeitung) |
+| **Ersetzt** | — |
+
+## DEC-P5-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Sammelaufträge bündeln |
+| **Datum** | 2026-12-24 (P5.3) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p53--sammelaufträge) |
+| **Ersetzt** | — |
+
+## DEC-P5-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante A** — monatliche Inklusivkontingente verfallen |
+| **Datum** | 2026-12-24 (P5.4) |
+| **Konsequenz** | Fair Use nicht ansparbar; gekaufte Pakete eigene Gültigkeit |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p54--verfall-monatlicher-kontingente) |
+| **Ersetzt** | — |
+
+## DEC-P5-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Nachbuchung ohne Auto-Kauf |
+| **Datum** | 2026-12-24 (P5.5) |
+| **Konsequenz** | P2.5-Planpreise 4,90 €/9,90 €; 12 Monate Gültigkeit Planwert |
+| **Offene Details** | Restguthaben bei Vertragsende |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p55--nachbuchungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Post-Order-Korrekturphase bis Erstveröffentlichung |
+| **Datum** | 2026-12-24 (P5.6) |
+| **Konsequenz** | Plan 1/2/3 Runden, 14 Tage; kein Abzug Monatskontingent |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p56--korrekturen-nach-bestellung-bis-erstveröffentlichung) |
+| **Ersetzt** | — |
+
+## DEC-P5-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — keine Veröffentlichung ohne Autorisierung |
+| **Datum** | 2026-12-24 (P5.7) |
+| **Konsequenz** | Eskalationskalender Planwert; Ruhen ohne Miete/KI |
+| **Abgrenzungen** | P5.19 Pause; P5.20 Kündigung |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung) |
+| **Ersetzt** | — |
+
+## DEC-P5-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — 0 € Einrichtung zum Marktstart |
+| **Datum** | 2026-12-24 (P5.8) |
+| **Konsequenz** | DEC-GEM-002/003; Missbrauchsschutz P4.7.1 |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p58--einrichtungsgebühr-und-abbruchkosten) |
+| **Ersetzt** | — |
+
+## DEC-P5-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — gestufte Veröffentlichungsautomatik |
+| **Datum** | 2026-12-24 (P5.9) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — terminierte Änderungen Marktstart |
+| **Datum** | 2026-12-24 (P5.10) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p510--terminierte-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — „Meine Inhalte“ Selbstverwaltung |
+| **Datum** | 2026-12-24 (P5.11) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p511--meine-inhalte-selbstverwaltung) |
+| **Ersetzt** | — |
+
+## DEC-P5-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Redesign mit Treuerabatt; Listenpreise 99/149/199 € netto (Planwert) |
+| **Datum** | 2026-12-24 (P5.12) |
+| **Konsequenz** | Alte Website bis Freigabe online; Treuestaffel Planwert |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p512--redesign-mit-treuevorteilen) |
+| **Ersetzt** | P2.5-Redesign-Vorschläge 29,90 € / 49,90 € / 89,90 € |
+
+## DEC-P5-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Änderungsverlauf und Rücknahme |
+| **Datum** | 2026-12-24 (P5.13) |
+| **Abgrenzungen** | P4.12; P2.2 Versionshistorie |
+| **Offene Details** | Grenze Rücknahme vs. Neuarbeit |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p513--änderungsverlauf-und-rücknahme) |
+| **Ersetzt** | — |
+
+## DEC-P5-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Reservierung bei Auftragsbestätigung |
+| **Datum** | 2026-12-24 (P5.14) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p514--reservierung-und-verbrauch) |
+| **Ersetzt** | — |
+
+## DEC-P5-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Priorisierung inkl. Sicherheit und Paket |
+| **Datum** | 2026-12-24 (P5.15) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p515--priorisierung) |
+| **Ersetzt** | — |
+
+## DEC-P5-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — parallele Aufträge mit Konfliktprüfung |
+| **Datum** | 2026-12-24 (P5.16) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p516--gleichzeitige-aufträge) |
+| **Ersetzt** | — |
+
+## DEC-P5-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Eingangskanäle MIA/Formular/Selbst/E-Mail |
+| **Datum** | 2026-12-24 (P5.17) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p517--eingangskanäle) |
+| **Ersetzt** | — |
+
+## DEC-P5-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Reklamationsablauf |
+| **Datum** | 2026-12-24 (P5.18) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p518--reklamationen) |
+| **Ersetzt** | — |
+
+## DEC-P5-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Vertragspause ohne KI-Produktion |
+| **Datum** | 2026-12-24 (P5.19) |
+| **Abgrenzungen** | P2.8; P5.7 Ruhen |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p519--vertragspause) |
+| **Ersetzt** | — |
+
+## DEC-P5-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Kündigung, Laufzeit vs. Vertragsende |
+| **Datum** | 2026-12-24 (P5.20) |
+| **Offene Details** | Restkontingente; Reservierungen über Ende; Zugriff/Löschung |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) |
+| **Ersetzt** | — |
+
+---
+
 ## Pflege
 
 Neue Beschlüsse: neue `DEC-…` ID, Datum, Quelle, ggf. `Ersetzt`-Verweis. Agenten ändern BESCHLOSSEN nur mit Owner-Auftrag ([AGENTS.md](../../AGENTS.md)).
