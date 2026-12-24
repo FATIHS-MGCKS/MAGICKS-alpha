@@ -154,7 +154,16 @@ Kunden wählen Veröffentlichungsmodus:
 
 **Zum Marktstart** in allen Paketen: Sofort oder zum **Wunschtermin** (Kundenzeitzone) mit optionalem **Enddatum**. Portalübersicht mit Bearbeiten/Stornieren. Möglichst **einmal vorbereiten** und bei Fälligkeit **ohne erneuten kostenpflichtigen KI-Aufruf** ausführen (technische Restkosten möglich — **keine** Garantie vollständig kostenfreier Ausführung). Der vereinbarte **automatische Ablauf** verursacht **keinen zusätzlichen Kundenkontingentverbrauch**. Beim Ablauf gezielt zurücknehmen; **unabhängige** spätere Änderungen **bewahren**.
 
-Regulärer Verbrauch nach Kategorie beim **ursprünglichen** Einplanen; **kein** weiterer Abzug **allein** für den vereinbarten zeitlichen Ablauf. **PLANWERT:** gleichzeitig geplante Änderungen **3 / 10 / 30** (ONE/BUSINESS/PRO), konfigurierbar. Wiederkehrende Kampagnen und komplexe Abläufe → **SPÄTER**. Saisonpause [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) bleibt **separat**.
+**Kontingent (verbindlich; maßgeblich [P5.14](#p514--reservierung-und-verbrauch)):**
+
+- Kategorie und Umfang beim **Einplanen** bestimmen.
+- Bei **bestätigtem** Auftrag Kontingent **reservieren**; bei Terminierung bis zur Ausführung **reserviert** lassen.
+- **Verbrauch** nach erfolgreicher Leistung gemäß P5.14.
+- **Kein** zusätzlicher Verbrauch für den vereinbarten **Ablauf**.
+- **Kein** Doppelabzug beim Periodenwechsel.
+- Stornierungsregeln gemäß P5.14.
+
+**PLANWERT:** gleichzeitig geplante Änderungen **3 / 10 / 30** (ONE/BUSINESS/PRO), konfigurierbar. Wiederkehrende Kampagnen und komplexe Abläufe → **SPÄTER**. Saisonpause [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) bleibt **separat**.
 
 ---
 

@@ -657,7 +657,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-24 (P5.10) |
 | **Geltungsbereich** | Alle Pakete |
 | **Grund** | Marketing-/Saisonuse-Cases ohne manuelle Wiederholung |
-| **Konsequenz** | Wunschtermin/Enddatum; einmal vorbereiten; Fälligkeit ohne erneuten kostenpflichtigen KI-Aufruf; kein zusätzlicher Kontingentabzug nur für Ablauf; Plan 3/10/30 parallele Termine |
+| **Konsequenz** | Wunschtermin/Enddatum; Plan 3/10/30 parallele Termine; Kontingentlogik [P5.14](../concept/P5-Aenderungen.md#p514--reservierung-und-verbrauch). Ausführung: Möglichst ohne erneuten kostenpflichtigen KI-Aufruf ausführen. Keine Garantie vollständig kostenfreier technischer Ausführung. Der vereinbarte automatische Ablauf verursacht keinen zusätzlichen Kundenkontingentverbrauch. |
 | **Relevante Alternativen** | Nur Sofortänderungen — **nicht** beschlossen |
 | **Abgrenzungen** | P2.8 Saisonpause; P5.11 Selbstpflege |
 | **Offene Details** | Wiederkehrende Kampagnen → SPÄTER |
