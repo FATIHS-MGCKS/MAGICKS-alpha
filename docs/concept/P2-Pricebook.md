@@ -88,9 +88,7 @@ Warnschwellen/Modelle: **P6**, **P7**.
 | mobile.de für BUSINESS | 9,90 € | monatlich, bedingt |
 | 10 Standardänderungen | 4,90 € | einmalig |
 | 5 umfangreiche Änderungen | 9,90 € | einmalig |
-| Redesign ONE / BUSINESS / PRO | **99 € / 149 € / 199 €** | einmalig (Netto-**Planwerte**, [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen)) |
-
-*Historisch ersetzt:* 29,90 € / 49,90 € / 89,90 € — nur Register-Herkunft ([DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001)).
+| Redesign ONE / BUSINESS / PRO | **99 € / 149 € / 199 €** | einmalig (Netto-**Planwerte**, [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001); frühere Redesign-Vorschläge historisch nur im Register) |
 
 **BESCHLOSSEN:** Website beim Redesign bis Freigabe online. Treuerabatt-Staffel und Wartezeiten: [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen). Zusatzkauf nur mit Zustimmung; bei Grenzüberschreitung Optionen mit Preis zeigen.
 

@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für Klassifizierung von Änderungen, Kontingente, Fair Use, Erstveröffentlichung, Portalpflege, Vertragspause und Kündigung. Register: [DEC-P5-1-001](../decisions/REGISTER.md#dec-p5-1-001) ff.
 
-**Abgrenzungen:** Erstellungs- und Akquisekosten [P2.3](P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) · Monatskontingente [P2.4](P2-Pricebook.md#p24--ki-verbrauch-und-änderungskontingente) · Zusatzkäufe [P2.5](P2-Pricebook.md#p25--zusatzleistungen) · Akquise und Erstbau [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Versionen [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) · Ablöse [P4.13](P4-Website-Engine.md#p413--export-und-ablöse) · Korrekturschleifen produktiv [P4B.9](P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation) · Projektgedächtnis [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) · Verbesserung [P4B.13](P4B-Skills.md#p4b13--kontinuierliche-verbesserung).
+**Abgrenzungen:** Erstellungs- und Akquisekosten [P2.3](P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) · Monatskontingente [P2.4](P2-Pricebook.md#p24--ki-verbrauch-und-änderungskontingente) · Zusatzkäufe [P2.5](P2-Pricebook.md#p25--zusatzleistungen) · Akquise und Erstbau [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Versionen [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) · Ablöse [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität) · Korrekturschleifen produktiv [P4B.9](P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation) · Projektgedächtnis [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) · Verbesserung [P4B.13](P4B-Skills.md#p4b13--kontinuierliche-verbesserung).
 
 ---
 
@@ -110,7 +110,7 @@ Separate **gebündelte Korrekturphase** zwischen Bestellung und **Erstveröffent
 
 Kanäle **MIA** und **E-Mail**. Während **Ruhen:** **keine** weitere kostenpflichtige KI-Arbeit, **keine** Website-Miete ([DEC-GEM-002](../decisions/REGISTER.md#dec-gem-002)). Wiederaufnahme innerhalb vorgesehener Frist. Kosten **erfassen**.
 
-**Abgrenzung:** Bezahlte [Vertragspause](#p519--vertragspause) · 90 Tage nach Vertragsende ([P5.20](#p520--kündigung-und-vertragsende), [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--export-und-ablöse)).
+**Abgrenzung:** Bezahlte [Vertragspause](#p519--vertragspause) · 90 Tage nach Vertragsende ([P5.20](#p520--kündigung-und-vertragsende), [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität)).
 
 ---
 
@@ -132,13 +132,19 @@ Kunden wählen Veröffentlichungsmodus:
 
 | Modus | Bedeutung |
 | --- | --- |
-| Volle Kontrolle | jede Änderung manuell freigeben |
-| **Standard** | einfache Änderungen **automatisch** veröffentlichen |
-| Maximal | alle **zulässigen** Fälle automatisch |
+| **Volle Kontrolle** | **Manuelle** Veröffentlichung **jeder** Änderung |
+| **Standard** | **Automatische** Veröffentlichung **einfacher, zulässiger** Änderungen |
+| **Maximale Automatisierung** | **Automatische** Veröffentlichung **sämtlicher** dafür in der Risikokonfiguration **freigegebener** Fälle |
 
-**Beispiel-Zuordnung (Standard):** Öffnungszeiten, Telefon, Rechtschreibung, Bildtausch → automatisch. Preise, neue Leistungsabschnitte, Unterseiten, Design → **manuell**. Rechtstexte und externe Integrationen → **verpflichtende** Freigabe. **Kostenpflichtige** Leistungen → **immer** vorab bestätigen.
+**Regeln (beschlossen):**
 
-**Auftragsbestätigung** und **Veröffentlichungsfreigabe** unterscheiden. Master Admin konfiguriert zulässige Regeln innerhalb **verbindlicher** Grenzen. Vorversion sichern, QA, nach Erfolg informieren, Wiederherstellung ermöglichen ([P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung)).
+- **Preisänderungen** im Modus **Standard** → **manuell** (nicht automatisch veröffentlichen).
+- **Preisänderungen** im Modus **maximal** → nur, wenn im Master Admin **explizit** zugelassen; **ohne** entsprechende Freigabe **keine** automatische Zulässigkeit annehmen.
+- **Rechtstexte** und **externe Integrationen** → in **allen** Modi **verpflichtende** Freigabe vor Veröffentlichung.
+- **Kostenpflichtige** Leistungen → **immer** kommerzielle **Auftragsbestätigung** vor Ausführung (unabhängig vom Veröffentlichungsmodus).
+- **Kommerzielle Auftragsbestätigung** und **Veröffentlichungsfreigabe** (z. B. in voller Kontrolle) sind **getrennte** Schritte.
+
+**Beispiel-Zuordnung (Standard):** Öffnungszeiten, Telefon, Rechtschreibung, Bildtausch → automatisch. Neue Leistungsabschnitte, Unterseiten, Design → **manuell**. Master Admin konfiguriert zulässige Regeln innerhalb **verbindlicher** Grenzen. Vorversion sichern, QA, nach Erfolg informieren, Wiederherstellung ermöglichen ([P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung)).
 
 ---
 
@@ -146,9 +152,9 @@ Kunden wählen Veröffentlichungsmodus:
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P5-10-001](../decisions/REGISTER.md#dec-p5-10-001))
 
-**Zum Marktstart** in allen Paketen: Sofort oder zum **Wunschtermin** (Kundenzeitzone) mit optionalem **Enddatum**. Portalübersicht mit Bearbeiten/Stornieren. Möglichst **einmal vorbereiten**, bei Fälligkeit **ohne erneute KI-Kosten** ausführen. Beim Ablauf gezielt zurücknehmen; **unabhängige** spätere Änderungen **bewahren**.
+**Zum Marktstart** in allen Paketen: Sofort oder zum **Wunschtermin** (Kundenzeitzone) mit optionalem **Enddatum**. Portalübersicht mit Bearbeiten/Stornieren. Möglichst **einmal vorbereiten** und bei Fälligkeit **ohne erneuten kostenpflichtigen KI-Aufruf** ausführen (technische Restkosten möglich — **keine** Garantie vollständig kostenfreier Ausführung). Der vereinbarte **automatische Ablauf** verursacht **keinen zusätzlichen Kundenkontingentverbrauch**. Beim Ablauf gezielt zurücknehmen; **unabhängige** spätere Änderungen **bewahren**.
 
-Regulärer Verbrauch nach Kategorie; **kein** weiterer Abzug nur für vereinbarten Ablauf. **PLANWERT:** gleichzeitig geplante Änderungen **3 / 10 / 30** (ONE/BUSINESS/PRO), konfigurierbar. Wiederkehrende Kampagnen und komplexe Abläufe → **SPÄTER**. Saisonpause [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) bleibt **separat**.
+Regulärer Verbrauch nach Kategorie beim **ursprünglichen** Einplanen; **kein** weiterer Abzug **allein** für den vereinbarten zeitlichen Ablauf. **PLANWERT:** gleichzeitig geplante Änderungen **3 / 10 / 30** (ONE/BUSINESS/PRO), konfigurierbar. Wiederkehrende Kampagnen und komplexe Abläufe → **SPÄTER**. Saisonpause [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) bleibt **separat**.
 
 ---
 
@@ -166,7 +172,7 @@ Technisch einfache Selbständerungen innerhalb Nutzungs-, Speicher- und Umfangsg
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001))
 
-Grundlegendes Redesign = **einmalige kostenpflichtige** Leistung mit **Treuerabatt**. **Neue Netto-Planwerte** ONE/BUSINESS/PRO: **99 / 149 / 199 €** — ersetzen frühere P2.5-Vorschläge **29,90 / 49,90 / 89,90 €** (nur noch **historisch** im Register).
+Grundlegendes Redesign = **einmalige kostenpflichtige** Leistung mit **Treuerabatt**. **Netto-Planwerte** ONE/BUSINESS/PRO: **99 / 149 / 199 €**. Frühere Redesign-Listenpreise nur noch als **historisch ersetzt** im [Entscheidungsregister](../decisions/REGISTER.md#dec-p5-12-001) dokumentiert.
 
 **Keine** Änderung gleichlautender **Mietpreise**, anderer Produkte oder bestehender Verträge.
 
@@ -252,7 +258,7 @@ Während Pause: Portal nutzen, Inhalte **ansehen**, eigene Medien im Speicherrah
 
 **Laufzeit bis Periodenende:** Website **online**. Reguläre Änderungen, Selbstverwaltung und Kontingente bis dahin verfügbar. Laufende Pause wird durch Kündigung **nicht** automatisch aufgehoben. Vor Nachkauf auf Vertragsende **hinweisen**. **Keine** neuen Aufträge mit Fertigstellung **nach** Vertragsende; **keine** Termine danach. Laufende Aufträge **individuell**. Änderungsauftrag **verlängert** Vertrag **nicht** automatisch.
 
-**Nach Vertragsende:** gemietete Website **offline**. Keine regulären Änderungen, kein weiterer Verbrauch im beendeten Abo. Inhaltszugriff **nur lesend** im vorgesehenen Rahmen. Eigene Inhalte **exportieren**; Domain **unabhängig** von Website-Ablöse übertragbar. Ablöse und Reaktivierung gemäß [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--export-und-ablöse) bis **90 Tage** ab Vertragsende.
+**Nach Vertragsende:** gemietete Website **offline**. Keine regulären Änderungen, kein weiterer Verbrauch im beendeten Abo. Inhaltszugriff **nur lesend** im vorgesehenen Rahmen. Eigene Inhalte **exportieren**; Domain **unabhängig** von Website-Ablöse übertragbar. Ablöse und Reaktivierung gemäß [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität) bis **90 Tage** ab Vertragsende.
 
 Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website mit optionalem Hosting **fachlich trennen**. **Keine** unbegrenzte Aufbewahrung; **keine** automatische Löschung **aller** Daten am Tag 90 ableiten ([OQ-14](../OPEN-QUESTIONS.md) erhalten).
 
@@ -269,11 +275,11 @@ Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website m
 | **PF-P5-03** | Sammelauftrag: Telefon + Abschnitt | Bestätigen | Eine Standardänderung, nachvollziehbare Aufteilung, ein Abzug |
 | **PF-P5-04** | 5 Standardkontingente ungenutzt, Monatsende | Periodenwechsel | Inklusiv verfällt; gekauftes Paket separat ([P5.5](#p55--nachbuchungen)) |
 | **PF-P5-05** | Kontingent leer | Nachkauf-Dialog | Warten / 4,90 € Paket / Tarifhinweis; keine Auto-Nachbuchung |
-| **PF-P5-06** | Erstbau fertig, 2. Korrekturrunde ONE | Feedback | Innerhalb Post-Order-Phase, **kein** Monatskontingent-Abzug |
+| **PF-P5-06** | Erstbau fertig, **1.** enthaltene Korrekturrunde ONE (Planwert) | Feedback | Innerhalb Post-Order-Phase, **kein** Monatskontingent-Abzug; **Grenzfall:** alle Post-Order-Runden verbraucht → **keine** automatische Belastung des Monatskontingents, **keine** kostenpflichtige Fortsetzung ohne Zustimmung; MAGICKS-Fehler weiter kostenlos |
 | **PF-P5-07** | Fertigstellung, keine Freigabe, keine Vorabautorisierung | 14 Tage Schweigen | Ruhend, **keine** Veröffentlichung, **keine** Miete |
 | **PF-P5-08** | Neukunde Bestellung | Checkout | 0 € Einrichtung; Zahlungsmittel geprüft; Miete erst nach Live-Domain |
-| **PF-P5-09** | Modus „maximal“, Preisänderung | Auftrag | Manuelle Freigabe trotz Automatikmodus für Preis |
-| **PF-P5-10** | Weihnachtsbanner mit Enddatum | Planen | Einmal vorbereitet; Ablauf ohne erneute KI-Kosten; andere Inhalte bleiben |
+| **PF-P5-09** | Modus **Standard**, Preisänderung | Auftrag | **Manuelle** Veröffentlichungsfreigabe (nicht automatisch). **Grenzfall maximal:** ohne explizite Admin-Freigabe für Preise → **kein** Auto-Veröffentlichen; **Rechtstext** in **jedem** Modus → verpflichtende Freigabe |
+| **PF-P5-10** | Weihnachtsbanner mit Enddatum | Planen | Einmal vorbereitet; Fälligkeit ohne erneuten kostenpflichtigen KI-Aufruf; **kein** zusätzlicher Kontingentabzug für den Ablauf; andere Inhalte bleiben |
 | **PF-P5-11** | Öffnungszeit in „Meine Inhalte“ | Speichern | Ohne Kontingent; QA/Versionierung wie beschlossen |
 | **PF-P5-12** | BUSINESS 24 Monate Miete | Redesign anfragen | 50 % Treuerabatt auf Planpreis 149 €; alte Site bleibt online |
 | **PF-P5-13** | Rücknahme letzter Standardänderung | Bestätigen | Warnung bei Zwischenänderungen; Fair-Use-Rücknahme |
@@ -281,7 +287,7 @@ Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website m
 | **PF-P5-15** | PRO-Warteschlange voll, ONE neuer Auftrag | Eingang | Regelpriorität PRO; Sicherheitsfall würde vorgehen |
 | **PF-P5-16** | Zwei parallele Aufträge, gleiche Telefonnummer | Veröffentlichen | Rückfrage, kein Stillüberschreiben |
 | **PF-P5-17** | E-Mail-Anfrage unbekannter Absender | Eingang | Nur Entwurf bis authentifizierte Bestätigung |
-| **PF-P5-18** | Reklamation mit Screenshot vs. Entwurf | Prüfen | Bei Abweichung kostenlose Korrektur + Kontingentrückgabe |
+| **PF-P5-18** | Reklamation mit Screenshot vs. Entwurf | Prüfen | MAGICKS-Fehler/belegte Abweichung → kostenlose Korrektur + **nur** zu Unrecht verbrauchtes Kontingent zurück; **keine** pauschale Rückerstattung berechtigten Verbrauchs wegen Nachbesserung; **keine** Doppelbelastung |
 | **PF-P5-19** | Pause aktiv, geplanter Termin morgen | Kalender | Kein Auto-Veröffentlichen; nach Reaktivierung neu bestätigen |
 | **PF-P5-20** | Kündigung, 20 Tage Restlaufzeit | Großauftrag mit Fertigstellung in 30 Tagen | Ablehnung; Hinweis vor Nachkauf; nach Ende nur Leserecht/Export |
 
@@ -292,7 +298,8 @@ Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website m
 | Gemischter Sammelauftrag + Bildflut | Aufteilung nachvollziehbar; Massenanfrage vor KI gestoppt |
 | Reservierung über Monatswechsel | Ein Abzug; kein ansparbares Inklusivguthaben |
 | Keine Rückmeldung Erstveröffentlichung | Keine Autorisierung → kein Go-Live, keine Miete |
-| Rechtstext bei Maximalautomatik | Verpflichtende Freigabe |
+| Preis/Recht bei Automatik | Standard: Preis manuell; Maximal: Preis nur bei Risikofreigabe; Rechtstext immer Freigabe |
+| Post-Order-Runden erschöpft | Kein Monatskontingent ohne Zustimmung |
 | Termin + Selbstpflege parallel | Ablauf ohne Verlust neuerer unabhängiger Änderungen |
 | Redesign mit Pausenmonaten | Nur aktive Mietzeit für Treuestaffel |
 | Reklamation Abweichung vs. Meinung | Unterschiedliche Kontingenzuordnung |

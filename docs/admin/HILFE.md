@@ -276,13 +276,19 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 
 **Regel:** **Keine** Veröffentlichung ohne Freigabe oder gültige Vorabautorisierung ([P5.7](../concept/P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung)). Planwert Tag 14 → **ruhend**, **keine** Miete, **keine** kostenpflichtige KI. **Nicht** mit bezahlter Pause verwechseln ([P5.19](../concept/P5-Aenderungen.md#p519--vertragspause)).
 
-### Fall: Automatische Veröffentlichung — Preisänderung
+### Fall: Veröffentlichungsmodi (P5.9)
 
-**Regel:** Auch bei „maximaler“ Automatik: **Preise**, **Rechtstexte**, **kostenpflichtige** Leistungen → **manuelle** Bestätigung ([P5.9](../concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen)).
+**Regel:** **Volle Kontrolle** = jede Änderung manuell veröffentlichen. **Standard** = einfache zulässige Änderungen automatisch. **Maximal** = alle dafür in der Risikokonfiguration freigegebenen Fälle automatisch ([P5.9](../concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen)).
+
+**Preise:** im **Standard** immer **manuelle** Veröffentlichung. Im Modus **maximal** nur, wenn im Master Admin **explizit** erlaubt — sonst **nicht** automatisch annehmen.
+
+**Rechtstexte** und **externe Integrationen:** in **allen** Modi **verpflichtende** Freigabe.
+
+**Kostenpflichtige** Leistungen: kommerzielle **Auftragsbestätigung** vor Ausführung — getrennt von späterer Veröffentlichungsfreigabe.
 
 ### Fall: Redesign — Treuerabatt
 
-**Regel:** Listen-**Planpreise** 99/149/199 € netto; Staffel nach **aktiver** Mietzeit (Pausen ausgenommen) ([P5.12](../concept/P5-Aenderungen.md#p512--redesign-mit-treuevorteilen)). Alte Website bleibt bis Freigabe online. Frühere P2.5-Preise **ersetzt** (Register).
+**Regel:** Listen-**Planpreise** 99/149/199 € netto; Staffel nach **aktiver** Mietzeit (Pausen ausgenommen) ([P5.12](../concept/P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001)). Alte Website bleibt bis Freigabe online. Historische Redesign-Vorschläge nur im Register.
 
 ### Fall: Vertragspause vs. Kündigung
 
