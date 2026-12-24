@@ -70,9 +70,9 @@ Warnschwellen/Modelle: **P6**, **P7**.
 | Umfangreiche Änderungen | 2 | 5 | 10 |
 | KI-Content-Service | 24/7 | 24/7 | 24/7 |
 
-**BESCHLOSSEN:** MAGICKS-Fehler verbrauchen kein Kundenkontingent. Kein separates öffentliches KI-Bildkontingent. Komplettes Redesign = kostenpflichtige Einzelleistung.
+**BESCHLOSSEN:** MAGICKS-Fehler verbrauchen kein Kundenkontingent. Kein separates öffentliches KI-Bildkontingent. Komplettes Redesign = kostenpflichtige Einzelleistung ([P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001)).
 
-**OFFEN (P5):** Fair-Use-Grenzen, Sammelaufträge, Verfall, Nachbuchung, Redesign-Abgrenzung. Kunde soll vor Bestätigung sehen, welche Leistungsart verbraucht wird.
+**BESCHLOSSEN (P5):** Fair Use, Klassifizierung, Sammelaufträge, Verfall, Nachbuchung und Anzeige vor Bestätigung — [P5-Aenderungen.md](P5-Aenderungen.md). Konkrete Fair-Use-Zahlen: **P7B**.
 
 ## P2.5 · Zusatzleistungen
 
@@ -88,9 +88,9 @@ Warnschwellen/Modelle: **P6**, **P7**.
 | mobile.de für BUSINESS | 9,90 € | monatlich, bedingt |
 | 10 Standardänderungen | 4,90 € | einmalig |
 | 5 umfangreiche Änderungen | 9,90 € | einmalig |
-| Redesign ONE / BUSINESS / PRO | 29,90 € / 49,90 € / 89,90 € | einmalig |
+| Redesign ONE / BUSINESS / PRO | **99 € / 149 € / 199 €** | einmalig (Netto-**Planwerte**, [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001); frühere Redesign-Vorschläge historisch nur im Register) |
 
-**BESCHLOSSEN:** Website beim Redesign bis Freigabe online. Zusatzkauf nur mit Zustimmung; bei Grenzüberschreitung Optionen mit Preis zeigen.
+**BESCHLOSSEN:** Website beim Redesign bis Freigabe online. Treuerabatt-Staffel und Wartezeiten: [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen). Zusatzkauf nur mit Zustimmung; bei Grenzüberschreitung Optionen mit Preis zeigen.
 
 ## P2.6 · Internationale Preise
 

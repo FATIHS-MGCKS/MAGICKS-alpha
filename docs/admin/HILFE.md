@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P4B.15 · **2026-12-23** · zur Owner-Prüfung
+**Stand:** P0B–P5.20 · **2026-12-24** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -257,6 +257,46 @@ Sieben Bereiche: Übersicht, KI-Teams, Aufträge, Test Studio, Qualität/Optimie
 ### Aktivierung, Deaktivierung, Not-Aus
 
 Betrieblich: Agenten/Aufgaben aktivieren oder stoppen, Budgets anpassen (ohne Instruktionsinhalt zu ändern), **globaler KI-Not-Aus** für neue KI-Ausführungen — veröffentlichte **statische** Kundenwebsites sollen erreichbar bleiben ([P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), PF-P4B-30).
+
+---
+
+## Änderungen, Kontingente und Vertrag (P5)
+
+Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P5-1-001](../decisions/REGISTER.md#dec-p5-1-001) ff.
+
+### Fall: Kunde fragt Änderung an — was sieht er vor Bestätigung?
+
+**Regel:** MIA zeigt **Kategorie** (einfach / Standard / umfangreich), **Verbrauch**, **reserviert/verfügbar** und ggf. **Zusatzpreis** ([P5.1](../concept/P5-Aenderungen.md#p51--klassifizierung-von-änderungen), [P5.14](../concept/P5-Aenderungen.md#p514--reservierung-und-verbrauch)). MAGICKS-Fehler → **kein** Abzug.
+
+### Fall: Monatskontingent — Beispiel BUSINESS
+
+**Anzeige:** z. B. 30 enthalten − 12 verbraucht − 3 reserviert = **15 verfügbar**. Ungenutztes **Inklusiv** verfällt periodenweise ([P5.4](../concept/P5-Aenderungen.md#p54--verfall-monatlicher-kontingente)); **gekaufte** Pakete ([P5.5](../concept/P5-Aenderungen.md#p55--nachbuchungen)) eigene Gültigkeit.
+
+### Fall: Erstveröffentlichung — Kunde antwortet nicht
+
+**Regel:** **Keine** Veröffentlichung ohne Freigabe oder gültige Vorabautorisierung ([P5.7](../concept/P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung)). Planwert Tag 14 → **ruhend**, **keine** Miete, **keine** kostenpflichtige KI. **Nicht** mit bezahlter Pause verwechseln ([P5.19](../concept/P5-Aenderungen.md#p519--vertragspause)).
+
+### Fall: Veröffentlichungsmodi (P5.9)
+
+**Regel:** **Volle Kontrolle** = jede Änderung manuell veröffentlichen. **Standard** = einfache zulässige Änderungen automatisch. **Maximal** = alle dafür in der Risikokonfiguration freigegebenen Fälle automatisch ([P5.9](../concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen)).
+
+**Preise:** im **Standard** immer **manuelle** Veröffentlichung. Im Modus **maximal** nur, wenn im Master Admin **explizit** erlaubt — sonst **nicht** automatisch annehmen.
+
+**Rechtstexte** und **externe Integrationen:** in **allen** Modi **verpflichtende** Freigabe.
+
+**Kostenpflichtige** Leistungen: kommerzielle **Auftragsbestätigung** vor Ausführung — getrennt von späterer Veröffentlichungsfreigabe.
+
+### Fall: Redesign — Treuerabatt
+
+**Regel:** Listen-**Planpreise** 99/149/199 € netto; Staffel nach **aktiver** Mietzeit (Pausen ausgenommen) ([P5.12](../concept/P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001)). Alte Website bleibt bis Freigabe online. Historische Redesign-Vorschläge nur im Register.
+
+### Fall: Vertragspause vs. Kündigung
+
+**Pause ([P5.19](../concept/P5-Aenderungen.md#p519--vertragspause), [P2.8](../concept/P2-Pricebook.md#p28--pause-und-reaktivierung)):** keine KI-Produktion/Veröffentlichung, Entwürfe speicherbar, Wiederaufnahme gebührenfrei.
+
+**Kündigung Restlaufzeit ([P5.20](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende)):** Änderungen bis Periodenende erlaubt; **keine** Fertigstellung **nach** Vertragsende. **OFFEN:** gekaufte Restkontingente.
+
+**Admin:** Kanäle, Fair-Use-Grenzen, Prioritäten, Veröffentlichungsprofile und Nachbuchpreise im Master Admin je Vertragsversion — keine stillen Vertragsänderungen durch interne Kostengrenzen.
 
 ---
 

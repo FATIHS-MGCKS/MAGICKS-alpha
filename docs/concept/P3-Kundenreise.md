@@ -81,7 +81,7 @@ Empfehlungen: günstigste passende Lösung / Wachstumsoption; identische Optione
 
 **PLANWERT / zu prüfen in P7:** Frühere interne Kostenannahmen (0,25 € vor Registrierung, zusätzlich 2,50 € danach) sind mit dem neuen Vorschauumfang **nicht** mehr gültig — in **P7** neu validieren; **keine** zugesicherten Produktionskosten. Vorschaugrenzen im Master Admin konfigurierbar.
 
-Korrekturen **nach** Bestellung: **P5** (OFFEN).
+Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen.md#p56--korrekturen-nach-bestellung-bis-erstveröffentlichung) · laufende Änderungen: [P5](P5-Aenderungen.md).
 
 ## P3.10 · Bestellung und Abrechnung
 

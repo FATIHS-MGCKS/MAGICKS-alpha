@@ -6,10 +6,10 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** |
-| **Entscheidungsdatum** | 2026-12-23 |
+| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** |
+| **Entscheidungsdatum** | 2026-12-24 |
 | **Status** | **zur Owner-Prüfung** |
-| **Nächster Gesprächspunkt** | **P5** — Änderungen nach Bestellung |
+| **Nächster Gesprächspunkt** | **P6** — KI-Rollen und Governance |
 | **Implementierung** | **Nicht freigegeben** — [AGENTS.md](AGENTS.md) |
 
 ## Wiedereinstieg
@@ -18,7 +18,8 @@
 2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md)
 4. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — KI-Teams, Test Studio, AI Center
-5. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
-6. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+5. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — Änderungen nach Bestellung, Kontingente, Vertrag
+6. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
+7. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 
 *Your business. Our magic.*

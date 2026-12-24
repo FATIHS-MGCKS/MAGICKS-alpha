@@ -281,7 +281,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P5** — Änderungen nach Bestellung (nicht automatisch starten).
+**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P6** — KI-Rollen und Governance (ergänzt P0B.7; nicht automatisch starten).
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

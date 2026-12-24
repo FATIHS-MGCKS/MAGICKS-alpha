@@ -494,6 +494,348 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 ---
 
+## DEC-P5-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Leistungskatalog mit intelligenter Einzelfallklassifizierung |
+| **Datum** | 2026-12-24 (P5.1) |
+| **Geltungsbereich** | Laufende Kundenänderungen nach Live-Gang |
+| **Grund** | Kunden sollen vor Bestätigung Kategorie, Verbrauch und Restkontingent sehen; P2.4 sinnvoll zuordnen ohne starre Keyword-Listen |
+| **Konsequenz** | MIA transparent; Pricebook steuert kommerzielle Grenzen; Klassifizierungslogik nur über Cursor/P4B.5; MAGICKS-Fehler kostenfrei; interne Tokenkosten intern |
+| **Relevante Alternativen** | Starre Keyword-Listen ohne Einzelfall — **nicht** beschlossen |
+| **Abgrenzungen** | P2.4 Kontingente; P4B.5; Post-Order P5.6; Paketkapazitäten separat |
+| **Offene Details** | Feintuning Orientierungsbeispiele; P7B-Wirtschaftlichkeit |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p51--klassifizierung-von-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Fair Use mit transparenten, konfigurierbaren Grenzen |
+| **Datum** | 2026-12-24 (P5.2) |
+| **Geltungsbereich** | Einfache Änderungen je Paket |
+| **Grund** | Großzügige Pflege ohne ökonomischen oder missbräuchlichen Blindflug |
+| **Konsequenz** | Häufigkeit/Massen/Wiederholungen berücksichtigen; vor teurer KI begrenzen oder Zusatzleistung; technische Felder bevorzugen; QA verbindlich; interne Kostengrenzen keine stillschweigende Vertragsänderung |
+| **Relevante Alternativen** | Unbegrenzte einfache Änderungen — **nicht** beschlossen |
+| **Abgrenzungen** | P5.1; P4.11/P4B.8; P2.4 Fair-Use-Zeile |
+| **Offene Details** | Konkrete Grenzwerte (P7B) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p52--fair-use-und-kostengünstige-bearbeitung) |
+| **Ersetzt** | — |
+
+## DEC-P5-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Sammelaufträge sinnvoll bündeln |
+| **Datum** | 2026-12-24 (P5.3) |
+| **Geltungsbereich** | Mehrteilige Kundenanfragen |
+| **Grund** | Nutzerfreundlichkeit und faire Kontingentzuordnung |
+| **Konsequenz** | Transparente Aufteilung; gemeinsame Ausführung/QA; keine Mehrfachbelastung durch Teilschritte; Aufteilungsmissbrauch erkennen |
+| **Relevante Alternativen** | Jede Mikroaufgabe einzeln belasten — **nicht** bevorzugt |
+| **Abgrenzungen** | P5.1; P5.14 Reservierung |
+| **Offene Details** | Keine weiteren offenen Details zum Beschlussstand |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p53--sammelaufträge) |
+| **Ersetzt** | — |
+
+## DEC-P5-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante A** — monatliche Inklusivkontingente verfallen periodenweise |
+| **Datum** | 2026-12-24 (P5.4) |
+| **Geltungsbereich** | Standard-/umfangreiche Monatskontingente P2.4 |
+| **Grund** | Planbare Ökonomie; kein unbegrenztes Ansparen von Inklusivleistungen |
+| **Konsequenz** | Fair Use nicht ansparbar; gekaufte Pakete eigene Gültigkeit; Reservierungen auftragsgebunden; Bestandsverträge geschützt |
+| **Relevante Alternativen** | Unbegrenztes Übertragen von Inklusivkontingenten — **nicht** beschlossen |
+| **Abgrenzungen** | P5.5 gekaufte Pakete; P5.14 |
+| **Offene Details** | Keine weiteren offenen Details zum Beschlussstand |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p54--verfall-monatlicher-kontingente) |
+| **Ersetzt** | — |
+
+## DEC-P5-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Nachbuchung mit Wahl, ohne Auto-Kauf |
+| **Datum** | 2026-12-24 (P5.5) |
+| **Geltungsbereich** | Erschöpfte Monatskontingente |
+| **Grund** | Kundenseitige Kontrolle und transparente Optionen |
+| **Konsequenz** | Warten / Nachkauf / Tarifhinweis; Inklusiv zuerst; P2.5-Planpreise 4,90 € und 9,90 €; 12 Monate Gültigkeit Planwert; Rabattcodes |
+| **Relevante Alternativen** | Automatische Nachbuchung oder Auto-Hochstufung — **ausgeschlossen** |
+| **Abgrenzungen** | P2.5; P5.4 Verfall; P5.20 Vertragsende |
+| **Offene Details** | Restguthaben bei Vertragsende (OQ-23) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p55--nachbuchungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — gebündelte Korrekturphase bis Erstveröffentlichung |
+| **Datum** | 2026-12-24 (P5.6) |
+| **Geltungsbereich** | Zeitraum nach Bestellung bis Erstveröffentlichung |
+| **Grund** | Erwartungsmanagement Entwurf vs. Live; Monatskontingent nicht vorzeitig belasten |
+| **Konsequenz** | Plan 1/2/3 Runden je Paket; 14 Tage Rückmeldefrist Planwert; Abweichung/MAGICKS-Fehler kostenfrei; Designwechsel Zusatzleistung; kein Monatskontingent-Abzug |
+| **Relevante Alternativen** | Unbegrenzte Post-Order-Korrekturen auf Monatskontingent — **nicht** beschlossen |
+| **Abgrenzungen** | P4.7.1 Akquise; P4B.9; laufende P5.1 nach Live |
+| **Offene Details** | Finale Rundenzahlen (P7B) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p56--korrekturen-nach-bestellung-bis-erstveröffentlichung) |
+| **Ersetzt** | — |
+
+## DEC-P5-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — keine Erstveröffentlichung ohne Autorisierung |
+| **Datum** | 2026-12-24 (P5.7) |
+| **Geltungsbereich** | Fertigstellung vor Erstveröffentlichung |
+| **Grund** | Recht, Vertrag und Qualität; Schweigen ersetzt keine Zustimmung |
+| **Konsequenz** | Manuelle Freigabe oder optionale Vorabautorisierung nach Prüfung; Eskalationskalender Planwert; Ruhen ohne Miete/KI; Tag 90 nur Aufbewahrungsprüfung, keine pauschale Löschung |
+| **Relevante Alternativen** | Stillschweigende Veröffentlichung per Admin-Schalter — **ausgeschlossen** |
+| **Abgrenzungen** | P5.19 bezahlte Pause; P5.20 Kündigung; DEC-GEM-002 |
+| **Offene Details** | Finale Fristen/Kanäle (P7B/Recht) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung) |
+| **Ersetzt** | — |
+
+## DEC-P5-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — 0 € Einrichtung zum Marktstart |
+| **Datum** | 2026-12-24 (P5.8) |
+| **Geltungsbereich** | Erstauftrag Neukunden |
+| **Grund** | Conversion und Wettbewerb; kontrolliertes Abbruchrisiko bei MAGICKS |
+| **Konsequenz** | Pricebook einstellbar; DEC-GEM-002/003; Missbrauchsschutz P4.7.1; Abbruchkosten separat auswerten |
+| **Relevante Alternativen** | Pflicht-Einrichtungsgebühr für alle — **nicht** zum Marktstart |
+| **Abgrenzungen** | P4.7.1; P3 Bestellung |
+| **Offene Details** | Detailregeln Abbruchkosten |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p58--einrichtungsgebühr-und-abbruchkosten) |
+| **Ersetzt** | — |
+
+## DEC-P5-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — drei Veröffentlichungsmodi mit verbindlichen Grenzen |
+| **Datum** | 2026-12-24 (P5.9) |
+| **Geltungsbereich** | Laufende Änderungen nach Live-Gang |
+| **Grund** | Kundenwahl zwischen Kontrolle und Komfort ohne Sicherheits-/Compliance-Lücken |
+| **Konsequenz** | Volle Kontrolle=manuell; Standard=einfach auto; Maximal=nur freigegebene Fälle; Preise Standard manuell, Maximal nur bei expliziter Risikofreigabe; Recht/Integration immer Freigabe; kostenpflichtig immer Auftragsbestätigung; Auftrag ≠ Veröffentlichungsfreigabe |
+| **Relevante Alternativen** | Pauschale Auto-Veröffentlichung aller Änderungstypen — **nicht** beschlossen |
+| **Abgrenzungen** | P4.11/P4B.8 QA; P4.12 Versionen; P12B Rechtstexte |
+| **Offene Details** | Konkrete Risikokonfiguration Preise im Maximalmodus (Master Admin) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — terminierte Änderungen ab Marktstart |
+| **Datum** | 2026-12-24 (P5.10) |
+| **Geltungsbereich** | Alle Pakete |
+| **Grund** | Marketing-/Saisonuse-Cases ohne manuelle Wiederholung |
+| **Konsequenz** | Wunschtermin/Enddatum; Plan 3/10/30 parallele Termine; Kontingentlogik [P5.14](../concept/P5-Aenderungen.md#p514--reservierung-und-verbrauch). Ausführung: Möglichst ohne erneuten kostenpflichtigen KI-Aufruf ausführen. Keine Garantie vollständig kostenfreier technischer Ausführung. Der vereinbarte automatische Ablauf verursacht keinen zusätzlichen Kundenkontingentverbrauch. |
+| **Relevante Alternativen** | Nur Sofortänderungen — **nicht** beschlossen |
+| **Abgrenzungen** | P2.8 Saisonpause; P5.11 Selbstpflege |
+| **Offene Details** | Wiederkehrende Kampagnen → SPÄTER |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p510--terminierte-änderungen) |
+| **Ersetzt** | — |
+
+## DEC-P5-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — strukturierte Selbstverwaltung „Meine Inhalte“ |
+| **Datum** | 2026-12-24 (P5.11) |
+| **Geltungsbereich** | Portalpflege ohne KI-Auftrag |
+| **Grund** | Kostengünstige Stammdatenpflege; MIA für komplexe Fälle |
+| **Konsequenz** | Definierte Felder ohne Layout/Code; ohne Kontingent innerhalb Grenzen; QA/Rechte weiterhin |
+| **Relevante Alternativen** | Alles nur über KI-Aufträge — **nicht** beschlossen |
+| **Abgrenzungen** | P5.1 Klassifizierung; P5.9 Veröffentlichung |
+| **Offene Details** | Paketspezifische Grenzen (P7B Feintuning) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p511--meine-inhalte-selbstverwaltung) |
+| **Ersetzt** | — |
+
+## DEC-P5-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — kostenpflichtiges Redesign mit Treuerabatt |
+| **Datum** | 2026-12-24 (P5.12) |
+| **Geltungsbereich** | Grundlegendes Redesign laufender Website |
+| **Grund** | Umsatz für großen Aufwand; Treue belohnen ohne Mietpreise zu vermischen |
+| **Konsequenz** | Listen-Planpreise 99/149/199 € netto; Treuestaffel Planwert; alte Website bis Freigabe online; drei Richtungen + QA |
+| **Relevante Alternativen** | Redesign in Monatskontingent — **ausgeschlossen** |
+| **Abgrenzungen** | P4B.7 Art Direction; P4.12 Versionen; P2.1 Mietpreise unverändert |
+| **Offene Details** | Wirtschaftlichkeit P7B |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p512--redesign-mit-treuevorteilen) |
+| **Ersetzt** | Historische Redesign-Preisvorschläge P2.5: **29,90 €** (ONE) / **49,90 €** (BUSINESS) / **89,90 €** (PRO) netto einmalig |
+
+## DEC-P5-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Änderungsverlauf und Rücknahme im Portal |
+| **Datum** | 2026-12-24 (P5.13) |
+| **Geltungsbereich** | Kundenhistorie und Korrekturen |
+| **Grund** | Transparenz und faire Kontingentlogik bei Geschmackswechsel vs. Fehler |
+| **Konsequenz** | Vorschau/Warnung; Fair-Use-Rücknahme kostenlos; MAGICKS-Fehler/irrtümliche Abzüge zurück; kein Kontingentrückgabe bei berechtigtem Verbrauch + Meinung |
+| **Relevante Alternativen** | Stille Rollbacks ohne Historie — **nicht** beschlossen |
+| **Abgrenzungen** | P4.12; P2.2 Versionshistorie |
+| **Offene Details** | Grenze technische Rücknahme vs. selektive Neuarbeit (OQ-17) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p513--änderungsverlauf-und-rücknahme) |
+| **Ersetzt** | — |
+
+## DEC-P5-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Reservierung bei bestätigtem Auftrag |
+| **Datum** | 2026-12-24 (P5.14) |
+| **Geltungsbereich** | Kontingentbuchhaltung |
+| **Grund** | Keine Doppelbuchung; Planbarkeit für Kunde |
+| **Konsequenz** | Portal zeigt reserviert; Periodenwechsel behält Reservierung; Trennung KI-Intern vs. Kundenkontingent vs. Zahlung |
+| **Relevante Alternativen** | Nur nachträgliche Verbuchung ohne Reservierung — **nicht** bevorzugt |
+| **Abgrenzungen** | P0B.13; P2.3; P5.4/5.5 |
+| **Offene Details** | Rundung und Fristablauf freigegebener Reservierungen |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p514--reservierung-und-verbrauch) |
+| **Ersetzt** | — |
+
+## DEC-P5-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Priorisierung nach Dringlichkeit und Paket |
+| **Datum** | 2026-12-24 (P5.15) |
+| **Geltungsbereich** | Auftragswarteschlangen |
+| **Grund** | Sicherheit und zahlende Pakete fair bedienen |
+| **Konsequenz** | Sicherheit/Ausfall sofort; PRO>BUSINESS>ONE regulär; Status im Portal; keine Zeitgarantien zum Start |
+| **Relevante Alternativen** | Strikt FIFO ohne Sicherheitsausnahme — **nicht** beschlossen |
+| **Abgrenzungen** | P5.16 Parallelität |
+| **Offene Details** | Prognosen P7B |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p515--priorisierung) |
+| **Ersetzt** | — |
+
+## DEC-P5-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — parallele Aufträge mit Konfliktprüfung |
+| **Datum** | 2026-12-24 (P5.16) |
+| **Geltungsbereich** | Mehrere offene Aufträge |
+| **Grund** | Durchsatz ohne stille Datenkonflikte |
+| **Konsequenz** | Vor Publish Versionscheck; Widerspruch → Rückfrage; keine Doppelbelastung; P4.12/P4B.10 |
+| **Relevante Alternativen** | Strikte Serialisierung aller Aufträge — **nicht** nötig |
+| **Abgrenzungen** | P4.12; P4B.10; P5.14 |
+| **Offene Details** | Keine weiteren offenen Details zum Beschlussstand |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p516--gleichzeitige-aufträge) |
+| **Ersetzt** | — |
+
+## DEC-P5-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Eingangskanäle MIA, Formular, Selbst, E-Mail |
+| **Datum** | 2026-12-24 (P5.17) |
+| **Geltungsbereich** | Änderungsaufträge |
+| **Grund** | Erreichbarkeit; eine zentrale Auftragslogik |
+| **Konsequenz** | E-Mail nur nach Authentifizierung verbindlich; Dublettenprüfung; Kanäle steuerbar |
+| **Relevante Alternativen** | Nur E-Mail als Kanal — **nicht** beschlossen |
+| **Abgrenzungen** | P5.11; P5.14 |
+| **Offene Details** | WhatsApp/Sprache → SPÄTER |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p517--eingangskanäle) |
+| **Ersetzt** | — |
+
+## DEC-P5-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Reklamationsablauf „Problem melden“ |
+| **Datum** | 2026-12-24 (P5.18) |
+| **Geltungsbereich** | Abgeschlossene Aufträge |
+| **Grund** | Fehler vs. Meinungsänderung fair trennen |
+| **Konsequenz** | Keine Belastung während Prüfung; MAGICKS-Fehler/Abweichung kostenlos; nur unberechtigte Abzüge zurück; keine allgemeine Menschprüfung auf Abruf |
+| **Relevante Alternativen** | Automatische Rückerstattung jedes Verbrauchs bei Reklamation — **nicht** beschlossen |
+| **Abgrenzungen** | P4B.13; P5.1 |
+| **Offene Details** | Keine weiteren offenen Details zum Beschlussstand |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p518--reklamationen) |
+| **Ersetzt** | — |
+
+## DEC-P5-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Vertragspause ohne KI-Produktion |
+| **Datum** | 2026-12-24 (P5.19) |
+| **Geltungsbereich** | Bezahlte Pause |
+| **Grund** | Kundenwunsch ruhen ohne Kündigung; Kostenkontrolle |
+| **Konsequenz** | Kein KI/Veröffentlichung/Neukontingent; Entwürfe speicherbar; P2.8 erhalten; Termine nicht auto-nachholen |
+| **Relevante Alternativen** | Voller Betrieb während Pause — **nicht** beschlossen |
+| **Abgrenzungen** | P2.8; P5.7 Ruhen vor Erstveröffentlichung |
+| **Offene Details** | Feintuning Portalfunktionen Pause (P10) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p519--vertragspause) |
+| **Ersetzt** | — |
+
+## DEC-P5-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P5-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Kündigung: Laufzeit vs. Vertragsende |
+| **Datum** | 2026-12-24 (P5.20) |
+| **Geltungsbereich** | Aboende und Restlaufzeit |
+| **Grund** | Vertragstreue bis Periodenende; klare Grenzen danach |
+| **Konsequenz** | Bis Ende online + Änderungen; danach offline/lesend/Export; keine Aufträge mit Fertigstellung nach Ende; Ablöse P4.13 bis 90 Tage; kein Auto-Verlängern durch Änderungsauftrag |
+| **Relevante Alternativen** | Sofortige Abschaltung bei Kündigung — **nicht** beschlossen |
+| **Abgrenzungen** | P1.7; P4.13; P5.7 Ruhen; P5.19 Pause |
+| **Offene Details** | Restkontingente/Reservierungen über Ende; Zugriff/Löschung (OQ-23/OQ-14) |
+| **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) |
+| **Ersetzt** | — |
+
+---
+
 ## Pflege
 
 Neue Beschlüsse: neue `DEC-…` ID, Datum, Quelle, ggf. `Ersetzt`-Verweis. Agenten ändern BESCHLOSSEN nur mit Owner-Auftrag ([AGENTS.md](../../AGENTS.md)).
