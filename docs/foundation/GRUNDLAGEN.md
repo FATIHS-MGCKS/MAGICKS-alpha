@@ -21,6 +21,26 @@ Ergänzen die ARCH-Prinzipien; ausführlich in [P4B-Skills](../concept/P4B-Skill
 
 Keine unnötigen Agentenrollen, Parallel-Infrastruktur, Verwaltungsoberflächen oder Datenbanken. Keine dauerhaften KI-Prozesse ohne Wirtschaftlichkeitsnachweis. Wiederverwendung vor Neubau. **Sicherheitskontrollen** dürfen durch Vereinfachung **nicht** entfallen ([P4B.3–P4B.15](../concept/P4B-Skills.md)).
 
+### 15 Leitprinzipien Modelle und Kosten (P7)
+
+**BESCHLOSSEN** für Entwicklung, Cursor-Agents und spätere Betriebsplanung ([P7.20](../concept/P7-Modelle-und-Kosten.md#p720--verbindliche-leitprinzipien), [DEC-P7-20-001](../decisions/REGISTER.md#dec-p7-20-001), [AGENTS.md](../../AGENTS.md)). Die **35 ARCH-Prinzipien** ([P0B.1](#p0b1--35-bestätigte-architekturprinzipien)) bleiben maßgeblich; Überlappungen referenzieren, keine parallele Governance.
+
+1. KI nur bei tatsächlichem Mehrwert.
+2. Das kostengünstigste Modell einsetzen, das die erforderliche Qualität zuverlässig erreicht.
+3. Die Aufgabe bestimmt die Modellklasse, das Kundenpaket den Leistungsumfang und das Budget.
+4. So wenig Kontext wie möglich, so viel wie erforderlich.
+5. Verfügbare Budgets müssen nicht ausgeschöpft werden.
+6. Qualitätssicherung bleibt unabhängig und risikogerecht.
+7. Kosten pro erfolgreich abgeschlossener Aufgabe sind entscheidend.
+8. Keine produktiven Modellwechsel ohne kontrollierte Freigabe.
+9. Keine unnötigen Anbieterabhängigkeiten.
+10. Infrastruktur wächst mit dem nachgewiesenen Bedarf.
+11. Datenschutz und Sicherheitsgrenzen haben Vorrang.
+12. KI-Ausfälle dürfen den regulären Plattformbetrieb nicht beeinträchtigen.
+13. Jede kostenpflichtige KI-Ausführung muss nachvollziehbar sein.
+14. Automatisierung darf keine unkontrollierten Folgekosten erzeugen.
+15. Optimierungen müssen einen messbaren wirtschaftlichen oder qualitativen Nutzen haben.
+
 ---
 
 ## P0B.1 · 35 bestätigte Architekturprinzipien

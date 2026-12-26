@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P6.20 inkl. P6.19.1 · **2026-12-26** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 · **2026-12-26** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -296,7 +296,47 @@ Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
 
 ### AI Gateway (P6.16)
 
-**Regel:** Jeder produktive KI-Aufruf über internes Gateway: Berechtigung, Daten, Budget/Reservierung, Protokoll — nur **freigegebene** Ersatzmodelle. OpenRouter und vergleichbare Dienste sind **Kandidaten**, keine Beschaffungsentscheidung ([P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
+**Regel:** Jeder produktive KI-Aufruf über internes Gateway: Berechtigung, Daten, Budget/Reservierung, Protokoll — nur **freigegebene** Ersatzmodelle. OpenRouter und vergleichbare Dienste sind **Kandidaten**, keine Beschaffungsentscheidung ([P7.2](../concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie), [P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
+
+---
+
+## Modelle, Kosten und Budget (P7) — geplantes Verhalten
+
+Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · Register [DEC-P7-1-001](../decisions/REGISTER.md#dec-p7-1-001) ff. · **15 Leitprinzipien** in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#15-leitprinzipien-modelle-und-kosten-p7)
+
+### Fall: Modell wechseln oder Testgewinner freigeben
+
+**Regel (geplant):** Teststudio-Ergebnisse bleiben **isoliert** bis Freigabe. Produktive Zuordnung ist **rückverfolgbar** und **rücksetzbar** ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung)). **Kein** automatischer Produktivwechsel nach Test ([P7.10](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung)). Neue Sicherheitsregeln **nicht** per Dashboard — nur Git/Cursor.
+
+### Fall: Was darf der Master Admin bei KI-Aufrufen einsehen?
+
+**Regel (geplant):** Pro Aufruf u. a. Kunde, Projekt, Rolle, Schritt, Bezugsweg, Modellversion, Skills, erlaubte Ein-/Ausgabe, Tokens, Cache/Reasoning soweit verfügbar, Bilder, Dauer, Kosten, Fehler — **ohne** pauschale Rohspeicherung; fehlende Messwerte sichtbar markiert ([P7.1](../concept/P7-Modelle-und-Kosten.md#p71--modellstrategie), P0B Aufbewahrung).
+
+### Fall: Kosten weichen von der Schätzung ab
+
+**Regel (geplant):** Schätzung, gemeldete Kosten und Abrechnung **getrennt**; Abweichungen melden ([P7.19](../concept/P7-Modelle-und-Kosten.md#p719--einkaufspreise)). **Einkaufspreise** und **Kunden-Pricebook** strikt trennen — keine automatische Tarifänderung aus Deckungsbeitragsansicht ([P7.9](../concept/P7-Modelle-und-Kosten.md#p79--deckungsbeitrag)).
+
+### Fall: QA- oder Korrekturreserve
+
+**Regel (geplant):** Reserven für QA und Korrekturen sind **geschützt**; nur **freie** Mittel dürfen automatisch umverteilt werden ([P7.7](../concept/P7-Modelle-und-Kosten.md#p77--budgetverteilung)). Budget **muss nicht** ausgeschöpft werden (Leitprinzip 5).
+
+### Fall: Warnung oder Ausgabenstopp
+
+**Regel (geplant):** Frühwarnung auf mehreren Ebenen; Schwellen im Admin konfigurierbar; **70/85/95/100 %** nur **Planwerte** ([P7.8](../concept/P7-Modelle-und-Kosten.md#p78--frühwarnung)). Bei Stopp: **keine** weiteren optionalen KI-Ausgaben; **veröffentlichte Website** bleibt online. **Keine** automatische Budgeterhöhung.
+
+### Fall: Anbieter- oder Modellausfall
+
+**Regel (geplant):** Bei **unklarem** Ausführungsstatus zuerst klären — **kein** weiterer kostenpflichtiger Versuch davor ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit)). Nur **freigegebene** Ersatzwege nach Budget- und Datenprüfung. Formular und Portal bleiben nutzbar.
+
+### Fall: Wiederaufnahme nach Stopp oder Not-Aus
+
+**Regel (geplant):** Ergebnisse und Teilschritte **erhalten**; selektiver Wiederanlauf wie in [P6.15](../concept/P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf); Eskalationsqueue bei erschöpftem Budget ([P7.5](../concept/P7-Modelle-und-Kosten.md#p75--modelleskalation)).
+
+### Fall: Einkaufspreis steigt oder sinkt
+
+**Regel (geplant):** Gemeldete Erhöhungen **konservativ** in Budgetprüfung; ungeprüfte Senkung vergrößert Budget **nicht** automatisch; historische Kosten und **Kundenpreise** unverändert bis gesonderte Freigabe ([P7.19](../concept/P7-Modelle-und-Kosten.md#p719--einkaufspreise)).
+
+**Admin:** API-Schlüssel nur Status/Fehler — **kein** Klartext im Dashboard; kostenpflichtiger Verbindungstest nur nach Bestätigung ([P7.17](../concept/P7-Modelle-und-Kosten.md#p717--api-schlüssel)).
 
 ---
 

@@ -1,23 +1,26 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P6.20 inkl. P6.19.1, Entscheidungsdatum 2026-12-26)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P6_20_CONSOLIDATION`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, Entscheidungsdatum 2026-12-26)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7_20_CONSOLIDATION`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
+
+**Modell- und Kostenleitlinien (verbindlich):** die **15 P7-Leitprinzipien** in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#15-leitprinzipien-modelle-und-kosten-p7) und [P7.20](docs/concept/P7-Modelle-und-Kosten.md#p720--verbindliche-leitprinzipien) — bei Modellwahl, Budget, Gateway, Anbietern und Kostenkontrolle **zwingend** beachten.
 
 ## Maßgebliche Arbeitsgrundlage (self-contained)
 
 Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dateien** lesbar. Verbindliche interne Quellen:
 
 1. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — Kursänderungen und stabile IDs
-2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B-Querschnitt inkl. **35 ARCH-***-Prinzipien, Leitprinzipien und [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) Risikoablauf
+2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B-Querschnitt inkl. **35 ARCH-***-Prinzipien, Leitprinzipien, **15 P7-Leitprinzipien** und [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) Risikoablauf
 3. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — **Primäre Fachquelle** produktive KI (P4B.1–P4B.15)
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
 5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
-6. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-7. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-8. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
+7. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+8. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+9. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -25,16 +28,17 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 
 1. Diese Datei (`AGENTS.md`)
 2. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
-3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — bei Architektur-, i18n-, Budget- und Agentenregeln
+3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — bei Architektur-, i18n-, Budget- und Agentenregeln; **15 P7-Leitprinzipien**
 4. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — bei KI-Teams, Skills, Test Studio, AI Center
 5. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — bei Änderungen, Kontingenten, Pause, Kündigung
 6. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — bei MIA, Rollen, QA, Not-Aus, Skills, Leitsatz
-7. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
-8. Relevante Kapitel unter `docs/concept/`
-9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-10. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
+7. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — bei Gateway, Modellklassen, Budgetverteilung, Frühwarnung, Anbieterkandidaten
+8. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
+9. Relevante Kapitel unter `docs/concept/`
+10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P7** — Modelle und Kostenvergleich; **P7A** vor **P7B** ([P6.18](docs/concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A** — Evaluierung vor Benchmarking **P7B** ([P6.18](docs/concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen), [P7.14](docs/concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog)).
 
 ## Projektgrenzen
 
@@ -52,7 +56,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 
 1. Einträge in [REGISTER.md](docs/decisions/REGISTER.md) und explizite **ERSETZT**-Markierungen
 2. [GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) für ARCH- und P0B-Querschnittsregeln
-3. Konsolidierte Kapitel `docs/concept/` (P4B maßgeblich für produktive KI)
+3. Konsolidierte Kapitel `docs/concept/` (P4B maßgeblich für produktive KI; P7 für Modell-/Kostenregeln)
 4. [OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md), wenn zwei gleichwertige Regeln ohne REGISTER-Eintrag kollidieren
 
 Wenn zwei Regeln widersprüchlich sind und keine REGISTER-Zuordnung existiert: **beide Fundstellen** in OPEN-QUESTIONS mit konkreter Frage dokumentieren; **nicht** selbst entscheiden.
@@ -77,6 +81,14 @@ Wenn zwei Regeln widersprüchlich sind und keine REGISTER-Zuordnung existiert: *
 - **Keine** ungeprüften externen Skills installieren, ausführen oder Inhalte ins Repo kopieren ([P4B.3](docs/concept/P4B-Skills.md#p4b3--externe-skills)).
 - **Keine** automatischen Updates externer Skill-Quellen ([P4B.11](docs/concept/P4B-Skills.md#p4b11--versionierung-der-ki-fähigkeiten)).
 - **Keine** kostenpflichtigen Tests oder API-Aufrufe ohne gesonderte Owner-Freigabe ([P4B.12](docs/concept/P4B-Skills.md#p4b12--magicks-test-studio), P7B).
+
+## P7-Grundregeln für Agenten (Planungsstand)
+
+- **Keine** produktive Modell- oder Anbieterfestlegung — Kandidatenlisten sind **nicht** Beschaffungsfreigaben ([P7.14](docs/concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog)).
+- **Keine** API-Schlüssel in Code, Doku, Logs oder Agentenkontext ([P7.17](docs/concept/P7-Modelle-und-Kosten.md#p717--api-schlüssel)).
+- **Budget ist kein Verbrauchsziel**; keine automatische Budgeterhöhung ([P7.7](docs/concept/P7-Modelle-und-Kosten.md#p77--budgetverteilung), [P7.8](docs/concept/P7-Modelle-und-Kosten.md#p78--frühwarnung)).
+- **P7A** vollständig **vor** **P7B**; weder Evaluierung noch kostenpflichtige Tests aus Doku starten.
+- Die **15 P7-Leitprinzipien** gelten neben P6.20 und den **35 ARCH-Prinzipien**.
 
 ## Risikobasierter Ablauf (P0B.15)
 
@@ -115,7 +127,7 @@ PAID_TESTS=FORBIDDEN
 INFRASTRUCTURE_CHANGES=FORBIDDEN
 AUTONOMOUS_MERGE=FORBIDDEN
 DEPLOY=FORBIDDEN
-NEXT_PHASE_START=FORBIDDEN   # z. B. P6, Implementierung, Benchmark-Läufe
+NEXT_PHASE_START=FORBIDDEN   # z. B. P7A/P7B, Implementierung, Benchmark-Läufe
 STOP=AWAIT_OWNER_REVIEW        # nach Doku-PR
 ```
 
@@ -126,8 +138,8 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - `git diff --check` (kein trailing whitespace)
 - Relative Links und Überschriftenanker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, P7A.1–14 (Planung in P6.18)
-- **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2
+- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, P7A.1–14 (Planung in P6.18)
+- **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2; **15** P7-Leitprinzipien
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`
 
