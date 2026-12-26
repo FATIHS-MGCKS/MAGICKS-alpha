@@ -190,7 +190,7 @@ Siehe [admin/HILFE.md](../admin/HILFE.md) — Monatsbericht vs. Insights, fehlen
 | Angebot abgelehnt | Sperrfrist greift |
 | Insights ohne Vergleichsdaten | Keine erfundenen Raten |
 
-Zusätzliche Checkpoint-Prüffälle: [P4-Website-Engine.md](P4-Website-Engine.md#prüffälle-konzept-für-spätere-tests).
+Zusätzliche Checkpoint-Prüffälle: [P4-Website-Engine.md](P4-Website-Engine.md#prüffälle-konzept--für-spätere-tests).
 
 ## Übergabe an P4
 
