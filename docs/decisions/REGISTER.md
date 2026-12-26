@@ -1137,7 +1137,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
-| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking) |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) |
 | **Ersetzt** | — |
 
 ## DEC-P6-19-001

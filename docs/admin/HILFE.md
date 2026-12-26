@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P5.20 · **2026-12-24** · zur Owner-Prüfung
+**Stand:** P0B–P6.20 inkl. P6.19.1 · **2026-12-26** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -256,7 +256,39 @@ Sieben Bereiche: Übersicht, KI-Teams, Aufträge, Test Studio, Qualität/Optimie
 
 ### Aktivierung, Deaktivierung, Not-Aus
 
-Betrieblich: Agenten/Aufgaben aktivieren oder stoppen, Budgets anpassen (ohne Instruktionsinhalt zu ändern), **globaler KI-Not-Aus** für neue KI-Ausführungen — veröffentlichte **statische** Kundenwebsites sollen erreichbar bleiben ([P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), PF-P4B-30).
+Betrieblich: Agenten/Aufgaben aktivieren oder stoppen, Budgets anpassen (ohne Instruktionsinhalt zu ändern), **globaler KI-Not-Aus** für neue KI-Ausführungen — veröffentlichte **statische** Kundenwebsites sollen erreichbar bleiben ([P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), [P6.15](../concept/P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf), PF-P4B-30).
+
+**P6 — granular:** Not-Aus nur **kostenlose Akquise**, nur ein **Anbieter/Modell/Skill**, nur ein **Projekt**; Bestand und Portalfunktionen getrennt steuerbar. Wiederanlauf: **andere Sperren beibehalten**; kritische Schalter mit erneuter Anmeldung.
+
+### Auftrag im AI Center nachvollziehen (P6.10)
+
+Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
+
+**Regel:** Chronologische Schritte unter **Aufträge** — Briefing, kreative Vorgaben, Inhalte, Umsetzung, QA-Ergebnis; Kosten, Modelle, Skill-Versionen, Dauer. **Keine** Geheimnisse oder unnötigen Rohprompts im Kunden-sichtbaren Bereich.
+
+**Admin:** Filter nach Projekt/Auftrag; exportfähiges Audit nur für berechtigte Rollen.
+
+### Handlungsbedarf und Eskalation (P6.13)
+
+**Regel:** Interne Warteschlange — **keine** allgemeine Kunden-Schaltfläche „Mensch bitte“. Sie sehen Problem, Versuche, Restbudget, Dringlichkeit und Empfehlung.
+
+**Mobil:** Versuch genehmigen, Rückfrage auslösen (über MIA), Einzelanweisung innerhalb **globaler** Regeln, Budgetänderung nur mit **A4**-Befugnis, abbrechen oder wiederherstellen.
+
+### Skills sperren und Pflichtprüfungen (P6.19 / P6.19.1)
+
+**Regel:** Skills **deaktivieren** und kontrolliert **reaktivieren**; Nutzung je Auftrag einsehbar. **Keine** Skill-Profile oder freie Prioritätenänderung in der UI — Inhalte nur über **Git/Cursor** ([DEC-P6-19-1-001](../decisions/REGISTER.md#dec-p6-19-1-001)).
+
+**Pflicht-Skill aus:** betroffene Freigabe **gesperrt** — keine Umgehung durch anderen Agenten.
+
+### Kosten: KI-frei vs. Kontingent (P6.20)
+
+**Regel:** **KI nur bei tatsächlichem Mehrwert** — viele Portal- und Backend-Vorgänge **ohne** Modellaufruf. **KI-Verzicht ≠ automatisch kostenfrei** für den Kunden: reguläre Änderungen verbrauchen Kontingent nach [P5](../concept/P5-Aenderungen.md) auch wenn technisch regelbasiert umgesetzt.
+
+**Admin:** AI Center zeigt Anteile regelbasierter vs. KI-gestützter Schritte (Schätzungen gekennzeichnet).
+
+### Berechtigungen (P6.14)
+
+**Regel:** Matrix A0–A4 je Rolle. Agenten dürfen **keine** Preise, Rabatte, fremden Mandanten oder globale Regeln ändern. Sie dürfen **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** — nicht erweitern.
 
 ---
 

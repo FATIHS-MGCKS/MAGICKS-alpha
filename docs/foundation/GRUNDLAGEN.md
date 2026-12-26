@@ -11,7 +11,9 @@ Leseschlüssel MUST / SHOULD / MAY: **MUST** blockiert bei Verstoß; **SHOULD** 
 
 ## Leitprinzipien (KI und Produktentwicklung)
 
-Ergänzen die ARCH-Prinzipien; ausführlich in [P4B-Skills](../concept/P4B-Skills.md#leitprinzipien-ki-teams):
+Ergänzen die ARCH-Prinzipien; ausführlich in [P4B-Skills](../concept/P4B-Skills.md#leitprinzipien-ki-teams) und [P6.20](../concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert):
+
+**KI nur bei tatsächlichem Mehrwert.**
 
 1. **Kreative Freiheit innerhalb klar definierter Grenzen** — für alle MAGICKS-KI-Teams.
 2. **So einfach wie möglich, so komplex wie erforderlich.**
@@ -281,7 +283,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P6** — KI-Rollen und Governance (ergänzt P0B.7; nicht automatisch starten).
+**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P7** — Modelle und Kostenvergleich; **P7A** Evaluierung vor P7B gemäß [P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) (nicht automatisch starten).
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

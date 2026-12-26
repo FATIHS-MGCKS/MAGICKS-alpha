@@ -116,7 +116,7 @@ Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
 | Bewertung | PASS → Kundenpräsentation; MINOR korrigieren; MAJOR nacharbeiten; CRITICAL sperren |
 | Nach Korrektur | erneut prüfen; bei Budgetende/relevanten Fehlern eskalieren |
 | Auto-Korrektur | zunächst **max. zwei** automatische Korrekturrunden (unabhängig von Kundenänderungen) |
-| Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin |
+| Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin — Betrieb **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** ([P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)); **keine** freie Neuzuweisung von Modellen, Skills oder Prioritäten in der UI |
 | Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
 
 ## P4.12 · Versionsverwaltung und Wiederherstellung

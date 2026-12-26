@@ -1,8 +1,10 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P5.20, Entscheidungsdatum 2026-12-24)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P5_20_CONSOLIDATION`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P6.20 inkl. P6.19.1, Entscheidungsdatum 2026-12-26)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P6_20_CONSOLIDATION`)
+
+**Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
 ## Maßgebliche Arbeitsgrundlage (self-contained)
 
@@ -12,9 +14,10 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 2. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — P0B-Querschnitt inkl. **35 ARCH-***-Prinzipien, Leitprinzipien und [P0B.15](docs/foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) Risikoablauf
 3. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — **Primäre Fachquelle** produktive KI (P4B.1–P4B.15)
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
-5. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-6. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-7. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
+6. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+7. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+8. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -25,12 +28,13 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 3. [docs/foundation/GRUNDLAGEN.md](docs/foundation/GRUNDLAGEN.md) — bei Architektur-, i18n-, Budget- und Agentenregeln
 4. [docs/concept/P4B-Skills.md](docs/concept/P4B-Skills.md) — bei KI-Teams, Skills, Test Studio, AI Center
 5. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — bei Änderungen, Kontingenten, Pause, Kündigung
-6. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
-7. Relevante Kapitel unter `docs/concept/`
-8. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-9. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
+6. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — bei MIA, Rollen, QA, Not-Aus, Skills, Leitsatz
+7. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md) — bei Konflikten zuerst
+8. Relevante Kapitel unter `docs/concept/`
+9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+10. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P6** — KI-Rollen und Governance.
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P7** — Modelle und Kostenvergleich; **P7A** vor **P7B** ([P6.18](docs/concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
 
 ## Projektgrenzen
 
@@ -122,7 +126,7 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - `git diff --check` (kein trailing whitespace)
 - Relative Links und Überschriftenanker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20
+- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, P7A.1–14 (Planung in P6.18)
 - **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`
