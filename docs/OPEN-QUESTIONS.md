@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P5.20 · **2026-12-24**
+**Stand:** P0B–P6.20 inkl. P6.19.1 · **2026-12-26**
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -13,22 +13,24 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 | OQ-05 | Zählweise übersetzte Seiten und Katalogdetailseiten | Tarifgrenzen, Support | P4/P4C |
 | OQ-06 | **Konkrete** Fair-Use-Grenzen (Tages-/Monatslimits, Bilder/Alternativen) | Marge, Missbrauch | Rahmen **beschlossen** [P5.2](concept/P5-Aenderungen.md#p52--fair-use-und-kostengünstige-bearbeitung); Zahlen **P7B** |
 | OQ-07 | **Numerische** Post-Order-Korrekturrunden und Ruhe-Fristen Erstveröffentlichung | Erwartungsmanagement | Ablauf **beschlossen** [P5.6–P5.7](concept/P5-Aenderungen.md); Kalibrierung **P7B**/Recht |
-| OQ-08 | Konkreter Technologie-Stack Website Engine | Lieferzeit, Portabilität | P14, P15 |
-| OQ-09 | KI-Modelle/Skills Art Direction & QA; Kosten 6 vs. 18 Ansichten | Akquisekosten | **P7B**, [P4B.7–P4B.8](concept/P4B-Skills.md) — Methode beschlossen, Zahlen OFFEN |
-| OQ-10 | Technische Struktur Design-/Business-/Technikprofil und Projektgedächtnis | Wiederverwendung, Ablöse | [P4B.10](concept/P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) acht **fachliche** Bereiche **beschlossen**; Speicherarchitektur **OFFEN** |
+| OQ-08 | Konkreter Technologie-Stack Website Engine | Lieferzeit, Portabilität | [P6.8](concept/P6-KI-Rollen.md#p68--website-developer-und-technical-brief) **OFFEN**; P14, P15 |
+| OQ-09 | KI-Modelle/Skills Art Direction & QA; Kosten 6 vs. 18 Ansichten | Akquisekosten | **P7A/P7B**, [P4B.7–P4B.8](concept/P4B-Skills.md), [P6.9](concept/P6-KI-Rollen.md#p69--unabhängige-qa) — Methode beschlossen, Anbieterwahl **OFFEN** |
+| OQ-10 | Technische Struktur Design-/Business-/Technikprofil und Projektgedächtnis | Wiederverwendung, Ablöse | [P4B.10](concept/P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis), [P6.17](concept/P6-KI-Rollen.md#p617--recherche-und-research-brief) vier Briefs **beschlossen**; Speicherarchitektur **OFFEN** |
 | OQ-11 | SEO/Statistik „Basis vs. erweitert“ nach P4.10 | Missverständnisse im Vertrieb | P2.2-Nacharbeit, P10 Pricebook-Texte |
 | OQ-12 | Erneute Gratisgeneration nach 90 Tagen (Interessent) | Missbrauch vs. Conversion | P4.7.1, Owner-Entscheid |
 | OQ-13 | Logo 49,90 € / 3 Entwürfe — finale Freischaltung | Recht, Marge | P3.6, P11 |
 | OQ-14 | Löschkonzept nach 90 Tagen post-Kündigung | DSGVO, Kundenwunsch | [P0B.11](foundation/GRUNDLAGEN.md#p0b11--aufbewahrung); [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) **keine** pauschale Tag-90-Löschung ableiten; P9, P12 |
-| OQ-15 | Automatisierungsquote Support | Personalbedarf | P6, P13 |
+| OQ-15 | Automatisierungsquote Support | Personalbedarf | Rahmen [P6.20](concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert); Zielquoten **OFFEN**; P13 |
 | OQ-16 | Export/Ablöse: Formulare, Live-Kataloge, externe Anbindungen | Ablöse-Umsatz, Streit | **P4.13** Rahmen beschlossen; Details P8/P12/P14 |
 | OQ-17 | Versionsverwaltung: technische Betriebsdetails | Incidents, Kosten | **P4.12** beschlossen; [P5.13](concept/P5-Aenderungen.md#p513--änderungsverlauf-und-rücknahme) Rücknahme vs. Neuarbeit **OFFEN**; Feintuning P9/P10 |
-| OQ-18 | Endgültige Auswahl und Lizenzfreigabe **einzelner** externer Skill-Kandidaten | Compliance | [P4B.3](concept/P4B-Skills.md#p4b3--externe-skills) Rahmen **beschlossen**; Auswahl **OFFEN** |
+| OQ-18 | Endgültige Auswahl und Lizenzfreigabe **einzelner** externer Skill-Kandidaten | Compliance | [P4B.3](concept/P4B-Skills.md#p4b3--externe-skills), [P6.18/P7A](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) Rahmen **beschlossen**; Auswahl **OFFEN** |
 | OQ-19 | Auth-Anbieter Registrierung/Verifizierung | Sicherheit, Kosten | P9, P12; [P0B.4](foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) |
 | OQ-20 | Zahlungsanbieter, Steuern, Jahresabo-Erstattung | Cashflow, Recht | P11, P2.7 |
-| OQ-21 | Detailregel Zielkosten vs. harte Obergrenze bei KI-Erstellung | Marge vs. Qualität | [P4B.15](concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams), **P7B** |
+| OQ-21 | Detailregel Zielkosten vs. harte Obergrenze bei KI-Erstellung | Marge vs. Qualität | [P4B.15](concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams), [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway), **P7/P7B** |
 | OQ-22 | Test Studio: Aufbewahrung/Löschung Testdaten und -artefakte | Datenschutz, Kosten | P7B, P12 |
 | OQ-23 | Gekaufte Restkontingente und Reservierungen über Vertragsende | Streit, Erwartung | [P5.5](concept/P5-Aenderungen.md#p55--nachbuchungen), [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) — **OFFEN** |
+| OQ-24 | Eigene Rolle **Content Specialist** vs. geteilte Content-Fähigkeit (Art Director/Developer) | Kosten, Qualität, Lokalisierung | [P6.1](concept/P6-KI-Rollen.md#p61--organisation), [P6.7](concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief) — Vergleich **P7B** |
+| OQ-25 | Konkrete AI-Gateway-Anbieter und Aggregatoren (z. B. OpenRouter) | Lock-in, Kosten | [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway) — **Kandidaten nur**; **P7/P7B** |
 
 ## Bekannte Konfliktprüfung
 

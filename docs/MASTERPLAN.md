@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P5.20 · **2026-12-24** · **zur Owner-Prüfung**
+**Stand:** P0B–P6.20 inkl. P6.19.1 · **2026-12-26** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -15,13 +15,16 @@
 | **P4** | Website Engine & Designqualität | **P4.1–P4.13** beschlossen (Konzeptdoku) |
 | **P4B** | Skills, KI-Teams, Test Studio, AI Center | **P4B.1–P4B.15** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P5** | Änderungen nach Bestellung & Vertragsende | **P5.1–P5.20** fachlich beschlossen; Umsetzung **OFFEN** |
+| **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
-| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Einplanung beschlossen** — [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen); **nicht gestartet** |
+| **P7** | Modelle & Kostenvergleich | Nächster Gesprächspunkt — **nicht gestartet** |
+| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten; **nach P7A** |
 | **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
 | **P12B** | Rechtstexte | Planung — siehe unten |
-| **P6–P16** | siehe Roadmap unten | SPÄTER |
+| **P7–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P6** — KI-Rollen und Governance (ergänzt P0B.7)
+**Nächster Gesprächspunkt:** **P7** — Modelle und Kostenvergleich · **P7A** (14 Punkte) vor **P7B**
 **Nicht automatisch starten** ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
@@ -36,13 +39,20 @@
 | [concept/P4-Website-Engine.md](concept/P4-Website-Engine.md) | P4.1–P4.13 |
 | [concept/P4B-Skills.md](concept/P4B-Skills.md) | P4B.1–P4B.15 inkl. Prüffälle PF-P4B |
 | [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
+| [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf) |
 
+## P7A · Evaluierung (Planung, vor P7B)
+
+**BESCHLOSSEN (Reihenfolge):** Vollständige Vorprüfung gemäß [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) — **14 Punkte** P7A.1–P7A.14 (Inventar, Lizenzen, DeerFlow, AutoGPT, ECC, GPT Researcher, Obsidian/Wissensarchitektur, Design-Skills, Abhängigkeiten, Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Testkandidaten). GitHub-**Kandidaten** sind **keine** Freigaben. **Keine** Skill-Installation aus dieser Doku.
+
+**Nicht automatisch starten** ohne Owner-Auftrag.
+
 ## P7B · Benchmarking (Planung)
 
-**Zweck:** Tatsächlichen Aufwand messen, **bevor** Produktionsbudgets final festgelegt werden ([P0B.13](foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung)).
+**Zweck:** Tatsächlichen Aufwand messen, **bevor** Produktionsbudgets final festgelegt werden ([P0B.13](foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung)). **Nach P7A** und Modellgespräch **P7**.
 
 Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung, Responsive, QA, Wiederholungen, Änderungen und Übersetzungen **getrennt** betrachten. Modell, Qualität, Kosten, Zeit, Fehlläufe, Ausreißer und Gesamtkosten je gewonnenem Kunden.
 
@@ -79,8 +89,8 @@ P0 Bestand → P0B Grundlagen
       → P4B Skills (P4B.1–P4B.15 beschlossen, Konzept)
       → P4C Kataloge
   → P5 Änderungen (P5.1–P5.20 beschlossen, Konzept)
-  → P6 KI-Rollen & Governance (ergänzt P0B.7)
-  → P7 Modelle & Kostenvergleich · P7B Benchmarking
+  → P6 KI-Rollen & Governance (P6.1–P6.20 beschlossen, Konzept)
+  → P7A Evaluierung · P7 Modelle & Kostenvergleich · P7B Benchmarking
   → P8 Hosting / Domains / Deployment · P8B Mail
   → P9 Backend / Daten
   → P10 Master Admin & Kundenportal
@@ -103,6 +113,7 @@ P0 Bestand → P0B Grundlagen
 | Versionen & Wiederherstellung | P4.12, [DEC-P4-12-001](decisions/REGISTER.md#dec-p4-12-001); Änderungshistorie P5.13 |
 | Ablöse & Export | P4.13, [DEC-P4-13-001](decisions/REGISTER.md#dec-p4-13-001); Vertragsende P5.20 |
 | Kontingente & Fair Use | P2.4, [P5](concept/P5-Aenderungen.md) |
+| KI-Rollen & Leitsatz | [P6](concept/P6-KI-Rollen.md), [P0B.7](foundation/GRUNDLAGEN.md#p0b7--ki-governance) |
 | Skills & Kontext | P4B, [DEC-P4B-1-001](decisions/REGISTER.md#dec-p4b-1-001) |
 | Portalbenutzer & Mailpreise | P2.12, P8B |
 | Akquise-Vorschau | P4.7.1, [DEC-P4-7-001](decisions/REGISTER.md#dec-p4-7-001) |
@@ -111,8 +122,8 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P5_20_CONSOLIDATION` (folgt auf PR #3) |
+| Dokumentations-Operation | `MAGICKS_P6_20_CONSOLIDATION` (folgt auf PR #4) |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-24 |
+| Entscheidungs-Snapshot | 2026-12-26 |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
