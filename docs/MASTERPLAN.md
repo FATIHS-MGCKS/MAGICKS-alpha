@@ -22,7 +22,7 @@
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten; **nach P7A** |
 | **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
 | **P12B** | Rechtstexte | Planung — siehe unten |
-| **P7–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
+| **P8–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
 **Nächster Gesprächspunkt:** **P7A** — Evaluierung (14 Punkte) vor **P7B**
 **Nicht automatisch starten** ohne neuen Owner-Auftrag.
@@ -91,7 +91,9 @@ P0 Bestand → P0B Grundlagen
       → P4C Kataloge
   → P5 Änderungen (P5.1–P5.20 beschlossen, Konzept)
   → P6 KI-Rollen & Governance (P6.1–P6.20 beschlossen, Konzept)
-  → P7A Evaluierung · P7 Modelle & Kostenvergleich · P7B Benchmarking
+  → P7 Modelle & Kostenvergleich (P7.1–P7.20 beschlossen, Konzept)
+  → P7A Evaluierung
+  → P7B Benchmarking
   → P8 Hosting / Domains / Deployment · P8B Mail
   → P9 Backend / Daten
   → P10 Master Admin & Kundenportal
