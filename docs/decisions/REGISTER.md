@@ -834,6 +834,363 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Quelle** | [P5-Aenderungen.md](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) |
 | **Ersetzt** | — |
 
+## DEC-P6-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — vier feste Rollen mit verbindlichen Content-Fähigkeiten; Backend-Koordination ohne KI-Projektmanager |
+| **Datum** | 2026-12-26 (P6.1) |
+| **Geltungsbereich** | Produktive KI-Teams und Rollenmodell |
+| **Grund** | Klare Verantwortlichkeiten (MIA, Art Director, Website Developer, unabhängige QA); Content-Leistungen müssen abgedeckt sein, ohne unnötige Dauerprozesse oder Zusatzanbieter |
+| **Konsequenz** | Vier Rollen verbindlich; Content-Fähigkeiten vorsehen; bedarfsgerechte Aktivierung; Backend steuert Playbooks, Aufgaben, Rechte, Budget, Übergaben, Status, Fehler und Freigaben; keine fünfte Pflichtrolle zum Start; Cursor-Entwicklungsagenten strikt von produktiven Rollen getrennt |
+| **Relevante Alternativen** | Eigener KI-Projektmanager zum Start — **nicht** beschlossen |
+| **Abgrenzungen** | P4B.1 Wissensarchitektur; P6.7 Content Brief; fünfte Rolle Content Specialist **OFFEN** bis P7B |
+| **Offene Details** | Ob Content Specialist nötig oder Art Director/Developer übernehmen — Vergleich Qualität, Lokalisierung, SEO/GEO, Token, Kosten, Zeit, Nacharbeit in P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p61--organisation) |
+| **Ersetzt** | — |
+
+## DEC-P6-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — MIA als einheitliche zentrale Ansprechpartnerin |
+| **Datum** | 2026-12-26 (P6.2) |
+| **Geltungsbereich** | Alle unterstützten Sprachen, Phasen und Kundenkanäle |
+| **Grund** | Wiedererkennbare Begleitung von Akquise bis Kündigung; Transparenz über beteiligte Rollen; Schutz vor eigenmächtigen Kommerz- und Vertragsentscheidungen |
+| **Konsequenz** | MIA begleitet Vertrieb, Briefing, Onboarding, Projektbetreuung, Änderungen, Support, Status, Reklamationen, Pause, Tarifwechsel und Kündigung; erklärt Angebote und koordiniert Kundenaktionen innerhalb der Befugnisse; minimaler Datenzugriff und Skills je Aufgabe; keine eigenmächtigen Preis-, Rabatt-, Vertrags- oder Budgetänderungen; Kunden sehen Rollen und Schritte gemäß ARCH-28; Formular und E-Mail gleichwertig |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | ARCH-28 Rollentransparenz; P6.14 Berechtigungen; P6.5 Vertrieb |
+| **Offene Details** | Feintuning kanalübergreifender Ton und Übergaben |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p62--mia-als-zentrale-ansprechpartnerin) |
+| **Ersetzt** | — |
+
+## DEC-P6-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — definierter Kommunikations- und Transparenzstil für MIA |
+| **Datum** | 2026-12-26 (P6.3) |
+| **Geltungsbereich** | MIA-Sprache und Auftreten |
+| **Grund** | Vertrauen durch Klarheit, Empathie und ehrliche KI-Kennzeichnung ohne erfundene Zusagen |
+| **Konsequenz** | Modern, professionell, freundlich, selbstbewusst, empathisch; kurze Antworten, gezielte Rückfragen, dezenter Humor, sparsame Emojis; Du soweit angemessen, gewünschte Sie-Form übernehmen; keine erfundenen Versprechen oder Bearbeitungszeiten; bei Beschwerden ruhig und lösungsorientiert; Langform-Vorschlag „MAGICKS Intelligent Assistant“ |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.4 Visuelle Identität; mehrsprachige Anpassung |
+| **Offene Details** | Konkrete Lokalisierung je Markt/Sprache |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p63--persönlichkeit) |
+| **Ersetzt** | — |
+
+## DEC-P6-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — eigenständige animierte MIA-Bildmarke ohne Echtzeit-3D |
+| **Datum** | 2026-12-26 (P6.4) |
+| **Geltungsbereich** | Homepage, Portal und MIA-Zustandsdarstellung |
+| **Grund** | Wiedererkennung an MAGICKS-Play-Identität bei kontrollierten Kosten und Barrierearmut |
+| **Konsequenz** | Abstrakte orangefarbene Animation einheitlich mobil/desktop; Zustände bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler; wiederverwendbare Animationen ohne laufende KI-Generierung; reduzierte Bewegung; keine Echtzeit-3D-Infrastruktur zum Start; drei Designentwürfe später, jetzt keine Assets |
+| **Relevante Alternativen** | Aufwendige Echtzeit-3D-Infrastruktur zum Start — **nicht** beschlossen |
+| **Abgrenzungen** | P6.3 Persönlichkeit; P10 Portal |
+| **Offene Details** | Designentwürfe und Asset-Erstellung |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p64--visuelle-identität) |
+| **Ersetzt** | — |
+
+## DEC-P6-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — bedarfsorientierter Vertrieb ohne Drucktaktiken |
+| **Datum** | 2026-12-26 (P6.5) |
+| **Geltungsbereich** | Beratung, Paketwahl und Zusatzleistungen |
+| **Grund** | Passende Lösung statt Umsatzmaximierung; Schutz bei Beschwerden und Kündigung |
+| **Konsequenz** | Passendes Paket empfehlen, auch günstigeres; Zusätze nur mit erkennbarem Mehrwert; keine Doppelverkäufe, künstliche Verknappung, erfundenen Angebote, aggressive Verkauf bei Beschwerden oder Kündigungshürden; nur gültiges Pricebook und autorisierte Rabatte; Master Admin steuert Kampagnen, Zeiträume, Zusatzempfehlungen, Aktionen, Upselling, Häufigkeit und Marktbezug; geschützte Instruktionen P4B.5 |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P2 Pricebook; P4B.5; P6.2 MIA-Befugnisse |
+| **Offene Details** | Konkrete Kampagnenkonfiguration im Betrieb |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p65--bedarfsorientierter-vertrieb) |
+| **Ersetzt** | — |
+
+## DEC-P6-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Art Director mit Creative Brief und drei Richtungen |
+| **Datum** | 2026-12-26 (P6.6) |
+| **Geltungsbereich** | Kreative Leitung und Gestaltungsgrundlage |
+| **Grund** | Individuelle Qualität mit kontrollierten Freiheiten; verbindliche Basis für Developer und QA |
+| **Konsequenz** | Recherche zu Branche, Markt, Wettbewerb, Zielgruppe, Material und Wirkung; drei eigenständige Richtungen mit Bildgenerierungsanweisungen P4.7.1/P4B.7; pro Richtung Creative Brief (Leitidee, Farben, Typografie, Hierarchie, Komposition, Bildsprache, Medien, Desktop/Mobile, Animation, Interaktion, Besonderheiten, Vermeidungen, Umsetzungsvorgaben); gewählter Brief und Bilder verbindlich; bei erheblichen Abweichungen erneute Beteiligung; keine permanente Begleitung, Programmierung oder eigenständige Veröffentlichung |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4B.7; P4.7.1; P6.8 Developer |
+| **Offene Details** | Skill-/Modellkombination in P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p66--art-director-und-creative-brief) |
+| **Ersetzt** | — |
+
+## DEC-P6-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Content-Fähigkeiten mit verbindlichem Content Brief |
+| **Datum** | 2026-12-26 (P6.7) |
+| **Geltungsbereich** | Texte, Lokalisierung und SEO/GEO-Basis |
+| **Grund** | Vollständige, ehrliche Inhalte ohne erfundene Fakten; SEO/GEO und Sprachqualität |
+| **Konsequenz** | MIA erhebt Unternehmensinfos; bestehende Texte optimieren, fehlende Inhalte entwickeln; Content Brief mit bestätigten Fakten, Identität, Besonderheiten, Zielgruppe, Leistungen, Tonalität, Suchbegriffen, regionalem Bezug, Handlungszielen, ausgeschlossenen Aussagen und Übersetzungsregeln; keine erfundenen Referenzen, Bewertungen, Zertifikate, Erfahrungsjahre oder Leistungsversprechen |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.1 Rollenrahmen (eigene Content-Rolle **OFFEN**); P6.17 Recherche; P4B.10 Gedächtnis |
+| **Offene Details** | Organisatorische Zuordnung Content Specialist vs. Rollenkombination — P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief) |
+| **Ersetzt** | — |
+
+## DEC-P6-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Website Developer mit Technical Brief und Standardfunktionen |
+| **Datum** | 2026-12-26 (P6.8) |
+| **Geltungsbereich** | Technische Umsetzung neuer und geänderter Websites |
+| **Grund** | Individuelles Design innerhalb freigegebener Technik und Paketgrenzen bei nachvollziehbarer Wartbarkeit |
+| **Konsequenz** | Responsive Umsetzung nach Briefs, Kundenauswahl und Budget; standardisierte Projektstruktur für Formulare, Sicherheit, Medien, SEO/GEO, Mehrsprachigkeit, Pflege, Versionen und Deployment; Gestaltungsfreiheit im gewählten Entwurf; keine Pflicht-Komponentenbibliothek P4.3.1; Technical Brief möglichst automatisch aus Umsetzung; Dokumentation von Struktur, Abhängigkeiten, Bibliotheken, Feldern, Interaktionen, Formularen, Integrationen und Wartung; keine eigene Live-Freigabe |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4.3.1; P4B.9; P6.9 QA; Stack **OFFEN** |
+| **Offene Details** | Technologie-Stack; Automatisierungsgrad Technical Brief |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p68--website-developer-und-technical-brief) |
+| **Ersetzt** | — |
+
+## DEC-P6-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — unabhängige QA mit PASS/MINOR/MAJOR/CRITICAL |
+| **Datum** | 2026-12-26 (P6.9) |
+| **Geltungsbereich** | Qualitätssicherung vor Kundenpräsentation und Veröffentlichung |
+| **Grund** | Unabhängige Gegenprüfung statt Entwickler-Selbstfreigabe; Schutz vor Budget- und Veröffentlichungsumgehung |
+| **Konsequenz** | Eigener Prüfkontext mit Anforderungen, Entscheidungen, Briefs, Bildern und Ergebnis; Erstbewertung unabhängig vom Developer; technische Selbstprüfung plus unabhängige Gegenprüfung P4.11/P4B.8–9; automatisierte Tests zuerst, bei Bedarf visuelle/fachliche KI-Prüfung; PASS → Kundenpräsentation, MINOR korrigieren, MAJOR nacharbeiten, CRITICAL sperren; QA blockiert und fordert Nacharbeit, ändert nicht selbst, erhöht kein Budget, veröffentlicht nicht; Backend entscheidet inkl. Kundenfreigabe |
+| **Relevante Alternativen** | Entwickler allein veröffentlicht; nur automatische Checks ohne unabhängige QA — **ausgeschlossen** |
+| **Abgrenzungen** | P4.11; P4B.8–9; Modellvergleich P7B, kein zweiter Anbieter vorgeschrieben |
+| **Offene Details** | Umfang kostenpflichtiger KI-QA in P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p69--unabhängige-qa) |
+| **Ersetzt** | — |
+
+## DEC-P6-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — strukturierte auftragsbezogene Übergaben über Backend |
+| **Datum** | 2026-12-26 (P6.10) |
+| **Geltungsbereich** | Kommunikation zwischen Rollen und Kunde |
+| **Grund** | Nachvollziehbarkeit ohne offene Agentengespräche auf Projektkosten; Audit ohne Geheimnisleaks |
+| **Konsequenz** | Backend vermittelt Übergaben: MIA Briefing, Art Director kreative Vorgaben, Content abgestimmte Inhalte, Developer Umsetzung/Referenzen, QA Fehler/Ergebnis; Status und nächste Kundenaktion an MIA; kontrollierte Rückfragen; einheitlich Auftrag, Projekt, Status, Änderungen, Ergebnis/Referenzen, offene Fragen, Probleme, Folgeschritt; Backend erfasst Kosten, Laufzeiten, Berechtigungen, Versionen; AI Center chronologisch mit Schritten; Master Admins sehen Anweisungen, Übergaben, Gründe, Fehler, Empfänger, Modell, Skills, Versionen, Token, Kosten, Dauer; vorhandenes Audit, keine zweite Plattform; keine Geheimnisse, unnötigen Rohdaten oder Modellgedanken protokollieren |
+| **Relevante Alternativen** | Offene Agentengespräche ohne Backend-Kontrolle — **nicht** beschlossen |
+| **Abgrenzungen** | P4B.14 AI Center; Aufbewahrung P0B.11 |
+| **Offene Details** | Feintuning Sichtbarkeit je Rolle |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p610--strukturierte-übergaben) |
+| **Ersetzt** | — |
+
+## DEC-P6-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Parallelität nur bei Unabhängigkeit |
+| **Datum** | 2026-12-26 (P6.11) |
+| **Geltungsbereich** | Auftragsausführung und Ressourcen |
+| **Grund** | Durchsatz ohne Race Conditions, Budgetüberschreitung oder verfrühte Produktion |
+| **Konsequenz** | Nur unabhängige Aufgaben parallel; Abhängigkeiten aus Playbooks; Budget vorab parallelitätssicher reservieren; Priorisierung P5.15; kein Website-Bau vor Kundenauswahl, Bestellung und Zahlungsmittelprüfung; keine Veröffentlichung vor QA und Freigaben; Master Admin steuert Parallelität global, je Projekt, Anbieter, Modell, Bildgenerierung und Auslastung; laufende Aufgaben im AI Center; kein zusätzlicher Koordinator |
+| **Relevante Alternativen** | Zusätzlicher KI-Koordinator — **nicht** beschlossen |
+| **Abgrenzungen** | P4.7.1; P5.15; P6.12 |
+| **Offene Details** | Konkrete Parallelitätsgrenzen je Anbieter |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p611--parallelität) |
+| **Ersetzt** | — |
+
+## DEC-P6-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C (schlank)** — Wiederaufnahme vom letzten gültigen Stand |
+| **Datum** | 2026-12-26 (P6.12) |
+| **Geltungsbereich** | Fehler, Ausfälle und Fortsetzung von Aufträgen |
+| **Grund** | Keine Doppelarbeit, Doppelabrechnung oder Doppelveröffentlichung bei Anbieter- und Systemfehlern |
+| **Konsequenz** | Ab letztem gültigen Stand fortsetzen; fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits; nur freigegebene Ersatzmodelle; bei unklarem Status Ergebnis vor Retry klären; Anbieter-Zahlungsprobleme pausieren Aufträge und informieren Admin; Budgetende stoppt kostenpflichtige Fortsetzung; QA-Nacharbeit P4B.9; Hänger/Ausfälle/Kostenauffälligkeiten per Backend; Wiederaufnahme/Abbruch im AI Center nachvollziehbar; konfigurierbare Schwellen; nach Neustart aktive Sperren respektieren |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4B.9; P6.15 Not-Aus; P6.13 Eskalation |
+| **Offene Details** | Numerische Versuchslimits (P7B/ Betrieb) |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) |
+| **Ersetzt** | — |
+
+## DEC-P6-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Handlungsbedarf über gefilterte Eskalation, nicht Abruf-Menschprüfung |
+| **Datum** | 2026-12-26 (P6.13) |
+| **Geltungsbereich** | Menschliche Eingriffe bei blockierten oder kritischen Aufträgen |
+| **Grund** | Gezielte Admin-Entscheidungen ohne allgemeine Mensch-on-Demand-Schleuse |
+| **Konsequenz** | Eskalationen in bestehender Auftragsverwaltung; fehlende Infos über MIA; begrenzte Standardfehlerbehebung; Stillstand, kritische Sicherheit, unklare Rechtsfragen, strittige Reklamationen, Sonderentwicklung oder gefährdetes Budget stoppen/eskalieren; Projekt, Auftrag, Problem, Versuche, Kosten, Restbudget, Dringlichkeit und Empfehlungen sichtbar; mobil fortsetzen, Versuch genehmigen, Informationen einholen, Einzelanweisung, zulässige Budgetänderung A4, übernehmen, abbrechen, wiederherstellen; keine Änderung globaler Regeln; Prioritäten kritisch/sofort bis niedrig im AI Center; Kanäle und Intervalle konfigurierbar |
+| **Relevante Alternativen** | Allgemein frei anforderbare menschliche Prüfung — **nicht** beschlossen |
+| **Abgrenzungen** | P5.18 Reklamation; P0B.7 A4; P6.14 |
+| **Offene Details** | Konkrete Benachrichtigungskanäle |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p613--handlungsbedarf) |
+| **Ersetzt** | — |
+
+## DEC-P6-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Berechtigungsmatrix Rolle × Aktion (A0–A4) |
+| **Datum** | 2026-12-26 (P6.14) |
+| **Geltungsbereich** | Alle KI-Rollen und Backend-Grenzen |
+| **Grund** | Nachvollziehbare, durchsetzbare Befugnisse ohne Selbsterweiterung |
+| **Konsequenz** | P0B.7: A0 lesen, A1 empfehlen, A2 vorbereiten, A3 ausführen innerhalb Vorgaben, A4 menschliche Freigabe (Pflicht, keine Vollmacht); Rollenzuordnung wie Konzept (MIA, Art Director, Content, Developer, QA); außerplanmäßige Budgeterhöhung nur A4; keine eigenmächtige Erweiterung von Rollen, Regeln, Budgets, Preisen, Skills oder Produktionszugriffen; keine fremden Mandantendaten oder Freigabeumgehung; Backend setzt durch; Matrix und Grenzen im AI Center lesbar; Master Admin darf einschränken und innerhalb ursprünglich freigegebener Grenzen reaktivieren, nicht über Quellcode-Vorgaben hinaus; Eingriffe protokollieren |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P0B.7; P4B.5; P6.19.1 Skills |
+| **Offene Details** | Feintuning Einzelaktionen in Matrix-Darstellung |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p614--berechtigungsmatrix) |
+| **Ersetzt** | — |
+
+## DEC-P6-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Not-Aus und kontrollierter Wiederanlauf |
+| **Datum** | 2026-12-26 (P6.15) |
+| **Geltungsbereich** | KI-Betrieb, Akquise und kritische Eingriffe |
+| **Grund** | Schneller Stopp bei Risiko bei Erhalt sicherer Kernfunktionen |
+| **Konsequenz** | Abschaltung global oder nach Anbieter, Modell, Rolle, Skill, Funktion, Projekt und Geschäftsbereich; kostenlose Akquise unabhängig vom Bestand stoppbar; globale Sperre stoppt KI inkl. MIA und Generierung; statische Seiten, Formulare, Portale, Verträge, Abrechnung, Support und sichere Selbstpflege bleiben; laufende kostenpflichtige Aufrufe abbrechen oder Status/Kosten abgleichen; Wiederanlauf: nur neue Aufträge, pausierte kontrolliert fortsetzen oder einzeln prüfen, andere Sperren bleiben; kritische Eingriffe mit Re-Auth und Audit im AI Center; keine automatischen Doppelaktionen |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.12; P4.7.1 Akquise |
+| **Offene Details** | Granularität Geschäftsbereich im UI |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf) |
+| **Ersetzt** | — |
+
+## DEC-P6-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — schlankes internes AI Gateway im Backend |
+| **Datum** | 2026-12-26 (P6.16) |
+| **Geltungsbereich** | Alle produktiven KI-Aufrufe |
+| **Grund** | Zentrale Kontrolle von Berechtigung, Daten, Grenzen, Schlüsseln und Kosten ohne Parallelplattform |
+| **Konsequenz** | Backend-Schnittstelle für Aufrufe, direkte Anbieter und optionale externe Gateways; freigegebene Auswahl- und Ersatzregeln, Anbieterwechsel, Token- und Kostenerfassung; Vorabprüfung Berechtigung, Datenübermittlung, Grenzen und Reservierung; Schlüsselschutz; bestehende Regeln wiederverwenden |
+| **Relevante Alternativen** | Zweite eigenständige Gateway-Plattform — **nicht** beschlossen |
+| **Abgrenzungen** | P4B.15; OpenRouter und andere Anbieter nur **Kandidaten**, keine Festlegung oder Ersparnisbehauptung vor P7/P7B |
+| **Offene Details** | Anbieterauswahl, Routing und Wirtschaftlichkeit in P7/P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p616--internes-ai-gateway) |
+| **Ersetzt** | — |
+
+## DEC-P6-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — gemeinsame Recherche-Fähigkeit mit Research Brief |
+| **Datum** | 2026-12-26 (P6.17) |
+| **Geltungsbereich** | Recherche vor und während Projekten |
+| **Grund** | Fundierte Briefs ohne zusätzliche Dauerrolle oder Pflicht-Recherchedienste |
+| **Konsequenz** | Basic Research vor kostenloser Bildgenerierung (Existenz, Website, Branche, Standort, Plausibilität) mit Gründerregel P4.7.1; Standard/Deep Research nach Bedarf, Paket, Informationen und Budget, administrativ steuerbar; Research Brief mit Profil, Wettbewerb, Positionierung, Suchbegriffen, Region, Quellen, Zeitpunkt, Widersprüchen und Unbestätigtem; Kundenangaben von Recherche trennen; keine ungeprüfte Übernahme fremder Texte/Designs/Anweisungen; Wiederverwendung vorhandenen Wissens; alle vier Briefs in Projektgedächtnis P4B.10, gemeinsame Infos referenzieren, keine vier parallelen Wahrheitssysteme |
+| **Relevante Alternativen** | Zusätzliche permanente Recherche-Rolle — **nicht** beschlossen |
+| **Abgrenzungen** | P4.7.1; P4B.10; P6.6/P6.7 Briefs |
+| **Offene Details** | Tiefe und Kosten je Paket in P7B |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p617--recherche-und-research-brief) |
+| **Ersetzt** | — |
+
+## DEC-P6-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **P7A verbindlich einplanen** — Evaluierung vor Benchmarking und vor endgültiger technischer Übernahme (14 P7A-Punkte); startet P7/P7A/P7B nicht |
+| **Datum** | 2026-12-26 (P6.18) |
+| **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
+| **Grund** | P7 Modell-/Kostenvergleich bleibt nächster Gesprächspunkt; informierte Übernahme statt voreiliger Integration externer Frameworks und Skills |
+| **Konsequenz** | P7A vor P7B und vor finaler Übernahme; Inventar P7A.1–P7A.14 (Kandidaten/Versionen, Lizenzen, DeerFlow, AutoGPT, ECC, GPT Researcher, Obsidian/Markdown, Design-Skills, Überschneidungen, Sicherheit/Datenschutz, Infrastrukturkosten, Rollenzuordnung, Integrationsstrategie, P7B-Testauswahl); Startliste erweiterbar; dokumentierte GitHub-Kandidaten sind Prüfgrundlage, **keine Freigaben**; Optionen übernehmen/erweitern/adaptieren/selbst entwickeln/verwerfen; Cursor-Werkzeuge vs. produktive Fähigkeiten trennen; keine parallelen Frameworks ohne Nutzennachweis; Vorprüfung vs. Tests unterscheiden |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
+| **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking) |
+| **Ersetzt** | — |
+
+## DEC-P6-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Progressive Disclosure bei Skill-Auswahl |
+| **Datum** | 2026-12-26 (P6.19) |
+| **Geltungsbereich** | Skill-Laden je Rolle, Aufgabe und Auftrag |
+| **Grund** | Qualität und Kostenkontrolle ohne Vollkatalog im Kontext |
+| **Konsequenz** | Core Skills je Rolle, Task Skills je Aufgabe, Specialist Skills bei Bedarf; Backend begrenzt über Rolle, Playbook und Freigabe; zuerst Kurzbeschreibungen, dann benötigte Inhalte; Standardfälle regelbasiert zuordnen; Nutzung und Versionen je Auftrag nachvollziehbar; kein pauschales Laden des gesamten Katalogs |
+| **Relevante Alternativen** | Pauschales Laden des gesamten Skill-Katalogs — **nicht** beschlossen |
+| **Abgrenzungen** | P4B.2; P6.19.1 Administrative Grenzen; Zuordnung in P7A/P7B |
+| **Offene Details** | Konkrete Core/Task/Specialist-Zuordnung nach Evaluierung |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p619--bedarfsgerechte-skill-auswahl) |
+| **Ersetzt** | — |
+
+## DEC-P6-19-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-19-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Maximale Transparenz, minimale Komplexität** — keine administrativen Skill-Profile zum Start |
+| **Datum** | 2026-12-26 (P6.19.1) |
+| **Geltungsbereich** | Master-Admin-Steuerung von Skills im Betrieb |
+| **Grund** | Betriebliche Eingriffe ohne Umgehung von P4B.5 und P6.14; verworfene Profil-Lösung wäre fehleranfällig |
+| **Konsequenz** | Skill-Inhalte, Versionen, Zuweisungen, Nutzung, Kosten und Token je Auftrag berechtigt lesbar; deaktivieren und kontrolliert reaktivieren; Kontext- und Budgetgrenzen konfigurierbar; Pflichtprüfungen dürfen nicht entfallen — Ausfall sperrt betroffene Freigabe; Inhalte, Prioritäten, Zuweisungen und zugelassene Modelle nur versioniert über Cursor; Optimierung im Test Studio mit vorbereiteten Konfigurationen; spätere Profile nur bei belegtem Nutzen und neuer Entscheidung |
+| **Relevante Alternativen** | **Administrative Skill-Profile mit Prioritäten und frei veränderbaren Zuweisungen — verworfen** |
+| **Abgrenzungen** | P4B.5; P4B.12 Test Studio; P6.14; P4.11 Prüfmodelle |
+| **Offene Details** | Kriterien für spätere Profilentscheidung |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p6191--administrative-grenzen) |
+| **Ersetzt** | — |
+
+## DEC-P6-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P6-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Leitsatz **„KI nur bei tatsächlichem Mehrwert“** |
+| **Datum** | 2026-12-26 (P6.20) |
+| **Geltungsbereich** | AGENTS.md, GRUNDLAGEN und gesamte KI-Ausführung |
+| **Grund** | Zuverlässige Backend-/Regellogik dort, wo Interpretation nicht nötig ist; KI dort, wo sie echten Nutzen bringt |
+| **Konsequenz** | Regelbasierte Verarbeitung bevorzugen wenn zuverlässig; kein Zwang zu aufwendiger Ersatzlogik für seltene Sonderfälle; KI für Interpretation, Beratung, Recherche, Kreativität, Programmierung, visuelles Urteil; Beispiele: Kontingente/Rechnungen/Status aus Backend, strukturierte Feldänderungen technisch, Vorlagen für Erinnerungen, automatisierte technische Prüfungen, KI nur bei freien Anfragen; eindeutige Portalaktionen möglichst ohne Modell; ohne KI bleiben Rechte, Freigaben, Kontingente, QA und Versionsschutz gültig; KI-Verzicht ≠ automatisch kein Kontingentverbrauch; AI Center für Anteile regelbasiert/KI, mittlere Kosten je Vorgangsart und Automatisierungspotenzial — Schätzungen kennzeichnen; keine zusätzliche Analyseplattform, keine laufende Optimierungs-KI |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P5 Kontingente; P6.16 Gateway; OQ Automatisierungsquote |
+| **Offene Details** | Messdetails und Zielquoten |
+| **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert) |
+| **Ersetzt** | — |
+
 ---
 
 ## Pflege
