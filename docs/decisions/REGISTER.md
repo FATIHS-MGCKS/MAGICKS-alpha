@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P4B.15 · **2026-12-23** (P4B.3–P4B.15 Konsolidierung)
+**Stand:** Konzept P0B–P7.20 · **2026-12-26** (P7.1–P7.20 Konsolidierung)
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1189,6 +1189,348 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | P5 Kontingente; P6.16 Gateway; OQ Automatisierungsquote |
 | **Offene Details** | Messdetails und Zielquoten |
 | **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert) |
+| **Ersetzt** | — |
+
+---
+
+## DEC-P7-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — regelbasierte Gateway-Auswahl ohne Auswahlagent |
+| **Datum** | 2026-12-26 (P7.1) |
+| **Geltungsbereich** | Internes AI Gateway und Master-Admin-Nachverfolgung |
+| **Grund** | Vorhersehbare Kosten und Qualität; kein zusätzlicher Agent für Modellwahl |
+| **Konsequenz** | Auswahl nach Aufgabe, Qualität, Freigabe und Budget; regelbasiert bevorzugt, sonst günstigstes ausreichendes Modell; Haupt-/Ersatzmodelle erst nach P7B; vollständige protokollierte Sicht je Aufruf ohne pauschale Rohspeicherung; fehlende Messwerte kennzeichnen; P0B für Zugriff und Löschung |
+| **Relevante Alternativen** | Separater Auswahlagent — **nicht** beschlossen |
+| **Abgrenzungen** | P6.16 Gateway; P6.20 Mehrwert; P7B Modellzuordnung |
+| **Offene Details** | Finale Haupt-/Ersatzzuordnung nach P7B |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p71--modellstrategie) |
+| **Ersetzt** | — |
+
+## DEC-P7-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — schlanke Gateway-Schnittstelle, direkte APIs und optionale Aggregatoren |
+| **Datum** | 2026-12-26 (P7.2) |
+| **Geltungsbereich** | Alle produktiven KI-Aufrufe |
+| **Grund** | Einheitliche Messung, Sicherheit und Budgetgrenzen unabhängig vom Bezugsweg |
+| **Konsequenz** | Agenten nur über Gateway; gleiche Messung/Grenzen für Direkt- und Aggregatorwege; nur benötigte Anbindungen; OpenRouter Kandidat ohne Freigabe; Umfang nach P7A/P7B |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.16; OQ-25 Anbieterwahl **OFFEN** |
+| **Offene Details** | Konkrete Bezugswege nach Evaluierung |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie) |
+| **Ersetzt** | — |
+
+## DEC-P7-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Modellverwaltung im Master Admin mit Versionierung, Teststudio und Git-Grenzen |
+| **Datum** | 2026-12-26 (P7.3) |
+| **Geltungsbereich** | Modellkatalog, Zuordnungen, Test Studio |
+| **Grund** | Operative Steuerung ohne unkontrollierte Produktivänderungen |
+| **Konsequenz** | Modelle/Preise einsehen; Kalkulationspreise pflegen; Zuordnungen/Ersatz zuweisen, deaktivieren, zurücksetzen; produktive Änderungen versionieren/rückgängig; keine Auto-Übernahme; neue Integrationen/Sicherheitsregeln/Prompts/Skills nur Git/Cursor; P6.14 und P6.19.1 |
+| **Relevante Alternativen** | UI-editierbare Sicherheitsregeln — **verworfen** |
+| **Abgrenzungen** | P4B.5; P6.19.1 |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung) |
+| **Ersetzt** | — |
+
+## DEC-P7-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Economy, Standard, Premium, Spezial; Aufgabe bestimmt Qualität |
+| **Datum** | 2026-12-26 (P7.4) |
+| **Geltungsbereich** | Modellklassen und Paketgrenzen |
+| **Grund** | Kostenorientierung ohne starre Rollenbindung |
+| **Konsequenz** | Vier Klassen + Spezialmedien; regelbasiert ohne KI möglich; Paket/Budget begrenzen Umfang; Premium auch bei ONE wenn begründet |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P2 Pakete; P7.5 Eskalation |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p74--modellklassen) |
+| **Ersetzt** | — |
+
+## DEC-P7-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — begrenzte Eskalation mit Budgetprüfung und menschlicher Eskalation |
+| **Datum** | 2026-12-26 (P7.5) |
+| **Geltungsbereich** | Wiederholungen und Modellwechsel je Auftrag |
+| **Grund** | Qualität ohne unkontrollierte Mehrkosten |
+| **Konsequenz** | Kleine Fehler gleiche Klasse; wiederholtes Scheitern höher; schwierige Aufgaben passend starten; MIA-Rückfragen; P7.18 bei Technik; Budget vor jedem kostenpflichtigen Versuch; Teilschritte erhalten; kritische Mängel blockieren; Grenzstop mit zentraler Eskalation; Admin konfiguriert innerhalb Schutzgrenzen |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P7.18; P6.13 Handlungsbedarf |
+| **Offene Details** | Zahlen nach P7B |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p75--modelleskalation) |
+| **Ersetzt** | — |
+
+## DEC-P7-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — bedarfsgerechtes Kontextladen, Prompt Caching mit Nachweis |
+| **Datum** | 2026-12-26 (P7.6) |
+| **Geltungsbereich** | Kontext und Skills je Auftrag |
+| **Grund** | Token- und Kosteneffizienz ohne zusätzliches Memory-System |
+| **Konsequenz** | Core/Task/Specialist Skills; relevante Ausschnitte; gezieltes Nachladen; Caching nur wirtschaftlich und zulässig; belegbare Einsparungen messen |
+| **Relevante Alternativen** | Separates Memory-System — **nicht** zum Start |
+| **Abgrenzungen** | P6.19; P4B.10; OQ-10 Speicher **OFFEN** |
+| **Offene Details** | Technische Projektgedächtnis-Struktur |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p76--kontextmanagement) |
+| **Ersetzt** | — |
+
+## DEC-P7-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — P2-Budgetrahmen mit geschützten Reserven und ohne Auto-Erhöhung |
+| **Datum** | 2026-12-26 (P7.7) |
+| **Geltungsbereich** | Erstellungsbudgets je Paket |
+| **Grund** | Wirtschaftlichkeit bei planbarer Qualitätssicherung |
+| **Konsequenz** | 5/10/20 Ziel und 10/20/35 harte Obergrenzen; geschützte QA-/Korrekturreserven; nur freie Mittel umverteilen; Eskalation vor Grenze; Akquise getrennt; Budget kein Verbrauchsziel; BUSINESS-Beispiel nur Illustration |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P2; P4B.15; OQ-21 Detail **OFFEN** |
+| **Offene Details** | Kalibrierung P7B; Ziel vs. harte Obergrenze |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p77--budgetverteilung) |
+| **Ersetzt** | — |
+
+## DEC-P7-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — regelbasierte Frühwarnung und abgestufte Limits |
+| **Datum** | 2026-12-26 (P7.8) |
+| **Geltungsbereich** | Kostenüberwachung und Ausgabenstopps |
+| **Grund** | Frühzeitige Kontrolle ohne Stilllegung der Live-Seiten |
+| **Konsequenz** | Überwachung auf mehreren Ebenen; konfigurierbare Schwellen; Not-Aus/Eskalation wiederverwenden; optionale Arbeit begrenzen; 70/85/95/100 nur Planwerte; keine Auto-Erhöhung |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.15; OQ-06 Fair-Use-Zahlen **P7B** |
+| **Offene Details** | Produktive Schwellen nach P7B |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p78--frühwarnung) |
+| **Ersetzt** | — |
+
+## DEC-P7-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Deckungsbeitragsansicht ohne Vollkosten und ohne Auto-Kommerz |
+| **Datum** | 2026-12-26 (P7.9) |
+| **Geltungsbereich** | Master-Admin-Wirtschaftlichkeit |
+| **Grund** | Steuerung ohne automatische Preis-/Vertragsänderungen |
+| **Konsequenz** | Abrechnung + Gateway; getrennte Einmal-/laufende Kosten; Schätzungen kennzeichnen; erfolglose Akquise separat; Monats- und Kumulationsansichten |
+| **Relevante Alternativen** | Vollkostenrechnung — **nicht** beschlossen |
+| **Abgrenzungen** | P2 Umsatz; P7.15 Bild-KPIs |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p79--deckungsbeitrag) |
+| **Ersetzt** | — |
+
+## DEC-P7-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — regelbasierte Modellüberwachung ohne Auto-Produktivwechsel |
+| **Datum** | 2026-12-26 (P7.10) |
+| **Geltungsbereich** | Betriebsauswertung und Teststudio |
+| **Grund** | Kontinuierliche Verbesserung ohne Hintergrund-KI-Kosten |
+| **Konsequenz** | Auswertung vorhandener Daten; Hinweise im Gateway; manuelle Kandidaten; kein Überwachungsagent; Maßstab Kosten je erfolgreicher Aufgabe inkl. Fehlversuche |
+| **Relevante Alternativen** | Permanente bezahlte Hintergrundtests — **nicht** |
+| **Abgrenzungen** | P7.3 Teststudio; P7B |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung) |
+| **Ersetzt** | — |
+
+## DEC-P7-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — dokumentierte Modellversionen, kein Auto-Upgrade |
+| **Datum** | 2026-12-26 (P7.11) |
+| **Geltungsbereich** | Laufende Projekte und Modelllebenszyklus |
+| **Grund** | Stabilität und nachvollziehbare Builds |
+| **Konsequenz** | Konkrete Versionen je Auftrag; Teststudio für neue Versionen; Warnung vor Abschaltung; Rückkehr nur zu zulässigen Versionen |
+| **Relevante Alternativen** | Zusätzliche Versionsplattform — **nicht** |
+| **Abgrenzungen** | P4.12 Versionierung Website |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p711--modellversionierung) |
+| **Ersetzt** | — |
+
+## DEC-P7-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Datenminimierung und Wegeprüfung vor jeder Übermittlung |
+| **Datum** | 2026-12-26 (P7.12) |
+| **Geltungsbereich** | Gateway-Datenflüsse und Ersatzwege |
+| **Grund** | DSGVO und Geheimnisschutz bei austauschbaren Anbietern |
+| **Konsequenz** | P0B-Klassen; keine Secrets an Modelle; Ersatzwege/Aggregatoren gleiche Regeln; Admin darf verschärfen |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P0B.3/7; P7.17 Schlüssel |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p712--datenklassen-und-zulässige-wege) |
+| **Ersetzt** | — |
+
+## DEC-P7-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Start mit externen APIs; Self-Hosting nur bei Bedarf |
+| **Datum** | 2026-12-26 (P7.13) |
+| **Geltungsbereich** | Infrastruktur und Modellhosting |
+| **Grund** | Keine Vorabinvestition ohne nachgewiesenen Bedarf |
+| **Konsequenz** | Keine GPU-Infrastruktur zum Start; spätere Prüfung über Gateway; SYNQDRIVE/KVM 4 ausgeschlossen |
+| **Relevante Alternativen** | Eigene GPU zum Start — **nicht** |
+| **Abgrenzungen** | DEC-P0-001 KVM; P6.16 |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p713--self-hosting) |
+| **Ersetzt** | — |
+
+## DEC-P7-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Kandidatenkatalog mit P7A vor P7B |
+| **Datum** | 2026-12-26 (P7.14) |
+| **Geltungsbereich** | Anbieter- und Modellvorauswahl |
+| **Grund** | Strukturierte Evaluierung ohne vorzeitige Festlegung |
+| **Konsequenz** | Beispielhafte Anbieter ohne Rang; kostenfreie Vorprüfung; Benchmark P7B; 2–4 Kandidaten Planwert; Bildmodelle getrennt; Haupt/Ersatz nach P7B |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.18 P7A; OQ-09/18/25 **OFFEN** |
+| **Offene Details** | Konkrete Freigaben nach P7B |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog) |
+| **Ersetzt** | — |
+
+## DEC-P7-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — getrennte Bildbudgets und KPIs je gewonnenem Kunden |
+| **Datum** | 2026-12-26 (P7.15) |
+| **Geltungsbereich** | Bildkosten Akquise, Produktion, Einzelleistungen |
+| **Grund** | Akquisequalität und Wirtschaftlichkeit sichtbar machen |
+| **Konsequenz** | Getrennte Bewertung Vorschau/Produktion/Bearbeitung/Logo; Kundenmaterial nutzen; Kosten je Bild/Entwurf/Kunde; OQ-09 Ansichten **OFFEN**; Akquiseregeln unverändert |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4.7.1; P4B.7 |
+| **Offene Details** | 6 vs. 18 Ansichten |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p715--bildstrategie) |
+| **Ersetzt** | — |
+
+## DEC-P7-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — unabhängige QA mit risikogerechter Gegenprüfung |
+| **Datum** | 2026-12-26 (P7.16) |
+| **Geltungsbereich** | QA-Kosten und Modellwahl bei Prüfung |
+| **Grund** | Qualität und Unabhängigkeit auch unter Kostendruck |
+| **Konsequenz** | P4.11/P6.9; regelbasierte Tech-Checks; getrennte Kontexte; anderes Modell bei Erstellung wo sinnvoll; Desktop/Mobil-Render-Vergleich; kritische Befunde blockieren |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4B.8; P6.9 |
+| **Offene Details** | P7B Aufwandsvergleich |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p716--unabhängige-qa) |
+| **Ersetzt** | — |
+
+## DEC-P7-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Backend-Secrets ohne Dashboard-Klartext |
+| **Datum** | 2026-12-26 (P7.17) |
+| **Geltungsbereich** | API-Schlüssel und Verbindungsstatus |
+| **Grund** | Leak-Prävention in Code, Doku, Logs und Agentenkontext |
+| **Konsequenz** | Getrennte Umgebungen; Infrastruktur-Austausch; Status/Verbrauch im Admin; kostenpflichtige Tests nur mit Bestätigung; keine eigene Secret-UI |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P7.12; P0B Geheimnisse |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p717--api-schlüssel) |
+| **Ersetzt** | — |
+
+## DEC-P7-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Ausfallsicherheit mit Klärung vor Folgekosten |
+| **Datum** | 2026-12-26 (P7.18) |
+| **Geltungsbereich** | Fehler, Wiederholung, Ersatzwege |
+| **Grund** | Keine Doppelbelastung bei unklarem Status; Plattform ohne KI erreichbar |
+| **Konsequenz** | Begrenzte Retries; Warten bei Limits; Status klären; Sperren; nur freigegebene Ersatzwege nach Prüfung; P6-Mechanismen; KI-unabhängiger Basisbetrieb |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P6.12/15; P7.5 |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit) |
+| **Ersetzt** | — |
+
+## DEC-P7-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Einkaufspreise versioniert, getrennt vom Kunden-Pricebook |
+| **Datum** | 2026-12-26 (P7.19) |
+| **Geltungsbereich** | Kalkulation und Budgetprüfung |
+| **Grund** | Nachvollziehbare Margen ohne Auto-Tarifänderung |
+| **Konsequenz** | Preisschnittstellen + manuelle Pflege; historische Versionen; Schätzung vs. Abrechnung vergleichen; konservative Budgetprüfung bei Erhöhungen; kein Scraping |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P2 Kundenpreise; P7.7 Budget |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p719--einkaufspreise) |
+| **Ersetzt** | — |
+
+## DEC-P7-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **15 verbindliche Leitprinzipien** Modelle und Kosten |
+| **Datum** | 2026-12-26 (P7.20) |
+| **Geltungsbereich** | AGENTS.md, GRUNDLAGEN, Entwicklung und Betriebsplanung |
+| **Grund** | Einheitliche wirtschaftliche und sichere Modellführung neben ARCH-Prinzipien |
+| **Konsequenz** | 15 Prinzipien in GRUNDLAGEN und AGENTS verankert; ARCH-35 unverändert; kein Testgewinn allein produktiv; u. a. günstigstes ausreichendes Modell, Kontextminimierung, unabhängige QA, Nachvollziehbarkeit kostenpflichtiger Ausführung |
+| **Relevante Alternativen** | Parallele Governance — **verworfen** |
+| **Abgrenzungen** | P6.20; P0B.1 ARCH |
+| **Offene Details** | — |
+| **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p720--verbindliche-leitprinzipien) |
 | **Ersetzt** | — |
 
 ---

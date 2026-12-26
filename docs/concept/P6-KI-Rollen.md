@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) · Evaluierung **P7A** (Planung, nicht gestartet) · Benchmark **P7B** · Modellvergleich **P7** (nächster Gesprächspunkt nach P6-Freigabe).
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) · Evaluierung **P7A** (Planung, nicht gestartet) · Benchmark **P7B**.
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 

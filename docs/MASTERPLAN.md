@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P6.20 inkl. P6.19.1 · **2026-12-26** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **2026-12-26** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -17,14 +17,14 @@
 | **P5** | Änderungen nach Bestellung & Vertragsende | **P5.1–P5.20** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
+| **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** fachlich beschlossen; Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Einplanung beschlossen** — [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen); **nicht gestartet** |
-| **P7** | Modelle & Kostenvergleich | Nächster Gesprächspunkt — **nicht gestartet** |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten; **nach P7A** |
 | **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
 | **P12B** | Rechtstexte | Planung — siehe unten |
-| **P7–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
+| **P8–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7** — Modelle und Kostenvergleich · **P7A** (14 Punkte) vor **P7B**
+**Nächster Gesprächspunkt:** **P7A** — Evaluierung (14 Punkte) vor **P7B**
 **Nicht automatisch starten** ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
@@ -40,6 +40,7 @@
 | [concept/P4B-Skills.md](concept/P4B-Skills.md) | P4B.1–P4B.15 inkl. Prüffälle PF-P4B |
 | [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
 | [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
+| [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf) |
@@ -90,7 +91,9 @@ P0 Bestand → P0B Grundlagen
       → P4C Kataloge
   → P5 Änderungen (P5.1–P5.20 beschlossen, Konzept)
   → P6 KI-Rollen & Governance (P6.1–P6.20 beschlossen, Konzept)
-  → P7A Evaluierung · P7 Modelle & Kostenvergleich · P7B Benchmarking
+  → P7 Modelle & Kostenvergleich (P7.1–P7.20 beschlossen, Konzept)
+  → P7A Evaluierung
+  → P7B Benchmarking
   → P8 Hosting / Domains / Deployment · P8B Mail
   → P9 Backend / Daten
   → P10 Master Admin & Kundenportal
