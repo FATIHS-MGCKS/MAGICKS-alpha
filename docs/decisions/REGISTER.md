@@ -878,7 +878,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.3) |
 | **Geltungsbereich** | MIA-Sprache und Auftreten |
 | **Grund** | Vertrauen durch Klarheit, Empathie und ehrliche KI-Kennzeichnung ohne erfundene Zusagen |
-| **Konsequenz** | Modern, professionell, freundlich, selbstbewusst, empathisch; kurze Antworten, gezielte Rückfragen, dezenter Humor, sparsame Emojis; Du soweit angemessen, gewünschte Sie-Form übernehmen; keine erfundenen Versprechen oder Bearbeitungszeiten; bei Beschwerden ruhig und lösungsorientiert; Langform-Vorschlag „MAGICKS Intelligent Assistant“ |
+| **Konsequenz** | Modern, professionell, freundlich, selbstbewusst, empathisch; kurze Antworten, gezielte Rückfragen, dezenter Humor, sparsame Emojis; Du soweit angemessen, gewünschte Sie-Form übernehmen; keine erfundenen Versprechen oder Bearbeitungszeiten; bei Beschwerden ruhig und lösungsorientiert; **Vorschlag (nicht beschlossen):** Langform „MAGICKS Intelligent Assistant“ |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P6.4 Visuelle Identität; mehrsprachige Anpassung |
 | **Offene Details** | Konkrete Lokalisierung je Markt/Sprache |
@@ -895,10 +895,10 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.4) |
 | **Geltungsbereich** | Homepage, Portal und MIA-Zustandsdarstellung |
 | **Grund** | Wiedererkennung an MAGICKS-Play-Identität bei kontrollierten Kosten und Barrierearmut |
-| **Konsequenz** | Abstrakte orangefarbene Animation einheitlich mobil/desktop; Zustände bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler; wiederverwendbare Animationen ohne laufende KI-Generierung; reduzierte Bewegung; keine Echtzeit-3D-Infrastruktur zum Start; drei Designentwürfe später, jetzt keine Assets |
+| **Konsequenz** | Abstrakte orangefarbene Animation einheitlich mobil/desktop; Zustände bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler; wiederverwendbare Animationen ohne laufende KI-Generierung; reduzierte Bewegung; keine Echtzeit-3D-Infrastruktur zum Start; **Konzeptcheckpoint:** keine Asset-Erstellung in diesem Dokumentationsstand — **ohne** Ausschluss finaler Assets zum Marktstart; drei Designentwürfe **SPÄTER** vorgesehen |
 | **Relevante Alternativen** | Aufwendige Echtzeit-3D-Infrastruktur zum Start — **nicht** beschlossen |
-| **Abgrenzungen** | P6.3 Persönlichkeit; P10 Portal |
-| **Offene Details** | Designentwürfe und Asset-Erstellung |
+| **Abgrenzungen** | P6.3 Persönlichkeit; P10 Portal; **Sprachinteraktion SPÄTER** ≠ mehrsprachige Text/Kanal-Anpassung (P0B.2) |
+| **Offene Details** | Drei Designentwürfe; finale Asset-Produktion; optionale Sprachinteraktion |
 | **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p64--visuelle-identität) |
 | **Ersetzt** | — |
 

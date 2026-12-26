@@ -45,7 +45,7 @@ Modern, professionell, freundlich, selbstbewusst und empathisch. Kurze klare Ant
 
 KI **transparent** kennzeichnen. Keine erfundenen Versprechen oder Bearbeitungszeiten. Bei Beschwerden ruhig und lösungsorientiert bleiben.
 
-**Vorschlag (Langform):** „MAGICKS Intelligent Assistant“ für MIA — keine vertragliche Pflichtbezeichnung bis P10/P12.
+**Vorschlag (Langform):** „MAGICKS Intelligent Assistant“ — **ausschließlich** als Vorschlag, **nicht** beschlossen.
 
 ---
 
@@ -55,9 +55,11 @@ KI **transparent** kennzeichnen. Keine erfundenen Versprechen oder Bearbeitungsz
 
 Eigenständige **abstrakte animierte Bildmarke** in Anlehnung an die orangefarbene MAGICKS-Play-Identität. Einheitlich auf Homepage und im Portal; mobil; barrierearm mit **reduzierter Bewegung** ([P0B.8](../foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit)).
 
-Visuelle Zustände u. a.: bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler. **Wiederverwendbare** Animationen — **keine** laufenden KI-Generierungskosten für die Marke. **Keine** aufwendige Echtzeit-3D-Infrastruktur zum Start.
+Visuelle Zustände u. a.: bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler — **konsistent** zwischen Homepage und Portal. **Wiederverwendbare** Animationen — **keine** laufenden KI-Generierungskosten für die Marke. **Keine** aufwendige Echtzeit-3D-Infrastruktur zum Start.
 
-Sprache der Marke später erweiterbar. **Drei Designentwürfe** — **SPÄTER**; zum Start **keine** finalen Assets.
+**Konzeptcheckpoint:** In diesem Dokumentationsstand werden **keine** finalen visuellen Assets erstellt — das **schließt** finale Assets zum Marktstart **nicht** aus.
+
+**Drei Designentwürfe** — **SPÄTER** (vorgesehen). **Sprachinteraktion** (z. B. gesprochene MIA) — **SPÄTER** und **nicht** mit der bereits beschlossenen **Mehrsprachigkeit** von Text/Kanälen ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)) verwechseln.
 
 ---
 
@@ -79,7 +81,7 @@ Master Admin steuert Kampagnen, Zeiträume, empfehlbare Zusatzleistungen, Aktion
 
 Individuelle **Recherche** und **kreative Leitung** mit gezielten Kontrollpunkten. Branche, Markt, Wettbewerber, Zielgruppe, Kundenmaterial und gewünschte Wirkung auswerten.
 
-**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-bildgenerierung). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben.
+**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben.
 
 Gewählter Brief und ausgewählte Bilder bilden die **verbindliche Gestaltungsgrundlage** für Developer und QA. Bei **erheblichen Abweichungen** erneut beteiligen.
 
@@ -353,7 +355,7 @@ Vorhandene Betriebs- und Kostenerfassung im AI Center für Anteile regelbasierte
 | **PF-P6-03** | Kunde braucht nur ONE statt BUSINESS | Beratung | MIA empfiehlt günstigeres Paket; kein Upsell-Zwang |
 | **PF-P6-04** | Beschwerde offen | Folgekontakt | Kein Verkaufsdruck; lösungsorientiert |
 | **PF-P6-05** | Gründer unbekannt, plausibel | Akquise | P4.7.1 Gründerregel; Research trennt bestätigt/unbestätigt |
-| **PF-P6-06** | Widersprüchliche Behauptung im Briefing | Content Brief | Recherchiertes Widerspruch **nicht** als bestätigter Fakt |
+| **PF-P6-06** | Widersprüchliche Behauptung im Briefing | Content Brief | Widersprüchige recherchierte Angabe **nicht** als bestätigter Fakt |
 | **PF-P6-07** | Developer meldet fertig | QA | Unabhängige Bewertung; Developer allein **keine** Veröffentlichung |
 | **PF-P6-08** | QA CRITICAL | Freigabe | Blockiert bis Klärung |
 | **PF-P6-09** | Zwei parallele unabhängige Teilaufgaben | Reservierung | Beide nur mit ausreichendem Budget |
@@ -366,9 +368,15 @@ Vorhandene Betriebs- und Kostenerfassung im AI Center für Anteile regelbasierte
 | **PF-P6-16** | Übergabe Art Director → Developer | AI Center | Chronologie, erlaubte Daten, keine Geheimnisse im Log |
 | **PF-P6-17** | Pflicht-QA-Skill deaktiviert | Freigabe | Gesperrt; keine Umgehung |
 | **PF-P6-18** | Admin versucht fremde Mandantenrechte | Matrix | Verweigert; protokolliert |
-| **PF-P6-19** | Großer Auftrag, viele Skills | Ausführung | Nur geladene Task/Specialist Skills; Nutzung je Auftrag sichtbar |
+| **PF-P6-19** | Standard-Auftrag je Rolle | Ausführung | **Core Skills** je Rolle verfügbar; **Task Skills** nur für die Aufgabe geladen; **Specialist Skills** nur bei zusätzlichem Bedarf; **keine** administrativ editierbaren Skill-Profile; Nutzung je Auftrag sichtbar |
 | **PF-P6-19-1** | Admin will Skill-Priorität in UI ändern | UI | Verweigert; Änderung nur über Git/Cursor |
 | **PF-P6-20** | Einfache Öffnungszeitänderung | Portal | Regelbasiert möglich; QA/Versionierung/Kontingentlogik unverändert |
+| **PF-P6-21** | MIA im Portal und auf der Homepage | UI-Zustände wechseln | Einheitliche Bildmarke; Zustände bereit/Verarbeitung/Antwort/Fehler konsistent; **reduzierte Bewegung** respektiert; Animationen aus Bibliothek, **kein** laufender KI-Render |
+| **PF-P6-22** | Akquise- oder Projektauftrag | Art Direction | **Drei** eigenständige Richtungen; je Richtung **vollständiger** Creative Brief; gewählter Brief bindet Developer und QA; Abweichung in QA fällt auf |
+| **PF-P6-23** | Kunde wählte Entwurf, Build freigegeben | Developer → QA | Technical Brief aus Umsetzung; Einhaltung Paketgrenzen und Briefs; Übergabe an **unabhängige** QA mit Brief und Ergebnis |
+| **PF-P6-24** | Kostenpflichtiger Modellaufruf geplant | Gateway | Berechtigung A-Stufe; Datenumfang; Budget/Reservierung; Kosten protokolliert; nur **freigegebene** Ersatzregeln bei Fehler |
+| **PF-P6-25** | P7A-Checkliste vor P7B | Planungsreview | P7A.1–14 dokumentiert und vollständig; **keine** automatische Übernahme externer Repos; **keine** ungeprüfte Anbieterfestlegung; Kandidaten ≠ Freigabe |
+| **PF-P6-26** | Kunde fordert förmliche Anrede | MIA-Dialog | Sie-Form übernommen; KI-Kennzeichnung sichtbar; keine erfundene SLA-Zusage |
 
 ### Querschnitts-Prüffälle (Abnahme)
 

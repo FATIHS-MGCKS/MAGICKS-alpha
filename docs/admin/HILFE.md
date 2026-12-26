@@ -290,6 +290,14 @@ Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
 
 **Regel:** Matrix A0–A4 je Rolle. Agenten dürfen **keine** Preise, Rabatte, fremden Mandanten oder globale Regeln ändern. Sie dürfen **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** — nicht erweitern.
 
+### MIA-Bildmarke (P6.4)
+
+**Regel:** Konsistente Zustände auf Homepage und Portal; **reduzierte Bewegung**; Animationen aus Wiederverwendungs-Bibliothek — **keine** laufende KI-Generierung der Marke. Dokumentationsstand erstellt **keine** finalen Assets; Marktstart-Assets bleiben separat planbar. **Sprachinteraktion** ist **nicht** dasselbe wie mehrsprachige Texte ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)).
+
+### AI Gateway (P6.16)
+
+**Regel:** Jeder produktive KI-Aufruf über internes Gateway: Berechtigung, Daten, Budget/Reservierung, Protokoll — nur **freigegebene** Ersatzmodelle. OpenRouter und vergleichbare Dienste sind **Kandidaten**, keine Beschaffungsentscheidung ([P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
+
 ---
 
 ## Änderungen, Kontingente und Vertrag (P5)
