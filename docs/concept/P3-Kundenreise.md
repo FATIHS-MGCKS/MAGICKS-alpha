@@ -30,7 +30,7 @@ Sparrechner: gleichwertige Leistungen inkl. Add-ons; keine garantierte Ersparnis
 
 ## P3.3 · MIA als KI-Beraterin
 
-**BESCHLOSSEN:** MIA = MAGICKS Intelligent Assistant; als KI erkennbar. Textchat, Sprachnachrichten, Live-Sprache zum Marktstart. Wenige Rückfragen; nur verfügbare Leistungen; Preise aus gültigem Angebot.
+**BESCHLOSSEN:** MIA als digitale Ansprechpartnerin, als KI erkennbar. Zum **Marktstart:** Textchat, Formular/E-Mail und **Sprachnachricht des Kunden mit Transkription** (Bearbeitung des **abgesendeten** Textes wie bei getippten Nachrichten). **Gesprochene Antworten** von MIA und **Live-Sprachgespräch** — **SPÄTER** ([P7A — Audit 04](P7A-Evaluierung.md#audit-04--mia-sprachfunktionen), [P6.2](P6-KI-Rollen.md#p62--mia-als-zentrale-ansprechpartnerin)). Langform „MAGICKS Intelligent Assistant“ bleibt **Vorschlag** ([P6.3](P6-KI-Rollen.md#p63--persönlichkeit)). Wenige Rückfragen; nur verfügbare Leistungen; Preise aus gültigem Angebot.
 
 Spezialagenten im Hintergrund — Rollen/Modelle/Kosten **P6**, **P7**, **P9**, **P12**. Sprachkontakt ≠ menschlicher Telefonsupport.
 
@@ -79,7 +79,7 @@ Empfehlungen: günstigste passende Lösung / Wachstumsoption; identische Optione
 
 **BESCHLOSSEN (neu):** **Zwei gebündelte Bildkorrekturrunden insgesamt** (Startwert) für die Akquise-Bildentwürfe; keine Vervielfachung pro Ansicht; MAGICKS-Fehler nicht zulasten Kunde; keine unbegrenzten Neuentwürfe.
 
-**PLANWERT / zu prüfen in P7:** Frühere interne Kostenannahmen (0,25 € vor Registrierung, zusätzlich 2,50 € danach) sind mit dem neuen Vorschauumfang **nicht** mehr gültig — in **P7** neu validieren; **keine** zugesicherten Produktionskosten. Vorschaugrenzen im Master Admin konfigurierbar.
+**PLANWERT / zu prüfen in P7B nach P7A:** Frühere interne Kostenannahmen (0,25 € vor Registrierung, zusätzlich 2,50 € danach) sind mit dem neuen Vorschauumfang **nicht** mehr gültig — in **P7B** neu validieren; **keine** zugesicherten Produktionskosten. Die **0,25 €** im Planwert für **interne Ersatzversuche** (Audit 02) betreffen **nicht** die überholte Vorschauannahme. Vorschaugrenzen im Master Admin konfigurierbar.
 
 Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen.md#p56--korrekturen-nach-bestellung-bis-erstveröffentlichung) · laufende Änderungen: [P5](P5-Aenderungen.md).
 

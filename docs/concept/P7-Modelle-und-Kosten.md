@@ -37,9 +37,15 @@ Nur **benötigte** Anbindungen mit **belegtem Nutzen** entwickeln. **OpenRouter*
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P7-3-001](../decisions/REGISTER.md#dec-p7-3-001))
 
-Master Admin darf verfügbare Modelle und Preise **einsehen**, Kalkulationspreise **pflegen**, freigegebene Modelle und Ersatzmodelle **zuordnen**, **deaktivieren**, im **Test Studio** vergleichen und Zuordnungen **zurücksetzen**. Produktive Änderungen **versionieren** und **rückgängig machen**, soweit weiterhin zulässig. **Keine automatische Übernahme**.
+**Zulässigkeit** neuer Anbieter, Modelle für neue Aufgaben, Prompts, Skills, Playbooks und Sicherheitsregeln: nur **Git/Cursor** ([P4B.5](P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)).
 
-Neue Anbieterintegration, Sicherheitsregeln, Prompts und Skills bleiben im kontrollierten **Git-/Cursor-Prozess** ([P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)).
+Master Admin darf verfügbare Modelle und Preise **einsehen**, Kalkulationspreise **pflegen**, **Haupt- und Ersatzmodelle je Aufgabe nur aus den dafür freigegebenen Optionen** wählen, **deaktivieren**, im **Test Studio** vergleichen und Zuordnungen **zurücksetzen** — mit **Kosten-/Qualitätsvergleich** und Kennzeichnung fehlender Messwerte ([P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)). Produktive Änderungen **versionieren** und **rückgängig machen**, soweit weiterhin zulässig. **Keine automatische Übernahme** aus Tests. Modellwechsel **aktiviert nicht** die Ausnahme bei ungeklärtem KI-Ausgang ([P7.18](#p718--ausfallsicherheit)).
+
+| Funktion | Zuständigkeit |
+| --- | --- |
+| Neue Anbieter / neue Aufgabenzulassungen | Git/Cursor |
+| Instruktionen, Skills, Playbooks, Sicherheitsregeln | Git (Master Admin lesbar) |
+| Haupt-/Ersatzmodell je Aufgabe im Betrieb | Master Admin innerhalb Git-Freigaben |
 
 ---
 
@@ -198,9 +204,13 @@ Master Admin sieht Anbieter, Schlüssel- und Verbindungsstatus, letzten Erfolg, 
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P7-18-001](../decisions/REGISTER.md#dec-p7-18-001))
 
-Bei vorübergehendem Fehler **begrenzt wiederholen**; bei Anfragelimit **warten**; bei **unklarem Ausführungsstatus** zuerst **klären**. Fehlerhafte Anbieter zeitweise **sperren**. Bei erschöpftem Guthaben sperren und melden; bei ungültigem Schlüssel weitere Versuche **stoppen**.
+Bei vorübergehendem Fehler **begrenzt wiederholen**; bei Anfragelimit **warten**. Bei **unklarem Ausführungsstatus:** **Sperre**, Anbieterstatus prüfen, Frist abwarten, Ergebnis zuordnen — **standardmäßig kein** weiterer kostenpflichtiger Versuch und **keine** verdeckte Bibliotheks-/Vermittler-Wiederholung.
 
-Nur **freigegebene Ersatzwege** nach erneuter Budget- und Datenprüfung — andernfalls sicher **pausieren**. Ergebnisse erhalten, zentral eskalieren, selektiv wiederanlaufen; Kunden bei relevanter Verzögerung informieren. [P6](P6-KI-Rollen.md)-Mechanismen wiederverwenden.
+**Ausnahme Audit 02** (konzeptionell beschlossen, bis Aktivierung **deaktiviert**): ein kontrollierter **interner** Ersatz-KI-Versuch nur über das **AI Gateway** unter den Bedingungen in [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) und [P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche) — **nie** für Domain, E-Mail, Zahlung, Veröffentlichung oder vergleichbare Außenwirkung.
+
+Fehlerhafte Anbieter zeitweise **sperren**. Bei erschöpftem Guthaben sperren und melden; bei ungültigem Schlüssel weitere Versuche **stoppen**.
+
+Nur **freigegebene Ersatzwege** (Modelle/Anbieter) nach erneuter Budget- und Datenprüfung — andernfalls sicher **pausieren**. Ergebnisse erhalten, zentral eskalieren, selektiv wiederanlaufen; Kunden bei relevanter Verzögerung informieren. [P6](P6-KI-Rollen.md)-Mechanismen wiederverwenden.
 
 **Websites, Formulare, Portal und reguläre Selbstbedienung** bleiben **KI-unabhängig**.
 
@@ -265,6 +275,6 @@ Verbindlich auch in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#15-leitprinzipien-m
 | **PF-P7-15** | 100 Interessenten à 1,50 EUR Bild; 15 Abschlüsse | Bild-KPI | 10 EUR Bildkosten je gewonnenem Kunden; bei null Abschlüssen Kosten zeigen, Quotient **nicht berechenbar** |
 | **PF-P7-16** | QA Desktop vs. Mobil | Freigabe | Mobilfehler erkannt; kritischer Befund blockiert trotz positivem Developer-Status |
 | **PF-P7-17** | Ungültiger API-Schlüssel; Verbindungstest | Admin | Nur geschützter Fehlerstatus; kostenpflichtiger Test **ohne Bestätigung** aus |
-| **PF-P7-18** | Bild-Timeout, Totalausfall | Ausfall | Kein weiterer kostenpflichtiger Versuch vor Klärung; Formular und Portal **nutzbar** |
+| **PF-P7-18** | Bild-Timeout, Totalausfall | Ausfall | Sperre und Abgleich; **kein** Folgeversuch bei unklarem Status; nach Aktivierung höchstens **ein** interner Gateway-Ersatz gemäß Audit 02; Formular und Portal **nutzbar** |
 | **PF-P7-19** | Gemeldete Preiserhöhung; ungeprüfte Senkung | Einkauf | Gateway prüft **konservativ**; historische Kosten und Kundenpreis unverändert; Senkung vergrößert Budget **nicht** automatisch |
 | **PF-P7-20** | Günstiges Modell scheitert an Qualität/Datenschutz | Freigabe | **Keine** produktive Freigabe; Testgewinn allein ändert **keine** Zuordnung |

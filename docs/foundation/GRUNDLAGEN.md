@@ -303,7 +303,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung. **Nächster Gesprächspunkt nach Freigabe:** **P7** — Modelle und Kostenvergleich; **P7A** Evaluierung vor P7B gemäß [P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) (nicht automatisch starten).
+**Status:** zur Owner-Prüfung (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`, Snapshot **2026-12-27**). **Nächster Gesprächspunkt nach Freigabe:** **P7A.9.3** (ECC/Cursor) — siehe [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B** und Implementierung nicht automatisch starten.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

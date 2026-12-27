@@ -196,7 +196,7 @@ Bezahlte Vertiefung: **SPÄTER** (P4.10).
 
 **Auto-Korrektur:** max. **zwei** Runden (Startwert) — danach Eskalation.
 
-**Admin:** Prüfmodelle/Budgets im Master Admin nur mit Berechtigung ändern.
+**Admin:** Prüfmodelle und Budgets nur mit Berechtigung ändern. **Haupt-/Ersatzmodelle** je Aufgabe nur aus **git-freigegebenen** Optionen wählen/deaktivieren — keine Prompt-/Skill-Änderung in der UI ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A Audit 03](../concept/P7A-Evaluierung.md#audit-03--modellverwaltung)).
 
 ---
 
@@ -292,7 +292,7 @@ Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
 
 ### MIA-Bildmarke (P6.4)
 
-**Regel:** Konsistente Zustände auf Homepage und Portal; **reduzierte Bewegung**; Animationen aus Wiederverwendungs-Bibliothek — **keine** laufende KI-Generierung der Marke. Dokumentationsstand erstellt **keine** finalen Assets; Marktstart-Assets bleiben separat planbar. **Sprachinteraktion** ist **nicht** dasselbe wie mehrsprachige Texte ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)).
+**Regel:** Konsistente Zustände auf Homepage und Portal; **reduzierte Bewegung**; Animationen aus Wiederverwendungs-Bibliothek — **keine** laufende KI-Generierung der Marke. Dokumentationsstand erstellt **keine** finalen Assets; Marktstart-Assets bleiben separat planbar. **Sprachnachricht mit Transkription** zum Marktstart; **gesprochene Antworten/Live-Sprache** später ([P7A Audit 04](../concept/P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)). Mehrsprachigkeit der **Texte** getrennt ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)).
 
 ### AI Gateway (P6.16)
 
@@ -306,7 +306,7 @@ Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · R
 
 ### Fall: Modell wechseln oder Testgewinner freigeben
 
-**Regel (geplant):** Teststudio-Ergebnisse bleiben **isoliert** bis Freigabe. Produktive Zuordnung ist **rückverfolgbar** und **rücksetzbar** ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung)). **Kein** automatischer Produktivwechsel nach Test ([P7.10](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung)). Neue Sicherheitsregeln **nicht** per Dashboard — nur Git/Cursor.
+**Regel (geplant):** Teststudio-Ergebnisse **isoliert** bis Freigabe; produktive Zuordnung **rückverfolgbar**/**rücksetzbar**. **Zulässigkeit** neuer Modelle/Aufgaben nur **Git/Cursor**; **Auswahl** freigegebener Haupt-/Ersatzmodelle im Master Admin mit Kostenvergleich ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A Audit 03](../concept/P7A-Evaluierung.md#audit-03--modellverwaltung)). **Kein** automatischer Produktivwechsel nach Test ([P7.10](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung)).
 
 ### Fall: Was darf der Master Admin bei KI-Aufrufen einsehen?
 
@@ -326,7 +326,7 @@ Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · R
 
 ### Fall: Anbieter- oder Modellausfall
 
-**Regel (geplant):** Bei **unklarem** Ausführungsstatus zuerst klären — **kein** weiterer kostenpflichtiger Versuch davor ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit)). Nur **freigegebene** Ersatzwege nach Budget- und Datenprüfung. Formular und Portal bleiben nutzbar.
+**Regel (geplant):** Bei **unklarem** Ausführungsstatus: **Sperre**, Abgleich/Anbieterstatus — **kein** weiterer kostenpflichtiger Versuch solange unklar ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), [P6.12](../concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme)). Optional **ein** interner Gateway-Ersatz nur für austauschbaren KI-Schritt **nach** Aktivierung der Audit-02-Ausnahme (**0,25 €** / ein Versuch = **P7B-Planwert**); **nie** für Zahlung, E-Mail, Domain, Veröffentlichung. Formular und Portal bleiben nutzbar.
 
 ### Fall: Wiederaufnahme nach Stopp oder Not-Aus
 

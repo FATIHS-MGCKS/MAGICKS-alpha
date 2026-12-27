@@ -91,7 +91,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-22 |
 | **Titel** | Unabhängige QA und Vier-Augen-Freigabe |
 | **Grund** | Qualität, Haftung, Kostenkontrolle |
-| **Konsequenz** | PASS/MINOR/MAJOR/CRITICAL; Entwickler nie allein final; max. 2 Auto-Korrekturrunden (Start); Master-Admin-Steuerung |
+| **Konsequenz** | PASS/MINOR/MAJOR/CRITICAL; Entwickler nie allein final; max. **2** Auto-Korrekturrunden (**Startgrenze** — unabhängig von **P7B**-Testvorschlägen in [P4B.9](../concept/P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation)); QA-Steuerung inkl. Modellauswahl **nur aus git-freigegebenen Optionen** ([P7A Audit 03](../concept/P7A-Evaluierung.md#audit-03--modellverwaltung)) |
 | **Quelle** | [P4-Website-Engine.md](../concept/P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) |
 | **Ersetzt** | — |
 
@@ -295,7 +295,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-23 (P4B.5) |
 | **Geltungsbereich** | Agenteninstruktionen, Prompts, Playbooks (Inhalt) |
 | **Grund** | Owner nutzt Cursor; Bearbeitungs-UI erhöht Aufwand, Fehler und Angriffsfläche; Lesen auch mobil |
-| **Konsequenz** | Versioniert in Git/Quellcode; Master Admin nur Lesen + betriebliche Steuerung ohne Instruktionsänderung |
+| **Konsequenz** | Versioniert in Git/Quellcode; Master Admin Lesen geschützter Inhalte + betriebliche Steuerung **ohne** Instruktionsänderung; **Auswahl/Deaktivierung** von Haupt-/Ersatzmodellen nur aus git-freigegebenen Optionen je Aufgabe ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), Präzisierung 27.12.2026) |
 | **Relevante Alternativen** | **Variante C (bearbeitbar im Master Admin) — verworfen** |
 | **Abgrenzungen** | Pricebook/Geschäftsregeln weiterhin im Master Admin änderbar (P2.11); keine Secrets in öffentlicher Doku |
 | **Offene Details** | Geschützte Ablage vertraulicher Produktionsinstruktionen |
@@ -897,8 +897,8 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Wiedererkennung an MAGICKS-Play-Identität bei kontrollierten Kosten und Barrierearmut |
 | **Konsequenz** | Abstrakte orangefarbene Animation einheitlich mobil/desktop; Zustände bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, Rückfrage, Fehler; wiederverwendbare Animationen ohne laufende KI-Generierung; reduzierte Bewegung; keine Echtzeit-3D-Infrastruktur zum Start; **Konzeptcheckpoint:** keine Asset-Erstellung in diesem Dokumentationsstand — **ohne** Ausschluss finaler Assets zum Marktstart; drei Designentwürfe **SPÄTER** vorgesehen |
 | **Relevante Alternativen** | Aufwendige Echtzeit-3D-Infrastruktur zum Start — **nicht** beschlossen |
-| **Abgrenzungen** | P6.3 Persönlichkeit; P10 Portal; **Sprachinteraktion SPÄTER** ≠ mehrsprachige Text/Kanal-Anpassung (P0B.2) |
-| **Offene Details** | Drei Designentwürfe; finale Asset-Produktion; optionale Sprachinteraktion |
+| **Abgrenzungen** | P6.3 Persönlichkeit; P10 Portal; **Sprachnachricht+Transkript** Marktstart; **gesprochene Antwort/Live-Sprache SPÄTER** ([P7A Audit 04](../concept/P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)) ≠ mehrsprachige Texte (P0B.2) |
+| **Offene Details** | Drei Designentwürfe; finale Asset-Produktion |
 | **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p64--visuelle-identität) |
 | **Ersetzt** | — |
 
@@ -1031,7 +1031,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.12) |
 | **Geltungsbereich** | Fehler, Ausfälle und Fortsetzung von Aufträgen |
 | **Grund** | Keine Doppelarbeit, Doppelabrechnung oder Doppelveröffentlichung bei Anbieter- und Systemfehlern |
-| **Konsequenz** | Ab letztem gültigen Stand fortsetzen; fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits; nur freigegebene Ersatzmodelle; bei unklarem Status Ergebnis vor Retry klären; Anbieter-Zahlungsprobleme pausieren Aufträge und informieren Admin; Budgetende stoppt kostenpflichtige Fortsetzung; QA-Nacharbeit P4B.9; Hänger/Ausfälle/Kostenauffälligkeiten per Backend; Wiederaufnahme/Abbruch im AI Center nachvollziehbar; konfigurierbare Schwellen; nach Neustart aktive Sperren respektieren |
+| **Konsequenz** | Ab letztem gültigen Stand fortsetzen; fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits; nur freigegebene Ersatzmodelle; **Standard bei unklarem Status: Sperre und Abgleich, kein kostenpflichtiger Folgeversuch**; **bedingte interne Ersatzausnahme (Audit 02)** konzeptionell beschlossen, produktiv bis Aktivierung deaktiviert — [P7A](../concept/P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche); Anbieter-Zahlungsprobleme pausieren; Budgetende stoppt kostenpflichtige Fortsetzung; QA-Nacharbeit P4B.9; AI Center; nach Neustart aktive Sperren respektieren |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.9; P6.15 Not-Aus; P6.13 Eskalation |
 | **Offene Details** | Numerische Versuchslimits (P7B/ Betrieb) |
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | P7 Modell-/Kostenvergleich bleibt nächster Gesprächspunkt; informierte Übernahme statt voreiliger Integration externer Frameworks und Skills |
-| **Konsequenz** | P7A vor P7B und vor finaler Übernahme; Inventar P7A.1–P7A.14 (Kandidaten/Versionen, Lizenzen, DeerFlow, AutoGPT, ECC, GPT Researcher, Obsidian/Markdown, Design-Skills, Überschneidungen, Sicherheit/Datenschutz, Infrastrukturkosten, Rollenzuordnung, Integrationsstrategie, P7B-Testauswahl); Startliste erweiterbar; dokumentierte GitHub-Kandidaten sind Prüfgrundlage, **keine Freigaben**; Optionen übernehmen/erweitern/adaptieren/selbst entwickeln/verwerfen; Cursor-Werkzeuge vs. produktive Fähigkeiten trennen; keine parallelen Frameworks ohne Nutzennachweis; Vorprüfung vs. Tests unterscheiden |
+| **Konsequenz** | P7A vor P7B; Rahmen in [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1/9.2 beschlossen** (27.12.2026), nächster Punkt **P7A.9.3**; P7A.1–P7A.14-Inventarliste in P6.18 bleibt; Kandidaten **keine Freigaben**; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -1167,7 +1167,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.19.1) |
 | **Geltungsbereich** | Master-Admin-Steuerung von Skills im Betrieb |
 | **Grund** | Betriebliche Eingriffe ohne Umgehung von P4B.5 und P6.14; verworfene Profil-Lösung wäre fehleranfällig |
-| **Konsequenz** | Skill-Inhalte, Versionen, Zuweisungen, Nutzung, Kosten und Token je Auftrag berechtigt lesbar; deaktivieren und kontrolliert reaktivieren; Kontext- und Budgetgrenzen konfigurierbar; Pflichtprüfungen dürfen nicht entfallen — Ausfall sperrt betroffene Freigabe; Inhalte, Prioritäten, Zuweisungen und zugelassene Modelle nur versioniert über Cursor; Optimierung im Test Studio mit vorbereiteten Konfigurationen; spätere Profile nur bei belegtem Nutzen und neuer Entscheidung |
+| **Konsequenz** | Skill-Inhalte, Versionen, Zuweisungen, Nutzung, Kosten und Token je Auftrag berechtigt lesbar; deaktivieren und kontrolliert reaktivieren; Kontext- und Budgetgrenzen konfigurierbar; Pflichtprüfungen dürfen nicht entfallen; Skill-Inhalte/Prioritäten/Zuweisungen und Modell-**Zulässigkeit** nur versioniert über Git/Cursor; **betriebliche Modellauswahl** aus freigegebenen Optionen im Master Admin ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung)); Test Studio; keine Skill-Profile zum Start |
 | **Relevante Alternativen** | **Administrative Skill-Profile mit Prioritäten und frei veränderbaren Zuweisungen — verworfen** |
 | **Abgrenzungen** | P4B.5; P4B.12 Test Studio; P6.14; P4.11 Prüfmodelle |
 | **Offene Details** | Kriterien für spätere Profilentscheidung |
@@ -1237,7 +1237,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P7.3) |
 | **Geltungsbereich** | Modellkatalog, Zuordnungen, Test Studio |
 | **Grund** | Operative Steuerung ohne unkontrollierte Produktivänderungen |
-| **Konsequenz** | Modelle/Preise einsehen; Kalkulationspreise pflegen; Zuordnungen/Ersatz zuweisen, deaktivieren, zurücksetzen; produktive Änderungen versionieren/rückgängig; keine Auto-Übernahme; neue Integrationen/Sicherheitsregeln/Prompts/Skills nur Git/Cursor; P6.14 und P6.19.1 |
+| **Konsequenz** | Zulässigkeit neuer Modelle/Aufgaben nur Git/Cursor; Modelle/Preise einsehen; Kalkulationspreise pflegen; **Haupt-/Ersatzmodelle je Aufgabe nur aus git-freigegebenen Optionen** wählen/deaktivieren/zurücksetzen mit Kostenvergleich; produktive Änderungen versionieren/rückgängig; keine Auto-Übernahme aus Tests; P6.14 und P6.19.1 — Präzisierung Audit 03, 27.12.2026 |
 | **Relevante Alternativen** | UI-editierbare Sicherheitsregeln — **verworfen** |
 | **Abgrenzungen** | P4B.5; P6.19.1 |
 | **Offene Details** | — |
@@ -1492,7 +1492,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P7.18) |
 | **Geltungsbereich** | Fehler, Wiederholung, Ersatzwege |
 | **Grund** | Keine Doppelbelastung bei unklarem Status; Plattform ohne KI erreichbar |
-| **Konsequenz** | Begrenzte Retries; Warten bei Limits; Status klären; Sperren; nur freigegebene Ersatzwege nach Prüfung; P6-Mechanismen; KI-unabhängiger Basisbetrieb |
+| **Konsequenz** | Begrenzte Retries; Warten bei Limits; **unklarer Status: Sperre/Abgleich vor Folgekosten**; bedingte interne Ersatzausnahme wie P6.12/Audit 02 (deaktiviert bis Aktivierung); Sperren; nur freigegebene Ersatzwege nach Prüfung; P6-Mechanismen; KI-unabhängiger Basisbetrieb |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P6.12/15; P7.5 |
 | **Offene Details** | — |
@@ -1531,6 +1531,54 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | P6.20; P0B.1 ARCH |
 | **Offene Details** | — |
 | **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p720--verbindliche-leitprinzipien) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **P7A.9-Rahmen** — Variante C (schlank); zwei Grundsätze Verantwortung und Wiederverwendung |
+| **Datum** | 2026-12-27 (P7A.9) |
+| **Geltungsbereich** | Überschneidungen und Abhängigkeiten externer Kandidaten |
+| **Grund** | Kontrolle über Kosten und Auftrag ohne parallele Framework-Steuerung |
+| **Konsequenz** | MAGICKS-Schritt verantwortet Ergebnis; Hilfsmittel mit klarer Aufgabe; Überschneidungshinweise ohne Zusatzbeschlüsse; 22 Teilfragen P7A.9.1–9.22 |
+| **Quelle** | [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md#p7a9--rahmen-variante-c-schlank) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Auftragssteuerung im MAGICKS-Backend** — AI Gateway als einziger KI-Versandweg; keine DeerFlow/AutoGPT/CrewAI/LangGraph zur Auftragssteuerung zum Start |
+| **Datum** | 2026-12-27 (P7A.9.1 / Audit 01) |
+| **Geltungsbereich** | Produktive Aufträge, Wiederanlauf, externe Wirkungen |
+| **Grund** | Vertrag, Budget und Freigaben nur im Backend; Zustellung ≠ erneute Ausführungserlaubnis |
+| **Konsequenz** | Verbindlicher Auftragsstand im Backend; unklare Ausgänge gesperrt; keine gestapelten Bibliotheks-Retries; nach Rücksicherung Abgleich vor ausgehenden Aktionen; Zustellweg siehe DEC-P7A-9-2-001; **LangGraph-Gegenprobe ERSETZT** |
+| **Relevante Alternativen** | LangGraph-Vergleichsaufbau zum Start — **verworfen** |
+| **Abgrenzungen** | P6.16 Gateway; P5 Mietbeginn/Reservierung; P7.18 |
+| **Offene Details** | P7A.9.22 Developer-Arbeitsumgebung |
+| **Quelle** | [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md#p7a91--auftragssteuerung-audit-01) |
+| **Ersetzt** | LangGraph-Gegenversuch für Auftragssteuerung (Planungsidee) |
+
+## DEC-P7A-9-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Ein Zustellweg** für fällige Aufgaben; **pg-boss** erste Wahl, **PGMQ** Alternative; DBOS/Temporal zurückgestellt |
+| **Datum** | 2026-12-27 (P7A.9.2) |
+| **Geltungsbereich** | Warteschlange, zeitversetzte Jobs, technischer Wiederanlauf |
+| **Grund** | Fälligkeit technisch, Zulässigkeit fachlich im Backend |
+| **Konsequenz** | Sechs-Schritte-Ablauf Bestätigen–Überwachen; erneute Zustellung nur mit Prüfung; technische Wahl an P8/P9-Betriebsnachweis gebunden; Kandidaten 46–49 |
+| **Relevante Alternativen** | Parallele Warteschlangen oder Temporal/DBOS zum Start — **zurückgestellt** |
+| **Abgrenzungen** | DEC-P7A-9-1-001 Auftragsstand; Audit 02 interne KI-Ersatzversuche |
+| **Offene Details** | Konkrete Host-/Rechte-Nachweise P8/P9 |
+| **Quelle** | [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) |
 | **Ersetzt** | — |
 
 ---

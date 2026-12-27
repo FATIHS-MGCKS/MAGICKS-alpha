@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) · Evaluierung **P7A** (Planung, nicht gestartet) · Benchmark **P7B**.
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (P7A.9.1/9.2 beschlossen; nächster Punkt P7A.9.3) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 
@@ -33,7 +33,7 @@ Eine **erkennbare Persönlichkeit** in allen unterstützten Sprachen, Phasen und
 
 MIA **erklärt** Angebote und **koordiniert** Kundenaktionen innerhalb ihrer Befugnisse. Je Aufgabe nur **benötigte** Daten und Skills. **Keine** eigenmächtigen Preis-, Rabatt-, Vertrags- oder Budgetänderungen ([P6.14](#p614--berechtigungsmatrix), [P5](P5-Aenderungen.md)).
 
-Kunden erkennen beteiligte KI-Rollen und tatsächliche Schritte gemäß **ARCH-28**. **Formular** und **E-Mail** bleiben **gleichwertige** Alternativen ([P5.17](P5-Aenderungen.md#p517--eingangskanäle)).
+Kunden erkennen beteiligte KI-Rollen und tatsächliche Schritte gemäß **ARCH-28**. **Formular**, **E-Mail** und **Sprachnachricht mit Transkription** bleiben **gleichwertige** Eingänge zum Textdialog — bearbeitet wird der **abgesendete** Text ([P3.3](P3-Kundenreise.md#p33--mia-als-ki-beraterin), [P7A — Audit 04](P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)).
 
 ---
 
@@ -59,7 +59,7 @@ Visuelle Zustände u. a.: bereit, Begrüßung, Verarbeitung, Antwort, Erfolg, R�
 
 **Konzeptcheckpoint:** In diesem Dokumentationsstand werden **keine** finalen visuellen Assets erstellt — das **schließt** finale Assets zum Marktstart **nicht** aus.
 
-**Drei Designentwürfe** — **SPÄTER** (vorgesehen). **Sprachinteraktion** (z. B. gesprochene MIA) — **SPÄTER** und **nicht** mit der bereits beschlossenen **Mehrsprachigkeit** von Text/Kanälen ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)) verwechseln.
+**Drei Designentwürfe** — **SPÄTER** (vorgesehen). **Sprachnachricht des Kunden** (mit Transkription) — zum Marktstart ([P7A — Audit 04](P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)). **Gesprochene Antworten** von MIA und **Live-Sprachgespräch** — **SPÄTER**; **nicht** mit der beschlossenen **Mehrsprachigkeit** von Text/Kanälen ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)) verwechseln.
 
 ---
 
@@ -170,7 +170,11 @@ Master Admin steuert Parallelität global, je Projekt, Anbieter, Modell, Bildgen
 
 **BESCHLOSSEN** · **Variante C (schlank)** ([DEC-P6-12-001](../decisions/REGISTER.md#dec-p6-12-001))
 
-Ab **letztem gültigen Stand** fortsetzen. Fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits beachten. Nur **vorab freigegebene** Ersatzmodelle. Bei unklarem Ausführungsstatus Ergebnis **vor** erneutem Versuch klären.
+Ab **letztem gültigen Stand** fortsetzen. Fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits beachten. Nur **vorab freigegebene** Ersatzmodelle.
+
+**Ungeklärter Ausführungsstatus (Standard):** betroffene Aktion **gesperrt**; Anbieterstatus maschinell prüfen und konfigurierte Frist abwarten; verwertbares Ergebnis übernehmen; **kein** weiterer kostenpflichtiger Versuch und **keine** verdeckte Wiederholung in Bibliotheken oder Vermittlern, solange der Ausgang unklar ist.
+
+**Bedingte Ausnahme (Audit 02, konzeptionell beschlossen, produktiv bis Prüfung/Aktivierung deaktiviert):** nur für einen **internen**, **austauschbaren** KI-Schritt ohne weitere Außenwirkung darf nach erneuter Auftrags-, Rechte-, Budget- und Versuchsprüfung **ein** kontrollierter Ersatzversuch ausschließlich über das **AI Gateway** erfolgen (eigener Nachweis, höchstens **ein** nutzbares Ergebnis, **kein** Kundenaufpreis). **Ausgeschlossen:** Domain, E-Mail, Zahlung, Rechnung, Veröffentlichung und vergleichbare externe Aktionen. Planwerte **0,25 €** / **ein** Ersatzversuch nur **P7B** — Details [P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit).
 
 Bei Anbieter-Zahlungsproblemen betroffene Aufträge **pausieren** und Admin informieren. **Budgetende** stoppt kostenpflichtige Fortsetzung. QA-Nacharbeit gemäß [P4B.9](P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation).
 
@@ -221,7 +225,7 @@ Pro Rolle **und** Aktion gemäß [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-go
 
 **Verboten:** eigenmächtige Erweiterung von Rollen, Regeln, Budgets, Preisen, Skills oder Produktionszugriffen; fremde Mandantendaten; Umgehung von Freigaben.
 
-Backend setzt Grenzen durch. AI Center: Matrix, Werkzeuge, Datenzugriffe, Freigaben und Grenzen **lesbar**. Master Admin darf **einschränken** und innerhalb **ursprünglich freigegebener** Grenzen **reaktivieren** — **keine** Rechteerweiterung über Quellcode-Vorgaben; **keine** freie Neuzuweisung von Modellen, Skills oder Prioritäten ([P6.19.1](#p6191--administrative-grenzen)). Eingriffe protokollieren.
+Backend setzt Grenzen durch. AI Center: Matrix, Werkzeuge, Datenzugriffe, Freigaben und Grenzen **lesbar**. Master Admin darf **einschränken** und innerhalb **ursprünglich freigegebener** Grenzen **reaktivieren** — **keine** Rechteerweiterung über Quellcode-Vorgaben. **Haupt- und Ersatzmodelle** je Aufgabe dürfen **nur aus git-freigegebenen Optionen** gewählt, deaktiviert und kontrolliert reaktiviert werden ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)). **Keine** freie Neuzuweisung von Skills, Prompts, Prioritäten oder Sicherheitsregeln ([P6.19.1](#p6191--administrative-grenzen)). Eingriffe protokollieren.
 
 ---
 
@@ -275,7 +279,7 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **BESCHLOSSEN** (Planungsreihenfolge) · ([DEC-P6-18-001](../decisions/REGISTER.md#dec-p6-18-001))
 
-**P7** Modelle und Kostenvergleich bleibt **nächster Gesprächspunkt** nach P6-Freigabe. **P7A** ist **vor P7B** und vor endgültiger technischer Übernahme **verbindlich einzuplanen**. Dieses Kapitel **startet weder P7A noch P7B**.
+**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A**-Vorprüfung läuft in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1** und **P7A.9.2** beschlossen). **Nächster Gesprächspunkt:** **P7A.9.3** (ECC/Cursor) — nicht automatisch starten. **P7B** erst **nach** P7A und vor endgültiger technischer Übernahme. Dieses Kapitel **startet weder P7A.9.3+ noch P7B**.
 
 **P7A — 14 Planungspunkte (nicht ausgeführt):**
 
@@ -322,7 +326,7 @@ Maximale Transparenz, minimale Komplexität. Skill-Inhalte, Versionen, Zuweisung
 
 **Pflichtprüfungen** dürfen **nicht** entfallen. Fällt eine Pflichtprüfung aus → betroffene Freigabe **sperren**.
 
-**Keine Skill-Profile zum Start.** Früherer Vorschlag administrativer Profile, Prioritäten und frei veränderbarer Zuweisungen → **verworfen**. Inhalte, Prioritäten, Zuweisungen und zugelassene Modelle nur **versioniert über Cursor** ([P4B.5](P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration), [P6.14](#p614--berechtigungsmatrix)). Optimierung im **Test Studio** mit vorbereiteten Konfigurationen. Spätere Profile nur bei belegtem Nutzen und **neuer** Entscheidung.
+**Keine Skill-Profile zum Start.** Früherer Vorschlag administrativer Profile, Prioritäten und frei veränderbarer Zuweisungen → **verworfen**. Skill-Inhalte, Prioritäten, Skill-Zuweisungen und **Zulässigkeit** von Modellen je Aufgabe nur **versioniert über Cursor/Git** ([P4B.5](P4B-Skills.md#p4b5--agenteninstruktionen-und-konfiguration), [P6.14](#p614--berechtigungsmatrix)). **Betriebliche Auswahl** von Haupt- und Ersatzmodellen aus den freigegebenen Optionen im **Master Admin** ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung)). Optimierung im **Test Studio** mit vorbereiteten Konfigurationen. Spätere Profile nur bei belegtem Nutzen und **neuer** Entscheidung.
 
 ---
 
@@ -359,7 +363,7 @@ Vorhandene Betriebs- und Kostenerfassung im AI Center für Anteile regelbasierte
 | **PF-P6-07** | Developer meldet fertig | QA | Unabhängige Bewertung; Developer allein **keine** Veröffentlichung |
 | **PF-P6-08** | QA CRITICAL | Freigabe | Blockiert bis Klärung |
 | **PF-P6-09** | Zwei parallele unabhängige Teilaufgaben | Reservierung | Beide nur mit ausreichendem Budget |
-| **PF-P6-10** | Anbieterstatus unklar nach Timeout | Wiederholung | Status klären **vor** erneutem kostenpflichtigen Versuch |
+| **PF-P6-10** | Anbieterstatus unklar nach Timeout | Wiederholung | **Sperre**; Abgleich/Anbieterstatus; **kein** kostenpflichtiger Versuch solange unklar; optional **ein** Gateway-Ersatz nur für internen KI-Schritt **nach** Aktivierung der Audit-02-Ausnahme — nie für Außenwirkungen |
 | **PF-P6-11** | Neustart nach Abbruch | Fortsetzen | Kein doppelter Auftrag/Zahlungsversuch; Sperren aktiv |
 | **PF-P6-12** | Budget erschöpft | Fortsetzung | Stop; Eskalation Handlungsbedarf |
 | **PF-P6-13** | Admin: nur Akquise-Not-Aus | Schalter | Bestandsprojekte weiter möglich |

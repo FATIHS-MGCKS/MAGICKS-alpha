@@ -90,11 +90,11 @@ Bestehendes zuerst prüfen; Erweiterung vor Neuentwicklung; keine unnötigen For
 
 **VERSIONIERT, nicht im Master Admin bearbeitbar** (nur über Cursor, Git, PR, Prüfungen):
 
-Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill-Inhalte und -Zuweisungen, Playbooks, Eskalationslogik, Qualitäts- und Sicherheitsrichtlinien, Modellzuweisungen, grundlegende Berechtigungsregeln.
+Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill-Inhalte und -Zuweisungen, Playbooks, Eskalationslogik, Qualitäts- und Sicherheitsrichtlinien, **Zulässigkeit** von Modellen je Aufgabe, grundlegende Berechtigungsregeln.
 
 **Im Master Admin einsehbar (Read-only):** Agentenübersicht; Namen/Beschreibung; Aufgaben; vollständige Prompt-Vorlagen und Instruktionen; Skills und freigegebene Inhalte; Playbooks; Modell/Anbieter; Berechtigungen; Eskalation; Versionshistorie; Betriebsstatus; Kosten/Verbrauch; Qualitätskennzahlen.
 
-**Im Master Admin betrieblich steuerbar (ohne Änderung geschützter Instruktionen):** Budgets/Limits; zulässige Korrekturgrenzen ([P4B.9](#p4b9--korrekturschleifen-und-eskalation)); Aktivierung/Deaktivierung; beschlossene Stop-Funktionen; **globaler KI-Not-Aus**.
+**Im Master Admin betrieblich steuerbar (ohne Änderung geschützter Instruktionen):** Budgets/Limits; zulässige Korrekturgrenzen ([P4B.9](#p4b9--korrekturschleifen-und-eskalation)); **Auswahl, Deaktivierung und kontrollierte Reaktivierung** von Haupt- und Ersatzmodellen **nur aus git-freigegebenen Optionen** je Aufgabe ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)); Aktivierung/Deaktivierung; beschlossene Stop-Funktionen; **globaler KI-Not-Aus**.
 
 **Technisch:** Anzeige = produktiv eingesetzte Version; keine doppelte Pflege; keine Prompt-Datenbank; keine UI-Bearbeitung von Instruktionen; keine dynamischen Systemprompt-Änderungen über die UI; MFA und Audit ([P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz)). **Keine** API-Schlüssel, Geheimnisse, vertrauliche Kundendaten oder interne Modellgedanken in der Ansicht. Öffentliches Repo: **keine** geheimen Produktionsinstruktionen einchecken. Geschützte Ablage vertraulicher Produktionsinstruktionen: **OFFEN** (Architektur).
 
@@ -122,7 +122,7 @@ Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill
 
 Individuelle Art Direction mit verbindlicher Methodik. **Keine** abschließende Liste **fester Designstile**, **keine** Standard-Branchenvorlagen, **keine** verpflichtende Komponentenbibliothek ([P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt)).
 
-Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
+Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. **Fehlende Produktionsmotive** aus gewählter Vorschau: [P7A.8](P7A-Evaluierung.md#p7a8--design-skills-und-bildproduktion). Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
 
 ---
 
