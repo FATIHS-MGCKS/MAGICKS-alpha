@@ -174,7 +174,16 @@ Ab **letztem gültigen Stand** fortsetzen. Fehlerhafte Teilschritte gezielt wied
 
 **Ungeklärter Ausführungsstatus (Standard):** betroffene Aktion **gesperrt**; Anbieterstatus maschinell prüfen und konfigurierte Frist abwarten; verwertbares Ergebnis übernehmen; **kein** weiterer kostenpflichtiger Versuch und **keine** verdeckte Wiederholung in Bibliotheken oder Vermittlern, solange der Ausgang unklar ist.
 
-**Bedingte Ausnahme (Audit 02, konzeptionell beschlossen, produktiv bis Prüfung/Aktivierung deaktiviert):** nur für einen **internen**, **austauschbaren** KI-Schritt ohne weitere Außenwirkung darf nach erneuter Auftrags-, Rechte-, Budget- und Versuchsprüfung **ein** kontrollierter Ersatzversuch ausschließlich über das **AI Gateway** erfolgen (eigener Nachweis, höchstens **ein** nutzbares Ergebnis, **kein** Kundenaufpreis). **Ausgeschlossen:** Domain, E-Mail, Zahlung, Rechnung, Veröffentlichung und vergleichbare externe Aktionen. Planwerte **0,25 €** / **ein** Ersatzversuch nur **P7B** — Details [P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit).
+**Bedingte Ausnahme (Audit 02, konzeptionell beschlossen, produktiv bis erfolgreicher Prüfung und ausdrücklicher Aktivierung deaktiviert):** nur für einen **internen**, **austauschbaren** KI-Schritt (Bild, Text, interne Recherche, KI-QA, Code **ohne** weitere Außenwirkung) gemäß [P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche):
+
+1. Nach Unterbrechung: Anbieterstatus maschinell prüfen, konfigurierte Frist abwarten; verwertbares Ergebnis → **kein** Ersatz.
+2. Bleibt der Ausgang unklar: ursprünglicher Versuch **offen**, **ursprüngliche Reservierung** bestehen; **keine** fingierte Ausgabe, **keine** unterstellte Zahlung.
+3. Vor Ersatz: erneut Auftrag, Fassung, Rechte, Sperren, zulässiger Anbieterweg, Versuchsgrenze und Budget prüfen; Ersatz braucht **zusätzliche freie Deckung** neben der ersten Reservierung; **geschützte Reserven** unangetastet.
+4. Nur das **AI Gateway** löst den Ersatz aus; **eigener Nachweis** unter derselben fachlichen Aktion; **keine** Auto-Wiederholungen in Bibliotheken, Vermittlern oder Zustellung.
+5. Verspätete Ergebnisse und **tatsächliche Kosten beider Versuche** dem jeweiligen Versuch zuordnen; höchstens **ein** gültiges Ergebnis übernehmen; **kein** Kundenaufpreis, **kein** doppelter Kontingentverbrauch.
+6. Bei **Störungshäufung** oder deaktivierter/ausgeschöpfter/unzulässiger Ausnahme: automatische Ersatzversuche **aus**; **keine** Kette weiterer Ersatzversuche; bis Klärung **gesperrt**.
+
+**Ausgeschlossen:** Domain, E-Mail, Zahlung, Rechnung, Veröffentlichung und vergleichbare **externe** Wirkungen (auch in gemischten Abläufen nur für den abtrennbaren internen KI-Schritt). Planwerte **0,25 €** / **ein** Ersatzversuch ausschließlich **P7B** — keine Produktivfreigabe. Siehe auch [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit).
 
 Bei Anbieter-Zahlungsproblemen betroffene Aufträge **pausieren** und Admin informieren. **Budgetende** stoppt kostenpflichtige Fortsetzung. QA-Nacharbeit gemäß [P4B.9](P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation).
 
@@ -281,7 +290,7 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A**-Vorprüfung läuft in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1** und **P7A.9.2** beschlossen). **Nächster Gesprächspunkt:** **P7A.9.3** (ECC/Cursor) — nicht automatisch starten. **P7B** erst **nach** P7A und vor endgültiger technischer Übernahme. Dieses Kapitel **startet weder P7A.9.3+ noch P7B**.
 
-**P7A — 14 Planungspunkte (nicht ausgeführt):**
+**P7A — 14 Planungspunkte (Rahmen P6.18; Fortschritt in [P7A-Evaluierung.md](P7A-Evaluierung.md)):** P7A.1–P7A.8 dokumentiert · **P7A.9** in Bearbeitung (P7A.9.1/9.2 beschlossen; P7A.9.3–22 offen) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet**
 
 | Nr. | Thema |
 | --- | --- |

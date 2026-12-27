@@ -1,6 +1,6 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A.9.1** und **P7A.9.2** fachlich **beschlossen** (Konzept) · **P7A.9.3–P7A.9.22** offen · P7A.10–P7A.14 und **P7B** ungestartet  
+**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 vollständig dokumentiert · **P7A.9.1** und **P7A.9.2** fachlich **beschlossen** · **P7A.9.3–P7A.9.22** offen · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet**
 **Entscheidungs-Snapshot:** 2026-12-27 (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)  
 **Primäre Quelle** für P7A-Fortschritt; Einplanung weiterhin [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: [DEC-P7A-9-001](../decisions/REGISTER.md#dec-p7a-9-001), [DEC-P7A-9-1-001](../decisions/REGISTER.md#dec-p7a-9-1-001), [DEC-P7A-9-2-001](../decisions/REGISTER.md#dec-p7a-9-2-001)
 
@@ -25,7 +25,7 @@ Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **kein
 
 ## P7A.2 · Lizenzen und kommerzielle Vorprüfung
 
-Dokumentierte Vorprüfung je konkretem Einsatz und Version vom **26.12.2026:** **40** grün, **9** gelb, **1** orange, **3** grau, **0** vollständig rot. **Kein** pauschales Nutzungsrecht. Komponenten, Assets, kommerzieller Einsatz, Übertragung an Kunden, Hinweise, Betrieb und Zusatzkosten vor Übernahme klären. [P0B.10](../foundation/GRUNDLAGEN.md#p0b10--lizenzen-und-rechte) und der Verzicht auf überdimensionierte Lizenzverwaltung bleiben gültig. **Z** separat prüfen.
+Dokumentierte Vorprüfung je konkretem Einsatz und Version vom **26.12.2026:** **40** grün, **9** gelb, **1** orange, **3** grau, **0** vollständig rot. **Kein** pauschales Nutzungsrecht. Komponenten, Assets, kommerzieller Einsatz, Übertragung an Kunden, Hinweise, Betrieb und Zusatzkosten vor Übernahme klären. [P0B.10](../foundation/GRUNDLAGEN.md#p0b10--lizenzen-und-einfache-lösungen) und der Verzicht auf überdimensionierte Lizenzverwaltung bleiben gültig. **Z** separat prüfen.
 
 ## P7A.3 · Agentenarchitektur
 
@@ -39,15 +39,15 @@ Versionierte Playbooks im MAGICKS-Backend. Gleicher bestätigter Auftrag über a
 
 ## P7A.5 · ECC
 
-ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Die konkrete Auswahl für Cursor bleibt **[P7A.9.3](#offene-fragen-p7a93–p7a922)** vorbehalten.
+ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Die konkrete Auswahl für Cursor bleibt **[P7A.9.3](#offene-fragen-p7a93p7a922)** vorbehalten.
 
 ## P7A.6 · Recherche
 
-Art Director verantwortet fachliche Recherche; MIA stellt gezielte Rückfragen; Backend kontrolliert Rechte, Quellen, Kosten und Wiederverwendung; QA prüft unabhängig. Firmenzuordnung vor kostenloser Bildgeneration gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39); Gründer-Ausnahme erhalten. **GPT Researcher** nur als Kandidat bei komplexen Mehrquellenfragen. Ein Link allein belegt keine Aussage. **Ein** gemeinsamer Research Brief für drei Designrichtungen — **keine** pauschale Vollrecherche pro Entwurf.
+**Recherche je offener Frage** — keine pauschale Vollrecherche. Art Director verantwortet die **fachliche Recherche**; MIA stellt **gezielte Rückfragen**; Backend kontrolliert Rechte, Quellen, Kosten und Wiederverwendung; QA prüft **unabhängig**. Firmenzuordnung vor kostenloser Bildgeneration gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39); **Gründer-Ausnahme** erhalten. Bekannte öffentliche Seiten gezielt auswerten; bei fehlenden Hinweisen begrenzt suchen. **GPT Researcher** nur als **Kandidat** bei komplexen Mehrquellenfragen. Ein Link allein belegt **keine** Aussage. Belegte Angaben, Aktualität und Unsicherheiten unterscheiden; bei Widerspruch passende Quelle oder gezielte Klärung. **Ein** gemeinsamer **Research Brief** für **drei** Designrichtungen und berechtigte Folgeschritte — **keine** zusätzliche dauerhafte Rolle.
 
 ## P7A.7 · Wissen
 
-Jede Aussage braucht die passende Quelle. Kundenwunsch, erforderliche Freigabe und geprüfter Live-Stand bleiben unterscheidbar. Obsidian/Markdown-Ideen begründen **keine** zweite führende Datenquelle. Technische Speicherung **OFFEN**.
+Jede Aussage braucht die **passende Quelle**. **Kundenwunsch**, erforderliche **Freigabe** und geprüfter **Live-Stand** bleiben unterscheidbar. Eine **Erinnerung** darf beim Finden helfen — sie darf **keine Freigabe ersetzen** und **keinen bestätigten Stand überschreiben**. Bestehende Projektbereiche und Briefs gezielt nachladen; überholte Stände ausschließen. Obsidian, Markdown, Verknüpfungen und Speicherhilfen begründen **keine** zweite führende Datenquelle. Technische Speicherung **OFFEN**.
 
 ## P7A.8 · Design-Skills und Bildproduktion
 
@@ -96,20 +96,30 @@ MAGICKS führt den verbindlichen Auftragsstand im **eigenen Backend** (Versionen
 
 ### Audit 02 · Kontrollierte interne KI-Ersatzversuche
 
-**BESCHLOSSEN** (Konzept) · produktive **Ausnahme deaktiviert** bis Prüfung/Aktivierung · Präzisierung in [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) und [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit)
+**BESCHLOSSEN** (Konzept) · produktive **Ausnahme deaktiviert** bis **erfolgreicher Prüfung** und **ausdrücklicher Aktivierung** · Präzisierung in [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) und [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit)
 
-Wirtschaftlicher Grundsatz: begrenzte interne Mehrkosten nur, wenn dadurch nachweislich höhere Betriebs- oder Personalkosten vermieden werden — Kosten nachvollziehbar, Budgetgrenzen verbindlich.
+> **Wirtschaftlicher Grundsatz:** MAGICKS darf begrenzte interne Mehrkosten bewusst in Kauf nehmen, wenn dadurch nachweislich höhere Betriebs- oder Personalkosten vermieden werden. Sämtliche Kosten bleiben nachvollziehbar; Budgetgrenzen verbindlich.
 
-**Geltung:** interner, **austauschbarer** KI-Schritt (Bild, Text, interne Recherche, KI-QA, Code **ohne** weitere Außenwirkung). **Ausgeschlossen:** Domain, E-Mail, Zahlung, Rechnung, Veröffentlichung und vergleichbare externe Aktionen.
+**Geltung:** interner KI-Schritt mit **austauschbarem** Ergebnis (Bild, Text, interne Recherche, KI-QA, Codegenerierung **ohne** weitere Außenwirkung). Bei Prüfung bleiben Anforderungen an **unabhängige QA** erhalten. **Ausgeschlossen:** Domainregistrierung, E-Mail, Zahlung, Rechnung, Website-Veröffentlichung und vergleichbare **externe** Aktionen. Bei gemischten Abläufen gilt die Ausnahme nur für den **eindeutig abtrennbaren** internen KI-Schritt.
 
-**Ablauf (Kurz):** Anbieterstatus prüfen und warten → bei unklarem Ausgang **offen lassen**, Reservierung behalten → vor Ersatz erneut Auftrag/Rechte/Budget prüfen → nur **AI Gateway** löst Ersatz aus (eigener Nachweis, **keine** Bibliotheks-Auto-Retries) → höchstens **ein** nutzbares Ergebnis, **kein** Kundenaufpreis/Kontingentverlust → bei Störungshäufung oder deaktivierter Ausnahme **Sperre**.
+**Ablauf:**
+
+1. Nach unterbrochener Anfrage: Anbieterstatus maschinell prüfen, konfigurierte Frist abwarten; verwertbares Ergebnis → Ersatz entfällt.
+2. Ausführung unklar: ursprünglicher Versuch **offen**, **Kostenrahmen/Reservierung** des ersten Versuchs **reserviert**; **keine** fingierte Ausgabe, **keine** unterstellte Zahlung.
+3. Vor Ersatz: erneut Auftrag, Fassung, Rechte, Sperren, zulässiger Anbieterweg, Versuchsgrenze und Budget; Ersatz braucht **zusätzlich zur ersten Reservierung** passende **freie Mittel**; **geschützte Rücklagen** bleiben erhalten.
+4. Nur **AI Gateway** löst Ersatz aus; **eigener Nachweis** unter derselben fachlichen Aktion; **keine** Auto-Wiederholungen in Bibliotheken, Vermittlern, Zustellung.
+5. Verspätete Ergebnisse und **tatsächliche Kosten** je Versuch zuordnen; höchstens **ein** gültiges Ergebnis; **kein** Kundenaufpreis, **kein** zusätzliches Kontingent.
+6. Bei **Störungshäufung** oder deaktivierter/ausgeschöpfter/unzulässiger Ausnahme: automatische Ersatzversuche **aus**; bis Klärung **gesperrt**; **keine** Kette weiterer Ersatzversuche.
 
 | Einstellung (Master Admin) | Status |
 | --- | --- |
-| Höchstkosten je Ersatzversuch | **0,25 €** — **PLANWERT P7B** |
-| Ersatzversuche je Schritt | **1** — **PLANWERT P7B** |
-| Wartezeit / Gesamtbudget Ersatz | **P7B** |
+| Höchstkosten je Ersatzversuch | **0,25 €** — ausschließlich **PLANWERT P7B** |
+| Ersatzversuche je Schritt | **1** — ausschließlich **PLANWERT P7B** |
+| Wartezeit | nach **P7B** |
+| Gesamtbudget Ersatzversuche | nach **P7B** |
 | Abschaltung | im Master Admin möglich |
+
+Planwerte sind **keine** produktiven Freigaben; Beschluss startet **weder P7B noch** kostenpflichtige Tests.
 
 ### Audit 03 · Modellverwaltung
 
@@ -117,7 +127,17 @@ Wirtschaftlicher Grundsatz: begrenzte interne Mehrkosten nur, wenn dadurch nachw
 
 > **Zulässigkeit** im versionierten Quellcode; **betriebliche Auswahl** freigegebener Modelle im Master Admin. Administrative Änderung darf Sicherheits-, Qualitäts- und Budgetgrenzen **nicht** umgehen.
 
-Neue Anbieter/Modelle für neue Aufgaben: nur Git/Cursor. Prompts, Skills, Playbooks, Sicherheitsregeln: nur Git (Master Admin **lesbar**). Haupt- und Ersatzmodelle je Aufgabe: Master Admin **nur aus freigegebenen Optionen**; deaktivieren/reaktivieren/zurücksetzen innerhalb gültiger Freigaben. Kostenvergleich bei Wechsel im Admin mit Kennzeichnung fehlender Messwerte. Endgültige Modellwahl nach **P7B**.
+| Funktion | Zuständigkeit |
+| --- | --- |
+| Neue Anbieter / Modelle für weitere Aufgaben freigeben | Nur Git/Cursor |
+| Prompts, Skills, Playbooks, Sicherheitsregeln | Nur Git (Master Admin **lesbar**) |
+| Haupt-/Ersatzmodelle je Aufgabe wählen | Master Admin nur aus **freigegebenen** Optionen |
+| Deaktivieren, reaktivieren, zurücksetzen | Master Admin innerhalb gültiger Freigaben |
+| Einsehen, Kalkulationspreise, Test Studio | Master Admin gemäß Berechtigung |
+
+Freigabe im Quellcode = erlaubte Optionen; betriebliche Auswahl = was das Gateway verwenden darf. Produktive Änderungen versionieren/protokollieren; Rücknahme nur bei weiterhin freigegebener Auswahl; **keine** Auto-Übernahme aus Tests.
+
+**Kostenvergleich bei Modellwechseln:** bisherige **durchschnittliche Kosten**, **erwartete Kosten**, **prozentuale Abweichung**, **Testergebnisse**, **Qualitätsbewertung**, **Paketbudgetwirkung** — Daten aus Gateway und Test Studio; fehlende Messwerte kennzeichnen; Schätzungen vs. gemessene Kosten trennen. Endgültige Modellwahl nach **P7B** (A–F nur Beispiele). Admin-Auswahl erweitert weder Rollenbefugnisse noch Kostenlimits noch Ersatzversuchsrecht.
 
 ### Audit 04 · MIA-Sprachfunktionen
 
@@ -132,7 +152,18 @@ Neue Anbieter/Modelle für neue Aufgaben: nur Git/Cursor. Prompts, Skills, Playb
 | Gesprochene Antworten von MIA | **SPÄTER** |
 | Live-Sprachgespräch mit MIA | **SPÄTER** |
 
-Ablauf: Aufnahme → Transkript → Kunde korrigiert → **abgesendeter Text** wie getippte Nachricht (gleiche Auftrags-/Kosten-/Freigaberegeln). Audio grundsätzlich nach erfolgreicher Verarbeitung löschen (Details **P12**). Transkriptionsmodell gemäß Audit 03. Langform „MAGICKS Intelligent Assistant“ bleibt **Vorschlag** ([P6.3](P6-KI-Rollen.md#p63--persönlichkeit)).
+**Ablauf:**
+
+1. Kunde nimmt Sprachnachricht auf; Aufnahme wird in Text umgewandelt.
+2. Kunde kann erkannten Text **vor dem Absenden** prüfen und korrigieren.
+3. **Abgesendeter Text** durchläuft denselben MIA-Ablauf wie getippte Nachricht (Auftrag, Kostenprüfung, Bestätigung, Veröffentlichung nach geltenden Regeln).
+4. MIA antwortet **schriftlich** — keine zusätzliche Rolle, kein paralleler Auftrag.
+
+**Beispiel:** Samstagsöffnungszeiten per Sprache; Korrektur im Transkript von 14 auf 15 Uhr — nur **15 Uhr** zählt. **Audiodatei allein** erteilt **keine** Freigabe/Änderung.
+
+**Master Admin:** Sprachfunktion aktivieren/deaktivieren; maximale Aufnahmedauer; Nutzungslimits; Kostenlimits; Verfügbarkeit **je Kundenphase**; Transkriptionsmodell nur aus **freigegebenen** Optionen (Audit 03). **Kein** Anbieter oder Grenzwert hiermit festgelegt.
+
+**Datenschutz:** Audio nach erfolgreicher Verarbeitung grundsätzlich **löschen**; **P12** präzisiert Aufbewahrung inkl. abgebrochener/fehlgeschlagener Vorgänge. Langform „MAGICKS Intelligent Assistant“ bleibt **Vorschlag** ([P6.3](P6-KI-Rollen.md#p63--persönlichkeit)).
 
 ### P7A.9.22 · Isolierte Arbeitsumgebung des Website Developers
 
@@ -155,42 +186,69 @@ Warteschlange bestimmt **wann** eine Aufgabe ansteht; das Backend entscheidet **
 | **48 · DBOS Transact TS** | Mehrstufige Abläufe, Zwischenstände | **Zurückgestellt** |
 | **49 · Temporal** | Lang laufende verteilte Abläufe | **Zurückgestellt** zum ersten Stand |
 
-**Ablauf (6 Schritte):** Bestätigen (Auftrag + Queue-Eintrag konsistent) → Warten (Referenzen, kein kostenpflichtiges KI-Warten) → Übernehmen (aktueller Stand, keine überholte Wirkung) → Ausführen (AI Gateway für KI) → Abschließen (Ergebnis/Beleg, Doppelzustellung erkennt Ergebnis) → Überwachen (AI Center / Handlungsbedarf).
+### Sechs Ablaufstufen
 
-**Wiederholungen:** erneute **technische** Zustellung setzt **Prüfung** fort — **keine** neue genehmigte Außenwirkung. Audit **02** für ungeklärte interne KI-Ergebnisse — Ausnahme bis Aktivierung **deaktiviert**.
+1. **Bestätigen.** Backend sichert Auftrag, Fassung, zulässige Zeit, Kontingentreservierung und Arbeitsauftrag **gemeinsam**. Scheitert der Vorgang, **kein** verwaister Queue-Eintrag. Liegt die Warteschlange **außerhalb** derselben Transaktion, muss die **verlässliche Übergabe** gesondert nachgewiesen werden.
+2. **Warten.** Nachricht nur mit **notwendigen Referenzen**. Lange Kundenentscheidungen: fachlicher Wartezustand gespeichert; Antwort löst nächste Prüfung aus — **kein** kostenpflichtiges KI-Warten.
+3. **Übernehmen.** Bei Fälligkeit aktueller Stand: Mandant, Umgebung, Storno, Termin, Fassung, Rechte, Sperren, Budget, erzielte Wirkung — **überholte Nachricht** darf **keine** alte Änderung veröffentlichen.
+4. **Ausführen.** Beabsichtigten Versand **dauerhaft** vormerken. Anbieter **außerhalb** langer DB-Transaktion. Nur **AI Gateway** für produktive KI; andere Wirkungen über Fachfunktionen.
+5. **Abschließen.** Ergebnis, Kostenstatus, Beleg, zulässiger Folgeschritt sichern. **Doppelte Zustellung** findet vorhandenes Ergebnis. Nach Neustart ohne Beleg: Backend entscheidet über Statusabgleich.
+6. **Überwachen.** Überfällige/fehlgeschlagene/ungeklärte Schritte im AI Center / Handlungsbedarf; sichtbar: belegte Wirkung, nächster Abgleich, Blockaden.
 
-**Prüffall Weihnachtsbanner** (geplant): zwei Terminaktionen eines Auftrags; Verschiebung/Storno/Ablauf; Rücksicherung mit Abgleich; keine zweite Kontingentbelastung für vereinbarten Ablauf.
+**Wiederholungen:** erneute **technische** Zustellung darf Prüfung **fortsetzen** — **keine** neue genehmigte Ausgabe. Für zeitkritische/kostenwirksame Außenaktionen **keine** blinde Wiederholung. Bei pg-boss Standardwerte für Fehlversuche je Aufgabenart **bewusst** setzen; auch ohne Wiederholungen müssen abgestürzter Ausführer und liegengebliebene Aufgabe **erkennbar** bleiben. Ungeklärte interne KI-Ergebnisse: Audit **02**, Ausnahme **deaktiviert**; externe Wirkungen: Ausnahme **niemals**.
 
-**Tragfähigkeit der Vorauswahl** (Auszug): gemeinsames Festschreiben Auftrag+Aufgabe; Termine überstehen Version/Storno; Absturz ohne Doppelausführung; Host erlaubt Ausführer und Rechte; bei Queue-Ausfall auffindbare ungeklärte Aufträge; nach Rücksicherung externe Aktionen bis Abgleich gesperrt.
+### Prüffall Weihnachtsbanner (geplant)
+
+Kunde: Banner 1.–26. Dezember (Zeitzone). Zwei Terminaktionen (Ein-/Ausblenden), Freigaben bei Ausführung erforderlich.
+
+| Ereignis | Erwartetes Verhalten |
+| --- | --- |
+| Auftrag zweimal bestätigt | Ein fachlicher Auftrag, Kontingent **nur einmal** reserviert |
+| Start vom 1. auf 3. Dezember verlegt | Nachricht vom 1. überholt; nur aktueller Termin wirkt |
+| Live, Bestätigung verloren | Wiederaufnahme prüft Live-Fassung; bei Erfolg Beleg ergänzen |
+| Telefonnummer am 12. Dezember geändert | Nummer bleibt nach Bannerablauf erhalten |
+| 26.12., Ausführer still | Nach Wiederanlauf nur erforderliche Wirkung; Bannerentfernung und Stand prüfen; Verspätung melden |
+| Beide Termine beim Wiederanlauf verstrichen | Kein nachträgliches Einschalten abgelaufener Aktion |
+| Vereinbarter Ablauf | **Kein** zusätzliches Kundenkontingent |
+
+Technische Zustellung ≠ sekundengenauer Ablauf; Betrieb muss Veröffentlichungsdauer und Cache berücksichtigen.
+
+### Betriebsbedingungen (Vorauswahl tragfähig)
+
+- Auftragsänderung und Aufgabe gemeinsam festschreibbar oder sicher übergeben
+- Termin übersteht Versionswechsel; Storno/Ablauf wirkungslos
+- Absturz vor/nach Anbieter ohne unkontrollierte Zweitausführung; keine doppelte Miete/Kontingent
+- Host erlaubt Ausführer, DB-Rechte, Verbindungen; Ausfälle sichtbar
+- Queue-Ausfall: ungeklärte Aufträge auffindbar; nach Rücksicherung externe Aktionen bis Abgleich **gesperrt**
 
 ---
 
 ## Offene Fragen P7A.9.3–P7A.9.22
 
-| ID | Thema | Kandidaten (Auszug) |
-| --- | --- | --- |
-| **P7A.9.3** | Cursor / ECC | 03 |
-| **P7A.9.4** | Recherche / Webinhalte | 04, 16 |
-| **P7A.9.5** | Dokumentation / Projektgedächtnis | 05, 15 |
-| **P7A.9.6** | Leitidee / Gestaltungsstil | 06, 51, 52 |
-| **P7A.9.7** | Bildproduktion | Z, 36, 37 |
-| **P7A.9.8** | Interaktion / Bewegung | 07, 08, 09, 10 |
-| **P7A.9.9** | Designkritik / UI-Prüfung | 50, 53 |
-| **P7A.9.10** | Werbetexte / Kampagnen | 17, 20 |
-| **P7A.9.11** | SEO / GEO | 18, 19 |
-| **P7A.9.12** | Besucherstatistik | 21, 22, 23 |
-| **P7A.9.13** | Browserabläufe | 26, 27, 28 |
-| **P7A.9.14** | Visuelle Änderungen | 24, 25 |
-| **P7A.9.15** | Links / Seitenaufbau | 29, 30 |
-| **P7A.9.16** | Geschwindigkeit | 31, 32, 33 |
-| **P7A.9.17** | Barrierefreiheit | 34, 35 |
-| **P7A.9.18** | Sprachdateien | 38, 39, 40 |
-| **P7A.9.19** | KI-Aufrufe / Ersatzwege | 42, 43, 44, 45 |
-| **P7A.9.20** | Einkaufspreise | 41 |
-| **P7A.9.21** | Teststudio / Betriebsdaten | 11, 12 |
-| **P7A.9.22** | Developer-Arbeitsumgebung | — |
+| ID | Thema | Kandidaten (Auszug) | Konkrete Fragestellung |
+| --- | --- | --- | --- |
+| **P7A.9.3** | Entwicklung in Cursor · ECC | 03 | Welche Hinweise aus ECC gehören **ausschließlich** zur Entwicklung und welche Prüffragen spielen im **Produkt** eine Rolle? |
+| **P7A.9.4** | Recherche und Webseiteninhalte | 04, 16 | Wann reicht gezieltes Auslesen und wann braucht der Art Director eine **vertiefte** Recherche? |
+| **P7A.9.5** | Dokumentation und Projektgedächtnis | 05, 15 | Wo fehlt beim Nachschlagen eine Fähigkeit, die eine **zusätzliche** Suche rechtfertigt? |
+| **P7A.9.6** | Leitidee und Gestaltungsstil | 06, 51, 52 | Welche **einzelne** zusätzliche Gestaltungsanleitung hilft dem Art Director am meisten? |
+| **P7A.9.7** | Bildproduktion und Aufbereitung | Z, 36, 37 | Welche Aufgabe braucht ein **neues** Bild, welche nur eine andere **Dateifassung**? |
+| **P7A.9.8** | Interaktionen und Bewegung | 07, 08, 09, 10 | Welche Spezialfähigkeit ergänzt die vorhandene technische Website-Funktion? |
+| **P7A.9.9** | Designkritik und technische UI-Prüfung | 50, 53 | Welche zusätzliche Prüfung liefert einen **neuen** Befund gegenüber der unabhängigen QA? |
+| **P7A.9.10** | Werbetexte und Kampagnenprüfung | 17, 20 | Wann darf eine zweite Text- oder Konversionsprüfung **beginnen**? |
+| **P7A.9.11** | SEO und GEO | 18, 19 | Welche Fragen klärt die Website **selbst** und welche erfordern **externe** Suchdaten? |
+| **P7A.9.12** | Besucherstatistik | 21, 22, 23 | Welche Daten braucht der **tatsächlich angebotene** Bericht? |
+| **P7A.9.13** | Browserabläufe | 26, 27, 28 | Welches Werkzeug kann die erforderlichen **Kundenwege** zuverlässig prüfen? |
+| **P7A.9.14** | Visuelle Änderungen | 24, 25 | Ist ein eigener Bildvergleich neben dem gewählten Browserwerkzeug **nötig**? |
+| **P7A.9.15** | Links und Seitenaufbau | 29, 30 | Welche Fehler bleiben neben den Browserabläufen **unentdeckt**? |
+| **P7A.9.16** | Geschwindigkeit | 31, 32, 33 | Welche Laborprüfung ist nötig und wann lohnen Messungen bei **echten** Besuchern? |
+| **P7A.9.17** | Barrierefreiheit | 34, 35 | Welche zweite Prüfung deckt einen **tatsächlich anderen** Fehler ab? |
+| **P7A.9.18** | Sprachdateien | 38, 39, 40 | Was prüft die gewählte Sprachlösung bereits und welche **Lücke** bleibt? |
+| **P7A.9.19** | KI-Aufrufe und Ersatzwege | 42, 43, 44, 45 | Wie setzen Kandidaten die Regeln für KI-Aufrufe und Ersatzwege **ohne verdeckte Wiederholungen** um? |
+| **P7A.9.20** | Einkaufspreise | 41 | Wie darf ein externer Preiskatalog den **internen** Preisstand ergänzen? |
+| **P7A.9.21** | Teststudio und Betriebsdaten | 11, 12 | Welche externe Auswertung ergänzt das bestehende **Teststudio**? |
+| **P7A.9.22** | Isolierte Arbeitsumgebung des Website Developers | — | Welche Arbeitsmittel sind für Build, Ausführung und Tests zulässig und wie bleiben Produktionsschlüssel, Kundendatenbanken und fremde Projekte unzugänglich? |
 
-P7A.10–P7A.14 (Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) bleiben **ungeplant gestartet** bis nach Abschluss der P7A.9-Einzelfragen und Owner-Freigabe.
+**P7A.10–P7A.14** (Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Abschluss der P7A.9-Einzelfragen und Owner-Freigabe.
 
 ---
 

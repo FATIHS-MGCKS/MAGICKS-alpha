@@ -1,8 +1,12 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 · **2026-12-26**
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen; **P7A.9.3–P7A.9.22** offen; P7A.10–14 und **P7B nicht gestartet**) · Snapshot **2026-12-27**
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
+
+## P7A · offene Einzelfragen (P7A.9.3–P7A.9.22)
+
+Die **20** konkreten Fragestellungen sind in [P7A-Evaluierung.md](concept/P7A-Evaluierung.md#offene-fragen-p7a93p7a922) tabelliert — **keine** Werkzeugentscheidungen vor Owner-Prüfung. **Nächster Gesprächspunkt:** **P7A.9.3** (ECC/Cursor).
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |

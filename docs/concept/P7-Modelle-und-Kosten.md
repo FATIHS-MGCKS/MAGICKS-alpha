@@ -1,6 +1,6 @@
 # P7 · Modelle und Kostenvergleich
 
-**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** fachlich **beschlossen** (Konzept) · technische Umsetzung, Evaluierung (**P7A**), Benchmarking (**P7B**), Anbieterfestlegung und kostenpflichtige Tests **nicht freigegeben**
+**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A** **in Bearbeitung** ([P7A-Evaluierung.md](P7A-Evaluierung.md); P7A.9.1/9.2 beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Anbieterfestlegung und kostenpflichtige Tests **nicht freigegeben**
 **Entscheidungsdatum:** 2026-12-26 (P7 Konsolidierung)
 
 Primäre Fachquelle für Modellstrategie, Anbieter- und Modellverwaltung, Budgetverteilung, Frühwarnung, Deckungsbeitrag, Datenklassen, Kandidatenkatalog, Bildstrategie, QA-Kostenlogik, API-Schlüssel, Ausfallsicherheit, Einkaufspreise und die **15 verbindlichen Leitprinzipien** für Modell- und Kostenplanung. Register: [DEC-P7-1-001](../decisions/REGISTER.md#dec-p7-1-001) ff.
@@ -46,6 +46,8 @@ Master Admin darf verfügbare Modelle und Preise **einsehen**, Kalkulationspreis
 | Neue Anbieter / neue Aufgabenzulassungen | Git/Cursor |
 | Instruktionen, Skills, Playbooks, Sicherheitsregeln | Git (Master Admin lesbar) |
 | Haupt-/Ersatzmodell je Aufgabe im Betrieb | Master Admin innerhalb Git-Freigaben |
+
+**Kostenvergleich bei Modellwechseln (Audit 03):** Der Master Admin sieht bei der Auswahl **bisherige durchschnittliche Kosten**, **erwartete Kosten** der neuen Auswahl, **prozentuale Abweichung**, vorhandene **Testergebnisse**, **Qualitätsbewertung** und **Auswirkungen auf Paketbudgets**. Grundlage: AI Gateway und Test Studio. **Fehlende Messwerte** ausdrücklich kennzeichnen; **Schätzungen** von **gemessenen** Kosten trennen. Endgültige Modellauswahl nach **P7B** (Bezeichnungen A–F nur Beispiele). Produktive Änderungen versionieren und protokollieren; Rücknahme nur, wenn frühere Auswahl weiterhin freigegeben ist.
 
 ---
 
@@ -206,7 +208,7 @@ Master Admin sieht Anbieter, Schlüssel- und Verbindungsstatus, letzten Erfolg, 
 
 Bei vorübergehendem Fehler **begrenzt wiederholen**; bei Anfragelimit **warten**. Bei **unklarem Ausführungsstatus:** **Sperre**, Anbieterstatus prüfen, Frist abwarten, Ergebnis zuordnen — **standardmäßig kein** weiterer kostenpflichtiger Versuch und **keine** verdeckte Bibliotheks-/Vermittler-Wiederholung.
 
-**Ausnahme Audit 02** (konzeptionell beschlossen, bis Aktivierung **deaktiviert**): ein kontrollierter **interner** Ersatz-KI-Versuch nur über das **AI Gateway** unter den Bedingungen in [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) und [P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche) — **nie** für Domain, E-Mail, Zahlung, Veröffentlichung oder vergleichbare Außenwirkung.
+**Ausnahme Audit 02** (konzeptionell beschlossen, bis erfolgreicher Prüfung und ausdrücklicher Aktivierung **deaktiviert**): nummerierter Ablauf wie [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) — u. a. **bestehende Reservierung**, **keine fingierte Ausgabe**, Ersatz nur mit **zusätzlicher freier Deckung**, **geschützte Reserven** unberührt, erneute Prüfung von Auftrag/Fassung/Rechten/Sperren/Anbieterweg/Limits, **eigener Nachweis** je Versuch, **Ist-Kosten** beider Versuche, höchstens **ein** gültiges Ergebnis, **kein** doppelter Kundenverbrauch, **keine** Ersatzketten, bei Störungshäufung **Aussetzen** — nur über **AI Gateway**; **nie** für externe Wirkungen ([P7A — Audit 02](P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche)).
 
 Fehlerhafte Anbieter zeitweise **sperren**. Bei erschöpftem Guthaben sperren und melden; bei ungültigem Schlüssel weitere Versuche **stoppen**.
 

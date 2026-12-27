@@ -1,7 +1,7 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 · **2026-12-26** · zur Owner-Prüfung
-**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
+**Stand:** P0B–P7.20 dokumentiert · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen) · **2026-12-27** · zur Owner-Prüfung
+**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
 Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
@@ -326,7 +326,7 @@ Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · R
 
 ### Fall: Anbieter- oder Modellausfall
 
-**Regel (geplant):** Bei **unklarem** Ausführungsstatus: **Sperre**, Abgleich/Anbieterstatus — **kein** weiterer kostenpflichtiger Versuch solange unklar ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), [P6.12](../concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme)). Optional **ein** interner Gateway-Ersatz nur für austauschbaren KI-Schritt **nach** Aktivierung der Audit-02-Ausnahme (**0,25 €** / ein Versuch = **P7B-Planwert**); **nie** für Zahlung, E-Mail, Domain, Veröffentlichung. Formular und Portal bleiben nutzbar.
+**Regel (geplant):** Bei **unklarem** Ausführungsstatus: **Sperre**, Abgleich/Anbieterstatus — **kein** weiterer kostenpflichtiger Versuch solange unklar ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), [P6.12](../concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme)). **Standard:** ursprüngliche **Reservierung** bleibt; **keine fingierte Ausgabe**. **Audit-02-Ausnahme** (bis Aktivierung **deaktiviert**): höchstens **ein** interner Gateway-Ersatz für austauschbaren KI-Schritt nur mit **zusätzlicher freier Deckung**, **geschützte Reserven** unangetastet, erneute Vollprüfung, **eigener Nachweis**, **Ist-Kosten** beider Versuche, höchstens **ein** nutzbares Ergebnis, **kein** doppelter Kundenverbrauch, **keine** Ersatzketten; bei Störungshäufung **aussetzen**. **0,25 €** / ein Versuch nur **P7B-Planwert**; **nie** Zahlung, E-Mail, Domain, Veröffentlichung. Formular und Portal bleiben nutzbar.
 
 ### Fall: Wiederaufnahme nach Stopp oder Not-Aus
 
@@ -384,6 +384,6 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 
 - Erklärt **beschlossene Zielregeln**, nicht implementierte Funktionen
 - Keine Rechtsberatung (Impressum/Datenschutz nur Vorhandensein)
-- Erweiterung mit Suche/Kontext: **P10B** nach Implementierungsfreigabe
+- Erweiterung mit Suche/Kontext: **[P10](../MASTERPLAN.md)** Master Admin nach Implementierungsfreigabe (**P10B** = nur Kundenmanagement/CRM, separate Planung)
 
 Bei Lücken: [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md) ergänzen, nicht selbst beschließen ([AGENTS.md](../../AGENTS.md)).

@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 · **2026-12-26** (P7.1–P7.20 Konsolidierung)
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen, 2026-12-27) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1031,7 +1031,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.12) |
 | **Geltungsbereich** | Fehler, Ausfälle und Fortsetzung von Aufträgen |
 | **Grund** | Keine Doppelarbeit, Doppelabrechnung oder Doppelveröffentlichung bei Anbieter- und Systemfehlern |
-| **Konsequenz** | Ab letztem gültigen Stand fortsetzen; fehlerhafte Teilschritte gezielt wiederholen; Wartezeiten und Versuchslimits; nur freigegebene Ersatzmodelle; **Standard bei unklarem Status: Sperre und Abgleich, kein kostenpflichtiger Folgeversuch**; **bedingte interne Ersatzausnahme (Audit 02)** konzeptionell beschlossen, produktiv bis Aktivierung deaktiviert — [P7A](../concept/P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche); Anbieter-Zahlungsprobleme pausieren; Budgetende stoppt kostenpflichtige Fortsetzung; QA-Nacharbeit P4B.9; AI Center; nach Neustart aktive Sperren respektieren |
+| **Konsequenz** | Ab letztem gültigen Stand fortsetzen; Wartezeiten/Versuchslimits; nur freigegebene Ersatzmodelle; **unklarer Status: Sperre, Reservierung bleibt, keine fingierte Ausgabe, kein Folgeversuch**; **Audit 02** (deaktiviert bis Aktivierung): ein interner Gateway-Ersatz nur mit Zusatzdeckung, geschützte Reserven, Vollprüfung, eigener Nachweis, Ist-Kosten beider Versuche, max. ein Ergebnis, kein Doppelverbrauch, keine Ketten, Störungshäufung stoppt — [P7A](../concept/P7A-Evaluierung.md#audit-02--kontrollierte-interne-ki-ersatzversuche); 0,25 €/1 Versuch **P7B**; externe Wirkungen ausgeschlossen; Budgetende/QA P4B.9; AI Center; Sperren nach Neustart |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.9; P6.15 Not-Aus; P6.13 Eskalation |
 | **Offene Details** | Numerische Versuchslimits (P7B/ Betrieb) |
@@ -1129,10 +1129,10 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P6-18-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | **P7A verbindlich einplanen** — Evaluierung vor Benchmarking und vor endgültiger technischer Übernahme (14 P7A-Punkte); startet P7/P7A/P7B nicht |
+| **Entscheidung** | **P7A verbindlich einplanen** — Evaluierung vor Benchmarking und vor endgültiger technischer Übernahme (14 P7A-Punkte P6.18) |
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
-| **Grund** | P7 Modell-/Kostenvergleich bleibt nächster Gesprächspunkt; informierte Übernahme statt voreiliger Integration externer Frameworks und Skills |
+| **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
 | **Konsequenz** | P7A vor P7B; Rahmen in [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1/9.2 beschlossen** (27.12.2026), nächster Punkt **P7A.9.3**; P7A.1–P7A.14-Inventarliste in P6.18 bleibt; Kandidaten **keine Freigaben**; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
@@ -1492,7 +1492,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P7.18) |
 | **Geltungsbereich** | Fehler, Wiederholung, Ersatzwege |
 | **Grund** | Keine Doppelbelastung bei unklarem Status; Plattform ohne KI erreichbar |
-| **Konsequenz** | Begrenzte Retries; Warten bei Limits; **unklarer Status: Sperre/Abgleich vor Folgekosten**; bedingte interne Ersatzausnahme wie P6.12/Audit 02 (deaktiviert bis Aktivierung); Sperren; nur freigegebene Ersatzwege nach Prüfung; P6-Mechanismen; KI-unabhängiger Basisbetrieb |
+| **Konsequenz** | Begrenzte Retries; Warten bei Limits; unklarer Status wie P6.12 (Reservierung, keine fingierte Ausgabe); Audit-02-Ersatz wie DEC-P6-12-001 (deaktiviert bis Aktivierung); Sperren; freigegebene Ersatzwege; P6-Mechanismen; KI-unabhängiger Basisbetrieb |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P6.12/15; P7.5 |
 | **Offene Details** | — |

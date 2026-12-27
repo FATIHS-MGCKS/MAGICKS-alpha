@@ -99,7 +99,7 @@ Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen
 
 **BESCHLOSSEN:** Auslöser werden je Leistung im Pricebook verwaltet. Für bestehende Vereinbarungen gilt ihre **wirksame Vertragsversion**.
 
-**SPÄTER:** P11/P12 — Zahlungsfehler, fehlende Mitwirkung, landesspezifische Vertragsbedingungen. Master Admin: durchsuchbare Hilfe mit Entscheidungsgründen (Ziel P10B).
+**SPÄTER:** P11/P12 — Zahlungsfehler, fehlende Mitwirkung, landesspezifische Vertragsbedingungen. Master Admin: durchsuchbare Hilfe mit Entscheidungsgründen (Ziel **[P10](../MASTERPLAN.md)**; Entwurf [HILFE](../admin/HILFE.md)).
 
 ## P3.11 · Domain und Einrichtung
 

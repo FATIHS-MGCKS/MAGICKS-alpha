@@ -6,8 +6,8 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** |
-| **Entscheidungsdatum** | 2026-12-26 |
+| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (in Bearbeitung) |
+| **Entscheidungs-Snapshot** | **2026-12-27** (P7A-Zwischenstand); P7-Konsolidierung **2026-12-26** |
 | **Status** | **zur Owner-Prüfung** |
 | **Nächster Gesprächspunkt** | **P7A.9.3** (ECC/Cursor) — Zwischenstand [P7A.9.1/9.2](docs/concept/P7A-Evaluierung.md) |
 | **Leitsatz** | **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert)) |
