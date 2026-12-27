@@ -1,7 +1,9 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
 **Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 vollständig dokumentiert · **P7A.9.1** und **P7A.9.2** fachlich **beschlossen** · **P7A.9.3–P7A.9.22** offen · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet**
-**Entscheidungs-Snapshot:** 2026-12-27 (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)  
+
+**Entscheidungs-Snapshot:** 2026-12-27 (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)
+
 **Primäre Quelle** für P7A-Fortschritt; Einplanung weiterhin [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: [DEC-P7A-9-001](../decisions/REGISTER.md#dec-p7a-9-001), [DEC-P7A-9-1-001](../decisions/REGISTER.md#dec-p7a-9-1-001), [DEC-P7A-9-2-001](../decisions/REGISTER.md#dec-p7a-9-2-001)
 
 **Nächster Gesprächspunkt (nicht automatisch starten):** **P7A.9.3** — Entwicklung in Cursor und ECC.

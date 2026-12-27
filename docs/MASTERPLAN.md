@@ -28,6 +28,7 @@
 | **P11** | Billing & Zahlungsmanagement | Planung |
 | **P11B** | Rechnungen, Gutschriften, Mahnwesen | Planung |
 | **P11C** | Vertrag & Abonnement | Planung |
+| **P12** | Datenschutz / Recht / Sicherheit | Planung |
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
@@ -75,7 +76,7 @@ Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung
 
 **Einplanung (noch nicht gestartet):** Hosting und Veröffentlichung inkl. **Domain-Gateway**; Zusammenhang mit Auftragssteuerung und Warteschlange ([P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf)) — **keine** technische Festlegung in dieser Doku.
 
-## P8B · MAGICKS Mail und E-Mail-Gateway (Planung)
+## P8B · MAGICKS Mail zum Marktstart (Planung)
 
 **BESCHLOSSEN (Zielbild):** Eigenständiges, monatlich kündbares White-Label-Zusatzprodukt über **externen** Anbieter inkl. **E-Mail-Gateway** — **kein** eigener Mailserver. Einrichtung und Verwaltung im Kundenportal als Ziel.
 
