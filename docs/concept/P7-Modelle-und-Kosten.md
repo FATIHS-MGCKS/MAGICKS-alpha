@@ -1,6 +1,6 @@
 # P7 · Modelle und Kostenvergleich
 
-**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A** **in Bearbeitung** ([P7A-Evaluierung.md](P7A-Evaluierung.md); P7A.9.1–9.11 beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Anbieterfestlegung und kostenpflichtige Tests **nicht freigegeben**
+**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A** **in Bearbeitung** ([P7A-Evaluierung.md](P7A-Evaluierung.md); **P7A.9.1–9.22** beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Beschaffung und kostenpflichtige Tests **nicht freigegeben**
 **Entscheidungsdatum:** 2026-12-26 (P7 Konsolidierung)
 
 Primäre Fachquelle für Modellstrategie, Anbieter- und Modellverwaltung, Budgetverteilung, Frühwarnung, Deckungsbeitrag, Datenklassen, Kandidatenkatalog, Bildstrategie, QA-Kostenlogik, API-Schlüssel, Ausfallsicherheit, Einkaufspreise und die **15 verbindlichen Leitprinzipien** für Modell- und Kostenplanung. Register: [DEC-P7-1-001](../decisions/REGISTER.md#dec-p7-1-001) ff.
@@ -29,7 +29,7 @@ Im **Master Admin** je Aufruf u. a. sichtbar: Kunde, Projekt, Rolle, Arbeitsschr
 
 Eine **schlanke interne Schnittstelle** unterstützt **direkte APIs** und **optionale Aggregatoren**. Agenten greifen **ausschließlich** über das Gateway zu. **Gleiche Messung und Grenzen** für beide Wege.
 
-Nur **benötigte** Anbindungen mit **belegtem Nutzen** entwickeln. **OpenRouter** bleibt **Kandidat** — keine Beschaffungsfreigabe. Umfang und Bezugswege nach **Evaluierung (P7A)** und **Benchmarking (P7B)** festlegen.
+Nur **benötigte** Anbindungen mit **belegtem Nutzen** entwickeln. **OpenRouter** ist die **einzige externe Modellanbindung ab Marktstart** über das MAGICKS AI Gateway ([DEC-P7A-9-19-001](../decisions/REGISTER.md#dec-p7a-9-19-001)) — **keine** Beschaffungsfreigabe; direkte Anbieter-APIs später; Wirksamkeit und Routing in **P7B**. Einkaufspreise: [P7A.9.20](P7A-Evaluierung.md#p7a920--einkaufspreise), [P7.19](#p719--einkaufspreise).
 
 ---
 
@@ -222,7 +222,7 @@ Nur **freigegebene Ersatzwege** (Modelle/Anbieter) nach erneuter Budget- und Dat
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P7-19-001](../decisions/REGISTER.md#dec-p7-19-001))
 
-Verfügbare **Preisschnittstellen** nutzen; **manuelle Pflege** und **administrative Freigabe** ermöglichen. Änderungen anzeigen und Preise **historisch versionieren**.
+Verfügbare **Preisschnittstellen** nutzen; **manuelle Pflege** und **administrative Freigabe** ermöglichen. Änderungen anzeigen und Preise **historisch versionieren**. **OpenRouter** als primäre Preisquelle mit täglichem Abgleich und versioniertem **Einkaufsverzeichnis** im AI Center: [P7A.9.20](P7A-Evaluierung.md#p7a920--einkaufspreise), [DEC-P7A-9-20-001](../decisions/REGISTER.md#dec-p7a-9-20-001) — strikt getrennt vom Kunden-Pricebook.
 
 Tokens, Cache, Reasoning, Bilder, Auflösungen, Recherche, Werkzeuge, gegebenenfalls Medien, Aggregatorgebühren und Währungsumrechnung berücksichtigen. Schätzungen, gemeldete Kosten und Abrechnung **getrennt** vergleichen; Abweichungen melden. Bekannte Erhöhungen **bereits vor Bestätigung konservativ** in der Budgetprüfung berücksichtigen. **Kein** eigenes Scraping. **Internes Einkaufsverzeichnis** und **Kunden-Pricebook** strikt trennen.
 

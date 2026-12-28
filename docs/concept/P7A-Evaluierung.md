@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.11** fachlich **beschlossen** · **P7A.9.12–P7A.9.22** offen (11) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
+**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
-**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_9_11_CHECKPOINT`; Vorgänger 2026-12-27 P7A.9.2)
+**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_9_22_CHECKPOINT`; Vorgänger PR #8 / `MAGICKS_P7A_9_11_CHECKPOINT`)
 
-**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: DEC-P7A-9-001 … **DEC-P7A-9-11-001** ([REGISTER](../decisions/REGISTER.md))
+**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: DEC-P7A-9-001 … **DEC-P7A-9-22-001** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.9.12** — Besucherstatistik.
+**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.10** — Sicherheit, Datenschutz, Codequalität und Wartbarkeit.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -167,12 +167,6 @@ Freigabe im Quellcode = erlaubte Optionen; betriebliche Auswahl = was das Gatewa
 
 **Datenschutz:** Audio nach erfolgreicher Verarbeitung grundsätzlich **löschen**; **P12** präzisiert Aufbewahrung inkl. abgebrochener/fehlgeschlagener Vorgänge. Langform „MAGICKS Intelligent Assistant“ bleibt **Vorschlag** ([P6.3](P6-KI-Rollen.md#p63--persönlichkeit)).
 
-### P7A.9.22 · Isolierte Arbeitsumgebung des Website Developers
-
-**BESCHLOSSEN (Planungsaufnahme)** · technische Lösung **OFFEN**
-
-Zu klären: wo erzeugter Code ausgeführt, gebaut und getestet wird — ohne Produktionsschlüssel, Kundendatenbanken und fremde Projekte. Kreative Freiheit und Anfordern notwendiger Motive innerhalb Rechte/Budget bleiben.
-
 ### P7A.9.2 · Warteschlange und Wiederanlauf
 
 **BESCHLOSSEN** · **27.12.2026** · Variante C (schlank) · [DEC-P7A-9-2-001](../decisions/REGISTER.md#dec-p7a-9-2-001)
@@ -326,25 +320,98 @@ Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf 
 
 **Beispiel (Admin-Hilfe):** Ein örtlicher **Fahrdienst** bietet Flughafentransfers an. Die Suche prüft passende Begriffe und Wettbewerber in der angebotenen Region. Der **Content Brief** hält fest, welche bestätigte Leistung auf welcher Seite erklärt wird; der Developer übernimmt das Ergebnis. Derselbe Datenkauf fällt für Seitentitel und mobile Darstellung **nicht** ein zweites Mal an. Später gemessene Klicks und eine externe Nachfrageschätzung sind **unterschiedliche** Zahlen.
 
+### P7A.9.12 · Besucherstatistik
+
+**BESCHLOSSEN** · **21–23** · [DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001)
+
+Zentrale **selbst gehostete Umami**-Installation mit **MAGICKS-Oberfläche** und strikter **Mandantentrennung** bevorzugt. Regelbasierte Auswertung; KI nur bei belegtem Mehrwert. **GoatCounter** Vergleichsoption schlank; **Plausible CE** zurückgestellt. Datenerhebung erst nach **Freigabe** und Klärung der Voraussetzungen in **P12**; fehlende Daten kenntlich machen — **keine erfundenen Nullwerte**.
+
+| Paket | Enthaltene Auswertung (Grundpaket) | Sichtbare Historie (**Planwert**, keine Löschfrist) |
+| --- | --- | ---: |
+| ONE | Besucherzahl, Seitenaufrufe, beliebteste Seiten, Entwicklung | 30 Tage |
+| BUSINESS | + Herkunft, Regionen, Geräte, Verweildauer, Telefon-/WhatsApp-Klicks, Formularereignisse | 90 Tage |
+| PRO | + Kampagnen und individuelle Conversions | 12 Monate |
+
+**MAGICKS Insights** bleibt für **alle** Pakete **separat** buchbar (Startwert 14,90 € netto/Monat, monatlich kündbar); sechs Planungsaufgaben im [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream) unverändert.
+
+### P7A.9.13 · Browserabläufe
+
+**BESCHLOSSEN** · **26–28** · [DEC-P7A-9-13-001](../decisions/REGISTER.md#dec-p7a-9-13-001)
+
+**Playwright** zentral; Prüfumfang nach **Wirkung** des Auftrags (inkl. indirekt betroffener Kundenwege). Unabhängige QA **Pflicht**. Ersterstellung/umfassende Eingriffe: breiter; **Vorschau:** keine echte Außenwirkung. **Puppeteer** und **Cypress** zurückgestellt.
+
+### P7A.9.14 · Visuelle Änderungen
+
+**BESCHLOSSEN** · **24–25** · [DEC-P7A-9-14-001](../decisions/REGISTER.md#dec-p7a-9-14-001)
+
+Playwright-**Bildvergleich** mit **Pixelmatch**; Referenzbilder mit Version und Testumgebung; dynamische Inhalte/Animationen kontrollieren. Unabhängige visuelle QA beurteilt **Absicht und Auswirkung** — keine automatische neue Referenz. **BackstopJS** Reserve.
+
+### P7A.9.15 · Links und Seitenaufbau
+
+**BESCHLOSSEN** · **29–30** · [DEC-P7A-9-15-001](../decisions/REGISTER.md#dec-p7a-9-15-001)
+
+**Playwright:** Nutzerwege, Lychee Links, Dateien, Sprungmarken. **Nu Html Checker:** HTML-Struktur. Kontaktdaten/Ziele zusätzlich mit **freigegebenen Projektdaten** abgleichen. Extern blockiert/unklar → gesondert kennzeichnen; kritische Fehler → Freigabe **gesperrt**. **Keine** weitere KI-Rolle.
+
+### P7A.9.16 · Geschwindigkeit
+
+**BESCHLOSSEN** · **31–33** · [DEC-P7A-9-16-001](../decisions/REGISTER.md#dec-p7a-9-16-001)
+
+**Lighthouse** / **Lighthouse CI** für Labormessungen; Ergebnisse pro Version/Umgebung speichern. **Planwerte:** Desktop ≥ 95, Mobil ≥ 90 — belastbare Grenzen erst **P7B**. **web-vitals** bei echten Besuchern optional, zunächst **deaktiviert** (P12, Datenminimierung); Auswertung für Insights vorsehen. Labor vs. Feld getrennt ausweisen.
+
+### P7A.9.17 · Barrierefreiheit und individuelle Gestaltung
+
+**BESCHLOSSEN** · **34–35** · [DEC-P7A-9-17-001](../decisions/REGISTER.md#dec-p7a-9-17-001)
+
+**WCAG 2.2 AA** internes Qualitätsziel (alle Pakete). **Playwright + axe-core** ergänzen unabhängige QA und menschliche Prüfungen; **Pa11y** P7B-Vergleich; Lizenz vor Einsatz — **keine** automatische Konformitätszusage; Rechtliches **P12**. Kritische Barrieren → keine Veröffentlichung.
+
+Kundenfarben, Logo, Bildsprache, Typografie, Layout, Bewegung **möglichst erhalten**; Korrektur nur mit Befund und **kleinstem wirksamen** Eingriff — keine Geschmacksvereinheitlichung.
+
+### P7A.9.18 · Sprachdateien und Übersetzungsqualität
+
+**BESCHLOSSEN** · **38–40** · [DEC-P7A-9-18-001](../decisions/REGISTER.md#dec-p7a-9-18-001)
+
+Qualitätsprüfung jeder neuen/geänderten Übersetzung in **allen Paketen** ohne Prüfaufschlag; Paketgrenzen für **zusätzliche Sprachen** unverändert; MIA-Chats risikobasiert.
+
+1. Content-Funktion übersetzt aus **freigegebener Quelle**.
+2. **i18next** + **i18next CLI** bevorzugt; Backend/Sprachwerkzeuge: Vollständigkeit, Schlüssel, Platzhalter, Fakten.
+3. Unabhängige KI gegen Quelle (möglichst **anderes** freigegebenes Modell) — Bedeutung, Grammatik, Fachbegriffe, Preise/Zeiten/Fristen, Erfindungen; kritische Rechts-/Vertragstexte → **zusätzlich** menschliche Freigabe.
+4. Playwright/visuelle QA: Darstellung, Textlängen, Layout.
+
+**Höchstens zwei** automatische Korrekturrunden für diese Übersetzungsprüfung (Rechte/Budget); ungeklärt/kritisch → Freigabe gesperrt.
+
+### P7A.9.19 · KI-Aufrufe und kontrollierte Ersatzwege
+
+**BESCHLOSSEN** · **42–45** · [DEC-P7A-9-19-001](../decisions/REGISTER.md#dec-p7a-9-19-001)
+
+Schlankes **eigenes MAGICKS AI Gateway** bleibt. **OpenRouter** ist die **einzige externe Modellanbindung ab Marktstart** (mehrere Modelle über einen Weg); direkte Anbieter-APIs **spätere** Erweiterung; **keine** zweite Gateway-Schicht. Gilt **Modellaufrufe** — Fachdienste wie **DataForSEO** unberührt. Inventar-Kandidaten **nicht** pauschal freigegeben.
+
+Steuerung: Wege, Datenklassen, Modellwahl, Budget, Reservierung, Ersatz nur **explizit** erlaubt; verdeckte Wiederholungen in Vermittlern/Bibliotheken unterbinden. **Totalausfall OpenRouter:** betroffene KI-Aufträge mit Zwischenstand **pausieren**; Live-Websites und **KI-unabhängige** Funktionen nutzbar. Unklarer Ausführungsstatus: **Audit 02** inkl. deaktivierter Ausnahme. **Keine** Beschaffungsfreigabe, keine Verfügbarkeitsgarantie.
+
+### P7A.9.20 · Einkaufspreise
+
+**BESCHLOSSEN** · **41** · [DEC-P7A-9-20-001](../decisions/REGISTER.md#dec-p7a-9-20-001)
+
+**OpenRouter** primäre Preisquelle — **täglicher** Abgleich. Im AI Center **versioniertes Einkaufsverzeichnis** (Quelle, Zeitpunkt, Alt/Neu, Freigabe, Kostenfolge); manuelle Pflege. Bekannte Erhöhungen **konservativ** in Budgetprüfung **vor** Bestätigung. **Portkey Models** optionaler Vergleich — **keine** automatische Übernahme. **P7.19** fortführen; Einkaufsverzeichnis ≠ Kunden-Pricebook; Wechselkurse/Gebühren ohne Doppelzählung.
+
+### P7A.9.21 · Test Studio und Betriebsdaten
+
+**BESCHLOSSEN** · **11–12** · [DEC-P7A-9-21-001](../decisions/REGISTER.md#dec-p7a-9-21-001)
+
+**MAGICKS Test Studio** zentral. **Promptfoo** gezielt **lokal** (P7B) für Qualitätsvergleiche/Regressionen; externe Telemetrie **aus**. Blinde Master-Admin-Bewertungen erhalten. Kostenpflichtige Modelltests nur über **MAGICKS AI Gateway** mit freigegebenem **Testbudget** — keine verdeckten Wiederholungen; **keine** automatische Produktivübernahme des Testsiegers. **Langfuse** Reserve.
+
+### P7A.9.22 · Isolierte Arbeitsumgebung des Website Developers
+
+**BESCHLOSSEN** · [DEC-P7A-9-22-001](../decisions/REGISTER.md#dec-p7a-9-22-001) · **Docker**, **gVisor**, **Daytona** (nachrangig) haben **keine** Inventarnummern **01–53** — hier **kein** pauschaler Lizenzstatus.
+
+**Richtung:** möglichst wenige Anbieter; **selbst gehostete, kurzlebige** Umgebungen. Bevorzugtes Startmodell: **eigener Hostinger-VPS** nur für MAGICKS — **SYNQDRIVE-VPS ausgeschlossen**; Agenturauftritt unangetastet. **Planwerte:** Docker für Dienste, gVisor zusätzliche Isolation, **KVM 4** mögliche Größe, zunächst **ein** gleichzeitiger Entwicklungsauftrag; weitere Aufträge warten über [P7A.9.2](#p7a92--warteschlange-und-wiederanlauf). **Kein** dauerhafter Dev-Server je Kunde. PostgreSQL/Supabase, Auth, Live-Hosting, Topologie → **P8/P9/P14** — **keine** Freigabe gemeinsamen Produktiv-VPS ohne Nachweis.
+
+**Ablauf:** Akquise = Bildentwürfe; **Code-Erstellung** erst nach verbindlichem Auftrag + **Zahlungsmittelprüfung**. Nur benötigte Projektdateien/Werkzeuge; Motive weiterhin über Backend innerhalb Rechte/Budget. Code **ohne** Produktionsschlüssel, fremde DBs/Projekte, Serververwaltung, unkontrollierte Netze. Zeit/CPU/RAM begrenzt. Backend verwaltet Versionen/Nachweise; QA in **frischer** Umgebung; dann geschützte Vorschau ohne Außenwirkung; nur **freigegebene geprüfte** Fassung veröffentlichbar; temporäre Umgebungen entfernen. Mietbeginn: [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe).
+
+**Nachweise vor Produktivbetrieb (offen):** Isolation, Playwright-Kompatibilität, Last, Ausfallfolgen, Backup/Wiederherstellung — bei unzureichender Trennung **Ausweichplanung** separate MAGICKS-Server für Erstellung/Tests (**kein** Beschaffungsauftrag).
+
 ---
 
-## Offene Fragen P7A.9.12–P7A.9.22
-
-| ID | Thema | Kandidaten (Auszug) | Konkrete Fragestellung |
-| --- | --- | --- | --- |
-| **P7A.9.12** | Besucherstatistik | 21, 22, 23 | Welche Daten braucht der **tatsächlich angebotene** Bericht? |
-| **P7A.9.13** | Browserabläufe | 26, 27, 28 | Welches Werkzeug kann die erforderlichen **Kundenwege** zuverlässig prüfen? |
-| **P7A.9.14** | Visuelle Änderungen | 24, 25 | Ist ein eigener Bildvergleich neben dem gewählten Browserwerkzeug **nötig**? |
-| **P7A.9.15** | Links und Seitenaufbau | 29, 30 | Welche Fehler bleiben neben den Browserabläufen **unentdeckt**? |
-| **P7A.9.16** | Geschwindigkeit | 31, 32, 33 | Welche Laborprüfung ist nötig und wann lohnen Messungen bei **echten** Besuchern? |
-| **P7A.9.17** | Barrierefreiheit | 34, 35 | Welche zweite Prüfung deckt einen **tatsächlich anderen** Fehler ab? |
-| **P7A.9.18** | Sprachdateien | 38, 39, 40 | Was prüft die gewählte Sprachlösung bereits und welche **Lücke** bleibt? |
-| **P7A.9.19** | KI-Aufrufe und Ersatzwege | 42, 43, 44, 45 | Wie setzen Kandidaten die Regeln für KI-Aufrufe und Ersatzwege **ohne verdeckte Wiederholungen** um? |
-| **P7A.9.20** | Einkaufspreise | 41 | Wie darf ein externer Preiskatalog den **internen** Preisstand ergänzen? |
-| **P7A.9.21** | Teststudio und Betriebsdaten | 11, 12 | Welche externe Auswertung ergänzt das bestehende **Teststudio**? |
-| **P7A.9.22** | Isolierte Arbeitsumgebung des Website Developers | — | Welche Arbeitsmittel sind für Build, Ausführung und Tests zulässig und wie bleiben Produktionsschlüssel, Kundendatenbanken und fremde Projekte unzugänglich? |
-
-**P7A.10–P7A.14** (Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Abschluss der P7A.9-Einzelfragen und Owner-Freigabe.
+**P7A.10–P7A.14** (Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.9** abgeschlossen).
 
 ---
 
@@ -407,7 +474,7 @@ Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf 
 | 53 | [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97) | Gelb | QA / Cursor | MIT für verifizierten Regeltext · MIT-Angabe für den Wrapper |
 | Z | [imagegen-skills](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e) | Zusatzfund | Bildproduktion | Bestandteile und Bildrechte separat prüfen |
 
-**Zuordnung entschiedener Fragen:** P7A.9.1 → **01, 02, 13, 14** · P7A.9.2 → **46–49** · P7A.9.3 → **03** · P7A.9.4 → **04, 16** · P7A.9.5 → **05, 15** · P7A.9.6 → **06, 51, 52** · P7A.9.7 → **Z, 36, 37** · P7A.9.8 → **06–10** · P7A.9.9 → **50, 53** · P7A.9.10 → **06, 17** (20 zurückgestellt) · P7A.9.11 → **18, 19**.
+**Zuordnung entschiedener Fragen:** P7A.9.1 → **01, 02, 13, 14** · P7A.9.2 → **46–49** · P7A.9.3 → **03** · P7A.9.4 → **04, 16** · P7A.9.5 → **05, 15** · P7A.9.6 → **06, 51, 52** · P7A.9.7 → **Z, 36, 37** · P7A.9.8 → **06–10** · P7A.9.9 → **50, 53** · P7A.9.10 → **06, 17** (20 zurückgestellt) · P7A.9.11 → **18, 19** · P7A.9.12 → **21–23** · P7A.9.13 → **26–28** · P7A.9.14 → **24, 25** · P7A.9.15 → **29, 30** · P7A.9.16 → **31–33** · P7A.9.17 → **34, 35** · P7A.9.18 → **38–40** · P7A.9.19 → **42–45** · P7A.9.20 → **41** · P7A.9.21 → **11, 12** · P7A.9.22 → **außerhalb 01–53** (Docker/gVisor/Daytona/Hostinger — Betriebsnachweis offen).
 
 ---
 
@@ -444,5 +511,16 @@ Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf 
 | **PF-P7A-25** · **GEPLANT** | P7A.9.9 | Bewusst asymmetrischer Entwurf zulässig; verdeckt er mobil notwendige Handlung → QA meldet konkrete Auswirkung; Zusatzprüfhilfe nur mit belegtem Mehrwert |
 | **PF-P7A-26** · **GEPLANT** | P7A.9.10 | Text korrekt, Handlung unklar → gezielte Verbesserung am selben Brief; keine neue Kampagne, erfundene Nachweise oder automatische Variantenserie |
 | **PF-P7A-27** · **GEPLANT** | P7A.9.11 | ONE, BUSINESS und PRO: Gratisvorschau vs. beauftragte Erstellung durchspielen; bezahlte Erstrecherche je Paket unter Teil- **und** Gesamtbudget vor finaler Texterstellung; identische Daten nicht doppelt einkaufen; unklarer Abruf sperrt Folgeabruf; **ohne** Insights keine monatliche Abbuchung/Berichtsserie; **mit** Insights fehlende Daten kenntlich |
+| **PF-P7A-28** · **GEPLANT** | P7A.9.12 | BUSINESS-Kunde sieht nur eigene freigegebene Daten; deaktivierte Erhebung ohne erfundene Nullwerte; ohne Insights keine Berichtsserie/Zusatzkosten |
+| **PF-P7A-29** · **GEPLANT** | P7A.9.13 | Mobile-Nav-Änderung → Kontaktformular-Weg mit Testdaten prüfen; blockierte Kernfunktion verhindert Freigabe |
+| **PF-P7A-30** · **GEPLANT** | P7A.9.14 | Gewollte Farbänderung erklären/prüfen; verdeckter Kontaktbutton mobil blockiert Veröffentlichung |
+| **PF-P7A-31** · **GEPLANT** | P7A.9.15 | Fehlender Sprunganker, falsche Telefonnummer (syntaktisch ok), extern gesperrte URL — jeweils passender Befund; externe Sperre ungeklärt |
+| **PF-P7A-32** · **GEPLANT** | P7A.9.16 | Labor vs. echte Besucher getrennt; kleine Stichprobe keine Feldaussage; Planwerte keine automatische Veröffentlichungssperre |
+| **PF-P7A-33** · **GEPLANT** | P7A.9.17 | Schwer lesbare Schrift auf Foto lokal verbessern; Markenfarben woanders erhalten; Tastatur/Fokus separat |
+| **PF-P7A-34** · **GEPLANT** | P7A.9.18 | Falsche Frist in flüssiger Übersetzung → Gegenprüfung hält zurück; danach Fakten, Sprache, Mobil erneut |
+| **PF-P7A-35** · **GEPLANT** | P7A.9.19 | Zeitüberschreitung ungeklärte Abrechnung → Auftrag gesperrt, kein weiterer kostenpflichtiger Versuch; Totalausfall OpenRouter: Sites/KI-freie Funktionen nutzbar |
+| **PF-P7A-36** · **GEPLANT** | P7A.9.20 | Preiserhöhung + abweichende Vergleichsquelle: Historie/Herkunft sichtbar; Budget berücksichtigt Erhöhung, Kundenpreis unverändert |
+| **PF-P7A-37** · **GEPLANT** | P7A.9.21 | Testsieger ersetzt keine aktive Konfiguration; Test ohne Budgetfreigabe kein kostenpflichtiger Aufruf; Ergebnis versionierbar |
+| **PF-P7A-38** · **GEPLANT** | P7A.9.22 | Zwei Aufträge gleichzeitig → bei einem Slot wartet zweiter; erster nur eigene Dateien; Abbruch räumt auf, verhindert Freigabe; Live bleibt |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).
