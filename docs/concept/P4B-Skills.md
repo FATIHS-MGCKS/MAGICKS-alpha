@@ -210,6 +210,8 @@ Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktio
 
 ## P4B.12 · MAGICKS Test Studio
 
+**P7A.9.21:** Zentrales Test Studio bleibt maßgeblich; **Promptfoo** nur **lokal** und gezielt in **P7B** ([DEC-P7A-9-21-001](../decisions/REGISTER.md#dec-p7a-9-21-001)) — keine automatische Übernahme des „Testsiegers“ in Produktion.
+
 **BESCHLOSSEN** · **Variante C** · Marktstart **vorgesehen** · Detailplanung **P7B** ([DEC-P4B-12-001](../decisions/REGISTER.md#dec-p4b-12-001))
 
 Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). Vollständige Customer Journey simulierbar; Teilbereiche separat testbar. Dieselbe **fachliche** Anwendungslogik wie Produkt — **keine** zweite Plattform. Backend erkennt und **isoliert** Testkontext (nicht nur clientseitig). Reale KI und kostenpflichtige Generierung nur mit **freigegebenem Testbudget** — **keine Freigabe durch diesen Doku-PR**.

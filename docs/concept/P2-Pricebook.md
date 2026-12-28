@@ -5,7 +5,7 @@
 
 **Leseschlüssel:** *Startwert* = vereinbarte, änderbare Einstellung · *Vorschlag* = noch zu prüfen · *Offen* = ausstehend · Beträge **netto EUR**, sofern nicht anders angegeben.
 
-**Hinweis P4.10 / P7A.9.11:** Spalte „SEO“ in P2.2 durch [P4.10](P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) präzisiert. **Keyword-/Wettbewerbsrecherche bei Ersterstellung** in **ONE, BUSINESS, PRO** enthalten ([DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001)) — Teilbudget innerhalb P2.3, **kein** Kundenaufpreis. „Erweitert“ ≠ separates Premium im Grundpaket; laufendes **MAGICKS Insights** separat ([P3.13](P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote), [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream)).
+**Hinweis P4.10 / P7A.9.11 / P7A.9.12:** Spalte „SEO“ in P2.2 durch [P4.10](P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) präzisiert. **Keyword-/Wettbewerbsrecherche bei Ersterstellung** in **ONE, BUSINESS, PRO** enthalten ([DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001)) — Teilbudget innerhalb P2.3, **kein** Kundenaufpreis. **Grund-Besucherstatistik** paketgestaffelt ([DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001)). Laufendes **MAGICKS Insights** separat ([P3.13](P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote), [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream)).
 
 ---
 

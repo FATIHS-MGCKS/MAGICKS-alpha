@@ -1,16 +1,16 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.11** beschlossen; **9.12–9.22** offen; P7A.10–14 und **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-28**
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** (**P7A.9.1–9.22** beschlossen; **P7A.10–14** und **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-28** (`MAGICKS_P7A_9_22_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
-## P7A · offene Einzelfragen (P7A.9.12–P7A.9.22)
+## P7A · Fortschritt
 
-**11** verbleibende Fragestellungen: [P7A-Evaluierung.md](concept/P7A-Evaluierung.md#offene-fragen-p7a912p7a922). Beschlüsse **P7A.9.3–9.11:** [REGISTER](decisions/REGISTER.md) DEC-P7A-9-3-001 … DEC-P7A-9-11-001. **Nächster Gesprächspunkt:** **P7A.9.12** (Besucherstatistik).
+**P7A.9** (22 Teilfragen) ist fachlich **abgeschlossen** — Register [DEC-P7A-9-1-001](decisions/REGISTER.md#dec-p7a-9-1-001) … [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001), Fachkapitel [P7A-Evaluierung.md](concept/P7A-Evaluierung.md). **Nächster Gesprächspunkt:** **P7A.10** (nicht automatisch starten).
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
-| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | P8/P9/P14 nach Anbietervergleich; [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09 |
+| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | P8/P9/P14 nach Anbietervergleich; [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09; **Planungsrichtung** Developer-VPS [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001) — **keine** finale Anbieter-/Topologiefreigabe |
 | OQ-02 | Mail/Domains Altbestand magicks.de vs. synqdrive.eu | Betrieb, Kosten | P0/P8, Owner-Ops |
 | OQ-03 | Internationale Hauptdomain und Länderpreise | Umsatz, Compliance | P1.3, P2.6, P12 |
 | OQ-04 | mobile.de Zugang, Rechte, Sync, Kosten | Recht, Produktversprechen | P4C, vor Freischaltung BUSINESS/PRO |
@@ -20,7 +20,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 | OQ-08 | Konkreter Technologie-Stack Website Engine | Lieferzeit, Portabilität | [P6.8](concept/P6-KI-Rollen.md#p68--website-developer-und-technical-brief) **OFFEN**; P14, P15 |
 | OQ-09 | KI-Modelle/Skills Art Direction & QA; Kosten 6 vs. 18 Ansichten | Akquisekosten | Rahmen P7A.9.6–9.11 **beschlossen**; **P7B** Modell-/Skill-Vergleich; Modellwahl produktiv **OFFEN** |
 | OQ-10 | Technische Struktur Design-/Business-/Technikprofil und Projektgedächtnis | Wiederverwendung, Ablöse | **P7A.9.5** [DEC-P7A-9-5-001](decisions/REGISTER.md#dec-p7a-9-5-001): Git + P4B.10-Profile; semantische Suche/Mem0 **zurückgestellt**; technische Speicherung **OFFEN** |
-| OQ-11 | SEO/Statistik „Basis vs. erweitert“ nach P4.10 | Missverständnisse im Vertrieb | **Erstrecherche SEO/GEO** in **allen Paketen** geklärt [DEC-P7A-9-11-001](decisions/REGISTER.md#dec-p7a-9-11-001), [P7A.9.11](concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights); weitere Tarif-/Berichtsunterschiede und Pricebook-Texte **OFFEN** |
+| OQ-11 | SEO/Statistik „Basis vs. erweitert“ nach P4.10 | Missverständnisse im Vertrieb | **Erstrecherche SEO/GEO** in **allen Paketen** [DEC-P7A-9-11-001](decisions/REGISTER.md#dec-p7a-9-11-001); **Grund-Besucherstatistik** paketgestaffelt [DEC-P7A-9-12-001](decisions/REGISTER.md#dec-p7a-9-12-001), [P7A.9.12](concept/P7A-Evaluierung.md#p7a912--besucherstatistik) (sichtbare Historie als Planwert je Paket — ONE 30 Tage, BUSINESS 90 Tage, PRO 12 Monate); verbleibend: **Pricebook-Texte**, Umami-Betrieb/P12, Insights-Metriken **OFFEN** |
 | OQ-12 | Erneute Gratisgeneration nach 90 Tagen (Interessent) | Missbrauch vs. Conversion | P4.7.1, Owner-Entscheid |
 | OQ-13 | Logo 49,90 € / 3 Entwürfe — finale Freischaltung | Recht, Marge | P3.6, P11 |
 | OQ-14 | Löschkonzept nach 90 Tagen post-Kündigung | DSGVO, Kundenwunsch | [P0B.11](foundation/GRUNDLAGEN.md#p0b11--aufbewahrung); [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) **keine** pauschale Tag-90-Löschung ableiten; P9, P12 |
@@ -31,10 +31,10 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 | OQ-19 | Auth-Anbieter Registrierung/Verifizierung | Sicherheit, Kosten | P9, P12; [P0B.4](foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) |
 | OQ-20 | Zahlungsanbieter, Steuern, Jahresabo-Erstattung | Cashflow, Recht | P11, P2.7 |
 | OQ-21 | Detailregel Zielkosten vs. harte Obergrenze bei KI-Erstellung | Marge vs. Qualität | Budgetrahmen [P7.7](concept/P7-Modelle-und-Kosten.md#p77--budgetverteilung) **beschlossen**; Detailregel **OFFEN** — Kalibrierung **P7B**, [P4B.15](concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams) |
-| OQ-22 | Test Studio: Aufbewahrung/Löschung Testdaten und -artefakte | Datenschutz, Kosten | [P7.3](concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung) Teststudio; Löschdetails **P7B**, P12 |
+| OQ-22 | Test Studio: Aufbewahrung/Löschung Testdaten und -artefakte | Datenschutz, Kosten | [P7.3](concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung) Teststudio; [P7A.9.21](concept/P7A-Evaluierung.md#p7a921--test-studio-und-betriebsdaten); Löschdetails **P7B**, P12 |
 | OQ-23 | Gekaufte Restkontingente und Reservierungen über Vertragsende | Streit, Erwartung | [P5.5](concept/P5-Aenderungen.md#p55--nachbuchungen), [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) — **OFFEN** |
 | OQ-24 | Eigene Rolle **Content Specialist** vs. geteilte Content-Fähigkeit (Art Director/Developer) | Kosten, Qualität, Lokalisierung | [P6.1](concept/P6-KI-Rollen.md#p61--organisation), [P6.7](concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief) — Vergleich **P7B** |
-| OQ-25 | Konkrete AI-Gateway-Anbieter und Aggregatoren (z. B. OpenRouter) | Lock-in, Kosten | [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway), [P7.2](concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie) — **Kandidaten nur**; Festlegung **P7A/P7B** |
+| OQ-25 | AI-Gateway: Routing, Nachweise, spätere Direkt-APIs | Lock-in, Kosten | **Startanbindung** **beschlossen:** OpenRouter [DEC-P7A-9-19-001](decisions/REGISTER.md#dec-p7a-9-19-001), [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway), [P7.2](concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie); **OFFEN:** Beschaffung, Einzelaufruf-Nachweis, Direktwege, Praxis bei Totalausfall **P7B** |
 
 ## Bekannte Konfliktprüfung
 

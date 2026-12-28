@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.11** beschlossen **2026-12-28**; 9.12–9.22 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** beschlossen **2026-12-28**; P7A.10–14 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1101,10 +1101,10 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Zentrale Kontrolle von Berechtigung, Daten, Grenzen, Schlüsseln und Kosten ohne Parallelplattform |
 | **Konsequenz** | Backend-Schnittstelle für Aufrufe, direkte Anbieter und optionale externe Gateways; freigegebene Auswahl- und Ersatzregeln, Anbieterwechsel, Token- und Kostenerfassung; Vorabprüfung Berechtigung, Datenübermittlung, Grenzen und Reservierung; Schlüsselschutz; bestehende Regeln wiederverwenden |
 | **Relevante Alternativen** | Zweite eigenständige Gateway-Plattform — **nicht** beschlossen |
-| **Abgrenzungen** | P4B.15; OpenRouter und andere Anbieter nur **Kandidaten**, keine Festlegung oder Ersparnisbehauptung vor P7/P7B |
+| **Abgrenzungen** | P4B.15; **Externe Modellanbindung Marktstart:** [DEC-P7A-9-19-001](#dec-p7a-9-19-001) (**OpenRouter**) — **keine** Beschaffungsfreigabe; Routing/Wirtschaftlichkeit **P7B** |
 | **Offene Details** | Anbieterauswahl, Routing und Wirtschaftlichkeit in P7/P7B |
 | **Quelle** | [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md#p616--internes-ai-gateway) |
-| **Ersetzt** | — |
+| **Ersetzt (teilweise)** | Abgrenzung „OpenRouter nur Kandidat“ — siehe [DEC-P7A-9-19-001](#dec-p7a-9-19-001) |
 
 ## DEC-P6-17-001
 
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.11 beschlossen** (28.12.2026), nächster Punkt **P7A.9.12**; Kandidaten **keine Freigaben**; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22 beschlossen** (28.12.2026), nächster Punkt **P7A.10**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -1220,12 +1220,12 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P7.2) |
 | **Geltungsbereich** | Alle produktiven KI-Aufrufe |
 | **Grund** | Einheitliche Messung, Sicherheit und Budgetgrenzen unabhängig vom Bezugsweg |
-| **Konsequenz** | Agenten nur über Gateway; gleiche Messung/Grenzen für Direkt- und Aggregatorwege; nur benötigte Anbindungen; OpenRouter Kandidat ohne Freigabe; Umfang nach P7A/P7B |
-| **Relevante Alternativen** | — |
-| **Abgrenzungen** | P6.16; OQ-25 Anbieterwahl **OFFEN** |
-| **Offene Details** | Konkrete Bezugswege nach Evaluierung |
+| **Konsequenz** | Agenten nur über Gateway; gleiche Messung/Grenzen; **OpenRouter** einzige **externe** Modellanbindung ab Marktstart ([DEC-P7A-9-19-001](#dec-p7a-9-19-001)); direkte Anbieter-APIs später; Wirksamkeit/Nachweise **P7B** — **keine** Beschaffungsfreigabe |
+| **Relevante Alternativen** | Zweite Gateway-Schicht — **verworfen** |
+| **Abgrenzungen** | P6.16; P7.19 Einkaufspreise; OQ-25 nur noch Routing/Direktwege/Nachweise **OFFEN** |
+| **Ersetzt (teilweise)** | Formulierung „OpenRouter nur Kandidat“ (Planungsstand ≤ P7A.9.11) — siehe [DEC-P7A-9-19-001](#dec-p7a-9-19-001) |
+| **Offene Details** | Routing-Nachweis, Direkt-APIs, Beschaffung — **P7B** |
 | **Quelle** | [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie) |
-| **Ersetzt** | — |
 
 ## DEC-P7-3-001
 
@@ -1560,7 +1560,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Verbindlicher Auftragsstand im Backend; unklare Ausgänge gesperrt; keine gestapelten Bibliotheks-Retries; nach Rücksicherung Abgleich vor ausgehenden Aktionen; Zustellweg siehe DEC-P7A-9-2-001; **LangGraph-Gegenprobe ERSETZT** |
 | **Relevante Alternativen** | LangGraph-Vergleichsaufbau zum Start — **verworfen** |
 | **Abgrenzungen** | P6.16 Gateway; P5 Mietbeginn/Reservierung; P7.18 |
-| **Offene Details** | P7A.9.22 Developer-Arbeitsumgebung |
+| **Offene Details** | — (Developer-Umgebung: [DEC-P7A-9-22-001](#dec-p7a-9-22-001)) |
 | **Quelle** | [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md#p7a91--auftragssteuerung-audit-01) |
 | **Ersetzt** | LangGraph-Gegenversuch für Auftragssteuerung (Planungsidee) |
 
@@ -1729,10 +1729,187 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Qualität vs. Suchdaten trennen; eine Beschaffung pro Zweck |
 | **Konsequenz** | PLANWERTE € Erstellung/Insights; Gateway-Pflicht; Inventar 19 erweitert; Rechte vor Produktiv |
 | **Relevante Alternativen** | Hosted-OpenSEO-Pflicht — **verworfen** |
-| **Abgrenzungen** | P7A.9.4 Webrecherche; P7A.9.12 Statistik |
+| **Abgrenzungen** | P7A.9.4 Webrecherche; [DEC-P7A-9-12-001](#dec-p7a-9-12-001) Grundstatistik |
 | **Offene Details** | API-Anschluss, DataForSEO-Rechte, Insights-Metriken |
 | **Quelle** | [P7A.9.11](../concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights) |
 | **Ersetzt** | OpenSEO nur Insights (Planungsannahme) |
+
+## DEC-P7A-9-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Umami** zentral selbst gehostet + MAGICKS-Oberfläche; paketgestaffelte Grundauswertung; Insights separat |
+| **Datum** | 2026-12-28 (P7A.9.12) |
+| **Geltungsbereich** | Besucherstatistik Grundpaket, P12, Portal |
+| **Grund** | Mandantentrennung, ehrliche Daten, Vertrieb vs. Add-on |
+| **Konsequenz** | Die sichtbare Historie umfasst als Planwert bei ONE 30 Tage, bei BUSINESS 90 Tage und bei PRO 12 Monate. GoatCounter bleibt Vergleichsoption, Plausible CE ist zurückgestellt. Erhebung erst nach Freigabe und Klärung in P12. |
+| **Relevante Alternativen** | Plausible CE aktiv — **zurückgestellt** |
+| **Abgrenzungen** | [DEC-P7A-9-11-001](#dec-p7a-9-11-001) Insights; Inventar 21–23 |
+| **Offene Details** | Umami-Betrieb, P12-Einwilligung, MAGICKS-UI |
+| **Quelle** | [P7A.9.12](../concept/P7A-Evaluierung.md#p7a912--besucherstatistik) |
+
+## DEC-P7A-9-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Playwright** zentral für Browserabläufe und Kundenwege |
+| **Datum** | 2026-12-28 (P7A.9.13) |
+| **Geltungsbereich** | QA, Ersterstellung, Änderungen |
+| **Grund** | Zuverlässige Wegeprüfung nach Auftragswirkung |
+| **Konsequenz** | Umfang nach Wirkung; Vorschau ohne Außenwirkung; Puppeteer/Cypress zurückgestellt |
+| **Relevante Alternativen** | Puppeteer, Cypress — **zurückgestellt** |
+| **Abgrenzungen** | P4.11; P7A.9.14–15 |
+| **Offene Details** | P7B Umfangsbeispiele, Inventar 26–28 Lizenz vor Einsatz |
+| **Quelle** | [P7A.9.13](../concept/P7A-Evaluierung.md#p7a913--browserabläufe) |
+
+## DEC-P7A-9-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Playwright-**Bildvergleich** (Pixelmatch) + unabhängige visuelle QA |
+| **Datum** | 2026-12-28 (P7A.9.14) |
+| **Geltungsbereich** | Visuelle Regression |
+| **Grund** | Absicht vs. Regression unterscheiden |
+| **Konsequenz** | Referenzen versioniert; keine Auto-Referenz; BackstopJS Reserve |
+| **Relevante Alternativen** | BackstopJS — **Reserve** |
+| **Abgrenzungen** | P7A.9.9; Inventar 24–25 |
+| **Offene Details** | Dynamik/Animation in Referenzen |
+| **Quelle** | [P7A.9.14](../concept/P7A-Evaluierung.md#p7a914--visuelle-änderungen) |
+
+## DEC-P7A-9-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Playwright** für Nutzerwege, **Lychee** für Links, Dateien und Sprungmarken, **Nu Html Checker** für die HTML-Struktur. Kontaktdaten und Ziele mit freigegebenen Projektdaten abgleichen. |
+| **Datum** | 2026-12-28 (P7A.9.15) |
+| **Geltungsbereich** | Links, HTML, Kontaktdaten |
+| **Grund** | Lücken schließen ohne Extra-KI-Rolle |
+| **Konsequenz** | Kritische Fehler sperren Freigabe; extern blockiert kenntlich |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P7A.9.13; Inventar 29–30 |
+| **Offene Details** | Lychee/Nu Lizenzprüfung vor Produktiv |
+| **Quelle** | [P7A.9.15](../concept/P7A-Evaluierung.md#p7a915--links-und-seitenaufbau) |
+
+## DEC-P7A-9-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Lighthouse/Lighthouse CI** Labor; web-vitals Feld zunächst aus |
+| **Datum** | 2026-12-28 (P7A.9.16) |
+| **Geltungsbereich** | Performance-QA, Insights-Vorbereitung |
+| **Grund** | Reproduzierbare Labormessung vs. echte Besucher trennen |
+| **Konsequenz** | Planwerte Desktop ≥95/Mobil ≥90; Grenzen P7B; Ergebnisse versioniert speichern |
+| **Relevante Alternativen** | web-vitals live — **zunächst deaktiviert** (P12) |
+| **Abgrenzungen** | Inventar 31–33 |
+| **Offene Details** | P7B Grenzwerte, Feldaktivierung P12 |
+| **Quelle** | [P7A.9.16](../concept/P7A-Evaluierung.md#p7a916--geschwindigkeit) |
+
+## DEC-P7A-9-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **WCAG 2.2 AA** Ziel + Playwright/**axe-core** + individuelle Gestaltung erhalten |
+| **Datum** | 2026-12-28 (P7A.9.17) |
+| **Geltungsbereich** | Barrierefreiheit, Designtreue |
+| **Grund** | Qualität ohne pauschale Uniformierung |
+| **Konsequenz** | Pa11y P7B-Vergleich; kritische Barrieren stoppen Veröffentlichung; Recht P12 |
+| **Relevante Alternativen** | Pa11y — **P7B-Vergleich** |
+| **Abgrenzungen** | P7A.9.9; Inventar 34–35 |
+| **Offene Details** | Lizenz axe-core/Pa11y vor Einsatz |
+| **Quelle** | [P7A.9.17](../concept/P7A-Evaluierung.md#p7a917--barrierefreiheit-und-individuelle-gestaltung) |
+
+## DEC-P7A-9-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **i18next**-Stack + unabhängige KI-Gegenprüfung; max. **2** Korrekturrunden Übersetzungs-QA |
+| **Datum** | 2026-12-28 (P7A.9.18) |
+| **Geltungsbereich** | Übersetzungen alle Pakete |
+| **Grund** | Fakten/Termine schützen ohne Aufschlag |
+| **Konsequenz** | Gegenprüfung inkl. Natürlichkeit, kulturellem Kontext, Tonalität, Auslassungen; max. 2 Korrekturrunden; Playwright/visuell Layout; Rechts/Vertrag menschlich |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P0B i18n; Inventar 38–40 |
+| **Offene Details** | Modellpaar Gegenprüfung P7B |
+| **Quelle** | [P7A.9.18](../concept/P7A-Evaluierung.md#p7a918--sprachdateien-und-übersetzungsqualität) |
+
+## DEC-P7A-9-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **OpenRouter** einzige **externe Modellanbindung** ab Marktstart über MAGICKS AI Gateway |
+| **Datum** | 2026-12-28 (P7A.9.19) |
+| **Geltungsbereich** | Produktive Modellaufrufe (nicht DataForSEO o. Ä.) |
+| **Grund** | Ein Weg, Steuerung, Audit 02, Totalausfall-Verhalten |
+| **Konsequenz** | Keine zweite Gateway-Schicht; automatische Anbieterwechsel/verdeckte Wiederholungen unterbinden; Ersatz nur freigegeben nach P7.18; Wirksamkeit/Einzelaufrufe P7B; Pause bei OpenRouter-Ausfall; Audit 02 unverändert; Inventar 42–45 nicht pauschal frei |
+| **Relevante Alternativen** | Portkey/LiteLLM als zweite Schicht — **verworfen** |
+| **Abgrenzungen** | [DEC-P6-16-001](#dec-p6-16-001); [DEC-P7-2-001](#dec-p7-2-001); P7.18 |
+| **Offene Details** | Beschaffung, Routing-Nachweis, P7B Einzelaufrufe |
+| **Quelle** | [P7A.9.19](../concept/P7A-Evaluierung.md#p7a919--ki-aufrufe-und-kontrollierte-ersatzwege) |
+| **Ersetzt (teilweise)** | „OpenRouter nur Kandidat“ in DEC-P6-16-001 / DEC-P7-2-001 |
+
+## DEC-P7A-9-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **OpenRouter** täglicher Preisabgleich + versioniertes **Einkaufsverzeichnis** im AI Center |
+| **Datum** | 2026-12-28 (P7A.9.20) |
+| **Geltungsbereich** | Interne Einkaufspreise, P7.19 |
+| **Grund** | Budget vor Kundenpreis schützen |
+| **Konsequenz** | Portkey Models nur Vergleich; manuelle Pflege; ≠ Kunden-Pricebook; Mindestgebühren/FX getrennt; Schätzung vs. Abrechnung vergleichen |
+| **Relevante Alternativen** | Automatische Portkey-Übernahme — **verworfen** |
+| **Abgrenzungen** | Inventar 41; P7.19 |
+| **Offene Details** | Gebühren/FX-Bestätigung vor Nutzung |
+| **Quelle** | [P7A.9.20](../concept/P7A-Evaluierung.md#p7a920--einkaufspreise) |
+
+## DEC-P7A-9-21-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-21-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Test Studio** zentral; **Promptfoo** lokal P7B; Langfuse Reserve |
+| **Datum** | 2026-12-28 (P7A.9.21) |
+| **Geltungsbereich** | Qualitätsvergleiche, Regressionen |
+| **Grund** | Keine verdeckten Tests, keine Auto-Produktivübernahme |
+| **Konsequenz** | Telemetrie aus; Tests nur mit Testbudget/Gateway; keine Auto-Produktivübernahme; Ergebnis der geprüften Version zuordenbar; blinde Admin-Bewertung |
+| **Relevante Alternativen** | Langfuse aktiv — **Reserve** |
+| **Abgrenzungen** | P4B.12; Inventar 11–12 |
+| **Offene Details** | P7B Promptfoo-Umfang, OQ-22 Aufbewahrung |
+| **Quelle** | [P7A.9.21](../concept/P7A-Evaluierung.md#p7a921--test-studio-und-betriebsdaten) |
+
+## DEC-P7A-9-22-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-22-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Selbst gehostete, kurzlebige und isolierte Arbeitsumgebungen. Ein eigener **Hostinger-VPS** nur für MAGICKS ist das bevorzugte Startmodell. Die endgültige Anbieterwahl bleibt offen. Der SYNQDRIVE-VPS ist ausgeschlossen. |
+| **Datum** | 2026-12-28 (P7A.9.22) |
+| **Geltungsbereich** | Code-Erstellung, Build, Test, Vorschau |
+| **Grund** | Mandantentrennung ohne Produktionszugriff |
+| **Konsequenz** | Kein DB-Zugriff (auch nicht eigene Projektdatenbank); QA + Vorschau getrennter Web-Origin; Last-Trennung Erstellung/Plattform; ein Dev-Slot (Planwert); Nachweise P8/P9 offen; Ausweich bei Last ohne Beschaffung |
+| **Relevante Alternativen** | Daytona — **nachrangig**; je-Kunde-Server — **verworfen** |
+| **Abgrenzungen** | [DEC-P7A-9-1-001](#dec-p7a-9-1-001); OQ-01 Hosting noch offen |
+| **Offene Details** | KVM-Größe, gemeinsamer Produktiv-VPS, Playwright auf VPS |
+| **Quelle** | [P7A.9.22](../concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers) |
 
 ---
 

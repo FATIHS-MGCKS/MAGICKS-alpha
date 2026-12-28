@@ -7,9 +7,9 @@
 | Kennzahl | Wert |
 | --- | --- |
 | **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (in Bearbeitung) |
-| **Entscheidungs-Snapshot** | **2026-12-28** (P7A.9.3–9.11); P7A.9.2 **2026-12-27** |
+| **Entscheidungs-Snapshot** | **2026-12-28** (`MAGICKS_P7A_9_22_CHECKPOINT`) |
 | **Status** | **zur Owner-Prüfung** |
-| **Nächster Gesprächspunkt** | **P7A.9.12** (Besucherstatistik) — Zwischenstand [P7A.9.1–9.11](docs/concept/P7A-Evaluierung.md) |
+| **Nächster Gesprächspunkt** | **P7A.10** — [P7A.9.1–9.22](docs/concept/P7A-Evaluierung.md) beschlossen |
 | **Leitsatz** | **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert)) |
 | **Implementierung** | **Nicht freigegeben** — [AGENTS.md](AGENTS.md) |
 

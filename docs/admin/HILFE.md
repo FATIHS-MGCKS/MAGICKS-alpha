@@ -296,7 +296,7 @@ Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
 
 ### AI Gateway (P6.16)
 
-**Regel:** Jeder produktive KI-Aufruf über internes Gateway: Berechtigung, Daten, Budget/Reservierung, Protokoll — nur **freigegebene** Ersatzmodelle. OpenRouter und vergleichbare Dienste sind **Kandidaten**, keine Beschaffungsentscheidung ([P7.2](../concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie), [P6.18](../concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)).
+**Regel:** Jeder produktive KI-Aufruf über internes Gateway: Berechtigung, Daten, Budget/Reservierung, Protokoll — nur **freigegebene** Ersatzmodelle. **OpenRouter** ist die **einzige externe Modellanbindung ab Marktstart** ([DEC-P7A-9-19-001](../decisions/REGISTER.md#dec-p7a-9-19-001)) — **keine** Beschaffungsfreigabe durch Planung. Bei **OpenRouter-Totalausfall** pausieren betroffene KI-Aufträge; **Live-Website und KI-freie Funktionen** bleiben nutzbar. Bei **ungeklärter Abrechnung** bleibt der Auftrag **gesperrt** (Audit 02).
 
 ---
 
@@ -380,7 +380,7 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 
 ---
 
-## P7A · Kurz erklärt (9.3–9.11)
+## P7A · Kurz erklärt (9.3–9.22)
 
 - **Eine Recherche, drei Entwürfe:** Der Art Director sammelt Belege **einmal** für alle drei Richtungen — kein dreifacher Internetsuche-Aufwand.
 - **Content Brief:** Der **Art Director** trägt den **Content Brief** (Zielgruppe, Leistungen, Tonalität, Suchbegriffe, ausgeschlossene Aussagen); die Content-Funktion formuliert darauf. Eine **fünfte Rolle** Content Specialist ist **P7B-offen** ([P7A.9.10](../concept/P7A-Evaluierung.md#p7a910--werbetexte-und-kampagnenprüfung)).
@@ -388,9 +388,12 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 - **SEO bei Erstellung:** **ONE, BUSINESS und PRO** enthalten die **bezahlte Erstrecherche** (Keywords/Wettbewerb) **nach** Bestellung und **Zahlungsmittelprüfung**, **vor** finalen Texten — Teilbudget der Erstellung, **kein** Extra auf der Kundenrechnung. Gratisvorschau: **keine** routinemäßige DataForSEO je Interessent.
 - **Fahrdienst-Beispiel:** Flughafentransfers in einer Region → Suchbegriffe und Wettbewerber **einmal** prüfen; Content Brief legt Seitenzuordnung fest; **ein** Datenkauf gilt für Titel und Mobilansicht; Klicks vs. externe Schätzungen **nicht** vermischen ([P7A.9.11](../concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights)).
 - **Externe Daten & Sperre:** Nutzungsrechte für Abruf, Speicherung und Kundenanzeige **vor Produktivbetrieb** nachweisen; OpenSEO/DataForSEO-Anschluss technisch **noch offen**. Budget **reservieren** vor Abruf; bei **unklarem Ausführungsstatus** **keine** blinde Wiederholung — bis zur Klärung **sperren**.
+- **Besucherstatistik:** **Umami** zentral, Mandantentrennung; Grundauswertung je Paket. Für die sichtbare Historie planen wir bei ONE 30 Tage, bei BUSINESS 90 Tage und bei PRO 12 Monate ein — [P7A.9.12](../concept/P7A-Evaluierung.md#p7a912--besucherstatistik). Erhebung erst nach Freigabe/P12; ohne Daten **keine erfundenen Nullen**.
+- **QA & Freigabe:** **Playwright**-Wege, Bildvergleich, Links/HTML; kritische Befunde (**CRITICAL**) **halten** Veröffentlichung zurück — bewusstes Design ist kein Freifahrtschein, wenn eine **Handlung verdeckt** ist ([P4.11](../concept/P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe)).
+- **Code-Erstellung:** Erst **nach** verbindlicher Bestellung und Zahlungsmittelprüfung; isolierte Developer-Umgebung ohne Produktionsschlüssel ([P7A.9.22](../concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers)); bei **einem** Ausführungsplatz wartet der zweite Auftrag.
 - **Insights:** Laufender **Monatsbericht** nur als **gebuchtes Add-on** (14,90 € Startwert) — nicht automatisch mit der Website. Planung: [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream) (sechs offene Planungsaufgaben, **kein** Leistungsversprechen).
 
-Details: [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) · Register DEC-P7A-9-3-001 … 9-11-001.
+Details: [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) · Register DEC-P7A-9-3-001 … **DEC-P7A-9-22-001**.
 
 ---
 

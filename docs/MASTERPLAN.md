@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · P7A (P7A.9.1–**9.11** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -18,7 +18,7 @@
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Teilfortschritt** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.11** beschlossen; **P7A.9.12–22** offen (11) |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **P7A.9 abgeschlossen** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** beschlossen; **P7A.10–14** offen |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A.9.12** — Besucherstatistik (nach Owner-Prüfung dieses Stands)
-**Nicht automatisch starten:** P7A.9.12+, P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7A.10** — Sicherheit, Datenschutz, Codequalität und Wartbarkeit (nach Owner-Prüfung dieses Stands)
+**Nicht automatisch starten:** P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -58,9 +58,9 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.11** **beschlossen** (inkl. ECC, Recherche, Gedächtnis, Gestaltung, Bilder, Motion, QA-Kritik, Texte, SEO/GEO); Audit 01–04 erhalten; **11** offene Teilfragen **P7A.9.12–22**. P7A.10–P7A.14 und **P7B** ungestartet.
+**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen** (Statistik, Playwright-Stack, OpenRouter-Startanbindung, Developer-VPS-Richtung u. a.); Audit 01–04 erhalten. **P7A.10–P7A.14** und **P7B** ungestartet.
 
-**Nächster Gesprächspunkt:** **P7A.9.12** — nicht automatisch starten.
+**Nächster Gesprächspunkt:** **P7A.10** — nicht automatisch starten.
 
 ## MAGICKS Insights (Planungsworkstream)
 
@@ -79,7 +79,7 @@
 5. Auswahl und Darstellung der Kundenkennzahlen, Handlungsempfehlungen, Priorisierung, Unsicherheit, verständliche Erläuterungen und Auslieferung; interne Informationen und Rohdaten getrennt; keine willkürlichen Schwellen oder pauschalen Rankingversprechen.
 6. Kosten je Bericht, Wiederverwendung, Aktualisierungsintervalle, Messqualität, Ausfälle, Ertrag und Abnahmekriterien planen; Messanbieter, Endpunkte, endgültige Messgrößen und Grenzwerte **offen** — keine Lizenz- oder Betriebsfreigabe durch diese Planung.
 
-**P7A.9.12** (Besucherstatistik / Werkzeugwahl) bleibt **eigene offene P7A-Frage**, nicht mit diesem Workstream vermischt.
+**Grund-Besucherstatistik** ist in [P7A.9.12](concept/P7A-Evaluierung.md#p7a912--besucherstatistik) beschlossen; der **Insights**-Workstream bleibt **separat** (Add-on, sechs Planungsaufgaben).
 
 ## P7B · Benchmarking (Planung)
 
@@ -161,9 +161,9 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P7A_9_11_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P7A_9_22_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
 | Entscheidungs-Snapshot | 2026-12-28 |
-| Vorgänger (Audit/P7A.9.2) | `MAGICKS_P7A_9_2_CHECKPOINT`, 2026-12-27 |
+| Vorgänger | PR #8 / `MAGICKS_P7A_9_11_CHECKPOINT` (`42040da`) |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
