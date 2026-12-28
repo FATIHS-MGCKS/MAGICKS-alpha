@@ -66,9 +66,20 @@
 
 **Status:** **OFFEN** · **nicht gestartet** (eigenständige Einplanung, **keine** neue Hauptphase)
 
-**Verankerung:** [P3.13](concept/P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote) · [P4.10](concept/P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) · [P7A.9.11](concept/P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights) · **DEC-P7A-9-11-001**
+**Verankerung:** [P3.13](concept/P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote) · [P4.10](concept/P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) · [P7A.9.11](concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights) · **DEC-P7A-9-11-001**
 
-**Zweck (später ausarbeiten):** Monatsprodukt getrennt von Erstellung und Grundpaket; Metriken, Quellen, Rechte, Kosten und Kundenfragen klären — siehe Checkpoint-Aufgabenliste im Workstream (Metrikdefinition, Datenschutz, Darstellung, Betrieb). **P7A.9.12** (Umami/GoatCounter/Plausible) bleibt **eigene offene Werkzeugfrage**.
+**Zweck (später ausarbeiten):** Monatsprodukt getrennt von Erstellung und Grundpaket — Einplanung **beschlossen**, Detailplanung **OFFEN**. P3.13-Startwert (14,90 € netto/Monat), monatliche Kündbarkeit, Bericht in Portal und E-Mail, priorisierte Vorschläge und ehrliche Kennzeichnung fehlender Vergleichswerte bleiben. **Quartalsweise interne Potenzialprüfung**, technische Betriebshinweise und Vertrieb **getrennt**. Vertriebsfreigaben, Sperrfristen, zentraler Schalter und Kundenbestätigung für kostenpflichtige Folgearbeiten unverändert.
+
+**Offene Planungsaufgaben** (keine Leistungsversprechen):
+
+1. Welche Fragen soll ein Kunde am Bericht beantworten können — und welche Daten braucht nur MAGICKS intern (Qualität, Kosten, Betrieb)?
+2. Pro vorgeschlagener Metrik: Definition, Quelle, Einheit, Zeitraum, Vergleichsbasis, Aktualität, regionale/sprachliche Zuordnung, Gerätebezug und Berechnungsweg; Schätzung vs. tatsächliches Nutzungsverhalten sichtbar trennen.
+3. Besucherentwicklung, Kontaktinteraktionen, Monatsvergleich, Suchleistung und technische Leistung konkretisieren (z. B. gesendete Anfragen vs. bloße Kontaktklicks; keine ungeprüfte Umsatzdeutung).
+4. Zugriffsrechte, Zweck, Datenminimierung, Einwilligung soweit nötig, Aufbewahrung, Löschung und Anzeigebedingungen je Quelle; fehlende Berechtigung, fehlende Daten, kleine Stichprobe und echten Nullwert unterscheidbar machen.
+5. Auswahl und Darstellung der Kundenkennzahlen, Handlungsempfehlungen, Priorisierung, Unsicherheit, verständliche Erläuterungen und Auslieferung; interne Informationen und Rohdaten getrennt; keine willkürlichen Schwellen oder pauschalen Rankingversprechen.
+6. Kosten je Bericht, Wiederverwendung, Aktualisierungsintervalle, Messqualität, Ausfälle, Ertrag und Abnahmekriterien planen; Messanbieter, Endpunkte, endgültige Messgrößen und Grenzwerte **offen** — keine Lizenz- oder Betriebsfreigabe durch diese Planung.
+
+**P7A.9.12** (Besucherstatistik / Werkzeugwahl) bleibt **eigene offene P7A-Frage**, nicht mit diesem Workstream vermischt.
 
 ## P7B · Benchmarking (Planung)
 
@@ -150,8 +161,9 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P7A_9_2_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P7A_9_11_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-27 |
+| Entscheidungs-Snapshot | 2026-12-28 |
+| Vorgänger (Audit/P7A.9.2) | `MAGICKS_P7A_9_2_CHECKPOINT`, 2026-12-27 |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

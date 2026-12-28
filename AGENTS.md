@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, P7A-Zwischenstand, Entscheidungs-Snapshot 2026-12-27)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, P7A P7A.9.1–9.11 beschlossen, Entscheidungs-Snapshot 2026-12-28)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_9_11_CHECKPOINT`; Vorgänger `MAGICKS_P7A_9_2_CHECKPOINT`, 2026-12-27)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -18,7 +18,7 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
 5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
 6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
-7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, P7A.9 (inkl. Audit 01–04, P7A.9.1/9.2)
+7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, P7A.9 (inkl. Audit 01–04, **P7A.9.1–9.11** beschlossen; **P7A.9.12–22** offen)
 8. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
 9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 10. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)

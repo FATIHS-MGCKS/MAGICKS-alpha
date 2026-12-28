@@ -41,7 +41,7 @@ Versionierte Playbooks im MAGICKS-Backend. Gleicher bestätigter Auftrag über a
 
 ## P7A.5 · ECC
 
-ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Fachlicher Beschluss: **[P7A.9.3](#p7a93-entwicklung-in-cursor-und-ecc)** · [DEC-P7A-9-3-001](../decisions/REGISTER.md#dec-p7a-9-3-001).
+ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Fachlicher Beschluss: **[P7A.9.3](#p7a93--entwicklung-in-cursor-und-ecc)** · [DEC-P7A-9-3-001](../decisions/REGISTER.md#dec-p7a-9-3-001).
 
 ## P7A.6 · Recherche
 
@@ -233,7 +233,7 @@ ECC liefert **ausgewählte Arbeitsmethoden für Cursor** — kein Komplettimport
 | --- | --- |
 | Planner | Auftrag, Erfolgskriterium, Funktionen, Abhängigkeiten, Risiko, Grenzen vor Änderungen |
 | TDD Workflow | Erwartetes Verhalten/Fehlerfälle vor Änderung; bei Implementierung Regressionstests zuerst |
-| Code Reviewer | Prüftiefe nach [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--änderungs-und-prüfrisiko): LOW Eigenprüfung+CI, MEDIUM Gegenprüfung, HIGH unabhängige Gegenprüfung+Tests |
+| Code Reviewer | Prüftiefe nach [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci): LOW Eigenprüfung+CI, MEDIUM Gegenprüfung, HIGH unabhängige Gegenprüfung+Tests |
 | Verification Loop | Gesamtdifferenz zur Basis; Abgleich mit Anforderungen und geprüfter Version |
 | E2E Testing | Kundenwege in isolierter Umgebung inkl. Fehlerpfade |
 | Eval Harness | Teststudio: Varianten/Regressionen an gleichen Ausgangsfällen |
@@ -324,6 +324,8 @@ MIA erfragt Daten; Art Director **Content Brief**; Content-Funktion formuliert T
 
 Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf → Sperre, keine fingierte Erfüllung.
 
+**Beispiel (Admin-Hilfe):** Ein örtlicher **Fahrdienst** bietet Flughafentransfers an. Die Suche prüft passende Begriffe und Wettbewerber in der angebotenen Region. Der **Content Brief** hält fest, welche bestätigte Leistung auf welcher Seite erklärt wird; der Developer übernimmt das Ergebnis. Derselbe Datenkauf fällt für Seitentitel und mobile Darstellung **nicht** ein zweites Mal an. Später gemessene Klicks und eine externe Nachfrageschätzung sind **unterschiedliche** Zahlen.
+
 ---
 
 ## Offene Fragen P7A.9.12–P7A.9.22
@@ -411,6 +413,8 @@ Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf 
 
 ## Geplante Prüffälle (Konzept — nicht implementiert)
 
+**PF-P7A-01–18:** wie zuvor dokumentiert. **PF-P7A-19–27:** **GEPLANT** (Konzept, nicht implementiert) — vollständige Ausgangslagen gemäß P7A.9.3–9.11.
+
 | ID | Szenario | Erwartetes Ergebnis (Kurz) |
 | --- | --- | --- |
 | **PF-P7A-01** | Kanalduplikat / parallele Übernahme | Ein Auftrag je bestätigter Wirkung; kein Doppelverbrauch |
@@ -431,14 +435,14 @@ Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf 
 | **PF-P7A-16** | Reales Referenzprojekt | Kein künstliches Beweisfoto |
 | **PF-P7A-17** | Budget erschöpft / Pflichtprüfung aus | Stoppen oder eskalieren |
 | **PF-P7A-18** | KI-Prüfung ohne offene Frage | Belege wiederverwenden; Pflicht-QA unabhängig |
-| **PF-P7A-19** | P7A.9.3 · Telefonlink vs. Text | Ablauf stoppt; HTTP 200 ≠ korrekte Veröffentlichung |
-| **PF-P7A-20** | P7A.9.4 · Standard-Recherche | Drei Entwürfe; max. 15 Seitenaufrufe; Vertiefung rechnet an |
-| **PF-P7A-21** | P7A.9.5 · Alte Öffnungszeiten | Heutige Freigabe zählt; Suche/Modellwechsel reaktiviert nicht |
-| **PF-P7A-22** | P7A.9.6 · Drei Strategien | Unterschiedliche Schwerpunkte; kein Code vor Bestellung |
-| **PF-P7A-23** | P7A.9.7 · Holztextur | Gezielte Erzeugung; drei Größen = ein Motiv; Budget stoppt |
-| **PF-P7A-24** | P7A.9.8 · Animation | Erhalten bis Touch-Mangel; reduced motion bedienbar |
-| **PF-P7A-25** | P7A.9.9 · Asymmetrie | Stil ok; verdeckte Handlung → QA mit Wirkung |
-| **PF-P7A-26** | P7A.9.10 · Unklare Handlung | Gezielter zweiter Durchgang; keine Kampagne |
-| **PF-P7A-27** | P7A.9.11 · Pakete ONE–PRO | Erstrecherche vor Text; keine Doppelkäufe; Insights optional |
+| **PF-P7A-19** · **GEPLANT** | P7A.9.3 | Neue Telefonnummer im Text, mobiler Telefonlink noch alter Wert → betroffener Ablauf stoppt; HTTP 200 mit falscher Fassung ist kein Nachweis korrekter Veröffentlichung |
+| **PF-P7A-20** · **GEPLANT** | P7A.9.4 | Eine Standardrecherche versorgt drei Entwürfe; nach 15 Seitenaufrufen **keine** 16. Seite durch Unterwerkzeug; genehmigte Vertiefung rechnet die 15 an; plausible Gründung ohne Registertreffer bleibt möglich |
+| **PF-P7A-21** · **GEPLANT** | P7A.9.5 | Ältere Kampagne mit anderen Öffnungszeiten → heutige freigegebene Fassung zählt; frühere Freigaben reaktivieren sich weder durch Suche noch Modellwechsel |
+| **PF-P7A-22** · **GEPLANT** | P7A.9.6 | Drei Startseitenstrategien mit unterschiedlichen Schwerpunkten → nach Wahl Richtung erhalten; **keine** Programmierung vor Bestellung und Zahlungsmittelprüfung |
+| **PF-P7A-23** · **GEPLANT** | P7A.9.7 | Holztextur nur im Entwurf → gezielte Erzeugung im freigegebenen Rahmen; drei Dateigrößen = ein Motiv; unzureichendes Budget stoppt Erzeugung |
+| **PF-P7A-24** · **GEPLANT** | P7A.9.8 | Funktionierende Taste-Animation bleibt; bei konkretem Touch-Problem nur betroffener Ablauf nachgebessert; reduzierte Variante voll bedienbar |
+| **PF-P7A-25** · **GEPLANT** | P7A.9.9 | Bewusst asymmetrischer Entwurf zulässig; verdeckt er mobil notwendige Handlung → QA meldet konkrete Auswirkung; Zusatzprüfhilfe nur mit belegtem Mehrwert |
+| **PF-P7A-26** · **GEPLANT** | P7A.9.10 | Text korrekt, Handlung unklar → gezielte Verbesserung am selben Brief; keine neue Kampagne, erfundene Nachweise oder automatische Variantenserie |
+| **PF-P7A-27** · **GEPLANT** | P7A.9.11 | ONE, BUSINESS und PRO: Gratisvorschau vs. beauftragte Erstellung durchspielen; bezahlte Erstrecherche je Paket unter Teil- **und** Gesamtbudget vor finaler Texterstellung; identische Daten nicht doppelt einkaufen; unklarer Abruf sperrt Folgeabruf; **ohne** Insights keine monatliche Abbuchung/Berichtsserie; **mit** Insights fehlende Daten kenntlich |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).

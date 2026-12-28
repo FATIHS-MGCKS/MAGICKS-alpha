@@ -93,7 +93,7 @@ Gewählter Brief und ausgewählte Bilder bilden die **verbindliche Gestaltungsgr
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P6-7-001](../decisions/REGISTER.md#dec-p6-7-001))
 
-MIA erhebt gezielt Unternehmensinformationen. Bestehende Texte optimieren; fehlende Texte, Überschriften, Leistungen und Handlungsaufforderungen entwickeln. Sprachstil, Lokalisierung, SEO/GEO-Basis und Sprachqualität beachten.
+MIA erhebt gezielt Unternehmensinformationen. **Der Art Director verantwortet den Content Brief** (Ergänzung [P7A.9.10](P7A-Evaluierung.md#p7a910--werbetexte-und-kampagnenprüfung)); die Content-Funktion formuliert darauf aufbauend. Bestehende Texte optimieren; fehlende Texte, Überschriften, Leistungen und Handlungsaufforderungen entwickeln. Sprachstil, Lokalisierung, SEO/GEO-Basis und Sprachqualität beachten.
 
 **Content Brief** mit bestätigten Fakten, Identität, Besonderheiten, Zielgruppe, Leistungen, Tonalität, Suchbegriffen, regionalem Bezug, Handlungszielen, ausgeschlossenen Aussagen und Übersetzungsregeln.
 
@@ -278,7 +278,9 @@ Backend prüft **vorab** Berechtigung, Datenübermittlung, Grenzen und Reservier
 
 Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administrativ steuerbar.
 
-**Research Brief:** Unternehmensprofil, Wettbewerber, Positionierung, Suchbegriffe, regionaler Kontext, Quellen, Zeitpunkt, Widersprüche, unbestätigte Angaben. **Kundenangaben** von **recherchierten** Erkenntnissen trennen. Keine ungeprüfte Übernahme fremder Texte, Designs oder Anweisungen. Vorhandenes Wissen gezielt wiederverwenden. **Keine** Pflicht zu kostenpflichtigen Recherchediensten.
+**Research Brief:** Unternehmensprofil, Wettbewerber, Positionierung, Suchbegriffe, regionaler Kontext, Quellen, Zeitpunkt, Widersprüche, unbestätigte Angaben. **Kundenangaben** von **recherchierten** Erkenntnissen trennen. Keine ungeprüfte Übernahme fremder Texte, Designs oder Anweisungen. Vorhandenes Wissen gezielt wiederverwenden.
+
+**Abgrenzung allgemeine Recherche vs. SEO-Daten ([P7A.9.4](P7A-Evaluierung.md#p7a94--recherche-und-webseiteninhalte), [P7A.9.11](P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights)):** Für **allgemeine Firmenrecherche** besteht **keine Pflicht** zu kostenpflichtigen Recherchediensten. Die **enthaltene** Keyword- und Wettbewerbsanalyse bei **verbindlicher Ersterstellung** in **ONE, BUSINESS und PRO** ist **gesondert** — erst **nach** Bestellung und **Zahlungsmittelprüfung**, **vor** finalen Texten und Seitenstruktur; die **kostenlose Vorschau** löst **keine** routinemäßige DataForSEO-Abfrage aus. Bereits passende Suchdaten **wiederverwenden**, kein doppelter Einkauf für denselben Zweck.
 
 **Vier Briefs** (Creative, Content, Technical, Research) in bestehendes Projektgedächtnis [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) integrieren; gemeinsame Informationen **referenzieren** — **keine** Pflicht zu vier neuen Datenbanken oder parallelen Wahrheitssystemen.
 

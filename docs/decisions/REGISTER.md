@@ -1116,7 +1116,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.17) |
 | **Geltungsbereich** | Recherche vor und während Projekten |
 | **Grund** | Fundierte Briefs ohne zusätzliche Dauerrolle oder Pflicht-Recherchedienste |
-| **Konsequenz** | Basic Research vor kostenloser Bildgenerierung (Existenz, Website, Branche, Standort, Plausibilität) mit Gründerregel P4.7.1; Standard/Deep Research nach Bedarf, Paket, Informationen und Budget, administrativ steuerbar; Research Brief mit Profil, Wettbewerb, Positionierung, Suchbegriffen, Region, Quellen, Zeitpunkt, Widersprüchen und Unbestätigtem; Kundenangaben von Recherche trennen; keine ungeprüfte Übernahme fremder Texte/Designs/Anweisungen; Wiederverwendung vorhandenen Wissens; alle vier Briefs in Projektgedächtnis P4B.10, gemeinsame Infos referenzieren, keine vier parallelen Wahrheitssysteme |
+| **Konsequenz** | Basic Research vor kostenloser Bildgenerierung (Existenz, Website, Branche, Standort, Plausibilität) mit Gründerregel P4.7.1; Standard/Deep Research nach Bedarf, Paket, Informationen und Budget, administrativ steuerbar; **keine Pflicht** zu kostenpflichtigen **allgemeinen** Recherchediensten; **gesonderte** bezahlte Keyword-/Wettbewerbsanalyse bei verbindlicher Erstellung **ONE/BUSINESS/PRO** gemäß [DEC-P7A-9-11-001](#dec-p7a-9-11-001) — **nicht** bei Gratisvorschau; Research Brief mit Profil, Wettbewerb, Positionierung, Suchbegriffen, Region, Quellen, Zeitpunkt, Widersprüchen und Unbestätigtem; Kundenangaben von Recherche trennen; keine ungeprüfte Übernahme; Wiederverwendung passender Daten; vier Briefs in P4B.10 referenziert |
 | **Relevante Alternativen** | Zusätzliche permanente Recherche-Rolle — **nicht** beschlossen |
 | **Abgrenzungen** | P4.7.1; P4B.10; P6.6/P6.7 Briefs |
 | **Offene Details** | Tiefe und Kosten je Paket in P7B |
@@ -1595,7 +1595,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Vollimport ECC — **verworfen** |
 | **Abgrenzungen** | P7A.9.1 Auftrag; P7B Eval Harness Messung |
 | **Offene Details** | — |
-| **Quelle** | [P7A.9.3](../concept/P7A-Evaluierung.md#p7a93-entwicklung-in-cursor-und-ecc) |
+| **Quelle** | [P7A.9.3](../concept/P7A-Evaluierung.md#p7a93--entwicklung-in-cursor-und-ecc) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-4-001
@@ -1612,7 +1612,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Obligatorischer Doppelaufruf — **verworfen** |
 | **Abgrenzungen** | DEC-P7A-9-11-001 SEO-Daten |
 | **Offene Details** | Technische Zuordnung kombinierter Abrufe P7B |
-| **Quelle** | [P7A.9.4](../concept/P7A-Evaluierung.md#p7a94-recherche-und-webseiteninhalte) |
+| **Quelle** | [P7A.9.4](../concept/P7A-Evaluierung.md#p7a94--recherche-und-webseiteninhalte) |
 | **Ersetzt** | Kleinere Test-Obergrenzen (Planwerte) |
 
 ## DEC-P7A-9-5-001
@@ -1629,7 +1629,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Memory-Agent — **verworfen** |
 | **Abgrenzungen** | P4B.10; P7A.7 |
 | **Offene Details** | — |
-| **Quelle** | [P7A.9.5](../concept/P7A-Evaluierung.md#p7a95-dokumentation-und-projektgedachtnis) |
+| **Quelle** | [P7A.9.5](../concept/P7A-Evaluierung.md#p7a95--dokumentation-und-projektgedächtnis) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-6-001
@@ -1646,7 +1646,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Pflicht-Branchenscan — **entfällt** wenn geklärt |
 | **Abgrenzungen** | P7A.9.8 Interaktion |
 | **Offene Details** | Exakte Taste-Versionsbelegung am Inventar |
-| **Quelle** | [P7A.9.6](../concept/P7A-Evaluierung.md#p7a96-leitidee-und-gestaltungsstil) |
+| **Quelle** | [P7A.9.6](../concept/P7A-Evaluierung.md#p7a96--leitidee-und-gestaltungsstil) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-7-001
@@ -1663,7 +1663,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | Audit 02; P6.16 |
 | **Offene Details** | Z-Inventar Lizenz |
-| **Quelle** | [P7A.9.7](../concept/P7A-Evaluierung.md#p7a97-bildproduktion-und-aufbereitung) |
+| **Quelle** | [P7A.9.7](../concept/P7A-Evaluierung.md#p7a97--bildproduktion-und-aufbereitung) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-8-001
@@ -1680,7 +1680,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Pauschale Zweitprüfung — **verworfen** |
 | **Abgrenzungen** | P7A.9.6 |
 | **Offene Details** | — |
-| **Quelle** | [P7A.9.8](../concept/P7A-Evaluierung.md#p7a98-interaktionen-und-bewegung) |
+| **Quelle** | [P7A.9.8](../concept/P7A-Evaluierung.md#p7a98--interaktionen-und-bewegung) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-9-001
@@ -1697,7 +1697,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4.11; P6.9 |
 | **Offene Details** | P7B Messung |
-| **Quelle** | [P7A.9.9](../concept/P7A-Evaluierung.md#p7a99-designkritik-und-technische-ui-prufung) |
+| **Quelle** | [P7A.9.9](../concept/P7A-Evaluierung.md#p7a99--designkritik-und-technische-ui-prüfung) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-10-001
@@ -1714,7 +1714,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Ryze — **zurückgestellt** |
 | **Abgrenzungen** | P6.7; P7A.9.11 SEO-Texte |
 | **Offene Details** | P7B Vergleich |
-| **Quelle** | [P7A.9.10](../concept/P7A-Evaluierung.md#p7a910-werbetexte-und-kampagnenprufung) |
+| **Quelle** | [P7A.9.10](../concept/P7A-Evaluierung.md#p7a910--werbetexte-und-kampagnenprüfung) |
 | **Ersetzt** | — |
 
 ## DEC-P7A-9-11-001
@@ -1731,7 +1731,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Relevante Alternativen** | Hosted-OpenSEO-Pflicht — **verworfen** |
 | **Abgrenzungen** | P7A.9.4 Webrecherche; P7A.9.12 Statistik |
 | **Offene Details** | API-Anschluss, DataForSEO-Rechte, Insights-Metriken |
-| **Quelle** | [P7A.9.11](../concept/P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights) |
+| **Quelle** | [P7A.9.11](../concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights) |
 | **Ersetzt** | OpenSEO nur Insights (Planungsannahme) |
 
 ---
