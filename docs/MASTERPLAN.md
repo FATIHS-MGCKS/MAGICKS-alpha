@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · P7A (Zwischenstand P7A.9.2) · **2026-12-27** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · P7A (P7A.9.1–**9.11** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -18,7 +18,7 @@
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Teilfortschritt** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1** + **P7A.9.2** beschlossen; **P7A.9.3–22** offen |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Teilfortschritt** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.11** beschlossen; **P7A.9.12–22** offen (11) |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A.9.3** — Entwicklung in Cursor / ECC (nach Owner-Prüfung dieses Stands)
-**Nicht automatisch starten:** P7A.9.3+, P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7A.9.12** — Besucherstatistik (nach Owner-Prüfung dieses Stands)
+**Nicht automatisch starten:** P7A.9.12+, P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -58,9 +58,17 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (27.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1** (Auftragssteuerung) und **P7A.9.2** (Warteschlange/Wiederanlauf, Vorauswahl pg-boss/PGMQ) **beschlossen**; vier **Auditkorrekturen** 01–04 in Fachkapitel eingearbeitet; **20** offene Teilfragen **P7A.9.3–P7A.9.22**. P7A.10–P7A.14 und **P7B** ungestartet. GitHub-**Kandidaten** sind **keine** Freigaben.
+**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.11** **beschlossen** (inkl. ECC, Recherche, Gedächtnis, Gestaltung, Bilder, Motion, QA-Kritik, Texte, SEO/GEO); Audit 01–04 erhalten; **11** offene Teilfragen **P7A.9.12–22**. P7A.10–P7A.14 und **P7B** ungestartet.
 
-**Nächster Gesprächspunkt:** **P7A.9.3** — nicht automatisch starten.
+**Nächster Gesprächspunkt:** **P7A.9.12** — nicht automatisch starten.
+
+## MAGICKS Insights (Planungsworkstream)
+
+**Status:** **OFFEN** · **nicht gestartet** (eigenständige Einplanung, **keine** neue Hauptphase)
+
+**Verankerung:** [P3.13](concept/P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote) · [P4.10](concept/P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) · [P7A.9.11](concept/P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights) · **DEC-P7A-9-11-001**
+
+**Zweck (später ausarbeiten):** Monatsprodukt getrennt von Erstellung und Grundpaket; Metriken, Quellen, Rechte, Kosten und Kundenfragen klären — siehe Checkpoint-Aufgabenliste im Workstream (Metrikdefinition, Datenschutz, Darstellung, Betrieb). **P7A.9.12** (Umami/GoatCounter/Plausible) bleibt **eigene offene Werkzeugfrage**.
 
 ## P7B · Benchmarking (Planung)
 

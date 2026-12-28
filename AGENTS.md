@@ -39,7 +39,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A.9.3** — ECC/Cursor ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md)). **P7A.9.1** (Auftragssteuerung) und **P7A.9.2** (Warteschlange) sind beschlossen; **P7B** ungestartet.
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A.9.12** — Besucherstatistik ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md)). **P7A.9.1–P7A.9.11** beschlossen (2026-12-28); **P7B** ungestartet; Workstream **MAGICKS Insights** eingeplant (**OFFEN**).
 
 **Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
 
@@ -148,7 +148,7 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - `git diff --check` (kein trailing whitespace)
 - Relative Links und Überschriftenanker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, **P7A** ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md), P7A.9.1/9.2 beschlossen)
+- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, **P7A** ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md), P7A.9.1–9.11 beschlossen)
 - **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2; **15** P7-Leitprinzipien
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`

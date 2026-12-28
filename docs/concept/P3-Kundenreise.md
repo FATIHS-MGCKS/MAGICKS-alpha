@@ -154,7 +154,7 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 | MAGICKS Insights | Add-on **14,90 €** netto/Monat (Startwert), monatlich kündbar |
 | Zusatzangebote | nur freigegebene Kanäle, gültiger Preis, Einwilligungen/Sperrfristen |
 
-**BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):**
+**BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):** Ausführliche Planung im [MAGICKS-Insights-Workstream](../MASTERPLAN.md#magicks-insights-planungsworkstream) (**OFFEN**, nicht gestartet). Erstellung: [P7A.9.11](P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights).
 
 - **Automatischer Monatsbericht** im Kundenportal und per E-Mail.
 - Inhalt je nach Datenlage: **Besucherentwicklung**, **Kontaktinteraktionen**, **Monatsvergleich**, **SEO-** und **Leistungsanalyse**.

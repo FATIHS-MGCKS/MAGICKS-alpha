@@ -99,9 +99,9 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 
 **BESCHLOSSEN:** Keine Ranking- oder KI-Erwähnungsgarantie. Spalte „erweitert“ in P2.2 ≠ laufende Premiumpflege.
 
-**SPÄTER:** bezahlte Vertiefung, Monitoring, Content, Berichte; Bündel mit Insights — **Ideen**, heute nicht umsetzen.
+**Erstellung (P7A.9.11):** Keyword-/Wettbewerbsrecherche bei verbindlicher Erstellung in **ONE, BUSINESS, PRO** — [DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001), [P7A.9.11](P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights). Laufendes Monitoring: **MAGICKS Insights** (Add-on), Planung [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream).
 
-Weitere Tarifunterschiede SEO/Statistik: **OFFEN**.
+Weitere Tarifunterschiede SEO/Statistik in Pricebook-Texten: **teilweise OFFEN** ([OQ-11](../OPEN-QUESTIONS.md)).
 
 ## P4.11 · Qualitätssicherung und Freigabe
 

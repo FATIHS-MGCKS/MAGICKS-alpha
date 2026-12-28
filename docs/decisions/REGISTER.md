@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen, 2026-12-27) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.11** beschlossen **2026-12-28**; 9.12–9.22 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; Rahmen in [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1/9.2 beschlossen** (27.12.2026), nächster Punkt **P7A.9.3**; P7A.1–P7A.14-Inventarliste in P6.18 bleibt; Kandidaten **keine Freigaben**; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.11 beschlossen** (28.12.2026), nächster Punkt **P7A.9.12**; Kandidaten **keine Freigaben**; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -1580,6 +1580,159 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Offene Details** | Konkrete Host-/Rechte-Nachweise P8/P9 |
 | **Quelle** | [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) |
 | **Ersetzt** | — |
+
+## DEC-P7A-9-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **ECC (03)** als begrenzte Cursor-Arbeitsmethoden — Planner, TDD, Code Reviewer, Verification Loop, E2E, Eval Harness; kein Produktimport |
+| **Datum** | 2026-12-28 (P7A.9.3) |
+| **Geltungsbereich** | Cursor-Entwicklung vs. produktive Website-Rollen |
+| **Grund** | Gezielte Qualität ohne parallele Agenten oder verdeckte Prüfkosten |
+| **Konsequenz** | Developer/QA/Backend/Teststudio-Rollen wie P7A-Evaluierung; HTTP≠Veröffentlichungsnachweis; Review-Stufen P0B.15 |
+| **Relevante Alternativen** | Vollimport ECC — **verworfen** |
+| **Abgrenzungen** | P7A.9.1 Auftrag; P7B Eval Harness Messung |
+| **Offene Details** | — |
+| **Quelle** | [P7A.9.3](../concept/P7A-Evaluierung.md#p7a93-entwicklung-in-cursor-und-ecc) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Recherche** mit einem Brief für drei Entwürfe; Tiefen Basic/Standard/Deep; GPT Researcher/Firecrawl als P7B-Vergleich/Kandidat |
+| **Datum** | 2026-12-28 (P7A.9.4) |
+| **Geltungsbereich** | Art Director, MIA, Backend, QA, P4.7.1 |
+| **Grund** | Evidenz statt Vollrecherche; kumulative Zähler und Budget |
+| **Konsequenz** | PLANWERTE Seiten/Suchen/Wettbewerber; SEO-Daten ≠ Webabrufe; Gründer-Ausnahme erhalten |
+| **Relevante Alternativen** | Obligatorischer Doppelaufruf — **verworfen** |
+| **Abgrenzungen** | DEC-P7A-9-11-001 SEO-Daten |
+| **Offene Details** | Technische Zuordnung kombinierter Abrufe P7B |
+| **Quelle** | [P7A.9.4](../concept/P7A-Evaluierung.md#p7a94-recherche-und-webseiteninhalte) |
+| **Ersetzt** | Kleinere Test-Obergrenzen (Planwerte) |
+
+## DEC-P7A-9-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Git** maßgeblich; Obsidian optional; P4B.10-Profile; kein zweiter Speicher — Mem0 zurückgestellt |
+| **Datum** | 2026-12-28 (P7A.9.5) |
+| **Geltungsbereich** | Projektgedächtnis, Briefs, Nachladen |
+| **Grund** | Eine Wahrheit; Erinnerung ersetzt keine Freigabe |
+| **Konsequenz** | Gezielte Textsuche nur bei Bedarf; Version/Wiederherstellung nachvollziehbar |
+| **Relevante Alternativen** | Memory-Agent — **verworfen** |
+| **Abgrenzungen** | P4B.10; P7A.7 |
+| **Offene Details** | — |
+| **Quelle** | [P7A.9.5](../concept/P7A-Evaluierung.md#p7a95-dokumentation-und-projektgedachtnis) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Taste 2.6** bevorzugt + fünf MAGICKS-Gestaltungsvorgaben; drei eigenständige Startseitenrichtungen |
+| **Datum** | 2026-12-28 (P7A.9.6) |
+| **Geltungsbereich** | Art Director, P4.7.1, Akquise |
+| **Grund** | Eigenständigkeit vor Programmierung; Paket/Kunde begrenzen |
+| **Konsequenz** | P7B-Vergleich T1–T4 verblindet; keine Mandanten-Stilgeschichte |
+| **Relevante Alternativen** | Pflicht-Branchenscan — **entfällt** wenn geklärt |
+| **Abgrenzungen** | P7A.9.8 Interaktion |
+| **Offene Details** | Exakte Taste-Versionsbelegung am Inventar |
+| **Quelle** | [P7A.9.6](../concept/P7A-Evaluierung.md#p7a96-leitidee-und-gestaltungsstil) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Developer darf KI-Bilder im Auftrag; **imagegen-skills** bevorzugt; Sharp/SVGO Kandidaten; ein Motiv mehrere Fassungen |
+| **Datum** | 2026-12-28 (P7A.9.7) |
+| **Geltungsbereich** | Bildproduktion, P2.2, P4.9 |
+| **Grund** | Grundsatz 2 P7A.8; keine erneute Vorschau-Serie |
+| **Konsequenz** | Gateway+Reservierung; keine Beweisfotos; P2.2-Gesamtbilder unverändert |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | Audit 02; P6.16 |
+| **Offene Details** | Z-Inventar Lizenz |
+| **Quelle** | [P7A.9.7](../concept/P7A-Evaluierung.md#p7a97-bildproduktion-und-aufbereitung) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Eine** gestalterische Führung; Taste führend; Skills 07–09 gezielt; Libraries.dev bedingt |
+| **Datum** | 2026-12-28 (P7A.9.8) |
+| **Geltungsbereich** | Interaktion, P4.8, Barrierefreiheit |
+| **Grund** | Einfachste Technik; erhalten bis Mangel |
+| **Konsequenz** | reduced motion; kein Motion-Agent |
+| **Relevante Alternativen** | Pauschale Zweitprüfung — **verworfen** |
+| **Abgrenzungen** | P7A.9.6 |
+| **Offene Details** | — |
+| **Quelle** | [P7A.9.8](../concept/P7A-Evaluierung.md#p7a98-interaktionen-und-bewegung) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | QA unabhängig; **Impeccable** und **Vercel Guidelines** gezielt; P7B-Vergleich |
+| **Datum** | 2026-12-28 (P7A.9.9) |
+| **Geltungsbereich** | Designkritik, UI-Prüfung |
+| **Grund** | Mehrwert vor Dauerergänzung |
+| **Konsequenz** | Kein Stil-Allein-Fehler; keine Prüfketten |
+| **Relevante Alternativen** | — |
+| **Abgrenzungen** | P4.11; P6.9 |
+| **Offene Details** | P7B Messung |
+| **Quelle** | [P7A.9.9](../concept/P7A-Evaluierung.md#p7a99-designkritik-und-technische-ui-prufung) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Content Brief + Taste/Marketing Skills gezielt; zweiter Durchgang nur bei Lücke; Ryze zurückgestellt |
+| **Datum** | 2026-12-28 (P7A.9.10) |
+| **Geltungsbereich** | Werbetexte, Conversion |
+| **Grund** | Belegte Aussagen; keine Auto-Kampagnen |
+| **Konsequenz** | Content Specialist bleibt P7B-offen |
+| **Relevante Alternativen** | Ryze — **zurückgestellt** |
+| **Abgrenzungen** | P6.7; P7A.9.11 SEO-Texte |
+| **Offene Details** | P7B Vergleich |
+| **Quelle** | [P7A.9.10](../concept/P7A-Evaluierung.md#p7a910-werbetexte-und-kampagnenprufung) |
+| **Ersetzt** | — |
+
+## DEC-P7A-9-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-9-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **OpenSEO** Eigenbetrieb + **DataForSEO**; Erstrecherche **ONE/BUSINESS/PRO**; Insights-Workstream separat; Claude SEO QA |
+| **Datum** | 2026-12-28 (P7A.9.11) |
+| **Geltungsbereich** | SEO/GEO Erstellung, P2.3, P4.10, P3.12, Insights |
+| **Grund** | Qualität vs. Suchdaten trennen; eine Beschaffung pro Zweck |
+| **Konsequenz** | PLANWERTE € Erstellung/Insights; Gateway-Pflicht; Inventar 19 erweitert; Rechte vor Produktiv |
+| **Relevante Alternativen** | Hosted-OpenSEO-Pflicht — **verworfen** |
+| **Abgrenzungen** | P7A.9.4 Webrecherche; P7A.9.12 Statistik |
+| **Offene Details** | API-Anschluss, DataForSEO-Rechte, Insights-Metriken |
+| **Quelle** | [P7A.9.11](../concept/P7A-Evaluierung.md#p7a911-seo-geo-ersterstellung-und-insights) |
+| **Ersetzt** | OpenSEO nur Insights (Planungsannahme) |
 
 ---
 
