@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **2026-12-26** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · P7A (Zwischenstand P7A.9.2) · **2026-12-27** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -17,15 +17,23 @@
 | **P5** | Änderungen nach Bestellung & Vertragsende | **P5.1–P5.20** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
-| **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** fachlich beschlossen; Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Einplanung beschlossen** — [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen); **nicht gestartet** |
-| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — siehe unten; **nach P7A** |
-| **P8B** | MAGICKS Mail zum Marktstart | Planung — siehe unten |
+| **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **Teilfortschritt** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1** + **P7A.9.2** beschlossen; **P7A.9.3–22** offen |
+| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
+| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
+| **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
+| **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
+| **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
+| **P10B** | Kundenmanagement / CRM | Planung |
+| **P11** | Billing & Zahlungsmanagement | Planung |
+| **P11B** | Rechnungen, Gutschriften, Mahnwesen | Planung |
+| **P11C** | Vertrag & Abonnement | Planung |
+| **P12** | Datenschutz / Recht / Sicherheit | Planung |
 | **P12B** | Rechtstexte | Planung — siehe unten |
-| **P8–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
+| **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A** — Evaluierung (14 Punkte) vor **P7B**
-**Nicht automatisch starten** ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7A.9.3** — Entwicklung in Cursor / ECC (nach Owner-Prüfung dieses Stands)
+**Nicht automatisch starten:** P7A.9.3+, P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -41,15 +49,18 @@
 | [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
 | [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
+| [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22 Teilfragen), Inventar 01–53+Z, PF-P7A |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
-| [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf) |
+| [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
 
 ## P7A · Evaluierung (Planung, vor P7B)
 
-**BESCHLOSSEN (Reihenfolge):** Vollständige Vorprüfung gemäß [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) — **14 Punkte** P7A.1–P7A.14 (Inventar, Lizenzen, DeerFlow, AutoGPT, ECC, GPT Researcher, Obsidian/Wissensarchitektur, Design-Skills, Abhängigkeiten, Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Testkandidaten). GitHub-**Kandidaten** sind **keine** Freigaben. **Keine** Skill-Installation aus dieser Doku.
+**Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Nicht automatisch starten** ohne Owner-Auftrag.
+**Fortschritt (27.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1** (Auftragssteuerung) und **P7A.9.2** (Warteschlange/Wiederanlauf, Vorauswahl pg-boss/PGMQ) **beschlossen**; vier **Auditkorrekturen** 01–04 in Fachkapitel eingearbeitet; **20** offene Teilfragen **P7A.9.3–P7A.9.22**. P7A.10–P7A.14 und **P7B** ungestartet. GitHub-**Kandidaten** sind **keine** Freigaben.
+
+**Nächster Gesprächspunkt:** **P7A.9.3** — nicht automatisch starten.
 
 ## P7B · Benchmarking (Planung)
 
@@ -61,9 +72,13 @@ Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung
 
 **Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). **Aus P5:** Fair-Use-Zahlen, Post-Order-Runden, Ruhe-Fristen, Treuestaffel Redesign — **Planwerte**, Kalibrierung P7B. Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
 
+## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
+
+**Einplanung (noch nicht gestartet):** Hosting und Veröffentlichung inkl. **Domain-Gateway**; Zusammenhang mit Auftragssteuerung und Warteschlange ([P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf)) — **keine** technische Festlegung in dieser Doku.
+
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
-**BESCHLOSSEN (Zielbild):** Eigenständiges, monatlich kündbares White-Label-Zusatzprodukt über **externen** Anbieter — **kein** eigener Mailserver. Einrichtung und Verwaltung im Kundenportal als Ziel.
+**BESCHLOSSEN (Zielbild):** Eigenständiges, monatlich kündbares White-Label-Zusatzprodukt über **externen** Anbieter inkl. **E-Mail-Gateway** — **kein** eigener Mailserver. Einrichtung und Verwaltung im Kundenportal als Ziel.
 
 Preise gebündelt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail). Mail bei Website-Pause weiter möglich; bei Kündigung/Ablöse/Hostingwechsel separat weiterbestehen, sofern Domain und Routing stimmen.
 
@@ -94,13 +109,15 @@ P0 Bestand → P0B Grundlagen
   → P7 Modelle & Kostenvergleich (P7.1–P7.20 beschlossen, Konzept)
   → P7A Evaluierung
   → P7B Benchmarking
-  → P8 Hosting / Domains / Deployment · P8B Mail
-  → P9 Backend / Daten
-  → P10 Master Admin & Kundenportal
-  → P11 Billing
+  → P8 Hosting / Veröffentlichung / Domains / Deployment inkl. Domain-Gateway
+  → P8B E-Mail-Gateway · MAGICKS Mail
+  → P9 Backend / Daten / Hintergrundbetrieb
+  → P10 Master Admin & Kundenportal (inkl. durchsuchbare Hilfe) · P10B Kundenmanagement/CRM (Planung)
+  → P11 Billing & Zahlungsmanagement · P11B Rechnungen/Gutschriften/Mahnwesen · P11C Vertrag/Abonnement (Planung)
   → P12 Datenschutz / Recht / Sicherheit · P12B Rechtstexte
   → P13 Wirtschaftlichkeit
-  → P14 Zielarchitektur · P14B Doku- & Entwicklungsregeln
+  → P14 Zielarchitektur (Frontend/Backend/Schnittstellen) · P14B Doku- & Entwicklungsregeln
+  → **Zweites Gesamtaudit (Planung)** nach P14, vor P15
   → P15 Implementierungsplan
   → P16 ggf. autonomer Start (gesonderte Freigabe)
 ```
@@ -125,8 +142,8 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P6_20_CONSOLIDATION` (folgt auf PR #4) |
+| Dokumentations-Operation | `MAGICKS_P7A_9_2_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-26 |
+| Entscheidungs-Snapshot | 2026-12-27 |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

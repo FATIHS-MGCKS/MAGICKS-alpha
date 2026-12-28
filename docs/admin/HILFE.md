@@ -1,7 +1,7 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 · **2026-12-26** · zur Owner-Prüfung
-**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im Master Admin ([P10B](../MASTERPLAN.md) — **SPÄTER**).
+**Stand:** P0B–P7.20 dokumentiert · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen) · **2026-12-27** · zur Owner-Prüfung
+**Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
 Verknüpfte Beschlüsse: [REGISTER.md](../decisions/REGISTER.md)
@@ -196,7 +196,7 @@ Bezahlte Vertiefung: **SPÄTER** (P4.10).
 
 **Auto-Korrektur:** max. **zwei** Runden (Startwert) — danach Eskalation.
 
-**Admin:** Prüfmodelle/Budgets im Master Admin nur mit Berechtigung ändern.
+**Admin:** Prüfmodelle und Budgets nur mit Berechtigung ändern. **Haupt-/Ersatzmodelle** je Aufgabe nur aus **git-freigegebenen** Optionen wählen/deaktivieren — keine Prompt-/Skill-Änderung in der UI ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A Audit 03](../concept/P7A-Evaluierung.md#audit-03--modellverwaltung)).
 
 ---
 
@@ -292,7 +292,7 @@ Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
 
 ### MIA-Bildmarke (P6.4)
 
-**Regel:** Konsistente Zustände auf Homepage und Portal; **reduzierte Bewegung**; Animationen aus Wiederverwendungs-Bibliothek — **keine** laufende KI-Generierung der Marke. Dokumentationsstand erstellt **keine** finalen Assets; Marktstart-Assets bleiben separat planbar. **Sprachinteraktion** ist **nicht** dasselbe wie mehrsprachige Texte ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)).
+**Regel:** Konsistente Zustände auf Homepage und Portal; **reduzierte Bewegung**; Animationen aus Wiederverwendungs-Bibliothek — **keine** laufende KI-Generierung der Marke. Dokumentationsstand erstellt **keine** finalen Assets; Marktstart-Assets bleiben separat planbar. **Sprachnachricht mit Transkription** zum Marktstart; **gesprochene Antworten/Live-Sprache** später ([P7A Audit 04](../concept/P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)). Mehrsprachigkeit der **Texte** getrennt ([P0B.2](../foundation/GRUNDLAGEN.md#p0b2--i18n-und-lokalisierung)).
 
 ### AI Gateway (P6.16)
 
@@ -306,7 +306,7 @@ Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · R
 
 ### Fall: Modell wechseln oder Testgewinner freigeben
 
-**Regel (geplant):** Teststudio-Ergebnisse bleiben **isoliert** bis Freigabe. Produktive Zuordnung ist **rückverfolgbar** und **rücksetzbar** ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung)). **Kein** automatischer Produktivwechsel nach Test ([P7.10](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung)). Neue Sicherheitsregeln **nicht** per Dashboard — nur Git/Cursor.
+**Regel (geplant):** Teststudio-Ergebnisse **isoliert** bis Freigabe; produktive Zuordnung **rückverfolgbar**/**rücksetzbar**. **Zulässigkeit** neuer Modelle/Aufgaben nur **Git/Cursor**; **Auswahl** freigegebener Haupt-/Ersatzmodelle im Master Admin mit Kostenvergleich ([P7.3](../concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A Audit 03](../concept/P7A-Evaluierung.md#audit-03--modellverwaltung)). **Kein** automatischer Produktivwechsel nach Test ([P7.10](../concept/P7-Modelle-und-Kosten.md#p710--modellüberwachung)).
 
 ### Fall: Was darf der Master Admin bei KI-Aufrufen einsehen?
 
@@ -326,7 +326,7 @@ Fachquelle: [P7-Modelle-und-Kosten.md](../concept/P7-Modelle-und-Kosten.md) · R
 
 ### Fall: Anbieter- oder Modellausfall
 
-**Regel (geplant):** Bei **unklarem** Ausführungsstatus zuerst klären — **kein** weiterer kostenpflichtiger Versuch davor ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit)). Nur **freigegebene** Ersatzwege nach Budget- und Datenprüfung. Formular und Portal bleiben nutzbar.
+**Regel (geplant):** Bei **unklarem** Ausführungsstatus: **Sperre**, Abgleich/Anbieterstatus — **kein** weiterer kostenpflichtiger Versuch solange unklar ([P7.18](../concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), [P6.12](../concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme)). **Standard:** ursprüngliche **Reservierung** bleibt; **keine fingierte Ausgabe**. **Audit-02-Ausnahme** (bis Aktivierung **deaktiviert**): höchstens **ein** interner Gateway-Ersatz für austauschbaren KI-Schritt nur mit **zusätzlicher freier Deckung**, **geschützte Reserven** unangetastet, erneute Vollprüfung, **eigener Nachweis**, **Ist-Kosten** beider Versuche, höchstens **ein** nutzbares Ergebnis, **kein** doppelter Kundenverbrauch, **keine** Ersatzketten; bei Störungshäufung **aussetzen**. **0,25 €** / ein Versuch nur **P7B-Planwert**; **nie** Zahlung, E-Mail, Domain, Veröffentlichung. Formular und Portal bleiben nutzbar.
 
 ### Fall: Wiederaufnahme nach Stopp oder Not-Aus
 
@@ -384,6 +384,6 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 
 - Erklärt **beschlossene Zielregeln**, nicht implementierte Funktionen
 - Keine Rechtsberatung (Impressum/Datenschutz nur Vorhandensein)
-- Erweiterung mit Suche/Kontext: **P10B** nach Implementierungsfreigabe
+- Erweiterung mit Suche/Kontext: **[P10](../MASTERPLAN.md)** Master Admin nach Implementierungsfreigabe (**P10B** = nur Kundenmanagement/CRM, separate Planung)
 
 Bei Lücken: [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md) ergänzen, nicht selbst beschließen ([AGENTS.md](../../AGENTS.md)).

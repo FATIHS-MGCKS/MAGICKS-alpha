@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, Entscheidungsdatum 2026-12-26)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7_20_CONSOLIDATION`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, P7A-Zwischenstand, Entscheidungs-Snapshot 2026-12-27)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -18,9 +18,10 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
 5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
 6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
-7. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-8. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-9. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, P7A.9 (inkl. Audit 01–04, P7A.9.1/9.2)
+8. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+10. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -38,7 +39,16 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A** — Evaluierung vor Benchmarking **P7B** ([P6.18](docs/concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen), [P7.14](docs/concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog)).
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A.9.3** — ECC/Cursor ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md)). **P7A.9.1** (Auftragssteuerung) und **P7A.9.2** (Warteschlange) sind beschlossen; **P7B** ungestartet.
+
+**Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
+
+| Audit | Thema | Maßgebliche Kapitel |
+| --- | --- | --- |
+| **01** | Backend-Auftragsstand, AI Gateway, keine LangGraph-Gegenprobe | [P7A.9.1](docs/concept/P7A-Evaluierung.md#p7a91--auftragssteuerung-audit-01), P5/P6/P7.18 |
+| **02** | Ungeklärter KI-Ausgang: Sperre; deaktivierte interne Ersatzausnahme | [P6.12](docs/concept/P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme), [P7.18](docs/concept/P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), [HILFE](docs/admin/HILFE.md) |
+| **03** | Git = Zulässigkeit; Master Admin = Auswahl freigegebener Modelle | [P7.3](docs/concept/P7-Modelle-und-Kosten.md#p73--modellverwaltung), P4B.5, P6.14, P6.19.1 |
+| **04** | Sprachnachricht+Transkript ja; Live/gesprochene Antwort später | [P3.3](docs/concept/P3-Kundenreise.md#p33--mia-als-ki-beraterin), P6.2, P6.4 |
 
 ## Projektgrenzen
 
@@ -138,7 +148,7 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - `git diff --check` (kein trailing whitespace)
 - Relative Links und Überschriftenanker prüfen
 - REGISTER bei jeder Kursänderung mitpflegen
-- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, P7A.1–14 (Planung in P6.18)
+- Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, **P7A** ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md), P7A.9.1/9.2 beschlossen)
 - **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2; **15** P7-Leitprinzipien
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`

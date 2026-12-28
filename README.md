@@ -6,10 +6,10 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** |
-| **Entscheidungsdatum** | 2026-12-26 |
+| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (in Bearbeitung) |
+| **Entscheidungs-Snapshot** | **2026-12-27** (P7A-Zwischenstand); P7-Konsolidierung **2026-12-26** |
 | **Status** | **zur Owner-Prüfung** |
-| **Nächster Gesprächspunkt** | **P7A** Evaluierung vor **P7B** ([P6.18](docs/concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen), [P7.14](docs/concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog)) |
+| **Nächster Gesprächspunkt** | **P7A.9.3** (ECC/Cursor) — Zwischenstand [P7A.9.1/9.2](docs/concept/P7A-Evaluierung.md) |
 | **Leitsatz** | **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert)) |
 | **Implementierung** | **Nicht freigegeben** — [AGENTS.md](AGENTS.md) |
 
@@ -22,7 +22,8 @@
 5. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — Änderungen nach Bestellung, Kontingente, Vertrag
 6. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — KI-Rollen, Governance, Briefs, Not-Aus
 7. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — Modelle, Kosten, Budget, 15 Leitprinzipien
-8. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
-9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+8. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — P7A-Vorprüfung und Auditkorrekturen
+9. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
+10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 
 *Your business. Our magic.*
