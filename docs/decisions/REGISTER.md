@@ -1921,7 +1921,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.10.1) |
 | **Geltungsbereich** | Externe Werkzeuge und Integrationspfade in P7A; Ausführungssicherheit (getrennt von Lizenzfarbe P7A.2) |
 | **Grund** | Schutz ohne zusätzliche Sicherheitsplattform oder Dauerrolle |
-| **Konsequenz** | Re-Evaluation bei neuen Skripten/Zugriffen; fremde Webanweisungen ändern keine Rechte; KI-wege P7A.9.19/P7.18/Audit 02; P7A.9.22 unverändert; Einzelsperre Werkzeuge; PF-P7A-39 **GEPLANT** |
+| **Konsequenz** | Re-Evaluation bei neuen Skripten/Zugriffen; fremde Webanweisungen ändern keine Rechte; KI-Wege P7A.9.19/P7.18/Audit 02; P7A.9.22 unverändert; Einzelsperre Werkzeuge; PF-P7A-39 **GEPLANT** |
 | **Relevante Alternativen** | Permanenter Sicherheitsagent / neue Plattform — **verworfen** |
 | **Abgrenzungen** | P0B.7/P6 Berechtigungen; P7B Nachweise |
 | **Offene Details** | Konkrete Freigaben je HIGH-Einsatz vor Produktivbetrieb |
@@ -1937,7 +1937,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.10.2) |
 | **Geltungsbereich** | KI-Aufträge, Bild-/Textverarbeitung, Formularnachrichten |
 | **Grund** | Schutz und Markentreue ohne pauschale Modellsperre |
-| **Konsequenz** | Materialtabelle; OpenRouter Marktstart; kein Auto-Training; ZDR wo nötig; OpenRouter Business Tarifoption; P7B/P12 Nachweise; PF-P7A-40/41 **GEPLANT** |
+| **Konsequenz** | Materialtabelle; OpenRouter Marktstart; kein Modelltraining mit Kundendaten im vorgesehenen Betrieb; ZDR wo nötig; OpenRouter Business Tarifoption; P7B/P12 Nachweise; PF-P7A-40/41 **GEPLANT** |
 | **Relevante Alternativen** | Pauschale Geo-Sperre / pauschale Freigabe — **verworfen** |
 | **Abgrenzungen** | P0B.3; P7.12; P7A.9.19 |
 | **Offene Details** | Modellwege, AV, EU-Bindung — **P7B/P12** |
@@ -1969,7 +1969,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.10.4) |
 | **Geltungsbereich** | Shared-Funktionen, Updates, Wiederherstellung P4.12 |
 | **Grund** | Updates ohne Verlust von Individualität und Sicherheit |
-| **Konsequenz** | Spam-Schutz-Beispiel; kein Sofort-Patch statischer Dateien; keine Reaktivierung bekannter Lücken beim Zurücksetzen; PF-P7A-43/44 **GEPLANT** (44 = Planungsbeispiel Anbieterwechsel ohne zweite Mailanbindung) |
+| **Konsequenz** | Spam-Schutz-Beispiel; keine Garantie einer zentralen Sofortaktualisierung statisch ausgelieferter Dateien; keine Reaktivierung bekannter Lücken beim Zurücksetzen; PF-P7A-43/44 **GEPLANT** (44 = Planungsbeispiel Anbieterwechsel ohne zweite Mailanbindung) |
 | **Relevante Alternativen** | Zusätzliche Allzweck-Anbieterplattform — **verworfen** |
 | **Abgrenzungen** | P4.12; P4B.11; P8/P9 später |
 | **Offene Details** | Verteilung Backend/statische Seite |

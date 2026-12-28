@@ -469,7 +469,7 @@ Das **MAGICKS AI Gateway** prüft je Auftrag Datenbedarf sowie die freigegebene 
 | --- | --- |
 | **MAGICKS-Plattform** | Verständliche Zuständigkeiten, lesbarer Code, gezielte Änderungen ohne unnötige Abhängigkeiten. Typ-, Lint-, Build- und Funktionstests wo passend. Automatisierbare Prüfungen vor ergänzender KI-Prüfung nach P0B.15 |
 | **Externe Repositories/Werkzeuge** | Benötigte Funktionen, Herkunft/Versionen, Abhängigkeiten, Tests, Pflegezustand — Popularität allein genügt **nicht** |
-| **Kundenseiten** | Saubere Ausgabe, korrekte Inhalte/Links, funktionierende Abläufe, Auftragserfüllung, unabhängige QA gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4B.8](P4B-Skills.md#p4b8--qualitätssicherung) und P7A.9 |
+| **Kundenseiten** | Saubere Ausgabe, korrekte Inhalte/Links, funktionierende Abläufe, Auftragserfüllung, unabhängige QA gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4B.8](P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik) und P7A.9 |
 
 **Beispiel Kontaktformular:** Wiederverwendbare Technik übernimmt Eingabeprüfung, Spam-Schutz, sichere Projektzuordnung und Übergabe an den vorgesehenen Versandweg. Seite erhält vereinbarte Felder, Empfänger, Sprache und Rückmeldungen; Typografie, Farben, Texte, Anordnung, Animation und Interaktion **markenindividuell**. Empfänger und Projektgrenzen bleiben unter Backend-Kontrolle.
 
