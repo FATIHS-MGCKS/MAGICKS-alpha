@@ -1744,7 +1744,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.9.12) |
 | **Geltungsbereich** | Besucherstatistik Grundpaket, P12, Portal |
 | **Grund** | Mandantentrennung, ehrliche Daten, Vertrieb vs. Add-on |
-| **Konsequenz** | ONE/BUSINESS/PRO Planwerte Historie 30/90/12 Monate; GoatCounter Vergleich; Plausible CE zurückgestellt; Erhebung erst nach Freigabe/P12 |
+| **Konsequenz** | Die sichtbare Historie umfasst als Planwert bei ONE 30 Tage, bei BUSINESS 90 Tage und bei PRO 12 Monate. GoatCounter bleibt Vergleichsoption, Plausible CE ist zurückgestellt. Erhebung erst nach Freigabe und Klärung in P12. |
 | **Relevante Alternativen** | Plausible CE aktiv — **zurückgestellt** |
 | **Abgrenzungen** | [DEC-P7A-9-11-001](#dec-p7a-9-11-001) Insights; Inventar 21–23 |
 | **Offene Details** | Umami-Betrieb, P12-Einwilligung, MAGICKS-UI |
@@ -1788,7 +1788,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7A-9-15-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | **Playwright** Wege/Links + **Nu Html Checker** Struktur + Projektdata-Abgleich |
+| **Entscheidung** | **Playwright** für Nutzerwege, **Lychee** für Links, Dateien und Sprungmarken, **Nu Html Checker** für die HTML-Struktur. Kontaktdaten und Ziele mit freigegebenen Projektdaten abgleichen. |
 | **Datum** | 2026-12-28 (P7A.9.15) |
 | **Geltungsbereich** | Links, HTML, Kontaktdaten |
 | **Grund** | Lücken schließen ohne Extra-KI-Rolle |
@@ -1840,7 +1840,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.9.18) |
 | **Geltungsbereich** | Übersetzungen alle Pakete |
 | **Grund** | Fakten/Termine schützen ohne Aufschlag |
-| **Konsequenz** | Playwright/visuell Layout; Rechts/Vertrag menschlich |
+| **Konsequenz** | Gegenprüfung inkl. Natürlichkeit, kulturellem Kontext, Tonalität, Auslassungen; max. 2 Korrekturrunden; Playwright/visuell Layout; Rechts/Vertrag menschlich |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P0B i18n; Inventar 38–40 |
 | **Offene Details** | Modellpaar Gegenprüfung P7B |
@@ -1856,7 +1856,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.9.19) |
 | **Geltungsbereich** | Produktive Modellaufrufe (nicht DataForSEO o. Ä.) |
 | **Grund** | Ein Weg, Steuerung, Audit 02, Totalausfall-Verhalten |
-| **Konsequenz** | Keine zweite Gateway-Schicht; direkte APIs später; Pause bei OpenRouter-Ausfall; Inventar 42–45 nicht pauschal frei |
+| **Konsequenz** | Keine zweite Gateway-Schicht; automatische Anbieterwechsel/verdeckte Wiederholungen unterbinden; Ersatz nur freigegeben nach P7.18; Wirksamkeit/Einzelaufrufe P7B; Pause bei OpenRouter-Ausfall; Audit 02 unverändert; Inventar 42–45 nicht pauschal frei |
 | **Relevante Alternativen** | Portkey/LiteLLM als zweite Schicht — **verworfen** |
 | **Abgrenzungen** | [DEC-P6-16-001](#dec-p6-16-001); [DEC-P7-2-001](#dec-p7-2-001); P7.18 |
 | **Offene Details** | Beschaffung, Routing-Nachweis, P7B Einzelaufrufe |
@@ -1873,7 +1873,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.9.20) |
 | **Geltungsbereich** | Interne Einkaufspreise, P7.19 |
 | **Grund** | Budget vor Kundenpreis schützen |
-| **Konsequenz** | Portkey Models nur Vergleich; manuelle Pflege; ≠ Kunden-Pricebook |
+| **Konsequenz** | Portkey Models nur Vergleich; manuelle Pflege; ≠ Kunden-Pricebook; Mindestgebühren/FX getrennt; Schätzung vs. Abrechnung vergleichen |
 | **Relevante Alternativen** | Automatische Portkey-Übernahme — **verworfen** |
 | **Abgrenzungen** | Inventar 41; P7.19 |
 | **Offene Details** | Gebühren/FX-Bestätigung vor Nutzung |
@@ -1889,7 +1889,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-28 (P7A.9.21) |
 | **Geltungsbereich** | Qualitätsvergleiche, Regressionen |
 | **Grund** | Keine verdeckten Tests, keine Auto-Produktivübernahme |
-| **Konsequenz** | Telemetrie aus; Tests nur mit Testbudget/Gateway; blinde Admin-Bewertung |
+| **Konsequenz** | Telemetrie aus; Tests nur mit Testbudget/Gateway; keine Auto-Produktivübernahme; Ergebnis der geprüften Version zuordenbar; blinde Admin-Bewertung |
 | **Relevante Alternativen** | Langfuse aktiv — **Reserve** |
 | **Abgrenzungen** | P4B.12; Inventar 11–12 |
 | **Offene Details** | P7B Promptfoo-Umfang, OQ-22 Aufbewahrung |
@@ -1901,11 +1901,11 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7A-9-22-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | **Hostinger-VPS** (MAGICKS-only) Startmodell isolierter Developer-Umgebungen; SYNQDRIVE ausgeschlossen |
+| **Entscheidung** | Selbst gehostete, kurzlebige und isolierte Arbeitsumgebungen. Ein eigener **Hostinger-VPS** nur für MAGICKS ist das bevorzugte Startmodell. Die endgültige Anbieterwahl bleibt offen. Der SYNQDRIVE-VPS ist ausgeschlossen. |
 | **Datum** | 2026-12-28 (P7A.9.22) |
 | **Geltungsbereich** | Code-Erstellung, Build, Test, Vorschau |
 | **Grund** | Mandantentrennung ohne Produktionszugriff |
-| **Konsequenz** | Ein gleichzeitiger Dev-Slot (Planwert); Docker/gVisor; Warteschlange P7A.9.2; Nachweise P8/P9 offen; Ausweichplanung ohne Beschaffung |
+| **Konsequenz** | Kein DB-Zugriff (auch nicht eigene Projektdatenbank); QA + Vorschau getrennter Web-Origin; Last-Trennung Erstellung/Plattform; ein Dev-Slot (Planwert); Nachweise P8/P9 offen; Ausweich bei Last ohne Beschaffung |
 | **Relevante Alternativen** | Daytona — **nachrangig**; je-Kunde-Server — **verworfen** |
 | **Abgrenzungen** | [DEC-P7A-9-1-001](#dec-p7a-9-1-001); OQ-01 Hosting noch offen |
 | **Offene Details** | KVM-Größe, gemeinsamer Produktiv-VPS, Playwright auf VPS |

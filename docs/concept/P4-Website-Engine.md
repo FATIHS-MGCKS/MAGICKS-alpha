@@ -101,7 +101,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 
 **Erstellung (P7A.9.11):** Keyword-/Wettbewerbsrecherche bei verbindlicher Erstellung in **ONE, BUSINESS, PRO** — [DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001), [P7A.9.11](P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights). Laufendes Monitoring: **MAGICKS Insights** (Add-on), Planung [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream).
 
-**Besucherstatistik Grundpaket:** paketgestaffelt [P7A.9.12](P7A-Evaluierung.md#p7a912--besucherstatistik) / [DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001) (Umami, Planwerte 30/90/12 Monate). Pricebook-Texte und P12-Freigaben: **teilweise OFFEN** ([OQ-11](../OPEN-QUESTIONS.md)).
+**Besucherstatistik Grundpaket:** paketgestaffelt [P7A.9.12](P7A-Evaluierung.md#p7a912--besucherstatistik) / [DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001) (Umami, sichtbare Historie als Planwert je Paket — ONE 30 Tage, BUSINESS 90 Tage, PRO 12 Monate). Pricebook-Texte und P12-Freigaben: **teilweise OFFEN** ([OQ-11](../OPEN-QUESTIONS.md)).
 
 ## P4.11 · Qualitätssicherung und Freigabe
 
@@ -118,7 +118,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 | Auto-Korrektur | zunächst **max. zwei** automatische Korrekturrunden (unabhängig von Kundenänderungen) |
 | Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin — Betrieb **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** ([P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)); **Haupt- und Ersatzmodelle** je Aufgabe nur aus **im Git freigegebenen** Optionen wählen/deaktivieren ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)); **keine** UI-Änderung an Prompts, Skills, Prioritäten oder Sicherheitsregeln |
 | Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
-| Werkzeuge (P7A.9.13–17) | **Playwright** Wege/Visual/Links; **Lighthouse** Labor; **axe-core** ergänzend — siehe [P7A.9.13–9.17](P7A-Evaluierung.md#p7a913--browserabläufe); kritische Befunde **sperren** Freigabe |
+| Werkzeuge (P7A.9.13–17) | **Playwright** prüft Nutzerwege und vergleicht Bilder. **Lychee** prüft Links, Dateien und Sprungmarken. **Nu Html Checker** prüft die HTML-Struktur. Lighthouse für Labormessungen und axe-core ergänzend gemäß [P7A.9.13–9.17](P7A-Evaluierung.md#p7a913--browserabläufe). Kritische Befunde **sperren** die Freigabe. |
 
 ## P4.12 · Versionsverwaltung und Wiederherstellung
 

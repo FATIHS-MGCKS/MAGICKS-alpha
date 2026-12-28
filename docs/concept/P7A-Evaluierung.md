@@ -350,7 +350,7 @@ Playwright-**Bildvergleich** mit **Pixelmatch**; Referenzbilder mit Version und 
 
 **BESCHLOSSEN** · **29–30** · [DEC-P7A-9-15-001](../decisions/REGISTER.md#dec-p7a-9-15-001)
 
-**Playwright:** Nutzerwege, Lychee Links, Dateien, Sprungmarken. **Nu Html Checker:** HTML-Struktur. Kontaktdaten/Ziele zusätzlich mit **freigegebenen Projektdaten** abgleichen. Extern blockiert/unklar → gesondert kennzeichnen; kritische Fehler → Freigabe **gesperrt**. **Keine** weitere KI-Rolle.
+**Playwright** prüft Nutzerwege. **Lychee** prüft Links, Dateien und Sprungmarken. **Nu Html Checker** prüft die HTML-Struktur. Kontaktdaten/Ziele zusätzlich mit **freigegebenen Projektdaten** abgleichen. Extern blockiert/unklar → gesondert kennzeichnen; kritische Fehler → Freigabe **gesperrt**. **Keine** weitere KI-Rolle.
 
 ### P7A.9.16 · Geschwindigkeit
 
@@ -374,7 +374,7 @@ Qualitätsprüfung jeder neuen/geänderten Übersetzung in **allen Paketen** ohn
 
 1. Content-Funktion übersetzt aus **freigegebener Quelle**.
 2. **i18next** + **i18next CLI** bevorzugt; Backend/Sprachwerkzeuge: Vollständigkeit, Schlüssel, Platzhalter, Fakten.
-3. Unabhängige KI gegen Quelle (möglichst **anderes** freigegebenes Modell) — Bedeutung, Grammatik, Fachbegriffe, Preise/Zeiten/Fristen, Erfindungen; kritische Rechts-/Vertragstexte → **zusätzlich** menschliche Freigabe.
+3. Eine unabhängige KI prüft die Übersetzung gegen die freigegebene Quelle, möglichst mit einem **anderen** freigegebenen Modell. Sie prüft Vollständigkeit, Auslassungen, erfundene Aussagen, Bedeutung, Grammatik, Natürlichkeit, kulturellen Kontext, Fachbegriffe und Tonalität. Preise, Zeiten und Fristen müssen mit der Quelle übereinstimmen. Kritische Rechts- und Vertragstexte brauchen **zusätzlich** menschliche Freigabe.
 4. Playwright/visuelle QA: Darstellung, Textlängen, Layout.
 
 **Höchstens zwei** automatische Korrekturrunden für diese Übersetzungsprüfung (Rechte/Budget); ungeklärt/kritisch → Freigabe gesperrt.
@@ -385,13 +385,13 @@ Qualitätsprüfung jeder neuen/geänderten Übersetzung in **allen Paketen** ohn
 
 Schlankes **eigenes MAGICKS AI Gateway** bleibt. **OpenRouter** ist die **einzige externe Modellanbindung ab Marktstart** (mehrere Modelle über einen Weg); direkte Anbieter-APIs **spätere** Erweiterung; **keine** zweite Gateway-Schicht. Gilt **Modellaufrufe** — Fachdienste wie **DataForSEO** unberührt. Inventar-Kandidaten **nicht** pauschal freigegeben.
 
-Steuerung: Wege, Datenklassen, Modellwahl, Budget, Reservierung, Ersatz nur **explizit** erlaubt; verdeckte Wiederholungen in Vermittlern/Bibliotheken unterbinden. **Totalausfall OpenRouter:** betroffene KI-Aufträge mit Zwischenstand **pausieren**; Live-Websites und **KI-unabhängige** Funktionen nutzbar. Unklarer Ausführungsstatus: **Audit 02** inkl. deaktivierter Ausnahme. **Keine** Beschaffungsfreigabe, keine Verfügbarkeitsgarantie.
+MAGICKS steuert Anbieterwege, Datenklassen, Modellwahl, Budget und Reservierung. Automatische Anbieterwechsel und verdeckte Wiederholungen durch OpenRouter oder Bibliotheken unterbinden. Ersatz nur über ausdrücklich freigegebene Wege nach erneuter Prüfung gemäß [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit). Die Wirksamkeit und die tatsächlichen Einzelaufrufe in **P7B** nachweisen. Bei einem **Totalausfall von OpenRouter** betroffene KI-Aufträge mit gesichertem Zwischenstand **pausieren**. Live-Websites und KI-unabhängige Funktionen bleiben nutzbar. Bei unklarem Ausführungsstatus gilt **Audit 02** einschließlich der deaktivierten Ausnahme. Keine Beschaffungsfreigabe, Preis- oder Verfügbarkeitsgarantie.
 
 ### P7A.9.20 · Einkaufspreise
 
 **BESCHLOSSEN** · **41** · [DEC-P7A-9-20-001](../decisions/REGISTER.md#dec-p7a-9-20-001)
 
-**OpenRouter** primäre Preisquelle — **täglicher** Abgleich. Im AI Center **versioniertes Einkaufsverzeichnis** (Quelle, Zeitpunkt, Alt/Neu, Freigabe, Kostenfolge); manuelle Pflege. Bekannte Erhöhungen **konservativ** in Budgetprüfung **vor** Bestätigung. **Portkey Models** optionaler Vergleich — **keine** automatische Übernahme. **P7.19** fortführen; Einkaufsverzeichnis ≠ Kunden-Pricebook; Wechselkurse/Gebühren ohne Doppelzählung.
+**OpenRouter** primäre Preisquelle — **täglicher** Abgleich. Im AI Center **versioniertes Einkaufsverzeichnis** (Quelle, Zeitpunkt, Alt/Neu, Freigabe, Kostenfolge); manuelle Pflege. Bekannte Erhöhungen **konservativ** in Budgetprüfung **vor** Bestätigung. **Portkey Models** optionaler Vergleich — **keine** automatische Übernahme. **P7.19** fortführen; Einkaufsverzeichnis ≠ Kunden-Pricebook; Wechselkurse und die jeweils bestätigten Gebühren einschließlich möglicher Mindestgebühren ohne Doppelzählung berücksichtigen. Schätzungen, gemeldete Kosten und Abrechnung getrennt vergleichen.
 
 ### P7A.9.21 · Test Studio und Betriebsdaten
 
@@ -405,9 +405,9 @@ Steuerung: Wege, Datenklassen, Modellwahl, Budget, Reservierung, Ersatz nur **ex
 
 **Richtung:** möglichst wenige Anbieter; **selbst gehostete, kurzlebige** Umgebungen. Bevorzugtes Startmodell: **eigener Hostinger-VPS** nur für MAGICKS — **SYNQDRIVE-VPS ausgeschlossen**; Agenturauftritt unangetastet. **Planwerte:** Docker für Dienste, gVisor zusätzliche Isolation, **KVM 4** mögliche Größe, zunächst **ein** gleichzeitiger Entwicklungsauftrag; weitere Aufträge warten über [P7A.9.2](#p7a92--warteschlange-und-wiederanlauf). **Kein** dauerhafter Dev-Server je Kunde. PostgreSQL/Supabase, Auth, Live-Hosting, Topologie → **P8/P9/P14** — **keine** Freigabe gemeinsamen Produktiv-VPS ohne Nachweis.
 
-**Ablauf:** Akquise = Bildentwürfe; **Code-Erstellung** erst nach verbindlichem Auftrag + **Zahlungsmittelprüfung**. Nur benötigte Projektdateien/Werkzeuge; Motive weiterhin über Backend innerhalb Rechte/Budget. Code **ohne** Produktionsschlüssel, fremde DBs/Projekte, Serververwaltung, unkontrollierte Netze. Zeit/CPU/RAM begrenzt. Backend verwaltet Versionen/Nachweise; QA in **frischer** Umgebung; dann geschützte Vorschau ohne Außenwirkung; nur **freigegebene geprüfte** Fassung veröffentlichbar; temporäre Umgebungen entfernen. Mietbeginn: [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe).
+**Arbeitsablauf.** Die Akquise bleibt bei Bildentwürfen. Die **Code-Erstellung** beginnt erst nach verbindlichem Auftrag und **Prüfung des Zahlungsmittels**. Nur benötigte Projektdateien und freigegebene Werkzeuge bereitstellen. Motive können innerhalb der Rechte und Budgets über das Backend angefordert werden. Der erzeugte Code erhält **keinen Zugriff auf Produktionsschlüssel, Kundendatenbanken (auch nicht die des eigenen Projekts), fremde Projekte, Serververwaltung oder unkontrollierte Netzverbindungen**. Zeit, CPU und Arbeitsspeicher begrenzen. Das Backend verwaltet Versionen und Nachweise. Die unabhängige QA prüft die konkrete Ausgabe in einer frischen, getrennten Umgebung. Erst danach folgt die geschützte Vorschau auf einem vom MAGICKS-Portal getrennten Web-Ursprung (Origin) ohne echte Außenwirkungen. Nur die geprüfte und freigegebene Fassung darf veröffentlicht werden. Artefakte und Nachweise sichern, temporäre Umgebungen entfernen. Mietbeginn gemäß [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe).
 
-**Nachweise vor Produktivbetrieb (offen):** Isolation, Playwright-Kompatibilität, Last, Ausfallfolgen, Backup/Wiederherstellung — bei unzureichender Trennung **Ausweichplanung** separate MAGICKS-Server für Erstellung/Tests (**kein** Beschaffungsauftrag).
+**Nachweise vor Produktivbetrieb (offen)** — Isolation, Playwright-Kompatibilität, Last bei gleichzeitiger Plattformnutzung, Ausfallfolgen, getrennte Sicherung und Wiederherstellung prüfen. Bei unzureichender Trennung oder Lastproblemen zuerst Erstellung und Tests auf einen separaten MAGICKS-Server auslagern. Dies bleibt eine Ausweichplanung ohne Beschaffungsauftrag.
 
 ---
 
@@ -520,7 +520,7 @@ Steuerung: Wege, Datenklassen, Modellwahl, Budget, Reservierung, Ersatz nur **ex
 | **PF-P7A-34** · **GEPLANT** | P7A.9.18 | Falsche Frist in flüssiger Übersetzung → Gegenprüfung hält zurück; danach Fakten, Sprache, Mobil erneut |
 | **PF-P7A-35** · **GEPLANT** | P7A.9.19 | Zeitüberschreitung ungeklärte Abrechnung → Auftrag gesperrt, kein weiterer kostenpflichtiger Versuch; Totalausfall OpenRouter: Sites/KI-freie Funktionen nutzbar |
 | **PF-P7A-36** · **GEPLANT** | P7A.9.20 | Preiserhöhung + abweichende Vergleichsquelle: Historie/Herkunft sichtbar; Budget berücksichtigt Erhöhung, Kundenpreis unverändert |
-| **PF-P7A-37** · **GEPLANT** | P7A.9.21 | Testsieger ersetzt keine aktive Konfiguration; Test ohne Budgetfreigabe kein kostenpflichtiger Aufruf; Ergebnis versionierbar |
+| **PF-P7A-37** · **GEPLANT** | P7A.9.21 | Testsieger ersetzt keine aktive Konfiguration; Test ohne Budgetfreigabe kein kostenpflichtiger Aufruf; Ergebnis der tatsächlich geprüften Version zugeordnet |
 | **PF-P7A-38** · **GEPLANT** | P7A.9.22 | Zwei Aufträge gleichzeitig → bei einem Slot wartet zweiter; erster nur eigene Dateien; Abbruch räumt auf, verhindert Freigabe; Live bleibt |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).
