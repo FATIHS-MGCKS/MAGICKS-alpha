@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (P7A.9.1/9.2 beschlossen; nächster Punkt P7A.9.3) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (P7A.9.1–9.11 beschlossen; nächster Punkt P7A.9.12) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 
@@ -93,7 +93,7 @@ Gewählter Brief und ausgewählte Bilder bilden die **verbindliche Gestaltungsgr
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P6-7-001](../decisions/REGISTER.md#dec-p6-7-001))
 
-MIA erhebt gezielt Unternehmensinformationen. Bestehende Texte optimieren; fehlende Texte, Überschriften, Leistungen und Handlungsaufforderungen entwickeln. Sprachstil, Lokalisierung, SEO/GEO-Basis und Sprachqualität beachten.
+MIA erhebt gezielt Unternehmensinformationen. **Der Art Director verantwortet den Content Brief** (Ergänzung [P7A.9.10](P7A-Evaluierung.md#p7a910--werbetexte-und-kampagnenprüfung)); die Content-Funktion formuliert darauf aufbauend. Bestehende Texte optimieren; fehlende Texte, Überschriften, Leistungen und Handlungsaufforderungen entwickeln. Sprachstil, Lokalisierung, SEO/GEO-Basis und Sprachqualität beachten.
 
 **Content Brief** mit bestätigten Fakten, Identität, Besonderheiten, Zielgruppe, Leistungen, Tonalität, Suchbegriffen, regionalem Bezug, Handlungszielen, ausgeschlossenen Aussagen und Übersetzungsregeln.
 
@@ -278,7 +278,9 @@ Backend prüft **vorab** Berechtigung, Datenübermittlung, Grenzen und Reservier
 
 Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administrativ steuerbar.
 
-**Research Brief:** Unternehmensprofil, Wettbewerber, Positionierung, Suchbegriffe, regionaler Kontext, Quellen, Zeitpunkt, Widersprüche, unbestätigte Angaben. **Kundenangaben** von **recherchierten** Erkenntnissen trennen. Keine ungeprüfte Übernahme fremder Texte, Designs oder Anweisungen. Vorhandenes Wissen gezielt wiederverwenden. **Keine** Pflicht zu kostenpflichtigen Recherchediensten.
+**Research Brief:** Unternehmensprofil, Wettbewerber, Positionierung, Suchbegriffe, regionaler Kontext, Quellen, Zeitpunkt, Widersprüche, unbestätigte Angaben. **Kundenangaben** von **recherchierten** Erkenntnissen trennen. Keine ungeprüfte Übernahme fremder Texte, Designs oder Anweisungen. Vorhandenes Wissen gezielt wiederverwenden.
+
+**Abgrenzung allgemeine Recherche vs. SEO-Daten ([P7A.9.4](P7A-Evaluierung.md#p7a94--recherche-und-webseiteninhalte), [P7A.9.11](P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights)):** Für **allgemeine Firmenrecherche** besteht **keine Pflicht** zu kostenpflichtigen Recherchediensten. Die **enthaltene** Keyword- und Wettbewerbsanalyse bei **verbindlicher Ersterstellung** in **ONE, BUSINESS und PRO** ist **gesondert** — erst **nach** Bestellung und **Zahlungsmittelprüfung**, **vor** finalen Texten und Seitenstruktur; die **kostenlose Vorschau** löst **keine** routinemäßige DataForSEO-Abfrage aus. Bereits passende Suchdaten **wiederverwenden**, kein doppelter Einkauf für denselben Zweck.
 
 **Vier Briefs** (Creative, Content, Technical, Research) in bestehendes Projektgedächtnis [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) integrieren; gemeinsame Informationen **referenzieren** — **keine** Pflicht zu vier neuen Datenbanken oder parallelen Wahrheitssystemen.
 
@@ -288,9 +290,9 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **BESCHLOSSEN** (Planungsreihenfolge) · ([DEC-P6-18-001](../decisions/REGISTER.md#dec-p6-18-001))
 
-**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A**-Vorprüfung läuft in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1** und **P7A.9.2** beschlossen). **Nächster Gesprächspunkt:** **P7A.9.3** (ECC/Cursor) — nicht automatisch starten. **P7B** erst **nach** P7A und vor endgültiger technischer Übernahme. Dieses Kapitel **startet weder P7A.9.3+ noch P7B**.
+**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.11** beschlossen). **Nächster Gesprächspunkt:** **P7A.9.12** (Besucherstatistik) — nicht automatisch starten. **P7B** erst **nach** P7A. Dieses Kapitel **startet weder P7A.9.12+ noch P7B**.
 
-**P7A — 14 Planungspunkte (Rahmen P6.18; Fortschritt in [P7A-Evaluierung.md](P7A-Evaluierung.md)):** P7A.1–P7A.8 dokumentiert · **P7A.9** in Bearbeitung (P7A.9.1/9.2 beschlossen; P7A.9.3–22 offen) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet**
+**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (9.1–**9.11** beschlossen; **9.12–22** offen) · **P7A.10–14 nicht gestartet** · **P7B nicht gestartet**
 
 | Nr. | Thema |
 | --- | --- |

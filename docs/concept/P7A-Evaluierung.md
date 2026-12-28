@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 vollständig dokumentiert · **P7A.9.1** und **P7A.9.2** fachlich **beschlossen** · **P7A.9.3–P7A.9.22** offen · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet**
+**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.11** fachlich **beschlossen** · **P7A.9.12–P7A.9.22** offen (11) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
-**Entscheidungs-Snapshot:** 2026-12-27 (Doku-Operation `MAGICKS_P7A_9_2_CHECKPOINT`)
+**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_9_11_CHECKPOINT`; Vorgänger 2026-12-27 P7A.9.2)
 
-**Primäre Quelle** für P7A-Fortschritt; Einplanung weiterhin [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: [DEC-P7A-9-001](../decisions/REGISTER.md#dec-p7a-9-001), [DEC-P7A-9-1-001](../decisions/REGISTER.md#dec-p7a-9-1-001), [DEC-P7A-9-2-001](../decisions/REGISTER.md#dec-p7a-9-2-001)
+**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: DEC-P7A-9-001 … **DEC-P7A-9-11-001** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nicht automatisch starten):** **P7A.9.3** — Entwicklung in Cursor und ECC.
+**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.9.12** — Besucherstatistik.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -41,7 +41,7 @@ Versionierte Playbooks im MAGICKS-Backend. Gleicher bestätigter Auftrag über a
 
 ## P7A.5 · ECC
 
-ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Die konkrete Auswahl für Cursor bleibt **[P7A.9.3](#offene-fragen-p7a93p7a922)** vorbehalten.
+ECC als Quelle für gezielte **Entwicklungs**abläufe und Prüffragen. Cursor-Entwicklung von produktiven Kundenrollen trennen. Jede weitere KI-Prüfung braucht eine konkrete offene Frage. Nachweise wiederverwenden, wenn Auftrag, Fassung, Prüfgegenstand, Umfeld und Voraussetzungen weiter passen. Vorgeschriebene unabhängige Prüfungen bleiben erhalten. Fachlicher Beschluss: **[P7A.9.3](#p7a93--entwicklung-in-cursor-und-ecc)** · [DEC-P7A-9-3-001](../decisions/REGISTER.md#dec-p7a-9-3-001).
 
 ## P7A.6 · Recherche
 
@@ -223,21 +223,115 @@ Technische Zustellung ≠ sekundengenauer Ablauf; Betrieb muss Veröffentlichung
 - Host erlaubt Ausführer, DB-Rechte, Verbindungen; Ausfälle sichtbar
 - Queue-Ausfall: ungeklärte Aufträge auffindbar; nach Rücksicherung externe Aktionen bis Abgleich **gesperrt**
 
+### P7A.9.3 · Entwicklung in Cursor und ECC
+
+**BESCHLOSSEN** · Kandidat **03** · [DEC-P7A-9-3-001](../decisions/REGISTER.md#dec-p7a-9-3-001)
+
+ECC liefert **ausgewählte Arbeitsmethoden für Cursor** — kein Komplettimport, keine automatisch mitlaufenden Agenten/Hooks, kein pauschales Zusammenfassungsgedächtnis. Jede Methode braucht einen **benennbaren Zweck**:
+
+| Methode | Einsatz |
+| --- | --- |
+| Planner | Auftrag, Erfolgskriterium, Funktionen, Abhängigkeiten, Risiko, Grenzen vor Änderungen |
+| TDD Workflow | Erwartetes Verhalten/Fehlerfälle vor Änderung; bei Implementierung Regressionstests zuerst |
+| Code Reviewer | Prüftiefe nach [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci): LOW Eigenprüfung+CI, MEDIUM Gegenprüfung, HIGH unabhängige Gegenprüfung+Tests |
+| Verification Loop | Gesamtdifferenz zur Basis; Abgleich mit Anforderungen und geprüfter Version |
+| E2E Testing | Kundenwege in isolierter Umgebung inkl. Fehlerpfade |
+| Eval Harness | Teststudio: Varianten/Regressionen an gleichen Ausgangsfällen |
+
+**Produkt:** Website Developer kennt vollen Auftrag und betroffene Funktionen; QA gegen freigegebene Vorgabe und Abläufe; Backend prüft Wirkung an Auftrag/Ziel/Version/Umgebung — **HTTP 200 ≠ Veröffentlichungsnachweis**. Keine zusätzliche bezahlte ECC-Prüfstufe.
+
+### P7A.9.4 · Recherche und Webseiteninhalte
+
+**BESCHLOSSEN** · **04**, **16** · [DEC-P7A-9-4-001](../decisions/REGISTER.md#dec-p7a-9-4-001)
+
+Rollen wie P7A.6; **ein Research Brief** für drei Entwürfe (Kundenangaben, Tatsachen, Einschätzungen, Widersprüche, offene Fragen; Quelle, Abrufzeit, Region, Aktualität). Gezieltes URL-Auslesen; Einzelangabe nur an betroffener Quelle; P4.7.1-Gründung; Treffer ≠ Vertretungsbefugnis. Gründer-Plausibilität mit Registrierung/E-Mail/Missbrauchsschutz bleibt.
+
+**Tiefen (≠ Tarifnamen):** Basic / Standard / Deep — enden bei ausreichender Evidenz. **P7B:** native Modellsuche vs. GPT Researcher (gleiche Frage, Eingaben, Budgets, Maßstäbe, Modell wenn möglich); Firecrawl **bedingt** für schwer auslesbare Inhalte.
+
+**PLANWERTE P7B** (Master Admin, kumuliert pro Rechercheauftrag; ersetzen kleinere Testvorschläge):
+
+| Tiefe | Seitenaufrufe | Suchanfragen | Wettbewerber |
+| --- | ---: | ---: | ---: |
+| Basic | 5 | 2 | 1 |
+| Standard | 15 | 6 | 6 |
+| Deep | 35 | 12 | 10 |
+
+Vertiefung zählt vorherige Nutzung; Unteraufträge setzen Zähler **nicht** zurück. Keine Abrufpflicht. SEO-Daten P7A.9.11 ≠ Webseitenaufrufe. Jeder reale Abruf/Suchvorgang messbar.
+
+### P7A.9.5 · Dokumentation und Projektgedächtnis
+
+**BESCHLOSSEN** · **05**, **15** · [DEC-P7A-9-5-001](../decisions/REGISTER.md#dec-p7a-9-5-001)
+
+**Git** = maßgebliche Regeln. Obsidian Skills = optionale interne Lesesicht. **P4B.10**-Profile getrennt nachvollziehbar; Briefs nutzen gültigen Stand. Pro Tatsache eine Quelle; Backend lädt Bereich, bei Bedarf gezielte mandanten-/projektgebundene Suche. Erinnerung ≠ Freigabe; Modellwechsel verliert keine Projektwahrheit. **Kein** zweiter Speicher, kein Memory-Agent; Mem0/semantische Suche **zurückgestellt**.
+
+### P7A.9.6 · Leitidee und Gestaltungsstil
+
+**BESCHLOSSEN** · **06**, **51**, **52** · [DEC-P7A-9-6-001](../decisions/REGISTER.md#dec-p7a-9-6-001)
+
+Art Director verantwortet Leitidee. **Taste 2.6** bevorzugte Ausgangskonfiguration (+ fünf MAGICKS-Vorgaben: kein Pflicht-8-Abschnitt; keine Zweit-Sichtung drei Branchen wenn geklärt; **drei** strategisch verschiedene Richtungen als Startseitenbilder; kein mandantenübergreifender Stilverlauf; intern DE/EN, Kunde markt-/sprachgerecht). Vor Auswahl Eigenständigkeit, danach gewählte Richtung. P4.7.1 inkl. Zahlungsmittel **vor** Programmierung.
+
+**P7B (verblindet):** T1 MAGICKS, T2 +Taste, T3 +Anthropic frontend-design, T4 +UI UX Pro Max — je Durchgang **eine** Zusatzanleitung.
+
+### P7A.9.7 · Bildproduktion und Aufbereitung
+
+**BESCHLOSSEN** · **Z**, **36**, **37** · [DEC-P7A-9-7-001](../decisions/REGISTER.md#dec-p7a-9-7-001)
+
+Developer darf nötige KI-Bilder/Bearbeitungen im Auftrag anfordern (Vorschau-Motiv ≠ Produktionsdatei); **keine** neue MIA-Einzelfreigabe, **kein** Neustart der Entwurfsserie. Priorität: Kunde → autorisiertes Unternehmensmaterial → freie Stocks → KI. **imagegen-skills** bevorzugte kreative Ergänzung (Test); Gateway + Backend reservieren. Vorhandenes Motiv: zuerst fehlende Fassung (Sharp/SVGO als Kandidaten). **Ein Motiv** trotz mehrerer Größen/Formate; P2.2-Gesamtbilder (20/100/500) unverändert; Akquise/Produktion/Zusatz getrennt.
+
+### P7A.9.8 · Interaktionen und Bewegung
+
+**BESCHLOSSEN** · führend **06**, Ergänzungen **07–10** · [DEC-P7A-9-8-001](../decisions/REGISTER.md#dec-p7a-9-8-001)
+
+Eine gestalterische Führung je Aufgabe; Taste-Spielraum im bevorzugten Aufbau; Developer: einfachste geeignete Technik; funktionierende Lösung bleibt ohne konkreten Mangel. **07** Timing/Leistung, **08** Interaktionsdetails, **09** Drag/Physik; **10** Libraries.dev nur bei konkretem, geprüftem Bedarf (Rechte, Abhängigkeiten, Laufzeit). P4.8 Essential/Dynamic/Immersive in allen Paketen; passender immersiver Auftritt enthalten. Mobil, Leistung, `prefers-reduced-motion`; Inhalt ohne Bewegung nutzbar. Kein Motion-Agent, keine pauschale Zweit-Geschmacksprüfung.
+
+### P7A.9.9 · Designkritik und technische UI-Prüfung
+
+**BESCHLOSSEN** · **50**, **53** · [DEC-P7A-9-9-001](../decisions/REGISTER.md#dec-p7a-9-9-001)
+
+QA unabhängig: vor Auswahl unterscheidbare Richtungen, danach Treue und Bedienbarkeit; bewusster Stil ≠ Fehler; Befund mit Fundstelle, Zustand, Wirkung, Abhilfe. **Impeccable** gezielt; **Vercel Web Design Guidelines** auswählbar, lokal reproduzierbar. Zusatz-KI nur bei **offener fachlicher Frage** — keine Ketten. **P7B:** Grundprüfung vs. Impeccable vs. Vercel-Regeln vs. kombiniert (Funde, Fehlalarme, Zeit, Kosten).
+
+### P7A.9.10 · Werbetexte und Kampagnenprüfung
+
+**BESCHLOSSEN** · **06**, **17**, **20** (Ryze zurückgestellt) · [DEC-P7A-9-10-001](../decisions/REGISTER.md#dec-p7a-9-10-001)
+
+MIA erfragt Daten; Art Director **Content Brief**; Content-Funktion formuliert Texte. Fünfte Rolle Content Specialist **P7B-offen**. MAGICKS+Taste Copy Basis; **Marketing Skills** gezielt bei Conversion/Psychologie. Zweiter Durchgang nur bei Lücke, Anforderung, Fehler oder freigegebenem Zusatzauftrag. Keine erfundenen Bewertungen/Referenzen. P7B: Basis vs. +Marketing Skills.
+
+### P7A.9.11 · SEO, GEO, Ersterstellung und Insights
+
+**BESCHLOSSEN** · **18**, **19** · [DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001)
+
+**Variante C** fachlich + Betrieb **B:** **OpenSEO** Eigenbetrieb ab Marktstart eingeplant; **DataForSEO** externe Suchdaten (Owner beschafft API später). **Keyword-/Wettbewerbsrecherche** in **ONE, BUSINESS, PRO** (letzte Paketbestätigung schließt ONE ein). **Insights** = eigener Workstream ([MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream)).
+
+**Drei Grundsätze:** Qualität vs. Wirkung trennen — kein Rankingversprechen; **eine Recherche pro Zweck** (Daten in Research/Content Brief, Wiederverwendung); Erstellung vs. laufende Messung — Insights separat buchbar.
+
+| Zeitpunkt | Ablauf (Kurz) | Grenze |
+| --- | --- | --- |
+| Beratung/Vorschau | Branche, Markt, Wettbewerb in Research Brief | Keine routinemäßige DataForSEO je Interessent |
+| Verbindliche Erstellung | Nach Bestellung+Zahlungsmittel bezahlte Analyse **vor** finalen Texten/Struktur; bündeln, reservieren | Kein Abruf je Agent/Entwurf/Format |
+| Research → Entwurf | Keywords, Wettbewerber, Lücken; Art Director → Content Brief | Schätzung vs. Messwert kennzeichnen |
+| QA/Fertigstellung | P4.10 aller Pakete; **Claude SEO** Prüffragen; regelbasiert wo klar | Keine Keyword-Stuffing/erfundene FAQs |
+| Veröffentlichung | Vorschau schützen; Canonicals, Sitemap, robots; P3.12 Mietbeginn | Index ≠ Mietvoraussetzung |
+| Betrieb | Insights nach Messplan; GSC bevorzugt wenn zugänglich | Kein Gratis-Monatsbericht im Grundpaket |
+
+**Betrieb/Kosten:** OpenSEO Inventar **19** — Ersterstellung **und** Insights; kein zweiter Einkaufsweg; Gateway-Pflicht für KI; keine SYNQDRIVE-VPS-Nutzung; Rechte vor Produktivbetrieb. **PLANWERTE P7B (€, intern):**
+
+| Verwendung | Ziel | Obergrenze |
+| --- | ---: | ---: |
+| ONE Ersterstellung | 0,15 | 0,30 |
+| BUSINESS Ersterstellung | 0,25 | 0,50 |
+| PRO Ersterstellung | 0,50 | 1,00 |
+| Insights / Monat / Website | 0,50 | 1,50 |
+
+Teilbeträge innerhalb P2.3-Ziel-/Hartgrenzen; Insights separat; unklarer Abruf → Sperre, keine fingierte Erfüllung.
+
+**Beispiel (Admin-Hilfe):** Ein örtlicher **Fahrdienst** bietet Flughafentransfers an. Die Suche prüft passende Begriffe und Wettbewerber in der angebotenen Region. Der **Content Brief** hält fest, welche bestätigte Leistung auf welcher Seite erklärt wird; der Developer übernimmt das Ergebnis. Derselbe Datenkauf fällt für Seitentitel und mobile Darstellung **nicht** ein zweites Mal an. Später gemessene Klicks und eine externe Nachfrageschätzung sind **unterschiedliche** Zahlen.
+
 ---
 
-## Offene Fragen P7A.9.3–P7A.9.22
+## Offene Fragen P7A.9.12–P7A.9.22
 
 | ID | Thema | Kandidaten (Auszug) | Konkrete Fragestellung |
 | --- | --- | --- | --- |
-| **P7A.9.3** | Entwicklung in Cursor · ECC | 03 | Welche Hinweise aus ECC gehören **ausschließlich** zur Entwicklung und welche Prüffragen spielen im **Produkt** eine Rolle? |
-| **P7A.9.4** | Recherche und Webseiteninhalte | 04, 16 | Wann reicht gezieltes Auslesen und wann braucht der Art Director eine **vertiefte** Recherche? |
-| **P7A.9.5** | Dokumentation und Projektgedächtnis | 05, 15 | Wo fehlt beim Nachschlagen eine Fähigkeit, die eine **zusätzliche** Suche rechtfertigt? |
-| **P7A.9.6** | Leitidee und Gestaltungsstil | 06, 51, 52 | Welche **einzelne** zusätzliche Gestaltungsanleitung hilft dem Art Director am meisten? |
-| **P7A.9.7** | Bildproduktion und Aufbereitung | Z, 36, 37 | Welche Aufgabe braucht ein **neues** Bild, welche nur eine andere **Dateifassung**? |
-| **P7A.9.8** | Interaktionen und Bewegung | 07, 08, 09, 10 | Welche Spezialfähigkeit ergänzt die vorhandene technische Website-Funktion? |
-| **P7A.9.9** | Designkritik und technische UI-Prüfung | 50, 53 | Welche zusätzliche Prüfung liefert einen **neuen** Befund gegenüber der unabhängigen QA? |
-| **P7A.9.10** | Werbetexte und Kampagnenprüfung | 17, 20 | Wann darf eine zweite Text- oder Konversionsprüfung **beginnen**? |
-| **P7A.9.11** | SEO und GEO | 18, 19 | Welche Fragen klärt die Website **selbst** und welche erfordern **externe** Suchdaten? |
 | **P7A.9.12** | Besucherstatistik | 21, 22, 23 | Welche Daten braucht der **tatsächlich angebotene** Bericht? |
 | **P7A.9.13** | Browserabläufe | 26, 27, 28 | Welches Werkzeug kann die erforderlichen **Kundenwege** zuverlässig prüfen? |
 | **P7A.9.14** | Visuelle Änderungen | 24, 25 | Ist ein eigener Bildvergleich neben dem gewählten Browserwerkzeug **nötig**? |
@@ -276,7 +370,7 @@ Technische Zustellung ≠ sekundengenauer Ablauf; Betrieb muss Veröffentlichung
 | 16 | [Firecrawl](https://github.com/firecrawl/firecrawl/tree/f9f78beab42ab2d645514b072b978137822a5146) | Grau | Recherche | Serverangaben uneinheitlich · Local AGPL-3.0 · JS- und Python-SDK MIT |
 | 17 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills/tree/52e78c716af775e50b80f72025413872aa0b09b5) | Grün | Content | MIT |
 | 18 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo/tree/63e1a5905c709e2149f0143d6c29b67892baa140) | Grün | QA / SEO | MIT |
-| 19 | [OpenSEO](https://github.com/every-app/open-seo/tree/326d05619022b6d31d6cf99f086730af4c6767bc) | Orange | Insights | MIT für OpenSEO · externe Datenbedingungen |
+| 19 | [OpenSEO](https://github.com/every-app/open-seo/tree/326d05619022b6d31d6cf99f086730af4c6767bc) | Orange | Ersterstellung SEO/GEO · Insights (Eigenbetrieb geplant) | MIT für OpenSEO · externe Daten-/Nutzungsbedingungen offen |
 | 20 | [Ryze Marketing Engineering Skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills/tree/401a57013da497525d83d044824510c62a2d079e) | Grau | Content / QA | MIT in README und Plugin-Manifest · Rechtehinweis offen |
 | 21 | [Umami](https://github.com/umami-software/umami/tree/71b7be542490e6b7b342e4cf6873af592fbc1833) | Grün | Analytics | MIT |
 | 22 | [GoatCounter](https://github.com/arp242/goatcounter/tree/c031008a8d28c85b36708824f23b28957e7ed262) | Gelb | Analytics | Server modifizierte EUPL 1.2 · count.js ISC |
@@ -313,11 +407,13 @@ Technische Zustellung ≠ sekundengenauer Ablauf; Betrieb muss Veröffentlichung
 | 53 | [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97) | Gelb | QA / Cursor | MIT für verifizierten Regeltext · MIT-Angabe für den Wrapper |
 | Z | [imagegen-skills](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e) | Zusatzfund | Bildproduktion | Bestandteile und Bildrechte separat prüfen |
 
-**Zuordnung entschiedener Fragen:** P7A.9.1 → Kandidaten **01, 02, 13, 14**. P7A.9.2 → **46–49**.
+**Zuordnung entschiedener Fragen:** P7A.9.1 → **01, 02, 13, 14** · P7A.9.2 → **46–49** · P7A.9.3 → **03** · P7A.9.4 → **04, 16** · P7A.9.5 → **05, 15** · P7A.9.6 → **06, 51, 52** · P7A.9.7 → **Z, 36, 37** · P7A.9.8 → **06–10** · P7A.9.9 → **50, 53** · P7A.9.10 → **06, 17** (20 zurückgestellt) · P7A.9.11 → **18, 19**.
 
 ---
 
 ## Geplante Prüffälle (Konzept — nicht implementiert)
+
+**PF-P7A-01–18:** wie zuvor dokumentiert. **PF-P7A-19–27:** **GEPLANT** (Konzept, nicht implementiert) — vollständige Ausgangslagen gemäß P7A.9.3–9.11.
 
 | ID | Szenario | Erwartetes Ergebnis (Kurz) |
 | --- | --- | --- |
@@ -339,5 +435,14 @@ Technische Zustellung ≠ sekundengenauer Ablauf; Betrieb muss Veröffentlichung
 | **PF-P7A-16** | Reales Referenzprojekt | Kein künstliches Beweisfoto |
 | **PF-P7A-17** | Budget erschöpft / Pflichtprüfung aus | Stoppen oder eskalieren |
 | **PF-P7A-18** | KI-Prüfung ohne offene Frage | Belege wiederverwenden; Pflicht-QA unabhängig |
+| **PF-P7A-19** · **GEPLANT** | P7A.9.3 | Neue Telefonnummer im Text, mobiler Telefonlink noch alter Wert → betroffener Ablauf stoppt; HTTP 200 mit falscher Fassung ist kein Nachweis korrekter Veröffentlichung |
+| **PF-P7A-20** · **GEPLANT** | P7A.9.4 | Eine Standardrecherche versorgt drei Entwürfe; nach 15 Seitenaufrufen **keine** 16. Seite durch Unterwerkzeug; genehmigte Vertiefung rechnet die 15 an; plausible Gründung ohne Registertreffer bleibt möglich |
+| **PF-P7A-21** · **GEPLANT** | P7A.9.5 | Ältere Kampagne mit anderen Öffnungszeiten → heutige freigegebene Fassung zählt; frühere Freigaben reaktivieren sich weder durch Suche noch Modellwechsel |
+| **PF-P7A-22** · **GEPLANT** | P7A.9.6 | Drei Startseitenstrategien mit unterschiedlichen Schwerpunkten → nach Wahl Richtung erhalten; **keine** Programmierung vor Bestellung und Zahlungsmittelprüfung |
+| **PF-P7A-23** · **GEPLANT** | P7A.9.7 | Holztextur nur im Entwurf → gezielte Erzeugung im freigegebenen Rahmen; drei Dateigrößen = ein Motiv; unzureichendes Budget stoppt Erzeugung |
+| **PF-P7A-24** · **GEPLANT** | P7A.9.8 | Funktionierende Taste-Animation bleibt; bei konkretem Touch-Problem nur betroffener Ablauf nachgebessert; reduzierte Variante voll bedienbar |
+| **PF-P7A-25** · **GEPLANT** | P7A.9.9 | Bewusst asymmetrischer Entwurf zulässig; verdeckt er mobil notwendige Handlung → QA meldet konkrete Auswirkung; Zusatzprüfhilfe nur mit belegtem Mehrwert |
+| **PF-P7A-26** · **GEPLANT** | P7A.9.10 | Text korrekt, Handlung unklar → gezielte Verbesserung am selben Brief; keine neue Kampagne, erfundene Nachweise oder automatische Variantenserie |
+| **PF-P7A-27** · **GEPLANT** | P7A.9.11 | ONE, BUSINESS und PRO: Gratisvorschau vs. beauftragte Erstellung durchspielen; bezahlte Erstrecherche je Paket unter Teil- **und** Gesamtbudget vor finaler Texterstellung; identische Daten nicht doppelt einkaufen; unklarer Abruf sperrt Folgeabruf; **ohne** Insights keine monatliche Abbuchung/Berichtsserie; **mit** Insights fehlende Daten kenntlich |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).

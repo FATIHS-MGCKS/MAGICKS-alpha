@@ -97,6 +97,8 @@ Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen
 - Ein angenommenes und übergebenes **Logo** kann **unabhängig** davon fällig werden.
 - Der Kunde soll **keine Mietzeit** durch Erstellung oder verzögerte Umstellung verlieren.
 
+**BESCHLOSSEN — Ablauf Erstellung (SEO/Recherche, P7A.9.4/P7A.9.11):** Mit **verbindlicher Bestellung** und **geprüftem Zahlungsmittel** startet die **enthaltene** Keyword-/Wettbewerbsanalyse des gewählten Pakets (**ONE, BUSINESS, PRO**) und wird **gebündelt** eingeplant, **bevor** endgültige Texte und die Seitenstruktur feststehen. Während **Beratung und Gratisvorschau** bleiben Branche, Markt und Wettbewerb im Research Brief — **ohne** routinemäßige kostenpflichtige DataForSEO je Interessent. Allgemeine Firmenrecherche: [P6.17](P6-KI-Rollen.md#p617--recherche-und-research-brief). **Keine** Website-Miete und **kein** Mietbeginn vor [P3.12](#p312--veröffentlichung-und-übergabe)-Veröffentlichung auf der Kundendomain.
+
 **BESCHLOSSEN:** Auslöser werden je Leistung im Pricebook verwaltet. Für bestehende Vereinbarungen gilt ihre **wirksame Vertragsversion**.
 
 **SPÄTER:** P11/P12 — Zahlungsfehler, fehlende Mitwirkung, landesspezifische Vertragsbedingungen. Master Admin: durchsuchbare Hilfe mit Entscheidungsgründen (Ziel **[P10](../MASTERPLAN.md)**; Entwurf [HILFE](../admin/HILFE.md)).
@@ -154,7 +156,7 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 | MAGICKS Insights | Add-on **14,90 €** netto/Monat (Startwert), monatlich kündbar |
 | Zusatzangebote | nur freigegebene Kanäle, gültiger Preis, Einwilligungen/Sperrfristen |
 
-**BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):**
+**BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):** Ausführliche Planung im [MAGICKS-Insights-Workstream](../MASTERPLAN.md#magicks-insights-planungsworkstream) (**OFFEN**, nicht gestartet). Erstellung: [P7A.9.11](P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights).
 
 - **Automatischer Monatsbericht** im Kundenportal und per E-Mail.
 - Inhalt je nach Datenlage: **Besucherentwicklung**, **Kontaktinteraktionen**, **Monatsvergleich**, **SEO-** und **Leistungsanalyse**.

@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A in Bearbeitung** (P7A.9.1/9.2 beschlossen) · **2026-12-27** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** (P7A.9.1–**9.11** beschlossen) · **2026-12-28** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -377,6 +377,20 @@ Fachquelle: [P5-Aenderungen.md](../concept/P5-Aenderungen.md) · Register [DEC-P
 **Kündigung Restlaufzeit ([P5.20](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende)):** Änderungen bis Periodenende erlaubt; **keine** Fertigstellung **nach** Vertragsende. **OFFEN:** gekaufte Restkontingente.
 
 **Admin:** Kanäle, Fair-Use-Grenzen, Prioritäten, Veröffentlichungsprofile und Nachbuchpreise im Master Admin je Vertragsversion — keine stillen Vertragsänderungen durch interne Kostengrenzen.
+
+---
+
+## P7A · Kurz erklärt (9.3–9.11)
+
+- **Eine Recherche, drei Entwürfe:** Der Art Director sammelt Belege **einmal** für alle drei Richtungen — kein dreifacher Internetsuche-Aufwand.
+- **Content Brief:** Der **Art Director** trägt den **Content Brief** (Zielgruppe, Leistungen, Tonalität, Suchbegriffe, ausgeschlossene Aussagen); die Content-Funktion formuliert darauf. Eine **fünfte Rolle** Content Specialist ist **P7B-offen** ([P7A.9.10](../concept/P7A-Evaluierung.md#p7a910--werbetexte-und-kampagnenprüfung)).
+- **Motiv nachfragen:** Fehlt nur die **Produktionsdatei** zu einem **bereits freigegebenen** Motiv, darf der Developer **innerhalb des bestätigten Auftrags** gezielt nachfragen oder erzeugen — **keine** neue Vorschau-Serie, **keine** neue MIA-Einleitung ohne Grund.
+- **SEO bei Erstellung:** **ONE, BUSINESS und PRO** enthalten die **bezahlte Erstrecherche** (Keywords/Wettbewerb) **nach** Bestellung und **Zahlungsmittelprüfung**, **vor** finalen Texten — Teilbudget der Erstellung, **kein** Extra auf der Kundenrechnung. Gratisvorschau: **keine** routinemäßige DataForSEO je Interessent.
+- **Fahrdienst-Beispiel:** Flughafentransfers in einer Region → Suchbegriffe und Wettbewerber **einmal** prüfen; Content Brief legt Seitenzuordnung fest; **ein** Datenkauf gilt für Titel und Mobilansicht; Klicks vs. externe Schätzungen **nicht** vermischen ([P7A.9.11](../concept/P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights)).
+- **Externe Daten & Sperre:** Nutzungsrechte für Abruf, Speicherung und Kundenanzeige **vor Produktivbetrieb** nachweisen; OpenSEO/DataForSEO-Anschluss technisch **noch offen**. Budget **reservieren** vor Abruf; bei **unklarem Ausführungsstatus** **keine** blinde Wiederholung — bis zur Klärung **sperren**.
+- **Insights:** Laufender **Monatsbericht** nur als **gebuchtes Add-on** (14,90 € Startwert) — nicht automatisch mit der Website. Planung: [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream) (sechs offene Planungsaufgaben, **kein** Leistungsversprechen).
+
+Details: [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) · Register DEC-P7A-9-3-001 … 9-11-001.
 
 ---
 
