@@ -1,12 +1,12 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** (**P7A.9.1–9.22** beschlossen; **P7A.10–14** und **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-28** (`MAGICKS_P7A_9_22_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** (**P7A.9.1–9.22** und **P7A.10** beschlossen; **P7A.11–14** und **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-28** (`MAGICKS_P7A_10_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
 ## P7A · Fortschritt
 
-**P7A.9** (22 Teilfragen) ist fachlich **abgeschlossen** — Register [DEC-P7A-9-1-001](decisions/REGISTER.md#dec-p7a-9-1-001) … [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001), Fachkapitel [P7A-Evaluierung.md](concept/P7A-Evaluierung.md). **Nächster Gesprächspunkt:** **P7A.10** (nicht automatisch starten).
+**P7A.9** (22 Teilfragen) ist fachlich **abgeschlossen** — Register [DEC-P7A-9-1-001](decisions/REGISTER.md#dec-p7a-9-1-001) … [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001). **P7A.10** beschlossen — [DEC-P7A-10-001](decisions/REGISTER.md#dec-p7a-10-001) … [DEC-P7A-10-004](decisions/REGISTER.md#dec-p7a-10-004), Fachkapitel [P7A-Evaluierung.md](concept/P7A-Evaluierung.md). **Nächster Gesprächspunkt:** **P7A.11** (nicht automatisch starten).
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |

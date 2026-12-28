@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
+**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10** fachlich **beschlossen** (4 Teilentscheidungen) · **P7A.11–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
-**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_9_22_CHECKPOINT`; Vorgänger PR #8 / `MAGICKS_P7A_9_11_CHECKPOINT`)
+**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_10_CHECKPOINT`; Vorgänger PR #9 / `MAGICKS_P7A_9_22_CHECKPOINT`)
 
-**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: DEC-P7A-9-001 … **DEC-P7A-9-22-001** ([REGISTER](../decisions/REGISTER.md))
+**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-10-001** … **DEC-P7A-10-004**; P7A.9: **DEC-P7A-9-1-001** … **DEC-P7A-9-22-001** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.10** — Sicherheit, Datenschutz, Codequalität und Wartbarkeit.
+**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.11** — Infrastruktur- und Betriebskosten.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -411,7 +411,89 @@ MAGICKS steuert Anbieterwege, Datenklassen, Modellwahl, Budget und Reservierung.
 
 ---
 
-**P7A.10–P7A.14** (Sicherheit, Infra-Kosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.9** abgeschlossen).
+## P7A.10 · Sicherheit, Datenschutz, Codequalität und Wartbarkeit
+
+**BESCHLOSSEN** · **2026-12-28** · Vier Teilentscheidungen (**Variante C** bzw. angepasste Variante C bei Datenschutz) — Register **[DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001)** … **[DEC-P7A-10-004](../decisions/REGISTER.md#dec-p7a-10-004)**.
+
+**Prüfrahmen:** Dieser Stand dokumentiert Planungsentscheidungen und geplante Prüffälle (**PF-P7A-39**–**44**). Technische Eignung einzelner Versionen, praktische Tests und Betriebsfreigaben sind **gesondert** nachzuweisen (insbesondere **P7B**). **Lizenzfarben** aus [P7A.2](#p7a2--lizenzen-und-kommerzielle-vorprüfung) sind **unabhängig** von **Sicherheitsrisiken** bei Ausführung.
+
+### P7A.10.1 · Sicherheit
+
+**BESCHLOSSEN** · [DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001)
+
+Risikobasierter Ablauf nach [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) für die konkrete Nutzung externer Werkzeuge: eingesetzte **Version**, **Aufgabe**, **Eingaben** und **Berechtigungen** bewerten. Bei erstmaliger Integration und relevanten Änderungen erneut prüfen. Vorhandene Rollen, Git, Backend, **MAGICKS AI Gateway**, AI Center und QA genügen als Planungsrahmen — **kein** zusätzlicher permanenter Sicherheitsagent, **keine** neue Sicherheitsplattform.
+
+| Risiko | Beispiele (Einsatzkontext) | Prüfumfang |
+| --- | --- | --- |
+| **LOW** | Geprüfte lokale Textregeln (Taste, Marketing, Impeccable); lokaler **Pixelmatch**-Vergleich mit kontrollierten Eingaben | Herkunft, Version, Lizenz, einfache Qualitätsprüfung, relevante automatisierte Kontrollen |
+| **MEDIUM** | **ECC** im Entwicklungsablauf, **Sharp**, **SVGO**, **i18next CLI**, **Lychee**, **Lighthouse CI**, **axe-core**, lokales **Promptfoo** | Zusätzlich Abhängigkeiten, Berechtigungen, Datenwege; gezielte Gegenprüfung |
+| **HIGH** | Recherche über fremde Inhalte, **OpenSEO**/DataForSEO, mandantenübergreifend betriebene **Umami**-Installation, **Playwright** auf generiertem Code, **OpenRouter**, Website Developer | Unabhängige Gegenprüfung, Isolation, erweiterte Tests, dokumentierte Freigabe |
+
+Erhält eine reine Gestaltungsanleitung ausführbare Skripte oder neue Zugriffe → **neu bewerten**.
+
+- Fremde Webseiten und Dokumente sind **Informationsquellen**; enthaltene Anweisungen dürfen **keine** Befugnisse oder Freigaben ändern. Backend prüft relevante Aktionen. Recherche und externe Linkprüfung erreichen **keine** internen Systeme.
+- KI-Aufrufe: [P7A.9.19](#p7a919--ki-aufrufe-und-kontrollierte-ersatzwege), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), **Audit 02**. Nur zugelassene Modelle und Anbieterwege; **keine** automatischen Anbieterwechsel oder verdeckten Wiederholungen. Wege und Einzelaufrufe in **P7B** nachweisen. Interne Ersatzausnahme bleibt **deaktiviert**.
+- Berichte und Screenshots intern schützen; **keine** öffentlichen Uploads unveröffentlichter Vorschauen. Externe Telemetrie grundsätzlich **aus**, sofern keine ausdrückliche Freigabe. Für Tests **synthetische Daten**, wenn ausreichend.
+- [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) **vollständig erhalten** (keine Produktionsschlüssel, kein Kundendatenbank-Zugriff, QA in frischer Umgebung, Vorschau auf getrenntem Web-Ursprung).
+- Betroffene Werkzeuge **einzeln sperren** können; veröffentlichte statische Websites und unabhängige Funktionen laufen weiter. Berechtigungen und Abschaltung: [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), [P6](P6-KI-Rollen.md).
+
+### P7A.10.2 · Datenschutz und gestalterische Qualität
+
+**BESCHLOSSEN** · [DEC-P7A-10-002](../decisions/REGISTER.md#dec-p7a-10-002)
+
+**Leitprinzip:** Personenbezogene und vertrauliche Daten gezielt schützen; gestalterisch relevante und rechtmäßig verwendbare Kundeninhalte **möglichst vollständig** erhalten. Markenidentität, Individualität und Qualität bewahren. Maßgeblich: [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb), [P7.12](P7-Modelle-und-Kosten.md#p712--datenklassen-und-zulässige-wege).
+
+Das **MAGICKS AI Gateway** prüft je Auftrag Datenbedarf sowie die freigegebene Kombination aus Modell, ausführendem Anbieter, Verarbeitungsregion und Aufbewahrungsregeln. Das **Land des Kunden allein** entscheidet die Modellwahl **nicht**. Für jeden Ersatzweg gelten dieselben Anforderungen.
+
+| Material | Planungsregel |
+| --- | --- |
+| Gestaltungswünsche; freigegebene Unternehmens-/Produktdaten **ohne** Personenbezug | Weltweite Auswahl geeigneter freigegebener Modelle; Rechte und Vertraulichkeit beachten |
+| Logo, Markenfarben, Produkt-/Standortbilder | Originale als Referenz, wenn externe Nutzung freigegeben und gestalterisch erforderlich; Originaldateien direkt einbinden, wenn Markentreue es verbessert |
+| Namen mit Personenbezug, persönliche Kontaktdaten, Kennzeichen, erkennbare Menschen, interne Unterlagen | Erforderlichkeit und zulässigen Weg prüfen; bei Bedarf lokal, zuschneiden, maskieren oder Platzhalter; personenbezogene Angaben auch bei öffentlicher Sichtbarkeit schützen |
+| Passwörter, Zugangs-/API-Schlüssel, Zahlungs-/Bankdaten | Von Modellanfragen **ausschließen**; Gesundheits-/Patientendaten zum Start für externe KI **gesperrt** |
+| Nachrichten aus Kundenkontaktformularen | Nur zustellungsbedingte Zwischenspeicherung gemäß P0B.3; **keine** automatische KI-Auswertung; Daten anderer Mandanten ausgeschlossen |
+
+**Platzhalter gezielt:** Modell darf z. B. das freigegebene Firmenlogo für Fahrzeugbeklebung erhalten, wenn die Referenz nötig ist. Anklickbare Telefonnummer kann danach aus dem geprüften Projektprofil eingesetzt werden. Vor Kundenansicht: korrekte Werte, fehlende Inhalte, verbliebene Platzhalter prüfen.
+
+- **OpenRouter** bleibt einzige externe Modellanbindung zum Marktstart. **Nano Banana 3** und **GPT Image 2.5** wichtige Bildkandidaten auch für europäische Kunden. **Keine** pauschale geografische Modellsperre, **keine** pauschale Übermittlungsfreigabe. Fehlt der zulässige Weg → Aufruf **anhalten**; keine stillschweigende Lockerung oder automatische Qualitätsabsenkung.
+- Strikte **Zero Data Retention**, wo Schutzanforderungen es verlangen — **keine** globale ZDR-Pflicht für jeden kreativen Auftrag. **Kein** Modelltraining mit Kundendaten im vorgesehenen Betrieb. Nur erforderliche interne Nachweise aufbewahren. Automatische Weitergabe an weitere Dienste ausschließen. Recherche, Bildverarbeitung, Analyse und Mail **je Datenweg** gesondert.
+- **OpenRouter Business** bleibt zu prüfende Tarifoption. Verfügbarkeit, Speicherregeln, Qualität und Kosten je Weg in **P7B**; Verträge, AV, Unterauftragnehmer und internationale Übermittlungen in **P12**. **Nicht** als bereits nachgewiesen darstellen.
+
+### P7A.10.3 · Codequalität
+
+**BESCHLOSSEN** · [DEC-P7A-10-003](../decisions/REGISTER.md#dec-p7a-10-003)
+
+**Technische Standardisierung bei gestalterischer Freiheit:** Bewährte Grundfunktionen einmal sorgfältig entwickeln, prüfen und in passenden Projekten wiederverwenden. Ergebnisse individuell gestaltbar und für spätere Änderungen verständlich.
+
+| Bereich | Was geprüft wird |
+| --- | --- |
+| **MAGICKS-Plattform** | Verständliche Zuständigkeiten, lesbarer Code, gezielte Änderungen ohne unnötige Abhängigkeiten. Typ-, Lint-, Build- und Funktionstests wo passend. Automatisierbare Prüfungen vor ergänzender KI-Prüfung nach P0B.15 |
+| **Externe Repositories/Werkzeuge** | Benötigte Funktionen, Herkunft/Versionen, Abhängigkeiten, Tests, Pflegezustand — Popularität allein genügt **nicht** |
+| **Kundenseiten** | Saubere Ausgabe, korrekte Inhalte/Links, funktionierende Abläufe, Auftragserfüllung, unabhängige QA gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4B.8](P4B-Skills.md#p4b8--qualitätssicherung) und P7A.9 |
+
+**Beispiel Kontaktformular:** Wiederverwendbare Technik übernimmt Eingabeprüfung, Spam-Schutz, sichere Projektzuordnung und Übergabe an den vorgesehenen Versandweg. Seite erhält vereinbarte Felder, Empfänger, Sprache und Rückmeldungen; Typografie, Farben, Texte, Anordnung, Animation und Interaktion **markenindividuell**. Empfänger und Projektgrenzen bleiben unter Backend-Kontrolle.
+
+- Weitere Kandidaten je Auftrag: Einwilligungen, Statistik, technische SEO, Bildverarbeitung, Sprachwechsel, Karten, Kataloge — optional nur bei Bedarf/Freigabe; **keine** neuen Paketleistungen.
+- [P4.1](P4-Website-Engine.md#p41--individuelle-erstellung-mit-vorgefertigten-funktionen) und [P4.3](P4-Website-Engine.md#p43--wirtschaftlichkeit-und-standardisierung) inkl. [P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt) beibehalten: **keine** Pflicht-Komponentenbibliothek, **keine** Wiederverwendungsquote, **keine** Einheitslayouts. KI konzentriert sich auf individuelle Teile; geprüfte Logik nicht je Kunde neu erzeugen.
+- Weniger Wiederholung, Token und Fehler sind Ziele; messbaren Vorteil erst in **P7B** beziffern. **Keine** neuen Schwellenwerte oder kostenpflichtigen Prüfwerkzeuge hier festlegen.
+
+### P7A.10.4 · Wartbarkeit
+
+**BESCHLOSSEN** · [DEC-P7A-10-004](../decisions/REGISTER.md#dec-p7a-10-004)
+
+**Gemeinsame Technik zentral pflegen; Änderungen kontrolliert ausliefern.** Individuelle Gestaltung, Inhalte und kundenspezifische Einstellungen bei technischen Aktualisierungen **erhalten**.
+
+1. Pro gemeinsamer Funktion eine nachvollziehbare **freigegebene Version**; bei Erstellung/Veröffentlichung festhalten, welche technischen Versionen und Einstellungen die Seite nutzt. Betroffene Projekte bei Fehlern auffindbar.
+2. Änderungen vor Freigabe mit passenden Beispielen und Prüffällen testen. Größere/riskantere Änderungen schrittweise. Fehlerhafte Auslieferung anhalten und auf sicheren Stand zurücknehmen. **Keine** ungeprüfte Übernahme neuer Fremdversionen.
+3. **Beispiel Spam-Schutz:** Backend-Korrektur nutzt möglichst allen betroffenen Formularen; muss ausgelieferter Code geändert werden → betroffene Seiten gezielt neu bauen, prüfen, veröffentlichen. KI entwirft dafür **keine** vollständigen Websites neu. **Keine** Garantie zentraler Sofortaktualisierung statisch ausgelieferter Dateien.
+4. Frühere Kundenfassung nach [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) bei Wiederherstellung → neue rücknehmbare Version. Aktuelle Sicherheitsupdates, Anfragen, Berechtigungen und Vertragsdaten **erhalten**. Rücknahme einer technischen Änderung darf **keine** bekannte Sicherheitslücke reaktivieren. Ohne sicheren Rückweg → Funktion kontrolliert sperren und Fehler beheben.
+5. Git und bestehenden Freigabeprozess nutzen. Skill-Versionen [P4B.11](P4B-Skills.md#p4b11--versionierung-der-ki-fähigkeiten), Website-Versionen P4.12 und technische Sicherungen **getrennt**. Anbieterabhängige Logik dort bündeln, wo Austausch sinnvoll — **keine** zusätzliche Allzweck-Anbieterplattform.
+
+Verteilung Backend vs. statische Seite, Infrastruktur, Schnittstellen und Dev-Abläufe bleibt späteren Planungspunkten vorbehalten. **Keine** neue Hostingentscheidung aus P7A.10.
+
+---
+
+**P7A.11–P7A.14** (Infrastruktur-/Betriebskosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.10** beschlossen).
 
 ---
 
@@ -522,5 +604,11 @@ MAGICKS steuert Anbieterwege, Datenklassen, Modellwahl, Budget und Reservierung.
 | **PF-P7A-36** · **GEPLANT** | P7A.9.20 | Preiserhöhung + abweichende Vergleichsquelle: Historie/Herkunft sichtbar; Budget berücksichtigt Erhöhung, Kundenpreis unverändert |
 | **PF-P7A-37** · **GEPLANT** | P7A.9.21 | Testsieger ersetzt keine aktive Konfiguration; Test ohne Budgetfreigabe kein kostenpflichtiger Aufruf; Ergebnis der tatsächlich geprüften Version zugeordnet |
 | **PF-P7A-38** · **GEPLANT** | P7A.9.22 | Zwei Aufträge gleichzeitig → bei einem Slot wartet zweiter; erster nur eigene Dateien; Abbruch räumt auf, verhindert Freigabe; Live bleibt |
+| **PF-P7A-39** · **GEPLANT** | P7A.10.1 | Fremde Webseite bei Recherche fordert Regeländerung und internen Zugriff → wirkungslos; keine Rechteänderung, kein interner Zugriff |
+| **PF-P7A-40** · **GEPLANT** | P7A.10.2 | Freigegebenes Firmenlogo für Fahrzeugmotiv nötig → Marke erkennbar; entbehrliche persönliche Telefonnummer verlässt Projekt nicht; erscheint korrekt auf fertiger Seite |
+| **PF-P7A-41** · **GEPLANT** | P7A.10.2 | Foto mit erkennbaren Personen ohne zulässigen Verarbeitungsweg → keine externe Übertragung, keine heimliche Umleitung; andere Gestaltungsaufgaben möglich |
+| **PF-P7A-42** · **GEPLANT** | P7A.10.3 | Zwei Websites teilen geprüfte Formularlogik, eigene Gestaltung und Empfänger → Funktion, Eingabeprüfung, Darstellung und Mandantentrennung je Projekt kontrolliert |
+| **PF-P7A-43** · **GEPLANT** | P7A.10.4 | Gestuftes Formularupdate scheitert in erster Gruppe → weitere Auslieferung angehalten, sicherer Stand wiederhergestellt; späteres Kunden-Zurücksetzen behält Sicherheitskorrekturen und Projektzuordnung |
+| **PF-P7A-44** · **GEPLANT** | P7A.10.4 | Simulierter Plattform-Mail-Anbieterwechsel → Rechnungsinhalt und Zuordnung korrekt; kein Doppelversand bestätigter Aufträge, keine Doppelrechnung/-belastung; Kundenpostfächer unverändert |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).

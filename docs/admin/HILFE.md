@@ -397,6 +397,18 @@ Details: [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) · Register DEC-P7A
 
 ---
 
+## P7A.10 · Kurz erklärt (Sicherheit bis Wartbarkeit)
+
+- **Gemeinsame Technik, eigene Marke:** Wiederverwendbare Bausteine (z. B. Formularprüfung, Spam-Schutz, sichere Projektzuordnung) werden **einmal** gründlich geprüft und je Website **individuell** gestaltet — Farben, Typografie, Texte und Layout bleiben frei ([P7A.10.3](../concept/P7A-Evaluierung.md#p7a103--codequalität)).
+- **Daten schützen, Gestaltung bewahren:** Logos und Markenbilder dürfen an ein Modell gehen, wenn der Weg freigegeben ist; persönliche Kontaktdaten, Kennzeichen und erkennbare Personen nur mit Prüfung, Maske oder Platzhalter — die fertige Seite zeigt danach die **freigegebenen** Werte ([P7A.10.2](../concept/P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität)).
+- **Sicherheit ≠ grüne Lizenz:** Ein Werkzeug kann lizenziell unbedenklich sein und trotzdem **hohes Risiko** haben, wenn es fremde Seiten aufruft oder Code ausführt ([P7A.10.1](../concept/P7A-Evaluierung.md#p7a101--sicherheit)).
+- **Updates:** Änderungen an gemeinsamer Technik werden versioniert und getestet; betroffene Kundenseiten lassen sich finden. Statische Dateien werden **nicht** automatisch überall sofort ersetzt ([P7A.10.4](../concept/P7A-Evaluierung.md#p7a104--wartbarkeit)).
+- **Plattform-Mails (Planung):** **Resend** ist bevorzugte **Richtung** für MAGICKS-eigene Systemmails — **keine** Einrichtung durch diesen Doku-Stand; **MAGICKS Mail** (Kundenpostfach) bleibt getrennt ([MASTERPLAN P9](../MASTERPLAN.md#p9--backend-daten-hintergrundbetrieb-planung)).
+
+Register: [DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7A-10-004**.
+
+---
+
 ## Grenzen dieser Hilfe
 
 - Erklärt **beschlossene Zielregeln**, nicht implementierte Funktionen

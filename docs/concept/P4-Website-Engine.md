@@ -118,7 +118,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 | Auto-Korrektur | zunächst **max. zwei** automatische Korrekturrunden (unabhängig von Kundenänderungen) |
 | Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin — Betrieb **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** ([P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)); **Haupt- und Ersatzmodelle** je Aufgabe nur aus **im Git freigegebenen** Optionen wählen/deaktivieren ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)); **keine** UI-Änderung an Prompts, Skills, Prioritäten oder Sicherheitsregeln |
 | Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
-| Werkzeuge (P7A.9.13–17) | **Playwright** prüft Nutzerwege und vergleicht Bilder. **Lychee** prüft Links, Dateien und Sprungmarken. **Nu Html Checker** prüft die HTML-Struktur. Lighthouse für Labormessungen und axe-core ergänzend gemäß [P7A.9.13–9.17](P7A-Evaluierung.md#p7a913--browserabläufe). Kritische Befunde **sperren** die Freigabe. |
+| Werkzeuge (P7A.9.13–17) | **Playwright** prüft Nutzerwege und vergleicht Bilder. **Lychee** prüft Links, Dateien und Sprungmarken. **Nu Html Checker** prüft die HTML-Struktur. Lighthouse für Labormessungen und axe-core ergänzend gemäß [P7A.9.13–9.17](P7A-Evaluierung.md#p7a913--browserabläufe). Kritische Befunde **sperren** die Freigabe. Risiko je Einsatz und gemeinsame Technik bei individueller Gestaltung: [P7A.10](P7A-Evaluierung.md#p7a10--sicherheit-datenschutz-codequalität-und-wartbarkeit). |
 
 ## P4.12 · Versionsverwaltung und Wiederherstellung
 

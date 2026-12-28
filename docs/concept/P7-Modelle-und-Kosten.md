@@ -144,6 +144,8 @@ Soweit unterstützt **konkrete Versionen** verwenden und je Auftrag Modell und K
 
 ## P7.12 · Datenklassen und zulässige Wege
 
+**Ergänzung P7A.10:** Gestalterische Qualität bei Datenminimierung und Gateway-Prüfung je Auftrag — [P7A.10.2](P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität), [DEC-P7A-10-002](../decisions/REGISTER.md#dec-p7a-10-002).
+
 **BESCHLOSSEN** · **Variante C** ([DEC-P7-12-001](../decisions/REGISTER.md#dec-p7-12-001))
 
 [P0B](../foundation/GRUNDLAGEN.md) wiederverwenden. Vor jeder Übermittlung zentral Inhalt **minimieren** und Anbieter, Modell, Bezugsweg, Region und Freigabe prüfen.

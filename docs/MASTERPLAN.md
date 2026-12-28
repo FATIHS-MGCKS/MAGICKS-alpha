@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22** und **P7A.10** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -18,7 +18,7 @@
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | **P7A.9 abgeschlossen** — [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** beschlossen; **P7A.10–14** offen |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10** beschlossen; **P7A.11–14** offen |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A.10** — Sicherheit, Datenschutz, Codequalität und Wartbarkeit (nach Owner-Prüfung dieses Stands)
-**Nicht automatisch starten:** P7A.10–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7A.11** — Infrastruktur- und Betriebskosten (nach Owner-Prüfung dieses Stands)
+**Nicht automatisch starten:** P7A.11–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -58,9 +58,9 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen** (Statistik, Playwright-Stack, OpenRouter-Startanbindung, Developer-VPS-Richtung u. a.); Audit 01–04 erhalten. **P7A.10–P7A.14** und **P7B** ungestartet.
+**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10** (**Sicherheit, Datenschutz, Codequalität, Wartbarkeit**) **beschlossen** — [DEC-P7A-10-001](decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7A-10-004**; Audit 01–04 erhalten. **P7A.11–P7A.14** und **P7B** ungestartet.
 
-**Nächster Gesprächspunkt:** **P7A.10** — nicht automatisch starten.
+**Nächster Gesprächspunkt:** **P7A.11** — nicht automatisch starten.
 
 ## MAGICKS Insights (Planungsworkstream)
 
@@ -104,6 +104,21 @@ Preise gebündelt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-ma
 **OFFEN:** Reseller-Rechte, API, DNS, Schutz bestehender Postfächer, Zustellung, Migration, Support, Datenschutz, Gesamtkosten, Anbieter, Speichergröße, Einkaufskosten; Neuzuordnung innerhalb Abrechnungsperioden → **P11**.
 
 **Abgrenzung:** [P0B.8](foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit) Barrierefreiheit ≠ Mailprodukt.
+
+## P9 · Backend, Daten, Hintergrundbetrieb (Planung)
+
+**Status:** Planung — **kein** Implementierungsauftrag aus diesem Stand.
+
+### Planungsnotiz · Transaktionsmails der MAGICKS-Plattform (Vormerkung)
+
+**Kein** neuer Planungspunkt, **kein** Register-Beschluss, **keine** Buchung oder Testmail.
+
+- **Resend** ist der vom Owner **bevorzugte Startanbieter** für **Transaktionsmails der MAGICKS-Plattform** (Owner-Erfahrung mit SYNQDRIVE — **keine** Übernahme von Zugängen, Schlüsseln, Konten oder Infrastruktur aus SYNQDRIVE; MAGICKS bleibt eigenständig).
+- Beispiele: Registrierungs- und Auftragsbestätigungen, Passwortzurücksetzung, Rechnungsversand, Zahlungsbestätigungen, Hinweise zu Veröffentlichung oder Vertrag. Rechnungsstellung und Zahlungsstatus bleiben bei der Abrechnung (**P11** / **P11B**, Planung); **keine** zweite Rechnung oder Belastung durch Mail-Wiederholung. Wiederholungen und Zustellstatus: [P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf).
+- **[MAGICKS Mail in P8B](concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)** bleibt das **gesonderte** Angebot für Kundenpostfächer unter eigener Domain; Postfachanbieter **offen**. Kontaktformular-Versand auf vermieteten Websites = eigener Datenweg [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) — diese Vormerkung legt dafür **keinen** Versanddienst fest.
+- Technische Anbindung, Absenderdomain, Zustellfehler, Datenschutz, Kosten und betriebliche Freigabe später in **P8B**, **P9**, **P10**, **P11** inkl. **P11B** und **P12** prüfen.
+
+Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](concept/P7A-Evaluierung.md#geplante-prüffälle-konzept--nicht-implementiert) (P7A.10.4).
 
 ## P12B · Rechtstexte (Planung)
 
@@ -161,9 +176,9 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P7A_9_22_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P7A_10_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
 | Entscheidungs-Snapshot | 2026-12-28 |
-| Vorgänger | PR #8 / `MAGICKS_P7A_9_11_CHECKPOINT` (`42040da`) |
+| Vorgänger | PR #9 / `MAGICKS_P7A_9_22_CHECKPOINT` (`11c5714`) |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
