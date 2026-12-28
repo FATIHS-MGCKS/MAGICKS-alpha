@@ -113,7 +113,7 @@ Individuelle **responsive** Umsetzung innerhalb freigegebener Technik, Paketgren
 
 **Technical Brief** möglichst **automatisch** aus tatsächlicher Umsetzung gewinnen: Seitenstruktur, Abhängigkeiten, Bibliotheken, bearbeitbare Felder, Interaktionen, Formulare, Integrationen, Wartungshinweise.
 
-**Keine** eigene Live-Freigabe ([P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe)). **Technologie-Stack: OFFEN** ([OQ-08](../OPEN-QUESTIONS.md)).
+**Keine** eigene Live-Freigabe ([P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe)). Code-Erstellung in **isolierter** Umgebung ohne Produktionsschlüssel — [P7A.9.22](P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers), [DEC-P7A-9-22-001](../decisions/REGISTER.md#dec-p7a-9-22-001). **Technologie-Stack: OFFEN** ([OQ-08](../OPEN-QUESTIONS.md)).
 
 ---
 
