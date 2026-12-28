@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** beschlossen **2026-12-28**; P7A.10–14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** beschlossen; **P7A.10** beschlossen **2026-12-28**; P7A.11–14 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22 beschlossen** (28.12.2026), nächster Punkt **P7A.10**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22** und **P7A.10** beschlossen (28.12.2026), nächster Punkt **P7A.11**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -1910,6 +1910,70 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | [DEC-P7A-9-1-001](#dec-p7a-9-1-001); OQ-01 Hosting noch offen |
 | **Offene Details** | KVM-Größe, gemeinsamer Produktiv-VPS, Playwright auf VPS |
 | **Quelle** | [P7A.9.22](../concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers) |
+
+## DEC-P7A-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — risikobasierte Sicherheitsprüftiefe nach [P0B.15](../foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci) je Werkzeug, Version, Aufgabe, Eingabe und Berechtigung; LOW/MEDIUM/HIGH mit Beispielzuordnung |
+| **Datum** | 2026-12-28 (P7A.10.1) |
+| **Geltungsbereich** | Externe Werkzeuge und Integrationspfade in P7A; Ausführungssicherheit (getrennt von Lizenzfarbe P7A.2) |
+| **Grund** | Schutz ohne zusätzliche Sicherheitsplattform oder Dauerrolle |
+| **Konsequenz** | Re-Evaluation bei neuen Skripten/Zugriffen; fremde Webanweisungen ändern keine Rechte; KI-Wege P7A.9.19/P7.18/Audit 02; P7A.9.22 unverändert; Einzelsperre Werkzeuge; PF-P7A-39 **GEPLANT** |
+| **Relevante Alternativen** | Permanenter Sicherheitsagent / neue Plattform — **verworfen** |
+| **Abgrenzungen** | P0B.7/P6 Berechtigungen; P7B Nachweise |
+| **Offene Details** | Konkrete Freigaben je HIGH-Einsatz vor Produktivbetrieb |
+| **Quelle** | [P7A.10.1](../concept/P7A-Evaluierung.md#p7a101--sicherheit) |
+
+## DEC-P7A-10-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-10-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Angepasste Variante C** — Datenminimierung mit Erhalt gestalterischer Qualität; Gateway prüft Datenbedarf, Modell, Anbieter, Region, Aufbewahrung; Platzhalter gezielt |
+| **Datum** | 2026-12-28 (P7A.10.2) |
+| **Geltungsbereich** | KI-Aufträge, Bild-/Textverarbeitung, Formularnachrichten |
+| **Grund** | Schutz und Markentreue ohne pauschale Modellsperre |
+| **Konsequenz** | Materialtabelle; OpenRouter Marktstart; kein Modelltraining mit Kundendaten im vorgesehenen Betrieb; ZDR wo nötig; OpenRouter Business Tarifoption; P7B/P12 Nachweise; PF-P7A-40/41 **GEPLANT** |
+| **Relevante Alternativen** | Pauschale Geo-Sperre / pauschale Freigabe — **verworfen** |
+| **Abgrenzungen** | P0B.3; P7.12; P7A.9.19 |
+| **Offene Details** | Modellwege, AV, EU-Bindung — **P7B/P12** |
+| **Quelle** | [P7A.10.2](../concept/P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität) |
+
+## DEC-P7A-10-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-10-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — gemeinsame geprüfte Technik bei freier Gestaltung; Plattform-, Werkzeug- und Kundenseiten-Qualitätsrahmen |
+| **Datum** | 2026-12-28 (P7A.10.3) |
+| **Geltungsbereich** | Plattformcode, externe Abhängigkeiten, ausgelieferte Websites |
+| **Grund** | Weniger Fehler/Wiederholung bei erhaltener Individualität |
+| **Konsequenz** | Kontaktformular-Beispiel; P4.1/P4.3/P4.3.1 unverändert; keine Komponenten-Pflicht; messbarer Nutzen erst P7B; PF-P7A-42 **GEPLANT** |
+| **Relevante Alternativen** | Pflicht-Bibliothek / Wiederverwendungsquote — **verworfen** |
+| **Abgrenzungen** | P4.11; P4B.8; P7A.9 QA |
+| **Offene Details** | P7B Vergleichswerte |
+| **Quelle** | [P7A.10.3](../concept/P7A-Evaluierung.md#p7a103--codequalität) |
+
+## DEC-P7A-10-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-10-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — versionierte gemeinsame Funktionen; kontrollierte Auslieferung und Rollback; getrennte Versionierung Skills/Websites/Sicherungen |
+| **Datum** | 2026-12-28 (P7A.10.4) |
+| **Geltungsbereich** | Shared-Funktionen, Updates, Wiederherstellung P4.12 |
+| **Grund** | Updates ohne Verlust von Individualität und Sicherheit |
+| **Konsequenz** | Spam-Schutz-Beispiel; keine Garantie einer zentralen Sofortaktualisierung statisch ausgelieferter Dateien; keine Reaktivierung bekannter Lücken beim Zurücksetzen; PF-P7A-43/44 **GEPLANT** (44 = Planungsbeispiel Anbieterwechsel ohne zweite Mailanbindung) |
+| **Relevante Alternativen** | Zusätzliche Allzweck-Anbieterplattform — **verworfen** |
+| **Abgrenzungen** | P4.12; P4B.11; P8/P9 später |
+| **Offene Details** | Verteilung Backend/statische Seite |
+| **Quelle** | [P7A.10.4](../concept/P7A-Evaluierung.md#p7a104--wartbarkeit) |
 
 ---
 

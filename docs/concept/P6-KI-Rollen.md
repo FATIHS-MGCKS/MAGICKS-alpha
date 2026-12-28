@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A.9.1–9.22** beschlossen; nächster Punkt **P7A.10**) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A.9.1–9.22** + **P7A.10** beschlossen; nächster Punkt **P7A.11**) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 
@@ -290,9 +290,9 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **BESCHLOSSEN** (Planungsreihenfolge) · ([DEC-P6-18-001](../decisions/REGISTER.md#dec-p6-18-001))
 
-**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.22** beschlossen). **Nächster Gesprächspunkt:** **P7A.10** — nicht automatisch starten. **P7B** erst nach Abschluss **P7A.10–14**. Dieses Kapitel **startet weder P7A.10+ noch P7B**.
+**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.22** und **P7A.10** beschlossen). **Nächster Gesprächspunkt:** **P7A.11** — nicht automatisch starten. **P7B** erst nach Abschluss **P7A.11–14**. Dieses Kapitel **startet weder P7A.11+ noch P7B**.
 
-**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10–14 nicht gestartet** · **P7B nicht gestartet**
+**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10 beschlossen** · **P7A.11–14 nicht gestartet** · **P7B nicht gestartet**
 
 | Nr. | Thema |
 | --- | --- |
