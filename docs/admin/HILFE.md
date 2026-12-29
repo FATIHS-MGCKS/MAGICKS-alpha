@@ -409,6 +409,19 @@ Register: [DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7
 
 ---
 
+## P7A.11 · Kurz erklärt (Kosten und Betrieb)
+
+- **Vom Dashboard zur Website:** Geplant sind eine **Kurzübersicht** (Umsatz, Websites, KI- und Betriebskosten) und eine **eigene Kostenseite** mit Filtern — von der Gesamtansicht bis zum einzelnen Beleg ([P7A.11.1](../concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse), [MASTERPLAN P10](../MASTERPLAN.md#p10--master-admin--kundenportal-planung)).
+- **Gleicher Tarif, andere Kosten:** Zwei Websites können unterschiedlich teuer sein, wenn sie andere Modelle oder mehr Support brauchen — die Auswertung soll das **je Website** erklären, nicht nur den Durchschnitt.
+- **Akquise nur einmal:** Gewinnt ein Kunde zwei Websites, erscheinen gemeinsame Akquisekosten in der Gesamtsicht **einmal**; gescheiterte Vorschauen bleiben **getrennt** sichtbar.
+- **Direkte Kosten vs. Umlage:** Was sich einer Website zuordnen lässt, wird direkt gebucht. Gemeinsame Serverkosten können als **erkennbare Umlage** verteilt werden — die Summe ändert sich dadurch nicht.
+- **Jeder KI-Versuch zählt intern:** Fehlversuche und Korrekturen kosten intern Geld, werden erfasst, belasten den Kunden aber **nicht doppelt** für dieselbe Leistung ([P7A.11.2](../concept/P7A-Evaluierung.md#p7a112--kosten-je-ki-aufruf)).
+- **Mehr Kapazität nur mit Freigabe:** Bei dauerhaft voller Erstellung wartet der nächste Auftrag; **keine** automatische Server-Buchung und **keine** Absenkung der Qualität ohne Ihre Entscheidung ([P7A.11.4](../concept/P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau)).
+
+Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7A-11-004**.
+
+---
+
 ## Grenzen dieser Hilfe
 
 - Erklärt **beschlossene Zielregeln**, nicht implementierte Funktionen

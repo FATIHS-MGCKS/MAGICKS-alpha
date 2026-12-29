@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10** fachlich **beschlossen** (4 Teilentscheidungen) · **P7A.11–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
+**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10** fachlich **beschlossen** (4 Teilentscheidungen) · **P7A.11** fachlich **beschlossen** (4 Teilentscheidungen) · **P7A.12–P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
-**Entscheidungs-Snapshot:** **2026-12-28** (`MAGICKS_P7A_10_CHECKPOINT`; Vorgänger PR #9 / `MAGICKS_P7A_9_22_CHECKPOINT`)
+**Entscheidungs-Snapshot:** **2026-12-29** (`MAGICKS_P7A_11_CHECKPOINT`; Vorgänger PR #10 / `MAGICKS_P7A_10_CHECKPOINT`)
 
-**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-10-001** … **DEC-P7A-10-004**; P7A.9: **DEC-P7A-9-1-001** … **DEC-P7A-9-22-001** ([REGISTER](../decisions/REGISTER.md))
+**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-11-001** … **DEC-P7A-11-004**; P7A.10: **DEC-P7A-10-001** … **004**; P7A.9: **DEC-P7A-9-1-001** … **DEC-P7A-9-22-001** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.11** — Infrastruktur- und Betriebskosten.
+**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.12** — Fähigkeiten den Rollen und Playbooks zuordnen.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -493,7 +493,81 @@ Verteilung Backend vs. statische Seite, Infrastruktur, Schnittstellen und Dev-Ab
 
 ---
 
-**P7A.11–P7A.14** (Infrastruktur-/Betriebskosten, Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.10** beschlossen).
+## P7A.11 · Infrastruktur- und Betriebskosten
+
+**BESCHLOSSEN** · **2026-12-29** · Vier Teilentscheidungen (**Variante C**) — **[DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001)** … **[DEC-P7A-11-004](../decisions/REGISTER.md#dec-p7a-11-004)**.
+
+**Prüfrahmen:** Planungsentscheidungen und geplante Prüffälle (**PF-P7A-45**–**52**). Oberflächendetails (**P10**), konkrete Infrastruktur (**P8/P9**), reale Kostenmessungen (**P7B**) und Auslieferung bleiben **nicht** Teil dieses Stands.
+
+### P7A.11.1 · Hybride Kostenerfassung und Wirtschaftlichkeitsanalyse
+
+**BESCHLOSSEN** · [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001)
+
+Vom Unternehmen bis zur **einzelnen Website** nachvollziehbar: welche Produkte, Leistungen und Arbeitsschritte Kosten verursachen — einschließlich sichtbarer **KI-** und **Infrastruktur**anteile. Zwei Websites im selben Tarif können stark abweichen.
+
+- Direkt zuordnen, soweit zuverlässig. Gemeinsame Fixkosten zentral. Nachvollziehbare Anteile per Messwert oder **gekennzeichnete Schätzung**; Grundlage und Zeitraum der Verteilung sichtbar; fehlende Zuordnungen erkennbar.
+- Wirtschaftlichen Vorgang **genau einmal** zählen. Rechnung und Verteilung desselben Betrags = zwei Ansichten **eines** Aufwands. Gemeinsame Akquise bei mehreren Websites pro Kunde **einmal** zuordnen; erfolglose Akquise **separat**.
+- [P2.3](P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge), [P2.10](P2-Pricebook.md#p210--wirtschaftlichkeit-und-wachstum), [P7.9](P7-Modelle-und-Kosten.md#p79--deckungsbeitrag) beibehalten. Akquise, Ersterstellung, laufende Direktkosten, Zusatzleistungen und gemeinsame Betriebskosten **getrennt**. Enthaltene Hostinganteile in Direktkosten **nicht** erneut abziehen. Zielmarge vor Akquise/Fixkosten behält Bedeutung; Deckungsbeitrag nach Umlagen **eindeutig benennen**. **Keine** Vollkostenrechnung, **keine** zusätzliche Finanzplattform.
+
+**Planungsauftrag P10 — zwei Ansichten im Master Admin**
+
+| Ansicht | Inhalt (Planung) |
+| --- | --- |
+| **Dashboard** | Tages-/Monats-/Jahresumsatz, MRR, aktive Websites, Neukunden, Kündigungen/Abwanderung, Akquisekosten/-quote, KI-, Infra- und Betriebskosten, Deckungsbeitrag, Marge, Auffälligkeiten |
+| **Separate Seite „Wirtschaftlichkeit & Kosten“** | Zeitfilter, Vergleichszeiträume, Diagramme, Exporte; nach Kunde, Website, Tarif, Produkt, Zusatzleistung; Erlöse, monatliche/kumulierte Beiträge, Kostendeckung, Amortisation; Mehrfach-Websites einzeln und zusammen; Navigation Gesamt → Auftrag → Beleg |
+
+Detailbereiche mindestens: Akquise (MIA, Vorschauen, erfolglose Anfragen); Erstellung (Recherche, Konzept, Bilder, Dev, QA, Korrekturen); KI-Verbrauch (Anbieter, Modell, Agent, Skill, Aufgabe); laufender Betrieb (Hosting, Domains, Speicher, Mail, Zahlungsgebühren, Änderungen, Support — Personal/manuell soweit belastbar oder geschätzt); gemeinsame Infrastruktur, Auslastung, interne Tests; **MAGICKS Insights** separat.
+
+Kennzahlendefinitionen (Vorauszahlungen, Vergleichszeiträume, Abschlussquote) später mit **P10**, **P11**, **P13** abstimmen. **MRR, Umsatz und Zahlungseingang** trennen. **Keine** neue Abrechnungsregel aus P7A.11.
+
+**Hochrechnung zurückgestellt:** Keine pauschale Prognose fester Website-Zahlen, keine erfundenen Durchschnittskosten. Erste Vergleichsmesswerte **P7B**; darauf **P13**-Szenarien; im Betrieb nachschärfen (Mittelwert, Median, Ausreißer). Bestehende Planwerte und P7B-Teststufen **unverändert**.
+
+### P7A.11.2 · Kosten je KI-Aufruf
+
+**BESCHLOSSEN** · [DEC-P7A-11-002](../decisions/REGISTER.md#dec-p7a-11-002)
+
+**MAGICKS AI Gateway** erfasst jeden kostenrelevanten technischen Versuch inkl. kostenpflichtiger Fehlversuche, Wiederholungen und Korrekturen. Ein fachlicher Auftrag kann mehrere Versuche umfassen. Zusätzlich Kosten je erfolgreich abgeschlossener vergleichbarer Aufgabe gemäß [P7.10](P7-Modelle-und-Kosten.md#p710--modellüberwachung).
+
+- Zuordnung soweit vorhanden: Interessent/Kunde, Website, Auftrag, Phase, Schritt, Agent, Skill, Modell/Version, Anbieter, Bezugsweg. Akquise vor Bestellung, interne Tests und Produktion **getrennt**.
+- Zeitpunkt, Laufzeit, Status, Fehler, Abbruch, Korrektur/Wiederholung. Je nach Aufgabe Tokens (Ein/Aus, Cache, Reasoning), Bildzahl, Auflösung usw.; fehlende Messwerte **unbekannt**.
+- Schätzung, Reservierung, Anbietermeldung, endgültige Abrechnung = Stände **eines** Vorgangs. Reservierung ≠ Verbrauch. Preisstand, FX, Gebühren nach [P7.19](P7-Modelle-und-Kosten.md#p719--einkaufspreise) und [P7A.9.20](#p7a920--einkaufspreise); Doppelmeldungen erhöhen Kosten **nicht**; Abweichungen sichtbar.
+- [P0B.13](../foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung), [P6.16](P6-KI-Rollen.md), [P7.7](P7-Modelle-und-Kosten.md#p77--budgetverteilung)–[P7.10](P7-Modelle-und-Kosten.md#p710--modellüberwachung), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit), **Audit 02**. Unklarer Ausgang offen bis Klärung; Ersatzausnahme **deaktiviert**. Reale interne Mehrkosten → keine doppelte Kundenbelastung, kein zusätzlicher Kontingentverbrauch für dieselbe Leistung.
+- Für Kostenanalyse nur nötige Metadaten — **keine** Vollspeicherung von Prompts/Ausgaben für diese Auswertung. Einsicht/Maskierung/Aufbewahrung/Löschung unverändert. OpenRouter Marktstart; Einkaufsverzeichnis ≠ Kunden-Pricebook.
+
+### P7A.11.3 · Verbrauch und Kosten je Werkzeug
+
+**BESCHLOSSEN** · [DEC-P7A-11-003](../decisions/REGISTER.md#dec-p7a-11-003)
+
+Mit wenigen aussagekräftigen Verbrauchsdaten starten; Details bei belegtem Bedarf. Keine sekundengenaue Vollabrechnung aller Prozesse zum Start. Gateway und bestehende Betriebsdaten nutzen.
+
+| Werkzeug / Funktion | Messgrößen und Zuordnung |
+| --- | --- |
+| Playwright, Lighthouse | Anzahl und Dauer der Prüfungen je Auftrag |
+| Sharp | Anzahl und Größe verarbeiteter Bilder |
+| Umami | Ereignisse und Speicher, soweit zulässig/verfügbar |
+| OpenSEO / DataForSEO | Eigener Ressourcenbedarf und berechnete Abfragen — Ersterstellung vs. Insights getrennt |
+| Promptfoo, Test Studio | Testläufe; Modellkosten bereits über Gateway |
+| Resend (bevorzugter Kandidat Plattformmails) | Versandmenge, Tarif, Mehrverbrauch — Kundenpostfächer und Formularversand **getrennt** |
+| Website Developer | Anzahl/Dauer Dev-Aufträge; Laufzeit isolierter Umgebungen |
+
+Tabelle **illustriert** Messung — **keine** Anbieter-, Beschaffungs- oder Testfreigabe. Mengen erklären Nutzung; Kosten aus Tarif, Beleg oder gekennzeichneter Umlage. Im Tarif enthaltene Einheit → keine Zusatz-Einzelgebühr. Ohne belastbare Grundlage → zentral ausweisen. **Keine** zweite Zählung derselben KI-Abfrage über das Werkzeug.
+
+### P7A.11.4 · Technisch und wirtschaftlich begründeter Ausbau
+
+**BESCHLOSSEN** · [DEC-P7A-11-004](../decisions/REGISTER.md#dec-p7a-11-004)
+
+Kapazitätsentscheidungen: CPU, RAM, Speicher, Warteschlangen, Erstellungsdauer, Antwortzeiten, Fehlerraten, Betriebskosten, absehbares Wachstum. **Nicht** allein aktive Website-Zahl oder einzelne Lastspitze.
+
+1. Engpass, Verlauf, Auswirkungen verständlich; vorhandene Ressourcen und Optimierung zuerst.
+2. Wirkt Kapazität sinnvoll → Empfehlung im Master Admin mit erwarteter Wirkung und geschätzten Mehrkosten; Unbekanntes offen (z. B. zweiter Dev-Slot, Auslagerung Erstellung/Tests).
+3. **Jede Kapazitätserweiterung erfordert ausdrückliche Owner-Freigabe.** Keine Auto-Buchung, Tarifänderung oder Budgeterhöhung; keine eigenmächtige Qualitätsabsenkung. Budgetsperren bleiben.
+4. Live-Websites vor Auswirkungen von Erstellung/Tests schützen; einfache Überwachung und Empfehlungen; keine komplexe Vorrat-Infrastruktur, **keine** neuen numerischen Schwellenwerte.
+
+[P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) maßgeblich: Hostinger-VPS bevorzugt, ein Dev-Slot Startplanwert, SYNQDRIVE ausgeschlossen. Anbieter, Topologie, Last-/Isolationsnachweise **offen**. Cloudflare in **P8** prüfbar. **Keine** Vorentscheidung gemeinsamer Produktivserver oder Hardware.
+
+---
+
+**P7A.12–P7A.14** (Rollenzuordnung, Integrationsstrategie, P7B-Kandidatenauswahl) sind **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.11** beschlossen).
 
 ---
 
@@ -610,5 +684,13 @@ Verteilung Backend vs. statische Seite, Infrastruktur, Schnittstellen und Dev-Ab
 | **PF-P7A-42** · **GEPLANT** | P7A.10.3 | Zwei Websites teilen geprüfte Formularlogik, eigene Gestaltung und Empfänger → Funktion, Eingabeprüfung, Darstellung und Mandantentrennung je Projekt kontrolliert |
 | **PF-P7A-43** · **GEPLANT** | P7A.10.4 | Gestuftes Formularupdate scheitert in erster Gruppe → weitere Auslieferung angehalten, sicherer Stand wiederhergestellt; späteres Kunden-Zurücksetzen behält Sicherheitskorrekturen und Projektzuordnung |
 | **PF-P7A-44** · **GEPLANT** | P7A.10.4 | Simulierter Plattform-Mail-Anbieterwechsel → Rechnungsinhalt und Zuordnung korrekt; kein Doppelversand bestätigter Aufträge, keine Doppelrechnung/-belastung; Kundenpostfächer unverändert |
+| **PF-P7A-45** · **GEPLANT** | P7A.11.1 | Zwei Websites gleicher Tarif, unterschiedliche Modell-/Supportkosten → Detail je Website erklärt; bei gleichem Filter stimmen Summen mit Dashboard |
+| **PF-P7A-46** · **GEPLANT** | P7A.11.1 | Gewonnener Kunde mit zwei Websites → Akquisekosten in Gesamtbetrachtung einmal; erfolglose Vorschau separat |
+| **PF-P7A-47** · **GEPLANT** | P7A.11.2 | Fehlversuch + zulässiger Folgeversuch je Auftrag → beide Kosten sichtbar; Kundenleistung zählt einmal |
+| **PF-P7A-48** · **GEPLANT** | P7A.11.2 | Reservierung + verspätete Doppelmeldung → bis Klärung offen; nach Abgleich Betrag einmal; ohne Promptkopie |
+| **PF-P7A-49** · **GEPLANT** | P7A.11.3 | Beispiel 60 € Server → 15 € + 45 € Umlage auf zwei Websites erkennbar; Summe 60 € |
+| **PF-P7A-50** · **GEPLANT** | P7A.11.3 | Testlauf zeigt KI-Kosten; Gateway-Aufruf in Gesamtsumme einmal; fehlender Wert = unbekannt |
+| **PF-P7A-51** · **GEPLANT** | P7A.11.4 | Kurzzeit-Lastspitze → keine Auto-Erweiterung; anhaltende Wartezeiten → Empfehlung mit Nutzen/Kosten |
+| **PF-P7A-52** · **GEPLANT** | P7A.11.4 | Ausgelastete Erstellung → nächster Auftrag wartet; Live geschützt; ohne Owner-Freigabe keine Kapazität, keine Qualitätsabsenkung |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).

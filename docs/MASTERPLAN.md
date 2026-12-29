@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22** und **P7A.10** beschlossen) · **2026-12-28** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen) · **2026-12-29** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -18,7 +18,7 @@
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10** beschlossen; **P7A.11–14** offen |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10** + **P7A.11** beschlossen; **P7A.12–14** offen |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A.11** — Infrastruktur- und Betriebskosten (nach Owner-Prüfung dieses Stands)
-**Nicht automatisch starten:** P7A.11–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7A.12** — Fähigkeiten den Rollen und Playbooks zuordnen (nach Owner-Prüfung dieses Stands)
+**Nicht automatisch starten:** P7A.12–14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -58,9 +58,9 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (28.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10** (**Sicherheit, Datenschutz, Codequalität, Wartbarkeit**) **beschlossen** — [DEC-P7A-10-001](decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7A-10-004**; Audit 01–04 erhalten. **P7A.11–P7A.14** und **P7B** ungestartet.
+**Fortschritt (29.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10** und **P7A.11** (**Infrastruktur- und Betriebskosten**) **beschlossen** — [DEC-P7A-11-001](decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7A-11-004**; Audit 01–04 erhalten. **P7A.12–P7A.14** und **P7B** ungestartet.
 
-**Nächster Gesprächspunkt:** **P7A.11** — nicht automatisch starten.
+**Nächster Gesprächspunkt:** **P7A.12** — nicht automatisch starten.
 
 ## MAGICKS Insights (Planungsworkstream)
 
@@ -120,6 +120,20 @@ Preise gebündelt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-ma
 
 Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](concept/P7A-Evaluierung.md#geplante-prüffälle-konzept--nicht-implementiert) (P7A.10.4).
 
+## P10 · Master Admin & Kundenportal (Planung)
+
+**Status:** Planung — Oberfläche und Auslieferung **OFFEN**.
+
+**Aus P7A.11.1 (beschlossen, Konzept):** Zwei geplante Auswertungsansichten im Master Admin — ein **Dashboard** (Kurzüberblick Umsatz, MRR, Websites, Akquise, KI-, Infra- und Betriebskosten, Marge) und eine **separate Seite „Wirtschaftlichkeit & Kosten“** mit Filtern, Vergleichen, Diagrammen, Exporten und Navigation bis zum Einzelbeleg. Kennzahlendefinitionen mit **P11** und **P13** abstimmen. Details: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse), [DEC-P7A-11-001](decisions/REGISTER.md#dec-p7a-11-001).
+
+Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
+
+## P13 · Wirtschaftlichkeit (Planung)
+
+**Status:** Planung — **keine** pauschale Hochrechnung aus diesem Stand.
+
+Nach **P7B**-Messwerten Szenarien und Wachstum betrachten (Mittelwert, Median, Ausreißer); im Betrieb mit Ist-Daten nachschärfen. **P7A.11.1** stellt keine erfundenen Durchschnittskosten oder feste Website-Prognosen bereit. Verweis: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse).
+
 ## P12B · Rechtstexte (Planung)
 
 **Ziel:** Keine geplante kostenpflichtige Partnerschaft **pro Website** zum Start. Eigene regelbasierte Lösung mit fachlich geprüften, versionierten Bausteinen für unterstützte Standardfälle. KI unterstützt Faktenaufnahme, Vollständigkeit, Sonderfallerkennung — **keine** autonome Rechtsfreigabe, **keine** Rechtsgarantie.
@@ -176,9 +190,9 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P7A_10_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P7A_11_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-28 |
-| Vorgänger | PR #9 / `MAGICKS_P7A_9_22_CHECKPOINT` (`11c5714`) |
+| Entscheidungs-Snapshot | 2026-12-29 |
+| Vorgänger | PR #10 / `MAGICKS_P7A_10_CHECKPOINT` (`5c57743`) |
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
