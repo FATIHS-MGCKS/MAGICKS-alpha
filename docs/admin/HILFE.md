@@ -250,6 +250,14 @@ Eine **zentrale** Master-Admin-Seite für End-to-End-Simulation der Customer Jou
 
 Sieben Bereiche: Übersicht, KI-Teams, Aufträge, Test Studio, Qualität/Optimierung, Kosten/Budgets, Aktivitätsprotokoll ([P4B.14](../concept/P4B-Skills.md#p4b14--ai-center-im-master-admin)). Mobiltauglichkeit vorgesehen.
 
+### Playbooks einsehen (P7A.12.6, geplant)
+
+Fachquelle: [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin).
+
+**Ohne laufenden Kundenauftrag:** Unter **KI-Teams & Agenten → Playbooks** sehen Sie, wie MAGICKS für eine Auftragsart **aktuell produktiv** arbeitet — Name, Zweck, **produktive Version**, Rollen und den **vollständigen Ablauf** mit aufklappbaren Schritten (Wer, welche Fähigkeit, Bedingungen, Prüfungen, Übergaben). Ein Entwurf in Git oder ein offener PR erscheint **nicht** als aktiv.
+
+**Zu einem konkreten Auftrag:** Unter **Aufträge → Auftragsdetails** den **tatsächlichen Verlauf** — verwendete Playbook-Version, chronologische Schritte, wirklich eingesetzte Skills und Modelle, Dauer, Kostenstatus, QA, Korrekturen. Ausgelassene, wartende oder blockierte Schritte mit **nachvollziehbarem Grund** (z. B. fehlende Kundenbestätigung, Budgetgrenze, QA-Sperre). Beide Ansichten sollen **leicht verknüpft** sein. **Lesen** ja — **Bearbeiten** von Playbooks, Skills oder Rollen in der UI **nein** (nur Cursor/Git/PR). Keine API-Schlüssel oder fremde Kundendaten in dieser Sicht.
+
 ### Zielkosten, Obergrenzen, Reserven
 
 [P2.3](../concept/P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) und [P4B.15](../concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams): **Zielkosten** und **harte Obergrenze** sind getrennt. **Geschützte** Qualitäts- und Korrekturreserven dürfen nicht für beliebige andere Aufgaben verbraucht werden. Agenten dürfen Budgets **nicht** selbst erhöhen. Prozent-Verteilungsbeispiele: nur **P7B**, nicht Produktion.
@@ -260,11 +268,11 @@ Betrieblich: Agenten/Aufgaben aktivieren oder stoppen, Budgets anpassen (ohne In
 
 **P6 — granular:** Not-Aus nur **kostenlose Akquise**, nur ein **Anbieter/Modell/Skill**, nur ein **Projekt**; Bestand und Portalfunktionen getrennt steuerbar. Wiederanlauf: **andere Sperren beibehalten**; kritische Schalter mit erneuter Anmeldung.
 
-### Auftrag im AI Center nachvollziehen (P6.10)
+### Auftrag im AI Center nachvollziehen (P6.10 / P7A.12.6)
 
-Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md).
+Fachquelle: [P6-KI-Rollen.md](../concept/P6-KI-Rollen.md), [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin).
 
-**Regel:** Chronologische Schritte unter **Aufträge** — Briefing, kreative Vorgaben, Inhalte, Umsetzung, QA-Ergebnis; Kosten, Modelle, Skill-Versionen, Dauer. **Keine** Geheimnisse oder unnötigen Rohprompts im Kunden-sichtbaren Bereich.
+**Regel:** Chronologische Schritte unter **Aufträge** — Briefing, kreative Vorgaben, Inhalte, Umsetzung, QA-Ergebnis; **Playbook-Version**, Kosten, Modelle, Skill-Versionen, Dauer; blockierte oder übersprungene Schritte mit Grund. **Keine** Geheimnisse oder unnötigen Rohprompts im Kunden-sichtbaren Bereich.
 
 **Admin:** Filter nach Projekt/Auftrag; exportfähiges Audit nur für berechtigte Rollen.
 

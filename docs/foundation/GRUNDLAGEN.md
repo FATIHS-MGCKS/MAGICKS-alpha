@@ -305,7 +305,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung (Snapshot **2026-12-29**, `MAGICKS_P7A_11_CHECKPOINT`). **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen. **Nächster Gesprächspunkt nach Freigabe:** **P7A.12** — [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B**/Implementierung nicht automatisch starten.
+**Status:** zur Owner-Prüfung (Snapshot **2026-12-29**, `MAGICKS_P7A_12_CHECKPOINT`). **P7A.9.1–9.22**, **P7A.10**–**P7A.12** beschlossen. **Nächster Gesprächspunkt nach Freigabe:** **P7A.13** — [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B**/Implementierung nicht automatisch starten.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

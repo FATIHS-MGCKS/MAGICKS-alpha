@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A.9.1–9.22** + **P7A.10** + **P7A.11** beschlossen; nächster Punkt **P7A.12**) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A.9.1–9.22** + **P7A.10**–**P7A.12** beschlossen; nächster Punkt **P7A.13**) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 
@@ -146,7 +146,7 @@ Backend vermittelt **auftragsbezogene** Übergaben: MIA Briefing; Art Director k
 
 **Einheitlich erfassen:** Auftrag und Projekt, Status, Änderungen, Ergebnis und Referenzen, offene Fragen, Probleme, empfohlener Folgeschritt. Backend erfasst selbst Kosten, Laufzeiten, Berechtigungen und tatsächliche Versionen.
 
-**AI Center:** Unter **Aufträge** und **Auftragsdetails** chronologisch mit aufklappbaren Schritten einsehbar ([P4B.14](P4B-Skills.md#p4b14--ai-center-im-master-admin)). Berechtigte Master Admins sehen Anweisungen, zulässige Übergaben, Ergebnisse, dokumentierte Entscheidungsgründe, Fehler, Folgeempfänger, Modell, Skills, Versionen, Token, Kosten und Dauer.
+**AI Center:** Zwei verknüpfte Perspektiven ([P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)): **KI-Teams & Agenten → Playbooks** = aktuell produktiver Ablauf in voller Tiefe; **Aufträge → Details** = tatsächliche Ausführung inkl. Version, übersprungene/blockierte Schritte und Gründe ([P4B.14](P4B-Skills.md#p4b14--ai-center-im-master-admin)). Berechtigte Master Admins sehen Anweisungen, zulässige Übergaben, Ergebnisse, Entscheidungsgründe, Fehler, Folgeempfänger, Modell, Skills, Versionen, Token, Kosten und Dauer.
 
 Vorhandenes **Audit** nutzen — **keine** zweite Protokollplattform. Zugriffs- und Aufbewahrungsregeln wahren. **Keine** Geheimnisse, unnötigen Rohdaten oder internen Modellgedanken protokollieren.
 
@@ -290,9 +290,9 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **BESCHLOSSEN** (Planungsreihenfolge) · ([DEC-P6-18-001](../decisions/REGISTER.md#dec-p6-18-001))
 
-**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.22**, **P7A.10** und **P7A.11** beschlossen). **Nächster Gesprächspunkt:** **P7A.12** — nicht automatisch starten. **P7B** erst nach Abschluss **P7A.12–14**. Dieses Kapitel **startet weder P7A.12+ noch P7B**.
+**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.22**, **P7A.10**–**P7A.12** beschlossen). **Nächster Gesprächspunkt:** **P7A.13** — nicht automatisch starten. **P7B** erst nach Abschluss **P7A.13–14**. Dieses Kapitel **startet weder P7A.13+ noch P7B**.
 
-**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10** + **P7A.11 beschlossen** · **P7A.12–14 nicht gestartet** · **P7B nicht gestartet**
+**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10**–**P7A.12 beschlossen** · **P7A.13–14 nicht gestartet** · **P7B nicht gestartet**
 
 | Nr. | Thema |
 | --- | --- |
@@ -327,7 +327,7 @@ Optionen je Bestandteil: übernehmen, erweitern, Architekturidee adaptieren, bei
 
 Zuerst relevante **Kurzbeschreibungen**, dann nur benötigte Inhalte laden. Eindeutige Standardfälle **regelbasiert** zuordnen; weitere zulässige Skills gezielt laden. Tatsächliche Nutzung und Versionen je Auftrag nachvollziehbar. **Kein** pauschales Laden des gesamten Katalogs.
 
-Zuordnungsdetails in **P7A/P7B** evaluieren.
+Rollen- und Playbook-Zuordnung **beschlossen** in [P7A.12](P7A-Evaluierung.md#p7a12--fähigkeiten-den-rollen-und-playbooks-zuordnen); Feinabstimmung Modell/Skill-Nutzen in **P7B** (u. a. MIA-Beratung, getrennte kreative Kontexte, Content mit/ohne eigene Rolle).
 
 ### P6.19.1 · Administrative Grenzen
 

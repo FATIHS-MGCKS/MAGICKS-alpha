@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen, Entscheidungs-Snapshot 2026-12-29)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_11_CHECKPOINT`; Vorgänger PR #10 / `MAGICKS_P7A_10_CHECKPOINT`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A.9.1–9.22**, **P7A.10**–**P7A.12** beschlossen, Entscheidungs-Snapshot 2026-12-29)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_12_CHECKPOINT`; Vorgänger PR #11 / `MAGICKS_P7A_11_CHECKPOINT`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -18,7 +18,7 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
 5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
 6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
-7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen (inkl. Audit 01–04); **P7A.12–14** nicht gestartet
+7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10**–**P7A.12** beschlossen (inkl. Audit 01–04); **P7A.13–14** nicht gestartet
 8. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
 9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 10. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
@@ -39,7 +39,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A.12** — Fähigkeiten den Rollen und Playbooks zuordnen ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md)). **P7A.11** beschlossen (2026-12-29); **P7B** ungestartet; Workstream **MAGICKS Insights** eingeplant (**OFFEN**).
+**Nächster Gesprächspunkt (Planung, nicht starten):** **P7A.13** — Übernahme- und Integrationsstrategie ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md)). **P7A.12** beschlossen (2026-12-29); **P7B** ungestartet; Workstream **MAGICKS Insights** eingeplant (**OFFEN**).
 
 **Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
 
