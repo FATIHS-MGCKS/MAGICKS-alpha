@@ -1,6 +1,6 @@
 # P7 · Modelle und Kostenvergleich
 
-**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A** **in Bearbeitung** ([P7A-Evaluierung.md](P7A-Evaluierung.md); **P7A.9.1–9.22** beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Beschaffung und kostenpflichtige Tests **nicht freigegeben**
+**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A fachlich abgeschlossen** ([P7A.14](P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) als Planung beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Beschaffung und kostenpflichtige Tests **nicht freigegeben**
 **Entscheidungsdatum:** 2026-12-26 (P7 Konsolidierung)
 
 Primäre Fachquelle für Modellstrategie, Anbieter- und Modellverwaltung, Budgetverteilung, Frühwarnung, Deckungsbeitrag, Datenklassen, Kandidatenkatalog, Bildstrategie, QA-Kostenlogik, API-Schlüssel, Ausfallsicherheit, Einkaufspreise und die **15 verbindlichen Leitprinzipien** für Modell- und Kostenplanung. Register: [DEC-P7-1-001](../decisions/REGISTER.md#dec-p7-1-001) ff.

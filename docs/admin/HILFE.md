@@ -262,11 +262,13 @@ Fachquelle: [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-u
 
 Fachquelle: [P7A.14](../concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) · Test Studio [P4B.12](../concept/P4B-Skills.md#p4b12--magicks-test-studio).
 
-Unter **AI Center → Test Studio → Empfohlene Tests** sehen Sie **vor** dem ersten Lauf alle geplanten Vergleiche und Praxistests — **freiwillig**, verschiebbar und überspringbar (**Überspringen ≠ bestanden**). Filter wie „Offen“, „Für später“, „Übersprungen“ sind vorgesehen. Pflichtprüfungen für echte Freigaben (QA, Browser, Übersetzung) bleiben **unabhängig** davon verbindlich.
+Unter **AI Center → Test Studio → Empfohlene Tests** sehen Sie **vor** dem ersten Lauf alle geplanten Vergleiche und Praxistests — **freiwillig**, verschiebbar und überspringbar (**Überspringen ≠ bestanden**). Filter wie „Offen“, „Für später“, „Übersprungen“ sind Vorschläge für die Gestaltung. Pflichtprüfungen für echte Freigaben (QA, Browser, Übersetzung) bleiben **unabhängig** davon verbindlich.
 
 **Beispiel — offene Empfehlung:** Ein MIA-Vergleich M1–M4 wartet auf Ihre **persönliche Bewertung**. Automatische Befunde und Bewertung sind **getrennt**. Sie können den Eintrag auf „Für später“ legen — ein Kundenauftrag mit gültigen Freigaben wird dadurch **nicht** blockiert.
 
-**Beispiel — drei von zehn Praxistests:** Drei fiktive Projekte (Handwerk, Vermietung, Hotel) zählen **einmal** auf die Zielstufe „10 vergleichbare Websites“; es fehlen noch **sieben** weitere **eignende** Fälle — keine automatische Aufstockung, keine erfundenen Kosten.
+**Wie viele Projekte fehlen bis zehn?** Wenn alle drei fiktiven Projekte vergleichbar sind, zählen sie jeweils einmal. Sie benötigen dann noch sieben weitere geeignete Projekte. Sind nur zwei vergleichbar, fehlen acht. Wiederholungen derselben Website erhöhen die Zahl nicht. Jede Erweiterung entscheiden Sie selbst.
+
+**Was passiert beim Überspringen oder nach Abschluss?** Eine übersprungene Empfehlung bleibt auffindbar. Sie gilt weder als überfällig noch als bestanden. Bei einem abgeschlossenen Vergleich sehen Sie die damaligen Modellversionen, das Ergebnis und die begründete Entscheidung. Die aktive Fassung lässt sich unter „KI-Teams & Agenten“ getrennt einsehen. Ein Testsieger wird nie automatisch aktiviert.
 
 **Beispiel — Simulation vs. echter Lauf:** Gateway-Ausfälle werden zuerst **simuliert** (ohne kostenpflichtige API). Ein späterer **echter** Modelltest erscheint getrennt und nur nach **expliziter Testbudget-Freigabe**. Testkosten sind vom Kundenverbrauch getrennt; MAGICKS-Fehler gehen nicht zulasten des Kunden.
 

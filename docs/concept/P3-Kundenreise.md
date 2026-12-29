@@ -46,7 +46,7 @@ Profil: Stammdaten, Kontakte, Öffnungszeiten, Angebot, Zielgruppen, Medien, Mar
 
 Referenzen nur Stilanalyse; Entwurf eigenständig.
 
-**Persönliche Stilberatung durch MIA (P7A.14.5):** vor der Bilderstellung **freiwillig** — bei klaren Angaben ohne Pflichtnachfrage; bei Unklarheit passende Richtungen (Marke, Branche, Zielgruppe, Wirkung). Galerie/Referenzen optional. Bestätigte Vorgaben ins versionierte Designprofil; Classic / Creative / Signature / „Überrasch mich“ bleiben ([P4.2](P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte)). Details [P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung).
+**Persönliche Stilberatung durch MIA (P7A.14.5):** MIA bietet die Beratung vor der Bilderstellung an. Die Auswahl ist freiwillig. Klare Angaben übernimmt MIA ohne weitere Pflichtfrage. Bei Unklarheit empfiehlt sie Richtungen nach Marke, Branche, Zielgruppe und gewünschter Wirkung. Beim Überspringen bleiben frühere Vorgaben erhalten. Galerie/Referenzen optional. Bestätigte Vorgaben ins versionierte Designprofil; Classic / Creative / Signature / „Überrasch mich“ bleiben ([P4.2](P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte)). Details [P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung).
 
 ## P3.6 · Logo und Medien
 

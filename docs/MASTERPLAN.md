@@ -89,6 +89,8 @@ Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung
 
 **PLANWERT:** 10 / 30 / 50 / 100 Websites als unverbindliche Teststufen (Technik, Modelle, Branchen, Wirtschaftlichkeit). Weder Gesamtumfang noch Ausgaben freigegeben. Höhere Testbudgets sind **UNBESTÄTIGTE VORSCHLÄGE** — keine Testfreigabe aus diesem Stand.
 
+Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-und-reihenfolge) reichen von kostenfreien Prüfungen und Simulationen über gezielte Modell- und Skillvergleiche zu drei fiktiven Projekten, bei Bedarf insgesamt zehn und optional insgesamt 30, 50 oder 100 Websites. Vergleichbare Projekte werden einmal mitgezählt. Bei drei geeigneten Projekten fehlen für die Zehnerstufe noch sieben, bei zwei geeigneten noch acht. Wiederholungen erhöhen die Zahl nicht. Jede Erweiterung erfordert eine eigene Entscheidung. Kein automatischer Teststart oder Wechsel in die Produktion.
+
 **Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). **Aus P5:** Fair-Use-Zahlen, Post-Order-Runden, Ruhe-Fristen, Treuestaffel Redesign — **Planwerte**, Kalibrierung P7B. Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
 
 **Aus P7A.12 beschlossene P7B-Vergleiche (noch nicht gestartet):** MIA-Beratung mit unterschiedlichen Modellklassen und mit/ohne relevante Skills ([P7A.12.1](concept/P7A-Evaluierung.md#p7a121--mia)); gemeinsame vs. getrennte kreative Ausarbeitung der drei Richtungen ([P7A.12.2](concept/P7A-Evaluierung.md#p7a122--art-director)); Content-Funktion mit vs. ohne eigene Rolle ([P7A.12.3](concept/P7A-Evaluierung.md#p7a123--content-funktion), [OQ-24](OPEN-QUESTIONS.md)).
@@ -130,7 +132,7 @@ Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](c
 
 **Aus P7A.12.6 (beschlossen, Konzept):** Im **AI Center** — **KI-Teams & Agenten → Playbooks**: aktuell produktiver Ablauf in voller fachlicher Tiefe (Schritte aufklappbar); **Aufträge → Details**: tatsächliche Ausführung je Auftrag inkl. Playbook-Version, genutzte Skills/Modelle/Werkzeuge, ausgelassene oder blockierte Schritte mit Grund. Navigation/Gestaltung **OFFEN** ([P4B.14](concept/P4B-Skills.md#p4b14--ai-center-im-master-admin), [DEC-P7A-12-006](decisions/REGISTER.md#dec-p7a-12-006), [HILFE.md](admin/HILFE.md)).
 
-**Aus P7A.14 (beschlossen, Konzept):** **Empfohlene Tests** im Test Studio (freiwillig, fünf Stufen, Anrechnung 3+7), persönliche Stilberatung MIA, Testkandidaten je Rolle — UI **P10**, Ausführung **P7B** ([P7A.14](concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung)).
+**Aus P7A.14 (beschlossen, Konzept):** **Empfohlene Tests** im Test Studio (freiwillig, fünf Stufen, einmalige Anrechnung vergleichbarer Projekte), persönliche Stilberatung MIA, Testkandidaten je Rolle — UI **P10**, Ausführung **P7B** ([P7A.14](concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung)).
 
 **Aus P7A.13.4/13.5 (beschlossen, Konzept):** Zusätzlich geplant: **Versionen und Updates** (aktive Fassung, Unterschiede, betroffene laufende Aufträge, Historie, sichere Rückkehr) sowie **Ausfall/Wiederaufnahme** (Fehler, Versuche, Kostenstatus, Sperrgrund, nächster zulässiger Schritt) — verknüpft mit Test Studio, Qualität und Aktivitätsprotokoll ([P7A.13.4](concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme), [DEC-P7A-13-004](decisions/REGISTER.md#dec-p7a-13-004) / **005**, [HILFE.md](admin/HILFE.md)).
 
@@ -139,6 +141,8 @@ Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach 
 ## P13 · Wirtschaftlichkeit (Planung)
 
 **Status:** Planung — **keine** pauschale Hochrechnung aus diesem Stand.
+
+Bei den [drei fiktiven Praxistests](concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) sind tatsächliche Testkosten von simulierten Bestellungen zu trennen. Rollen- und Schrittsummen sind Sichten auf dieselben Ausgaben. Die Testprojekte erzeugen weder Umsatz noch gewonnene Kunden.
 
 Nach **P7B**-Messwerten Szenarien und Wachstum betrachten (Mittelwert, Median, Ausreißer); im Betrieb mit Ist-Daten nachschärfen. **P7A.11.1** stellt keine erfundenen Durchschnittskosten oder feste Website-Prognosen bereit. Verweis: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse).
 

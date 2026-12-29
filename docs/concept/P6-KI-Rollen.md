@@ -81,7 +81,7 @@ Master Admin steuert Kampagnen, Zeiträume, empfehlbare Zusatzleistungen, Aktion
 
 Individuelle **Recherche** und **kreative Leitung** mit gezielten Kontrollpunkten. Branche, Markt, Wettbewerber, Zielgruppe, Kundenmaterial und gewünschte Wirkung auswerten.
 
-**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben. Gemeinsame Grenzen aus MIA-Briefing und versioniertem Designprofil ([P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen), [P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung)).
+**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben. Gemeinsame Grenzen aus MIA-Briefing und versioniertem Designprofil ([P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen), [P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung)). Der Art Director ordnet eine gewünschte Stilprobe genau einer Richtung zu.
 
 Gewählter Brief und ausgewählte Bilder bilden die **verbindliche Gestaltungsgrundlage** für Developer und QA. Bei **erheblichen Abweichungen** erneut beteiligen.
 
@@ -124,6 +124,8 @@ Individuelle **responsive** Umsetzung innerhalb freigegebener Technik, Paketgren
 Eigener Prüfungskontext mit Anforderungen, bestätigten Entscheidungen, relevanten Briefs, Bildern und **tatsächlichem Ergebnis**. **Erstbewertung unabhängig** von der Argumentation des Developers.
 
 Technische Selbstprüfung plus **unabhängige Gegenprüfung** gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) und [P4B.8–P4B.9](P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik). Automatisierte Tests **zuerst**; bei Bedarf visuelle und fachliche KI-Prüfung.
+
+Vor der Kundensichtung kontrolliert die unabhängige QA die gemeinsamen Vorgaben und Ausschlüsse in allen drei Entwürfen sowie die Zuordnung einer gewünschten Stilprobe zu genau einem Entwurf. Der [Vergleich der Prüfverfahren](P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung) bleibt freiwillig.
 
 | Ergebnis | Folge |
 | --- | --- |
