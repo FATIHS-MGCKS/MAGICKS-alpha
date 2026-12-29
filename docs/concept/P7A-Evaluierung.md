@@ -513,7 +513,7 @@ Vom Unternehmen bis zur **einzelnen Website** nachvollziehbar: welche Produkte, 
 
 | Ansicht | Inhalt (Planung) |
 | --- | --- |
-| **Dashboard** | Tages-/Monats-/Jahresumsatz, MRR, aktive Websites, Neukunden, Kündigungen/Abwanderung, Akquisekosten/-quote, KI-, Infra- und Betriebskosten, Deckungsbeitrag, Marge, Auffälligkeiten |
+| **Dashboard** | Tages-/Monats-/Jahresumsatz, MRR, aktive Websites, Neukunden, Kündigungen/Abwanderung, Akquisekosten und Abschlussquote, KI-, Infra- und Betriebskosten, Deckungsbeitrag, Marge, Auffälligkeiten |
 | **Separate Seite „Wirtschaftlichkeit & Kosten“** | Zeitfilter, Vergleichszeiträume, Diagramme, Exporte; nach Kunde, Website, Tarif, Produkt, Zusatzleistung; Erlöse, monatliche/kumulierte Beiträge, Kostendeckung, Amortisation; Mehrfach-Websites einzeln und zusammen; Navigation Gesamt → Auftrag → Beleg |
 
 Detailbereiche mindestens: Akquise (MIA, Vorschauen, erfolglose Anfragen); Erstellung (Recherche, Konzept, Bilder, Dev, QA, Korrekturen); KI-Verbrauch (Anbieter, Modell, Agent, Skill, Aufgabe); laufender Betrieb (Hosting, Domains, Speicher, Mail, Zahlungsgebühren, Änderungen, Support — Personal/manuell soweit belastbar oder geschätzt); gemeinsame Infrastruktur, Auslastung, interne Tests; **MAGICKS Insights** separat.
@@ -686,7 +686,7 @@ Kapazitätsentscheidungen: CPU, RAM, Speicher, Warteschlangen, Erstellungsdauer,
 | **PF-P7A-44** · **GEPLANT** | P7A.10.4 | Simulierter Plattform-Mail-Anbieterwechsel → Rechnungsinhalt und Zuordnung korrekt; kein Doppelversand bestätigter Aufträge, keine Doppelrechnung/-belastung; Kundenpostfächer unverändert |
 | **PF-P7A-45** · **GEPLANT** | P7A.11.1 | Zwei Websites gleicher Tarif, unterschiedliche Modell-/Supportkosten → Detail je Website erklärt; bei gleichem Filter stimmen Summen mit Dashboard |
 | **PF-P7A-46** · **GEPLANT** | P7A.11.1 | Gewonnener Kunde mit zwei Websites → Akquisekosten in Gesamtbetrachtung einmal; erfolglose Vorschau separat |
-| **PF-P7A-47** · **GEPLANT** | P7A.11.2 | Fehlversuch + zulässiger Folgeversuch je Auftrag → beide Kosten sichtbar; Kundenleistung zählt einmal |
+| **PF-P7A-47** · **GEPLANT** | P7A.11.2 | Kostenpflichtiger Fehlversuch und zulässiger erfolgreicher Folgeversuch im selben Auftrag → tatsächliche Kosten je Versuch sichtbar, Kundenleistung zählt einmal |
 | **PF-P7A-48** · **GEPLANT** | P7A.11.2 | Reservierung + verspätete Doppelmeldung → bis Klärung offen; nach Abgleich Betrag einmal; ohne Promptkopie |
 | **PF-P7A-49** · **GEPLANT** | P7A.11.3 | Beispiel 60 € Server → 15 € + 45 € Umlage auf zwei Websites erkennbar; Summe 60 € |
 | **PF-P7A-50** · **GEPLANT** | P7A.11.3 | Testlauf zeigt KI-Kosten; Gateway-Aufruf in Gesamtsumme einmal; fehlender Wert = unbekannt |

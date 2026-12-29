@@ -264,7 +264,7 @@ Zielmarge und Kontingente gelten **gemeinsam pro Website**. Schwellen: unter 70 
 
 Alle Budgetarten und Schwellen im Master Admin **versioniert** konfigurierbar (Tarif, Anbieter, Modell, Agent, Projekt, Interessent, Einzelauftrag, Tag, Monat, Beratung, Vorschau, Bilder, Änderungen, Warnungen, Wiederholungen, Zielmargen). Regelbasierte Verarbeitung und Wiederverwendung bevorzugen. Kein zusätzliches Finanzsystem.
 
-**Auswertungstiefe:** Gateway-Messung und hybride Kostenzuordnung — [P7A.11](concept/P7A-Evaluierung.md#p7a11--infrastruktur--und-betriebskosten), [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) ff.
+**Auswertungstiefe:** Gateway-Messung und hybride Kostenzuordnung — [P7A.11](../concept/P7A-Evaluierung.md#p7a11--infrastruktur--und-betriebskosten), [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) ff.
 
 **Erstellungsbudgets (Reihenfolge ONE / BUSINESS / PRO):**
 
