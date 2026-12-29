@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** beschlossen; **P7A.10** beschlossen **2026-12-28**; P7A.11–14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** und **P7A.10** beschlossen; **P7A.11** beschlossen **2026-12-29**; P7A.12–14 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22** und **P7A.10** beschlossen (28.12.2026), nächster Punkt **P7A.11**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen (bis 29.12.2026), nächster Punkt **P7A.12**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -1974,6 +1974,70 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | P4.12; P4B.11; P8/P9 später |
 | **Offene Details** | Verteilung Backend/statische Seite |
 | **Quelle** | [P7A.10.4](../concept/P7A-Evaluierung.md#p7a104--wartbarkeit) |
+
+## DEC-P7A-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — hybride Kostenerfassung und Wirtschaftlichkeitsanalyse (direkt + zentral + gekennzeichnete Umlage); keine Doppelzählung wirtschaftlicher Vorgänge |
+| **Datum** | 2026-12-29 (P7A.11.1) |
+| **Geltungsbereich** | Unternehmen bis Einzelwebsite; Master-Admin-Auswertung (**P10** Planung) |
+| **Grund** | KI- und Infrastrukturkosten sichtbar; unterschiedliche Website-Ergebnisse im gleichen Tarif erklärbar |
+| **Konsequenz** | Dashboard + separate Seite „Wirtschaftlichkeit & Kosten“; P2.3/P2.10/P7.9 unverändert; Hochrechnung **zurückgestellt** (P7B/P13); PF-P7A-45/46 **GEPLANT** |
+| **Relevante Alternativen** | Vollkostenrechnung / zweite Finanzplattform — **verworfen** |
+| **Abgrenzungen** | P11 Abrechnung; P13 Szenarien später |
+| **Offene Details** | MRR vs. Umsatz vs. Zahlungseingang; KPI-Definitionen mit P10/P11/P13 |
+| **Quelle** | [P7A.11.1](../concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse) |
+
+## DEC-P7A-11-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-11-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Kosten **je KI-Aufruf** (technischer Versuch) über Gateway; zusätzlich je erfolgreicher Aufgabe gemäß P7.10 |
+| **Datum** | 2026-12-29 (P7A.11.2) |
+| **Geltungsbereich** | Produktive, Akquise- und Testaufrufe |
+| **Grund** | Fehlversuche und Wiederholungen sichtbar ohne Doppelbelastung des Kunden |
+| **Konsequenz** | Reservierung≠Verbrauch; Doppelmeldungen ohne Kostenerhöhung; nur Metadaten für Kostenanalyse; Audit 02; PF-P7A-47/48 **GEPLANT** |
+| **Relevante Alternativen** | Prompt-Speicherung für Auswertung — **verworfen** |
+| **Abgrenzungen** | P0B.13; P7.7–10; P7A.9.20 |
+| **Offene Details** | Fehlende Messwerte in Auswertung |
+| **Quelle** | [P7A.11.2](../concept/P7A-Evaluierung.md#p7a112--kosten-je-ki-aufruf) |
+
+## DEC-P7A-11-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-11-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Verbrauch und Kosten **je Werkzeug** mit wenigen Messgrößen zum Start |
+| **Datum** | 2026-12-29 (P7A.11.3) |
+| **Geltungsbereich** | QA, Bilder, Analytics, SEO, Tests, Mail, Developer-Umgebungen |
+| **Grund** | Nutzung erklären ohne Doppelzählung von Gateway-KI |
+| **Konsequenz** | Illustrationstabelle; keine Beschaffungsfreigabe; Umlage wenn nötig; PF-P7A-49/50 **GEPLANT** |
+| **Relevante Alternativen** | Sekundengenaue Gesamtabrechnung — **zurückgestellt** |
+| **Abgrenzungen** | P7A.11.2 Gateway; Resend Vormerkung P9 |
+| **Offene Details** | Detailtiefe je Werkzeug bei Bedarf |
+| **Quelle** | [P7A.11.3](../concept/P7A-Evaluierung.md#p7a113--verbrauch-und-kosten-je-werkzeug) |
+
+## DEC-P7A-11-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-11-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Ausbau nur bei technisch/wirtschaftlich begründetem Engpass; **Owner-Freigabe** jede Kapazitätserweiterung |
+| **Datum** | 2026-12-29 (P7A.11.4) |
+| **Geltungsbereich** | Infrastruktur, Dev-Slots, Auslastung |
+| **Grund** | Live-Schutz ohne Auto-Scale und ohne Qualitätsabsenkung |
+| **Konsequenz** | Empfehlung im Master Admin; P7A.9.22-Richtung erhalten; keine neuen Schwellen; PF-P7A-51/52 **GEPLANT** |
+| **Relevante Alternativen** | Automatische Buchung/Erweiterung — **verworfen** |
+| **Abgrenzungen** | P8 Cloudflare-Option; OQ-01 Hosting offen |
+| **Offene Details** | Topologie, gemeinsamer Produktiv-VPS |
+| **Quelle** | [P7A.11.4](../concept/P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) |
 
 ---
 

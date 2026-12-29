@@ -48,6 +48,8 @@ Versionshistorie unabhängig von 90-Tage-Wiederherstellung nach Vertragsende (P1
 
 ## P2.3 · Erstellungskosten und laufende Marge
 
+Kostenarten und Margenlogik bleiben maßgeblich; **hybride Zuordnung** und Master-Admin-Auswertung — [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse).
+
 | Je Website | ONE | BUSINESS | PRO |
 | --- | ---: | ---: | ---: |
 | Zielkosten Ersterstellung | 5 € | 10 € | 20 € |
@@ -166,7 +168,7 @@ Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) od
 
 ## P2.10 · Wirtschaftlichkeit und Wachstum
 
-**BESCHLOSSEN:** Im Master Admin einstellbares Amortisationsziel von höchstens **sechs Monaten** für aggressives Wachstum. Weitere Profilvorschläge: zwei Monate (Profitabilität), drei Monate (ausgewogenes Wachstum) sowie frei gewählte Werte. Das Profil allein **autorisiert keine Werbeausgaben**.
+**BESCHLOSSEN:** Im Master Admin einstellbares Amortisationsziel von höchstens **sechs Monaten** für aggressives Wachstum. Auswertungsrahmen Dashboard und Kostenseite — [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse); **Hochrechnung** ohne P7B-Messwerte **zurückgestellt** ([MASTERPLAN](../MASTERPLAN.md#p13--wirtschaftlichkeit-planung)). Weitere Profilvorschläge: zwei Monate (Profitabilität), drei Monate (ausgewogenes Wachstum) sowie frei gewählte Werte. Das Profil allein **autorisiert keine Werbeausgaben**.
 
 ### Belastungsrechnung je Website
 

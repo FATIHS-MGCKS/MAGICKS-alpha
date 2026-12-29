@@ -264,6 +264,8 @@ Zielmarge und Kontingente gelten **gemeinsam pro Website**. Schwellen: unter 70 
 
 Alle Budgetarten und Schwellen im Master Admin **versioniert** konfigurierbar (Tarif, Anbieter, Modell, Agent, Projekt, Interessent, Einzelauftrag, Tag, Monat, Beratung, Vorschau, Bilder, Änderungen, Warnungen, Wiederholungen, Zielmargen). Regelbasierte Verarbeitung und Wiederverwendung bevorzugen. Kein zusätzliches Finanzsystem.
 
+**Auswertungstiefe:** Gateway-Messung und hybride Kostenzuordnung — [P7A.11](../concept/P7A-Evaluierung.md#p7a11--infrastruktur--und-betriebskosten), [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) ff.
+
 **Erstellungsbudgets (Reihenfolge ONE / BUSINESS / PRO):**
 
 | | ONE | BUSINESS | PRO |
@@ -303,7 +305,7 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung (Snapshot **2026-12-28**, `MAGICKS_P7A_10_CHECKPOINT`). **P7A.9.1–9.22** und **P7A.10** beschlossen. **Nächster Gesprächspunkt nach Freigabe:** **P7A.11** — [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B**/Implementierung nicht automatisch starten.
+**Status:** zur Owner-Prüfung (Snapshot **2026-12-29**, `MAGICKS_P7A_11_CHECKPOINT`). **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen. **Nächster Gesprächspunkt nach Freigabe:** **P7A.12** — [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B**/Implementierung nicht automatisch starten.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
