@@ -25,7 +25,8 @@ Dieses Kapitel bündelt P4.1–P4.13 inkl. **P4.3.1** und **P4.7.1**. Technische
 - **Classic, Creative, Signature** und **„Überrasch mich“** als delegierte Stilwahl — **paketübergreifend**
 - **Drei** individuelle Bildkonzepte (nicht vier bei „Überrasch mich“ — keine vierte Gratisvariante)
 - Gleiche Art Direction und strukturierte Designvorgaben für Bild und spätere Entwicklung; anschließend visuell vergleichen
-- Modelle und Skills: **OFFEN** (P4B/P7)
+- Modelle und Skills: Kandidatenauswahl und Testplan **beschlossen** in [P7A.14](P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung); produktive Freigabe erst **P7B**
+- **Stilberatung:** freiwillige individuelle Beratung durch MIA vor Bilderstellung ([P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung), [P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen))
 
 ## P4.3 · Wirtschaftlichkeit und Standardisierung
 

@@ -124,7 +124,7 @@ Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill
 
 Individuelle Art Direction mit verbindlicher Methodik. **Keine** abschließende Liste **fester Designstile**, **keine** Standard-Branchenvorlagen, **keine** verpflichtende Komponentenbibliothek ([P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt)).
 
-Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. **Fehlende Produktionsmotive** aus gewählter Vorschau: [P7A.8](P7A-Evaluierung.md#p7a8--design-skills-und-bildproduktion). Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
+Analyse u. a. Branche, Geschäftsmodell, Zielgruppe, Psychologie, Positionierung, Wettbewerb, Kultur, Markenidentität, Region, Wirkung, Conversion, Bildsprache, Kundenmedien → **drei** eigenständige, unterscheidbare Designrichtungen (nicht nur Farbvarianten). Optional **getrennte kreative Kontexte** je Richtung ([P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung)); Stilwünsche über MIA ins Designprofil. Berücksichtigung Desktop/Mobile, Animation, Hierarchie, SEO/GEO-Grundausstattung, P4-Bildakquise, technische Wiederverwendung. **Fehlende Produktionsmotive** aus gewählter Vorschau: [P7A.8](P7A-Evaluierung.md#p7a8--design-skills-und-bildproduktion). Skill-/Prompt-/Modellkombination: **P7B** — keine vorzeitige Anbieterfestlegung.
 
 ---
 
@@ -216,7 +216,7 @@ Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktio
 
 **BESCHLOSSEN** · **Variante C** · Marktstart **vorgesehen** · Detailplanung **P7B** ([DEC-P4B-12-001](../decisions/REGISTER.md#dec-p4b-12-001))
 
-Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). Vollständige Customer Journey simulierbar; Teilbereiche separat testbar. Dieselbe **fachliche** Anwendungslogik wie Produkt — **keine** zweite Plattform. Backend erkennt und **isoliert** Testkontext (nicht nur clientseitig). Reale KI und kostenpflichtige Generierung nur mit **freigegebenem Testbudget** — **keine Freigabe durch diesen Doku-PR**.
+Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). Abschnitt **„Empfohlene Tests“** ([P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen)): alle Kandidaten dauerhaft auffindbar, **freiwillig** — Verschieben/Überspringen ohne Auftragsblockade ([DEC-P7A-14-014](../decisions/REGISTER.md#dec-p7a-14-014)). Vollständige Customer Journey simulierbar; Teilbereiche separat testbar. Dieselbe **fachliche** Anwendungslogik wie Produkt — **keine** zweite Plattform. Backend erkennt und **isoliert** Testkontext (nicht nur clientseitig). Reale KI und kostenpflichtige Generierung nur mit **freigegebenem Testbudget** — **keine Freigabe durch diesen Doku-PR**.
 
 **Testarten:** Gesamtdurchlauf, MIA, Art Direction, Bildvorschau, Erstellung, Änderungen, QA, Konfigurationsvergleich. **Testdaten:** fiktiv, selbst eingegeben, ausdrücklich erlaubt, wiederverwendbare Szenarien.
 
@@ -284,7 +284,7 @@ MAGICKS erfasst relevante Qualitäts- und Leistungskennzahlen automatisch (mögl
 | **1 Übersicht** | Status, aktive Aufträge, Kosten, Warnungen, Kennzahlen |
 | **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, **Playbooks (produktiv, vollständiger Ablauf, aufklappbare Schritte)**, Modelle, Rechte, Versionen — **Read-only** ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration), [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)) |
 | **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; **Playbook-Version und chronologische Schritte** (tatsächliche Skills/Modelle/Werkzeuge, ausgelassen/blockiert mit Grund); Fortschritt; Kosten; Korrekturen; Eskalation; **Ausfall/Wiederaufnahme** ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P7A.13.5](P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme)) |
-| **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite |
+| **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite inkl. **Empfohlene Tests** ([P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen)) |
 | **5 Qualität & Optimierung** | Kennzahlen, Fehler, Trends, Vorschläge, Versionsvergleiche |
 | **6 Kosten & Budgets** | Verbrauch, Grenzen, Ziel/Max, Verteilung, Testbudgets, Wirtschaftlichkeit |
 | **7 Aktivitätsprotokoll** | Agentenaktionen, Fehler, Eskalation, Versionen, Admin-Eingriffe — [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) wiederverwenden, **keine** zweite Audit-Infrastruktur |

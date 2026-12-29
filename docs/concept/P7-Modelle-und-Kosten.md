@@ -218,6 +218,8 @@ Fehlerhafte Anbieter zeitweise **sperren**. Bei erschöpftem Guthaben sperren un
 
 Nur **freigegebene Ersatzwege** (Modelle/Anbieter) nach erneuter Budget- und Datenprüfung — andernfalls sicher **pausieren**. Ergebnisse erhalten, zentral eskalieren, selektiv wiederanlaufen; Kunden bei relevanter Verzögerung informieren. [P6](P6-KI-Rollen.md)-Mechanismen wiederverwenden.
 
+**P7B-Vorbereitung (Planung):** [P7A.14.12](P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit) sieht zuerst **Simulation** der sechs Gateway-Fälle **ohne** kostenpflichtige Aufrufe vor; reale Modelltests und Budgetfreigabe bleiben **gesondert**. Simulation und tatsächlicher Anbieternachweis getrennt darstellen ([DEC-P7A-14-012](../decisions/REGISTER.md#dec-p7a-14-012)).
+
 **Websites, Formulare, Portal und reguläre Selbstbedienung** bleiben **KI-unabhängig**.
 
 ---

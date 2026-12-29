@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.13** beschlossen **2026-12-29**; P7A.14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.14** beschlossen **2026-12-29**; P7A fachlich abgeschlossen) · P7B nicht gestartet · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.13** beschlossen (bis 29.12.2026), nächster Punkt **P7A.14**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (bis 29.12.2026); **P7B** nach gesondertem Auftrag; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -2249,7 +2249,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-29 (P7A.13.6) |
 | **Geltungsbereich** | Inventar, Integrationsplanung |
 | **Grund** | Einheitliche Lesart ohne zweite Lizenzliste; keine pauschale Produktivfreigabe |
-| **Konsequenz** | [Einordnungstabelle](../concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136); PF-P7A-79/80 **GEPLANT**; P7A.14 offen |
+| **Konsequenz** | [Einordnungstabelle](../concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136); PF-P7A-79/80 **GEPLANT**; Testkandidaten → [P7A.14](../concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) |
 | **Relevante Alternativen** | 54 Einzelbeschlüsse — **nicht** beschlossen |
 | **Abgrenzungen** | OQ-18; Lizenzfarben unverändert |
 | **Offene Details** | Vertiefte Planung nur für relevante Bestandteile |
@@ -2257,6 +2257,245 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 ---
 
+
+## DEC-P7A-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Prioritäten MIA zuerst, konkrete Entscheidungsfrage je kostenpflichtiger Prüfung** |
+| **Datum** | 2026-12-29 (P7A.14.1) |
+| **Geltungsbereich** | Evaluierung, Test Studio |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.1](../concept/P7A-Evaluierung.md#p7a141--priorisierung); PF-P7A-81/82 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.1](../concept/P7A-Evaluierung.md#p7a141--priorisierung) |
+
+---
+## DEC-P7A-14-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — paarweise blind M1/M2, M3/M4; identische Faktenbasis** |
+| **Datum** | 2026-12-29 (P7A.14.2) |
+| **Geltungsbereich** | MIA, Akquise |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.2](../concept/P7A-Evaluierung.md#p7a142--mia); PF-P7A-83/84 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.2](../concept/P7A-Evaluierung.md#p7a142--mia) |
+
+---
+## DEC-P7A-14-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — R1–R3 vergleichen, R4 bedingt** |
+| **Datum** | 2026-12-29 (P7A.14.3) |
+| **Geltungsbereich** | Art Director, Recherche |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.3](../concept/P7A-Evaluierung.md#p7a143--unternehmens--und-branchenrecherche); PF-P7A-85/86 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.3](../concept/P7A-Evaluierung.md#p7a143--unternehmens--und-branchenrecherche) |
+
+---
+## DEC-P7A-14-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — zwölf Bilder Runde 1 blind** |
+| **Datum** | 2026-12-29 (P7A.14.4) |
+| **Geltungsbereich** | Art Director |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.4](../concept/P7A-Evaluierung.md#p7a144--art-direction); PF-P7A-87/88 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.4](../concept/P7A-Evaluierung.md#p7a144--art-direction) |
+
+---
+## DEC-P7A-14-005
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-005 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — A/B Kontexte; MIA-Stilberatung freiwillig** |
+| **Datum** | 2026-12-29 (P7A.14.5) |
+| **Geltungsbereich** | MIA, Art Director, Designprofil |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.5](../concept/P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung); PF-P7A-89–92 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.5](../concept/P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung) |
+
+---
+## DEC-P7A-14-006
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-006 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Content-Fähigkeit immer** |
+| **Datum** | 2026-12-29 (P7A.14.6) |
+| **Geltungsbereich** | Content, Art Director |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.6](../concept/P7A-Evaluierung.md#p7a146--content-specialist); PF-P7A-93/94 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.6](../concept/P7A-Evaluierung.md#p7a146--content-specialist) |
+
+---
+## DEC-P7A-14-007
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-007 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — A/B/C dann Modellvergleich** |
+| **Datum** | 2026-12-29 (P7A.14.7) |
+| **Geltungsbereich** | Bildproduktion |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.7](../concept/P7A-Evaluierung.md#p7a147--bildgenerierung); PF-P7A-95/96 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.7](../concept/P7A-Evaluierung.md#p7a147--bildgenerierung) |
+
+---
+## DEC-P7A-14-008
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-008 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — sechs vs. 18 Ansichten** |
+| **Datum** | 2026-12-29 (P7A.14.8) |
+| **Geltungsbereich** | Vorschau P4.7.1 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.8](../concept/P7A-Evaluierung.md#p7a148--website-vorschau); PF-P7A-97/98 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.8](../concept/P7A-Evaluierung.md#p7a148--website-vorschau) |
+
+---
+## DEC-P7A-14-009
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-009 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Premium bei anspruchsvoller Erstumsetzung** |
+| **Datum** | 2026-12-29 (P7A.14.9) |
+| **Geltungsbereich** | Developer, P7A.9.22 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.9](../concept/P7A-Evaluierung.md#p7a149--website-developer); PF-P7A-99/100 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.9](../concept/P7A-Evaluierung.md#p7a149--website-developer) |
+
+---
+## DEC-P7A-14-010
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-010 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — risikogerecht, kein Zweitanbieter-Zwang** |
+| **Datum** | 2026-12-29 (P7A.14.10) |
+| **Geltungsbereich** | QA P6.9 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.10](../concept/P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung); PF-P7A-101/102 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.10](../concept/P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung) |
+
+---
+## DEC-P7A-14-011
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-011 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Gegenprüfung Premium** |
+| **Datum** | 2026-12-29 (P7A.14.11) |
+| **Geltungsbereich** | Sprachen P7A.9.18 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.11](../concept/P7A-Evaluierung.md#p7a1411--übersetzung); PF-P7A-103/104 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.11](../concept/P7A-Evaluierung.md#p7a1411--übersetzung) |
+
+---
+## DEC-P7A-14-012
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-012 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — sechs Fälle zuerst simulieren** |
+| **Datum** | 2026-12-29 (P7A.14.12) |
+| **Geltungsbereich** | Gateway P7.18 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.12](../concept/P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit); PF-P7A-105/106 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.12](../concept/P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit) |
+
+---
+## DEC-P7A-14-013
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-013 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Handwerk, Vermietung, Hotel fiktiv** |
+| **Datum** | 2026-12-29 (P7A.14.13) |
+| **Geltungsbereich** | Test Studio |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.13](../concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests); PF-P7A-107/108 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.13](../concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) |
+
+---
+## DEC-P7A-14-014
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-014 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C — Empfehlungen, 3+7 Anrechnung** |
+| **Datum** | 2026-12-29 (P7A.14.14) |
+| **Geltungsbereich** | Test Studio, P13 |
+| **Grund** | Kandidatenauswahl und Testplanung für P7B ohne Produktivfreigabe |
+| **Konsequenz** | [P7A.14.14](../concept/P7A-Evaluierung.md#p7a1414--testumfang-und-reihenfolge); PF-P7A-109/110 **GEPLANT** |
+| **Relevante Alternativen** | Abweichende Reihenfolgen oder Pflichttests — **verworfen** |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte, UI-Felder, Schwellen → P7B/P10 |
+| **Quelle** | [P7A.14.14](../concept/P7A-Evaluierung.md#p7a1414--testumfang-und-reihenfolge) |
+
+---
 ## Pflege
 
 Neue Beschlüsse: neue `DEC-…` ID, Datum, Quelle, ggf. `Ersetzt`-Verweis. Agenten ändern BESCHLOSSEN nur mit Owner-Auftrag ([AGENTS.md](../../AGENTS.md)).

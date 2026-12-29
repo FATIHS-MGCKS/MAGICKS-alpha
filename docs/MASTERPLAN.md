@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · P7A (**P7A.9.1–9.22**, **P7A.10**–**P7A.13** beschlossen) · **2026-12-29** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** (**P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen) · **2026-12-29** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -18,8 +18,8 @@
 | **P6** | KI-Rollen, Governance, Briefs, Not-Aus | **P6.1–P6.20** inkl. **P6.19.1** fachlich beschlossen; Umsetzung **OFFEN** |
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
-| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.13** beschlossen; **P7A.14** offen |
-| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach P7A** |
+| **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
+| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach** Owner-Freigabe P7A.14 und **gesondertem Auftrag** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7A.14** — Kandidaten für P7B-Tests auswählen (nach Owner-Prüfung dieses Stands)
-**Nicht automatisch starten:** P7A.14, **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** **P7B-Planung** (nach Owner-Prüfung und Merge von P7A.14)
+**Nicht automatisch starten:** **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
 
 ## Dokumentenindex
 
@@ -49,7 +49,7 @@
 | [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
 | [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
-| [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22 Teilfragen), P7A.10–P7A.13, Inventar 01–53 plus Z mit Übernahmestrategie und Prüfstatus, PF-P7A |
+| [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -58,9 +58,9 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (29.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10**–**P7A.13** **beschlossen** — u. a. [DEC-P7A-13-001](decisions/REGISTER.md#dec-p7a-13-001) … **DEC-P7A-13-006** (Übernahme/Integration, Inventar-Einordnung); Audit 01–04 erhalten. **P7A.14** und **P7B** ungestartet.
+**Fortschritt (29.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10**–**P7A.14** **beschlossen** — u. a. [DEC-P7A-14-001](decisions/REGISTER.md#dec-p7a-14-001) … **DEC-P7A-14-014** (Testkandidaten, fünf freiwillige Stufen, drei Praxistests); Audit 01–04 erhalten. **P7A** Planung fachlich **abgeschlossen**. **P7B** ungestartet.
 
-**Nächster Gesprächspunkt:** **P7A.14** — nicht automatisch starten.
+**Nächster Gesprächspunkt:** **P7B-Planung** — gesonderter Auftrag.
 
 ## MAGICKS Insights (Planungsworkstream)
 
@@ -129,6 +129,8 @@ Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](c
 **Aus P7A.11.1 (beschlossen, Konzept):** Zwei geplante Auswertungsansichten im Master Admin — ein **Dashboard** (Kurzüberblick Umsatz, MRR, Websites, Akquise, KI-, Infra- und Betriebskosten, Marge) und eine **separate Seite „Wirtschaftlichkeit & Kosten“** mit Filtern, Vergleichen, Diagrammen, Exporten und Navigation bis zum Einzelbeleg. Kennzahlendefinitionen mit **P11** und **P13** abstimmen. Details: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse), [DEC-P7A-11-001](decisions/REGISTER.md#dec-p7a-11-001).
 
 **Aus P7A.12.6 (beschlossen, Konzept):** Im **AI Center** — **KI-Teams & Agenten → Playbooks**: aktuell produktiver Ablauf in voller fachlicher Tiefe (Schritte aufklappbar); **Aufträge → Details**: tatsächliche Ausführung je Auftrag inkl. Playbook-Version, genutzte Skills/Modelle/Werkzeuge, ausgelassene oder blockierte Schritte mit Grund. Navigation/Gestaltung **OFFEN** ([P4B.14](concept/P4B-Skills.md#p4b14--ai-center-im-master-admin), [DEC-P7A-12-006](decisions/REGISTER.md#dec-p7a-12-006), [HILFE.md](admin/HILFE.md)).
+
+**Aus P7A.14 (beschlossen, Konzept):** **Empfohlene Tests** im Test Studio (freiwillig, fünf Stufen, Anrechnung 3+7), persönliche Stilberatung MIA, Testkandidaten je Rolle — UI **P10**, Ausführung **P7B** ([P7A.14](concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung)).
 
 **Aus P7A.13.4/13.5 (beschlossen, Konzept):** Zusätzlich geplant: **Versionen und Updates** (aktive Fassung, Unterschiede, betroffene laufende Aufträge, Historie, sichere Rückkehr) sowie **Ausfall/Wiederaufnahme** (Fehler, Versuche, Kostenstatus, Sperrgrund, nächster zulässiger Schritt) — verknüpft mit Test Studio, Qualität und Aktivitätsprotokoll ([P7A.13.4](concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme), [DEC-P7A-13-004](decisions/REGISTER.md#dec-p7a-13-004) / **005**, [HILFE.md](admin/HILFE.md)).
 

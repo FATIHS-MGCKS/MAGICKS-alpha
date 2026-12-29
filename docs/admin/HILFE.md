@@ -258,6 +258,18 @@ Fachquelle: [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-u
 
 **Zu einem konkreten Auftrag:** Unter **Aufträge → Auftragsdetails** den **tatsächlichen Verlauf** — verwendete Playbook-Version, chronologische Schritte, wirklich eingesetzte Skills und Modelle, Dauer, Kostenstatus, QA, Korrekturen. Ausgelassene, wartende oder blockierte Schritte mit **nachvollziehbarem Grund** (z. B. fehlende Kundenbestätigung, Budgetgrenze, QA-Sperre). Beide Ansichten sollen **leicht verknüpft** sein. **Lesen** ja — **Bearbeiten** von Playbooks, Skills oder Rollen in der UI **nein** (nur Cursor/Git/PR). Keine API-Schlüssel oder fremde Kundendaten in dieser Sicht.
 
+### Empfohlene Tests (P7A.14, geplant)
+
+Fachquelle: [P7A.14](../concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) · Test Studio [P4B.12](../concept/P4B-Skills.md#p4b12--magicks-test-studio).
+
+Unter **AI Center → Test Studio → Empfohlene Tests** sehen Sie **vor** dem ersten Lauf alle geplanten Vergleiche und Praxistests — **freiwillig**, verschiebbar und überspringbar (**Überspringen ≠ bestanden**). Filter wie „Offen“, „Für später“, „Übersprungen“ sind vorgesehen. Pflichtprüfungen für echte Freigaben (QA, Browser, Übersetzung) bleiben **unabhängig** davon verbindlich.
+
+**Beispiel — offene Empfehlung:** Ein MIA-Vergleich M1–M4 wartet auf Ihre **persönliche Bewertung**. Automatische Befunde und Bewertung sind **getrennt**. Sie können den Eintrag auf „Für später“ legen — ein Kundenauftrag mit gültigen Freigaben wird dadurch **nicht** blockiert.
+
+**Beispiel — drei von zehn Praxistests:** Drei fiktive Projekte (Handwerk, Vermietung, Hotel) zählen **einmal** auf die Zielstufe „10 vergleichbare Websites“; es fehlen noch **sieben** weitere **eignende** Fälle — keine automatische Aufstockung, keine erfundenen Kosten.
+
+**Beispiel — Simulation vs. echter Lauf:** Gateway-Ausfälle werden zuerst **simuliert** (ohne kostenpflichtige API). Ein späterer **echter** Modelltest erscheint getrennt und nur nach **expliziter Testbudget-Freigabe**. Testkosten sind vom Kundenverbrauch getrennt; MAGICKS-Fehler gehen nicht zulasten des Kunden.
+
 ### Versionen, Updates und Ausfälle (P7A.13.4 / P7A.13.5, geplant)
 
 Fachquellen: [P7A.13.4](../concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](../concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme).

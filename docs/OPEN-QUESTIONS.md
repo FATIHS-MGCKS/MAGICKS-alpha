@@ -1,12 +1,12 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** (**P7A.9.1–9.22**, **P7A.10**–**P7A.13** beschlossen; **P7A.14** und **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-29** (`MAGICKS_P7A_13_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** (**P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen; **P7B nicht gestartet**; Insights-Workstream **OFFEN**) · Snapshot **2026-12-29** (`MAGICKS_P7A_14_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
 ## P7A · Fortschritt
 
-**P7A.9** (22 Teilfragen) ist fachlich **abgeschlossen** — Register [DEC-P7A-9-1-001](decisions/REGISTER.md#dec-p7a-9-1-001) … [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001). **P7A.10** — [DEC-P7A-10-001](decisions/REGISTER.md#dec-p7a-10-001) … **004**. **P7A.11** — [DEC-P7A-11-001](decisions/REGISTER.md#dec-p7a-11-001) … [DEC-P7A-11-004](decisions/REGISTER.md#dec-p7a-11-004). **P7A.12** — [DEC-P7A-12-001](decisions/REGISTER.md#dec-p7a-12-001) … **006**. **P7A.13** — [DEC-P7A-13-001](decisions/REGISTER.md#dec-p7a-13-001) … [DEC-P7A-13-006](decisions/REGISTER.md#dec-p7a-13-006), Fachkapitel [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) inkl. [Inventar-Einordnung](concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136). **Nächster Gesprächspunkt:** **P7A.14** (nicht automatisch starten).
+**P7A.9** (22 Teilfragen) ist fachlich **abgeschlossen** — Register [DEC-P7A-9-1-001](decisions/REGISTER.md#dec-p7a-9-1-001) … [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001). **P7A.10** — [DEC-P7A-10-001](decisions/REGISTER.md#dec-p7a-10-001) … **004**. **P7A.11** — [DEC-P7A-11-001](decisions/REGISTER.md#dec-p7a-11-001) … [DEC-P7A-11-004](decisions/REGISTER.md#dec-p7a-11-004). **P7A.12** — [DEC-P7A-12-001](decisions/REGISTER.md#dec-p7a-12-001) … **006**. **P7A.13** — [DEC-P7A-13-001](decisions/REGISTER.md#dec-p7a-13-001) … **006**. **P7A.14** — [DEC-P7A-14-001](decisions/REGISTER.md#dec-p7a-14-001) … [DEC-P7A-14-014](decisions/REGISTER.md#dec-p7a-14-014), Fachkapitel [P7A.14](concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung). **Nächster Gesprächspunkt:** **P7B-Planung** (gesonderter Auftrag).
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
