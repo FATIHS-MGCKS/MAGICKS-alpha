@@ -49,7 +49,7 @@
 | [concept/P5-Aenderungen.md](concept/P5-Aenderungen.md) | P5.1–P5.20 inkl. Prüffälle PF-P5 |
 | [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
-| [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22 Teilfragen), Inventar 01–53+Z, PF-P7A |
+| [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22 Teilfragen), P7A.10–P7A.13, Inventar 01–53 plus Z mit Übernahmestrategie und Prüfstatus, PF-P7A |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |

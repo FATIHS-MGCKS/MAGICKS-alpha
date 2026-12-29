@@ -709,7 +709,7 @@ Beispiel Taste ([P7A.9.6](#p7a96--leitidee-und-gestaltungsstil), [P7A.12](#p7a12
 
 Kurzbeschreibung zuerst, dann nur erforderliche zulässige Inhalte. Skill verleiht **keine** Rechte; Grenzen aus [P7A.12](#p7a12--fähigkeiten-den-rollen-und-playbooks-zuordnen). Taste **2.6** bevorzugter Ausgang mit fünf MAGICKS-Vorgaben und T1–T4-Vergleich. [OQ-24](../OPEN-QUESTIONS.md) (fünfte Rolle) offen.
 
-[P4B.3](P4B-Skills.md#p4b3--externe-skills), [P4B.4](P4B-Skills.md#p4b4--native-extended-und-custom) gelten. Original möglichst unverändert prüfen; Native/Extended/Custom je Aufgabe; eigene Ergänzungen **ohne** Fork. **Keine** pauschale Anpassungspflicht. Herkunft, Version, Lizenz, Nutzung, Sicherheit, Datenschutz, Qualität, Wirtschaftlichkeit am Einsatz prüfen. **Kein** Abruf/Kopie externer Inhalte in diesem PR.
+[P4B.3](P4B-Skills.md#p4b3--externe-skills), [P4B.4](P4B-Skills.md#p4b4--eigene-und-erweiterte-skills) gelten. Original möglichst unverändert prüfen; Native/Extended/Custom je Aufgabe; eigene Ergänzungen erfordern keinen eigenen Fork. Geringerer Pflegeaufwand und Tokenverbrauch bleiben bis zum Nachweis Ziele. **Keine** pauschale Anpassungspflicht. Herkunft, Version, Lizenz, Nutzung, Sicherheit, Datenschutz, Qualität, Wirtschaftlichkeit am Einsatz prüfen. **Kein** Abruf/Kopie externer Inhalte in diesem PR.
 
 ### P7A.13.2 · Technische Werkzeuge
 
@@ -729,7 +729,7 @@ Integrationsweg nach Aufgabe, Ressourcenverbrauch und Risiko. Bibliothek kann in
 
 Seltene Aufgaben bei Bedarf starten und beenden — **kein** Server je Werkzeug. Dauerhafte Dienste (z. B. Statistik) nach Fachkonzept. Master Admin: Aufwand/Kosten [P7A.11](#p7a11--infrastruktur--und-betriebskosten). Dieselbe KI-Anfrage **einmal** zählen.
 
-Bevorzugt eigener MAGICKS-VPS (Hostinger) unter Vorbehalt Last/Isolation; ein Dev-Slot Startplanwert; [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) inkl. DB-Verbot für erzeugten Code, getrennte QA/Vorschau. SYNQDRIVE ausgeschlossen. Keine gemeinsamen Produktivlasten. Auslagerung bei Bedarf; Kapazität nur mit Owner-Freigabe. Hosting/Architektur → **P8**, **P9**, **P14**.
+Bevorzugt eigener MAGICKS-VPS (Hostinger) unter Vorbehalt Last/Isolation; ein Dev-Slot Startplanwert; [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) inkl. DB-Verbot für erzeugten Code, unabhängige QA in frischer Umgebung und Vorschau auf einem vom Portal getrennten Web-Ursprung. SYNQDRIVE bleibt ausgeschlossen. Dieser Beschluss gibt den gemeinsamen Betrieb mit Produktivlasten nicht frei. Die Entscheidung bleibt bis zum Last- und Isolationsnachweis offen. Auslagerung bei Bedarf; Kapazität nur mit Owner-Freigabe. Hosting/Architektur → **P8**, **P9**, **P14**.
 
 ### P7A.13.3 · Austauschbare Funktionen
 
@@ -770,12 +770,12 @@ Auswirkung, Abhängigkeiten und Pflichtcharakter steuern Reaktion. Gültige Erge
 | Bildoptimierung aus | Aufbereitung zurückstellen; Unabhängiges fortsetzen; vor Auslieferung nachholen |
 | Zusätzlicher Design-Skill fehlt | Nur bei erfüllbaren Qualitätsanforderungen; Auslassung begründen |
 | Pflicht-Browserprüfung scheitert/aus | Veröffentlichung blockieren bis Nachweis für Fassung |
-| Kritische Übersetzungsprüfung aus | Sprachfassung und abhängige Freigaben sperren; [P7A.9.18](#p7a918--sprachdateien-und-übersetzungsqualität) (max. zwei Korrekturrunden, menschliche Freigaben) |
+| Kritische Übersetzungsprüfung aus | Sprachfassung und abhängige Freigaben sperren; [P7A.9.18](#p7a918--sprachdateien-und-übersetzungsqualität) (höchstens zwei automatische Korrekturrunden, erforderliche menschliche Freigaben). Keine eigenmächtige Teilveröffentlichung. |
 | Bildmodell aus | Ersatzregeln MAGICKS AI Gateway; OpenRouter-Totalausfall → KI-Schritte mit Zwischenstand pausieren |
 
-Kein pauschaler Zweitanbieter/Doppelbetrieb; kein stiller Qualitätsverlust. Begrenzte Versuche [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit). Nur freigegebene Ersatzwege nach Rechte-/Daten-/Budgetprüfung. Keine verdeckten Wiederholungen. Technische Wiederzustellung **keine** weitere Ausgabe. Unklarer Status → sperren, abgleichen, Reservierung erhalten; **keine** kostenpflichtige Wiederholung auf Verdacht. Audit-02-Ausnahme **deaktiviert**; Zahlung/Mail/Veröffentlichung **ausgeschlossen**.
+Kein pauschaler Zweitanbieter/Doppelbetrieb; kein stiller Qualitätsverlust. Begrenzte Versuche [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme), [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit). Nur freigegebene Ersatzwege nach Rechte-/Daten-/Budgetprüfung. Keine automatischen Anbieterwechsel oder verdeckten Wiederholungen. Technische Wiederzustellung **keine** weitere Ausgabe. Unklarer Status → sperren, abgleichen, Reservierung erhalten; **keine** kostenpflichtige Wiederholung auf Verdacht. Audit-02-Ausnahme **deaktiviert**; externe Wirkungen wie Zahlung, Mail und Veröffentlichung sind von dieser Ausnahme immer ausgeschlossen.
 
-Jeder Versuch mit Kostenstatus; Kunde **einmal** angerechnet; keine Extra-Kosten für MAGICKS-Fehler. AI Center: Fehler, Auswirkung, Versuche, Kosten, Ergebnisse, Sperrgrund, nächster Schritt. [P6.13](P6-KI-Rollen.md#p613--handlungsbedarf); Kundeninfo [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit) bei relevanter Verzögerung.
+Jeder Versuch mit Kostenstatus; Kunde **einmal** angerechnet; keine Extra-Kosten für MAGICKS-Fehler. AI Center: Fehler, Auswirkung, Versuche, Kosten, Ergebnisse, Sperrgrund, nächster Schritt. Bei Entscheidungsbedarf oder ausgeschöpften Wegen an zuständige Personen übergeben. Kritische Fälle und vorgeschriebene menschliche Freigaben gemäß [P6.13](P6-KI-Rollen.md#p613--handlungsbedarf) sofort berücksichtigen. Kundeninfo [P7.18](P7-Modelle-und-Kosten.md#p718--ausfallsicherheit) bei relevanter Verzögerung.
 
 ### P7A.13.6 · Einordnung des Inventars
 
@@ -785,9 +785,9 @@ Vollständige Einordnung aller **53** Kandidaten plus **Z**. Nur relevante Besta
 
 **Zwei Fragen je Eintrag:** Wie könnte MAGICKS nutzen? Wie weit ist das geklärt?
 
-- **Übernahmestrategie** ([P4B.4](P4B-Skills.md#p4b4--native-extended-und-custom), [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)): **Native**, **Extended**, **Custom**, **Referenz**; sonst **offen** / **entfällt**.
+- **Übernahmestrategie** ([P4B.4](P4B-Skills.md#p4b4--eigene-und-erweiterte-skills), [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)): **Native**, **Extended**, **Custom**, **Referenz**; sonst **offen** / **entfällt**.
 - **Prüfstatus/Einsatz:** **Prüfkandidat**, **Reserve**, **Verworfen** (mit Grund); Zusätze bevorzugt/bedingt/Vergleich/zurückgestellt/offen. Reserve ≠ automatischer Ersatz. Referenz → keine ausführbare Integration unterstellen.
-- Owner-Beispiele: Sharp/Playwright Native; Taste/Marketing Skills Extended; MAGICKS AI Gateway Custom; DeerFlow/AutoGPT Referenz; GPT Researcher Prüfkandidat; Langfuse Reserve. Reihenfolge [P4B.4](P4B-Skills.md#p4b4--native-extended-und-custom). Zweite Gateway-Schicht verworfen.
+- Owner-Beispiele: Sharp/Playwright Native; Taste/Marketing Skills Extended; MAGICKS AI Gateway Custom; DeerFlow/AutoGPT Referenz; GPT Researcher Prüfkandidat; Langfuse Reserve. Reihenfolge [P4B.4](P4B-Skills.md#p4b4--eigene-und-erweiterte-skills). Zweite Gateway-Schicht verworfen.
 - Tabelle = **Arbeitsfassung** zur Owner-Prüfung; **keine** 54 Einzelbeschlüsse. Native/Extended = vorgesehener Umgang **bei Eignung**. Lizenzvorprüfung 01–53: **40 Grün, 9 Gelb, 1 Orange, 3 Grau, 0 Rot**; **Z** separat. [OQ-18](../OPEN-QUESTIONS.md) offen.
 
 **Außerhalb Inventarnummern:** eigenes Backend, MAGICKS AI Gateway (Custom), OpenRouter (Marktstart), DataForSEO; Hostinger/Docker/gVisor/Daytona [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) ohne neue IDs. Zustellweg einheitlich; pg-boss oder PGMQ je Betriebsumgebung. **P7A.14** Kandidatenauswahl unverändert offen.
@@ -917,6 +917,7 @@ Arbeitsfassung zur Owner-Prüfung — ergänzt die [Inventartabelle](#inventar-d
 | 52 | Anthropic frontend-design | Offen | Prüfkandidat T3 für Gestaltung, jeweils nur eine Zusatzanleitung im Vergleich | 6 |
 | 53 | Vercel Web Design Guidelines | Offen | Auswählbare, lokal reproduzierbare Prüfhilfe, Regeltext und Wrapper unterscheiden | 9 |
 | Z | imagegen-skills | Offen | Bevorzugte kreative Ergänzung zur Prüfung, Bestandteile und Bildrechte gesondert klären | 7 |
+
 **Zuordnung entschiedener Fragen:** P7A.9.1 → **01, 02, 13, 14** · P7A.9.2 → **46–49** · P7A.9.3 → **03** · P7A.9.4 → **04, 16** · P7A.9.5 → **05, 15** · P7A.9.6 → **06, 51, 52** · P7A.9.7 → **Z, 36, 37** · P7A.9.8 → **06–10** · P7A.9.9 → **50, 53** · P7A.9.10 → **06, 17** (20 zurückgestellt) · P7A.9.11 → **18, 19** · P7A.9.12 → **21–23** · P7A.9.13 → **26–28** · P7A.9.14 → **24, 25** · P7A.9.15 → **29, 30** · P7A.9.16 → **31–33** · P7A.9.17 → **34, 35** · P7A.9.18 → **38–40** · P7A.9.19 → **42–45** · P7A.9.20 → **41** · P7A.9.21 → **11, 12** · P7A.9.22 → **außerhalb 01–53** (Docker/gVisor/Daytona/Hostinger — Betriebsnachweis offen).
 
 ---
@@ -996,15 +997,15 @@ Arbeitsfassung zur Owner-Prüfung — ergänzt die [Inventartabelle](#inventar-d
 | **PF-P7A-67** · **GEPLANT** | P7A.13.1 | MIA und Art Director teilen geprüfte Taste-Grundlage; MIA nur Beratungsausschnitt; drei Richtungen beim Art Director; keine Mehrrechte |
 | **PF-P7A-68** · **GEPLANT** | P7A.13.1 | Neue Originalversion ändert Designregel → MAGICKS-Ergänzungen getrennt; Konflikt vor Freigabe; aktive Version bis dahin |
 | **PF-P7A-69** · **GEPLANT** | P7A.13.2 | Mehrere Bildformate im Hintergrund; Verarbeitung endet nach Bedarf; Kosten zugeordnet; Größenvarianten ein Motiv |
-| **PF-P7A-70** · **GEPLANT** | P7A.13.2 | Website in frischer isolierter Umgebung prüfen; kein Zugriff auf Produktionsschlüssel/fremde DB; Live geschützt |
+| **PF-P7A-70** · **GEPLANT** | P7A.13.2 | Eine generierte Website wird in frischer, getrennter Umgebung geprüft. Kein Zugriff auf Produktionsschlüssel, fremde Projekte oder Kundendatenbanken, auch nicht auf die des eigenen Projekts. Lastgrenzen schützen den Live-Betrieb. |
 | **PF-P7A-71** · **GEPLANT** | P7A.13.3 | Zwei Recherchewege für denselben Research Brief; Ergebnis ohne Quellen genügt nicht; Art Director verantwortlich |
-| **PF-P7A-72** · **GEPLANT** | P7A.13.3 | Werkzeugwechsel nur Anbindung; alter Auftrag zeigt Ist-Version; kein Rechte-/Budget-Ausweiten |
-| **PF-P7A-73** · **GEPLANT** | P7A.13.4 | Neue Fassung freigegeben während Auftrag wartet → neuer Auftrag neue Fassung; wartender behält Grundsatz-Version |
+| **PF-P7A-72** · **GEPLANT** | P7A.13.3 | Ein Werkzeugwechsel betrifft nur die freigegebene Anbindung. Der alte Auftrag zeigt weiterhin seine tatsächliche Version. Ein Werkzeug kann Modellwege, Rechte und Budgetgrenzen nicht ausweiten. |
+| **PF-P7A-73** · **GEPLANT** | P7A.13.4 | Eine neue Fassung wird freigegeben, während ein Auftrag auf Kundenantwort wartet. Ein neuer geeigneter Auftrag nutzt die neue Fassung. Der wartende Auftrag behält grundsätzlich seine bisherige Version. |
 | **PF-P7A-74** · **GEPLANT** | P7A.13.4 | Nach Skill-Update veröffentlichte Website unverändert; spätere Änderung kompatibel mit Profil/Wünschen |
 | **PF-P7A-75** · **GEPLANT** | P7A.13.4 | Kritische Sperre laufender Auftrag → kein Weiterlauf alter Version; sichtbar; Wechsel/Pause/Eskalation |
 | **PF-P7A-76** · **GEPLANT** | P7A.13.5 | Optionale Designhilfe aus → Unabhängiges weiter wenn Qualität ok; Pflicht-Browserprüfung aus → Veröffentlichung blockiert |
-| **PF-P7A-77** · **GEPLANT** | P7A.13.5 | Ungeklärte Übersetzung → Sprachfassung und abhängige Freigaben gesperrt; Korrekturgrenze wirksam |
-| **PF-P7A-78** · **GEPLANT** | P7A.13.5 | OpenRouter aus nach Bildanfrage → Status unklar, Reservierung, kein Zweitversuch; eine Anrechnung |
+| **PF-P7A-77** · **GEPLANT** | P7A.13.5 | Bei einer ungeklärten Übersetzung bleibt die betroffene Sprachfassung gesperrt. Abhängige Freigaben bleiben gesperrt. Die Korrekturgrenze und etwaige menschliche Pflichtfreigaben bleiben wirksam. |
+| **PF-P7A-78** · **GEPLANT** | P7A.13.5 | OpenRouter fällt nach Versand einer Bildanfrage aus. Solange der Ausgang unklar ist, bleibt die Reservierung erhalten und ein Zweitversuch gesperrt. Nach Abgleich höchstens ein gültiges Ergebnis und eine Anrechnung für die Leistung. Alle tatsächlichen Versuchskosten bleiben nachvollziehbar. |
 | **PF-P7A-79** · **GEPLANT** | P7A.13.6 | 01–53 und Z je einmal in Einordnung; Z außerhalb 53er-Lizenzstatistik; Gateway ohne Inventarnummer |
 | **PF-P7A-80** · **GEPLANT** | P7A.13.6 | Grüner Prüfkandidat ≠ Produktionsfreigabe; Reserve nicht auto; verworfene Zweit-Gateway-Schicht begrenzt |
 
