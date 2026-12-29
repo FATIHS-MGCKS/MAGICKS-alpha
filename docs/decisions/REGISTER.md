@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.12** beschlossen **2026-12-29**; P7A.13–14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.13** beschlossen **2026-12-29**; P7A.14 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.12** beschlossen (bis 29.12.2026), nächster Punkt **P7A.13**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.13** beschlossen (bis 29.12.2026), nächster Punkt **P7A.14**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -2146,6 +2146,114 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Keine Bearbeitung in UI; Kosten ohne Rohdaten-Doppelbestand ([P7A.11](../concept/P7A-Evaluierung.md)) |
 | **Offene Details** | Navigation, Gestaltung P10 |
 | **Quelle** | [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin) |
+
+---
+
+## DEC-P7A-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — gemeinsame geprüfte Originalgrundlage für Wissens-/Kreativskills; MAGICKS-Ergänzungen getrennt; rollenbezogene Ausschnitte |
+| **Datum** | 2026-12-29 (P7A.13.1) |
+| **Geltungsbereich** | Externe Skills, Taste, Rollen |
+| **Grund** | Ein Vergleichspunkt pro Originalversion ohne Pflege von Rollenkopien |
+| **Konsequenz** | [P4B.3/4](../concept/P4B-Skills.md), [P7A.12](../concept/P7A-Evaluierung.md); PF-P7A-67/68 **GEPLANT**; kein Abruf/Kopie in diesem PR |
+| **Relevante Alternativen** | Getrennte Vollkopien je Rolle — **verworfen** |
+| **Abgrenzungen** | OQ-24; Lizenzfreigabe OQ-18 |
+| **Offene Details** | Konkrete Extended-/Native-Zuordnung je Kandidat → P7A.14/P7B |
+| **Quelle** | [P7A.13.1](../concept/P7A-Evaluierung.md#p7a131--wissens--und-kreativskills) |
+
+---
+
+## DEC-P7A-13-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — technische Werkzeuge nach Aufgabe, Last und Risiko; Bibliotheken in isolierten Prozessen wo passend |
+| **Datum** | 2026-12-29 (P7A.13.2) |
+| **Geltungsbereich** | Integration, Infrastruktur-Richtung |
+| **Grund** | Schutz Live-Betrieb und Mandantentrennung ohne Server je Werkzeug |
+| **Konsequenz** | Tabelle Sharp–DataForSEO; [P7A.9.22](../concept/P7A-Evaluierung.md), [P7A.11](../concept/P7A-Evaluierung.md); PF-P7A-69/70 **GEPLANT** |
+| **Relevante Alternativen** | Dauerprozesse für alle Hilfen — **verworfen** |
+| **Abgrenzungen** | P8/P9/P14 Hosting; keine Installationsfreigabe |
+| **Offene Details** | Isolationsnachweise VPS |
+| **Quelle** | [P7A.13.2](../concept/P7A-Evaluierung.md#p7a132--technische-werkzeuge) |
+
+---
+
+## DEC-P7A-13-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — austauschbare Funktionen über schlanke Schnittstellen; Playbooks fachlich stabil |
+| **Datum** | 2026-12-29 (P7A.13.3) |
+| **Geltungsbereich** | Recherche, QA, Bild, API-Anbindungen |
+| **Grund** | Wechsel ohne Playbook-Umschreibung; kein Integrationsframework |
+| **Konsequenz** | AI Center Ist-Werkzeug + Version [P7A.12.6](../concept/P7A-Evaluierung.md); PF-P7A-71/72 **GEPLANT** |
+| **Relevante Alternativen** | Universelle iPaaS-Schicht — **verworfen** |
+| **Abgrenzungen** | Gleichwertigkeit vor Austausch Pflicht |
+| **Offene Details** | Schnittstellengrenzen je Werkzeug → P7B |
+| **Quelle** | [P7A.13.3](../concept/P7A-Evaluierung.md#p7a133--austauschbare-funktionen) |
+
+---
+
+## DEC-P7A-13-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Updates/Versionswechsel: laufender Auftrag behält Fassung; Sicherheitssperre; AI-Center-Versionsansicht geplant |
+| **Datum** | 2026-12-29 (P7A.13.4) |
+| **Geltungsbereich** | Skills, Playbooks, Websites |
+| **Grund** | Stabilität und nachvollziehbare Historie ohne Auto-Neubau |
+| **Konsequenz** | [P4B.11](../concept/P4B-Skills.md), P10-UI offen; PF-P7A-73–75 **GEPLANT** |
+| **Relevante Alternativen** | Sofortiges Rollout neuer Skill-Version auf alle Aufträge — **verworfen** |
+| **Abgrenzungen** | Kein Auto-Testsieger; kein zweiter Editor |
+| **Offene Details** | Update-Ermittlung ohne Abrufdienst |
+| **Quelle** | [P7A.13.4](../concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel) |
+
+---
+
+## DEC-P7A-13-005
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-005 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Ausfall/Wiederaufnahme nach Pflicht/Optional; Audit-02-Ausnahme deaktiviert |
+| **Datum** | 2026-12-29 (P7A.13.5) |
+| **Geltungsbereich** | Betrieb, QA, Gateway |
+| **Grund** | Kein Qualitätsverlust und keine Doppelbelastung bei Unsicherheit |
+| **Konsequenz** | [P6.12](../concept/P6-KI-Rollen.md), [P7.18](../concept/P7-Modelle-und-Kosten.md); PF-P7A-76–78 **GEPLANT** |
+| **Relevante Alternativen** | Pauschaler Zweitanbieter — **verworfen** |
+| **Abgrenzungen** | Externe Wirkungen von Audit-02 ausgeschlossen |
+| **Offene Details** | Schwellen Eskalation P10 |
+| **Quelle** | [P7A.13.5](../concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme) |
+
+---
+
+## DEC-P7A-13-006
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-13-006 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — vollständige Inventar-Einordnung **01–53 + Z** mit Strategie und Prüfstatus getrennt |
+| **Datum** | 2026-12-29 (P7A.13.6) |
+| **Geltungsbereich** | Inventar, Integrationsplanung |
+| **Grund** | Einheitliche Lesart ohne zweite Lizenzliste; keine pauschale Produktivfreigabe |
+| **Konsequenz** | [Einordnungstabelle](../concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136); PF-P7A-79/80 **GEPLANT**; P7A.14 offen |
+| **Relevante Alternativen** | 54 Einzelbeschlüsse — **nicht** beschlossen |
+| **Abgrenzungen** | OQ-18; Lizenzfarben unverändert |
+| **Offene Details** | Vertiefte Planung nur für relevante Bestandteile |
+| **Quelle** | [P7A.13.6](../concept/P7A-Evaluierung.md#p7a136--einordnung-des-inventars) |
 
 ---
 

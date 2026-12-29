@@ -258,6 +258,14 @@ Fachquelle: [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-u
 
 **Zu einem konkreten Auftrag:** Unter **Aufträge → Auftragsdetails** den **tatsächlichen Verlauf** — verwendete Playbook-Version, chronologische Schritte, wirklich eingesetzte Skills und Modelle, Dauer, Kostenstatus, QA, Korrekturen. Ausgelassene, wartende oder blockierte Schritte mit **nachvollziehbarem Grund** (z. B. fehlende Kundenbestätigung, Budgetgrenze, QA-Sperre). Beide Ansichten sollen **leicht verknüpft** sein. **Lesen** ja — **Bearbeiten** von Playbooks, Skills oder Rollen in der UI **nein** (nur Cursor/Git/PR). Keine API-Schlüssel oder fremde Kundendaten in dieser Sicht.
 
+### Versionen, Updates und Ausfälle (P7A.13.4 / P7A.13.5, geplant)
+
+Fachquellen: [P7A.13.4](../concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](../concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme).
+
+**Beispiel — Skill-Update während Kundenfreigabe:** Ein Auftrag wartet auf die Kundenfreigabe. Eine neue Skill-Fassung wurde in Git freigegeben. Als **aktiv** sehen Sie im AI Center erst die tatsächlich eingesetzte Fassung. Sie können Unterschiede, verfügbare Testergebnisse und Qualitätsvergleiche, betroffene Aufträge, die Versionshistorie und sichere Rückkehrmöglichkeiten einsehen. Der **wartende Auftrag** behält **grundsätzlich** die Fassung, mit der er gestartet wurde; ein Wechsel nur nach kontrollierter Prüfung. Fehlende Testnachweise bleiben **offen** markiert.
+
+**Beispiel — blockierte Browserprüfung:** Die Pflichtprüfung mit isoliertem Browser (z. B. Playwright) schlägt fehl oder ist nicht erreichbar. Die **Veröffentlichung bleibt blockiert**, bis für die betroffene Fassung ein gültiger Nachweis vorliegt. Im Auftrag sehen Sie **Sperrgrund**, bisherige Versuche, **Kostenstatus**, erhaltene Zwischenergebnisse und den **nächsten zulässigen Schritt** (Wiederholung, Ersatz nur aus freigegebenen Wegen, Eskalation). Optionale Hilfen dürfen ausfallen, ohne die Pflichtprüfung zu ersetzen.
+
 ### Zielkosten, Obergrenzen, Reserven
 
 [P2.3](../concept/P2-Pricebook.md#p23--erstellungskosten-und-laufende-marge) und [P4B.15](../concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams): **Zielkosten** und **harte Obergrenze** sind getrennt. **Geschützte** Qualitäts- und Korrekturreserven dürfen nicht für beliebige andere Aufgaben verbraucht werden. Agenten dürfen Budgets **nicht** selbst erhöhen. Prozent-Verteilungsbeispiele: nur **P7B**, nicht Produktion.

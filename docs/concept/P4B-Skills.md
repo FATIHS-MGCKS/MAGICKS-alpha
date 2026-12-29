@@ -47,7 +47,7 @@ Kombination aus Grundkompetenz, Spezialisierung und Branchenwissen. Rolle, Aufga
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-3-001](../decisions/REGISTER.md#dec-p4b-3-001))
 
-Geeignete externe Skills als **mögliche Grundlage** eigener Fähigkeiten. Zunächst möglichst **unverändert** prüfen und testen — **keine** generelle Pflicht zur Neuentwicklung. Endgültige Auswahl und Kombination: **OFFEN**.
+Geeignete externe Skills als **mögliche Grundlage** eigener Fähigkeiten. Zunächst möglichst **unverändert** prüfen und testen — **keine** generelle Pflicht zur Neuentwicklung. Endgültige Auswahl und Kombination: **OFFEN**. **P7A.13.1:** gemeinsame geprüfte **Originalgrundlage** pro geeignetem Skill; MAGICKS-Ergänzungen und rollenbezogene Ausschnitte getrennt ([P7A.13.1](P7A-Evaluierung.md#p7a131--wissens--und-kreativskills)).
 
 **Owner-Kandidatenquellen** (keine produktive Freigabe, nicht „sechs finale Skills“):
 
@@ -78,7 +78,7 @@ Weitere Quellen später möglich.
 | **2. EXTENDED** | Ergänzende MAGICKS-Anweisungen, QA, Einschränkungen oder Abläufe — Original möglichst nicht unnötig ändern |
 | **3. CUSTOM** | Eigenentwicklung nur, wenn vorhandene Lösungen **nachweislich** nicht reichen |
 
-Bestehendes zuerst prüfen; Erweiterung vor Neuentwicklung; keine unnötigen Forks; Verbesserungen anhand **P7B**; **keine** Selbstmodifikation durch produktive Agenten. Zuordnung einzelner Fähigkeiten zu Native/Extended/Custom: **Tests** (OFFEN).
+Bestehendes zuerst prüfen; Erweiterung vor Neuentwicklung; keine unnötigen Forks; Verbesserungen anhand **P7B**; **keine** Selbstmodifikation durch produktive Agenten. Zuordnung einzelner Fähigkeiten zu Native/Extended/Custom: **Tests** (OFFEN). **Planungsrichtung je Kandidat** (inkl. Referenz/entfällt): [P7A.13.6](P7A-Evaluierung.md#p7a136--einordnung-des-inventars) und [Einordnungstabelle](P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136) — **keine** automatische Produktivfreigabe.
 
 ---
 
@@ -204,7 +204,7 @@ Technische Speicher- und Kontextarchitektur: **OFFEN** (keine konkrete Speichert
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-11-001](../decisions/REGISTER.md#dec-p4b-11-001))
 
-Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktions-/Prompt-/Skill-/Playbook-Versionen, Kosten, QA-Ergebnisse. **Git** wiederverwenden — keine zusätzliche Versionsplattform. Im AI Center: **aktive Playbook-Regeln** vs. **tatsächlich genutzte Version je Auftrag** unterscheidbar ([P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)); offene Git-Entwürfe nicht als produktiv anzeigen. Keine Auto-Updates externer Skills; Änderungen nur Cursor/Git; Tests vor Aktivierung; Rollback eigener Versionen; Historie im Master Admin.
+Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktions-/Prompt-/Skill-/Playbook-Versionen, Kosten, QA-Ergebnisse. **Git** wiederverwenden — keine zusätzliche Versionsplattform. Im AI Center: **aktive Playbook-Regeln** vs. **tatsächlich genutzte Version je Auftrag** unterscheidbar ([P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)); **Updates, Sperren und sichere Rückkehr** geplant ([P7A.13.4](P7A-Evaluierung.md#p7a134--updates-und-versionswechsel)); offene Git-Entwürfe nicht als produktiv anzeigen. Keine Auto-Updates externer Skills; Änderungen nur Cursor/Git; Tests vor Aktivierung; Rollback eigener Versionen; Historie im Master Admin.
 
 **Abgrenzung:** [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) = **Kundenwebsite**; P4B.11 = **KI-Fähigkeiten**. Keine Garantie alter **externer** Modellversionen; keine vollständige deterministische Reproduzierbarkeit generativer Ergebnisse. Veröffentlichte Websites werden durch Skill-Updates **nicht** automatisch neu erstellt.
 
@@ -283,7 +283,7 @@ MAGICKS erfasst relevante Qualitäts- und Leistungskennzahlen automatisch (mögl
 | --- | --- |
 | **1 Übersicht** | Status, aktive Aufträge, Kosten, Warnungen, Kennzahlen |
 | **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, **Playbooks (produktiv, vollständiger Ablauf, aufklappbare Schritte)**, Modelle, Rechte, Versionen — **Read-only** ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration), [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)) |
-| **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; **Playbook-Version und chronologische Schritte** (tatsächliche Skills/Modelle, ausgelassen/blockiert mit Grund); Fortschritt; Kosten; Korrekturen; Eskalation ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben)) |
+| **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; **Playbook-Version und chronologische Schritte** (tatsächliche Skills/Modelle/Werkzeuge, ausgelassen/blockiert mit Grund); Fortschritt; Kosten; Korrekturen; Eskalation; **Ausfall/Wiederaufnahme** ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P7A.13.5](P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme)) |
 | **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite |
 | **5 Qualität & Optimierung** | Kennzahlen, Fehler, Trends, Vorschläge, Versionsvergleiche |
 | **6 Kosten & Budgets** | Verbrauch, Grenzen, Ziel/Max, Verteilung, Testbudgets, Wirtschaftlichkeit |
