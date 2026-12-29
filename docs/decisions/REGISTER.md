@@ -2070,7 +2070,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Geltungsbereich** | Akquise, Vorschau, Recherche |
 | **Grund** | Eigenständige Entwürfe ohne dreifache Dauerrecherche |
 | **Konsequenz** | Drei Startseitenentwürfe; QA auf Eigenständigkeit; P7B-Vergleich Ausarbeitung; PF-P7A-55/56 **GEPLANT** |
-| **Relevante Alternativen** | Eine Rolle, drei sequentielle Prompts ohne getrennte Kontexte — verworfen für P7B-Vergleich |
+| **Relevante Alternativen** | Der gemeinsame kreative Kontext für alle drei Leitideen bleibt als Vergleichsvariante in P7B vorgesehen. Bevorzugte Planung sind drei getrennte kreative Kontexte bei einer Rolle. |
 | **Abgrenzungen** | [P4.7.1](../concept/P4-Website-Engine.md), [P7A.9.4](../concept/P7A-Evaluierung.md) |
 | **Offene Details** | Taste/imagegen-Kombinationen → P7B |
 | **Quelle** | [P7A.12.2](../concept/P7A-Evaluierung.md#p7a122--art-director) |
@@ -2083,7 +2083,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7A-12-003 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | **Variante C** — Content-Funktion: Vorschautexte je Richtung; Vollproduktion erst nach Bestellung/Zahlungsmittel |
+| **Entscheidung** | **Variante C** — Content-Funktion: Vorschautexte je Richtung; Vollproduktion erst nach Auswahl, verbindlicher Bestellung und Zahlungsmittelprüfung |
 | **Datum** | 2026-12-29 (P7A.12.3) |
 | **Geltungsbereich** | Texte, Lokalisierung, SEO-Inhalte |
 | **Grund** | Überzeugende Vorschau ohne dreifache Vollproduktion |

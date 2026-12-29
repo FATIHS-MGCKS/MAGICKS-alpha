@@ -596,9 +596,9 @@ MIA ist Verkäuferin, Beraterin und erster persönlicher Eindruck ([P6.2](P6-KI-
 
 Gemeinsamer **Research Brief** und Strategie pro Projekt. Verantwortung: Recherche, Positionierung, Content Brief, gestalterische Leitung, Bildanweisungen. **Drei eigenständige Leitideen** je in **getrenntem kreativen Arbeitskontext** zu eigenem Creative Brief — gemeinsame Fakten, Markenregeln, Seitenstruktur und Ziele konsistent; Recherche **einmal** je Zweck; **keine** drei Dauerrollen.
 
-- Taste 2.6 bevorzugter Ausgang; Branding, UI/UX, Typografie, Bildsprache, Komposition als Kern; Marketing Skills, Recherche, imagegen-skills, Motion gezielt; native Suche und GPT Researcher gemäß [P7A.9.4](#p7a94--gpt-researcher); **keine** routinemäßige kostenpflichtige SEO-Abfrage in der Vorschau.
+- Taste 2.6 bevorzugter Ausgang; Branding, UI/UX, Typografie, Bildsprache, Komposition als Kern; Marketing Skills, Recherche, imagegen-skills, Motion gezielt; native Suche und GPT Researcher gemäß [P7A.9.4](#p7a94--recherche-und-webseiteninhalte); **keine** routinemäßige kostenpflichtige SEO-Abfrage in der Vorschau.
 - [P4.2](P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte), [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39): Classic, Creative, Signature, „Überrasch mich“ als Stilwahl; drei Richtungen begründen **keine** festen Branchenvorlagen. Drei Startseitenentwürfe; **keine** vierte Gratisvariante; **keine** Programmierung vor Auswahl, verbindlicher Bestellung und Zahlungsmittelprüfung.
-- Strategie/Kreativ/Bildanweisungen: Premium bevorzugt; Bildproduktion Spezialmodelle; Routine bedarfsgerecht; unabhängige QA prüft Eigenständigkeit der drei Entwürfe. **P7B** vergleicht gemeinsame vs. getrennte Ausarbeitung (Qualität, Zeit, Kontext, Gesamtkosten). Bestehender T1–T4-Vergleich bleibt.
+- Strategie/Kreativ/Bildanweisungen: Premium bevorzugt; Bildproduktion Spezialmodelle; Routine bedarfsgerecht; unabhängige QA prüft Eigenständigkeit der drei Entwürfe. **P7B** vergleicht gemeinsame und getrennte Ausarbeitung unter gleichen Bedingungen (Qualität, Zeit, Kontextverbrauch, Gesamtkosten). Bestehender T1–T4-Vergleich bleibt.
 
 ### P7A.12.3 · Content-Funktion
 
@@ -607,7 +607,7 @@ Gemeinsamer **Research Brief** und Strategie pro Projekt. Verantwortung: Recherc
 Bestätigte Faktenbasis; je Richtung passende Headlines, Leistungsbeschreibungen, Tonalität, Textlängen, CTAs, Erzählweise. Vorschau: überzeugende Startseitentexte. Vollproduktion aller vereinbarten Seiten **erst** nach Wahl, Bestellung und Zahlungsmittelprüfung — **keine** dreifache Vollproduktion.
 
 - MIA sammelt Fakten; Art Director verantwortet Content Brief; Content-Funktion formuliert/optimiert. MAGICKS/Taste Copy, Marketing Skills gezielt; **keine** erfundenen Bewertungen, Referenzen, Zertifikate, Jahre oder Leistungsversprechen.
-- Vor finalen Texten: enthaltene SEO-/GEO-Recherche nach [P7A.9.11](#p7a911--seo-recherche); OpenSEO/DataForSEO gemäß Planungsstand; Ergebnisse wiederverwenden.
+- Vor finalen Texten: enthaltene SEO-/GEO-Recherche nach [P7A.9.11](#p7a911--seo-geo-ersterstellung-und-insights); OpenSEO/DataForSEO gemäß Planungsstand; Ergebnisse wiederverwenden.
 - Übersetzung, Sprachprüfung, unabhängige KI-Gegenprüfung, visuelle Kontrolle nach [P7A.9.18](#p7a918--sprachdateien-und-übersetzungsqualität): max. zwei automatische Korrekturrunden, Sperren, menschliche Freigaben unverändert.
 - **P7B:** mit vs. ohne eigene Content-Rolle (Qualität, Lokalisierung, SEO/GEO, Nacharbeit, Dauer, Token, Gesamtkosten).
 
@@ -619,7 +619,7 @@ Eingang: gewählter Entwurf, Creative Brief, Designprofil, freigegebene Inhalte,
 
 - Bei besonderem Gestaltungsbedarf oder großen Abweichungen Art Director gezielt; individueller Entwurf im Auftrag möglich (z. B. Fahrzeugflotte); normales Kontaktformular mit bewährter Technik ohne Extra-Entwurf.
 - Development, responsive, Taste, Motion/Interaktion, technische SEO, Sprachen, Barrierefreiheit, Performance, Selbstprüfung zuordnen. Libraries.dev nur bei geprüftem Bedarf; technische Grundfunktionen versioniert; individuelle Gestaltung erhalten.
-- Fehlende Produktionsmotive über befugte Bildfunktion; Materialpriorität, Sharp/SVGO, Budget, Weg gemäß [P7A.9.7](#p7a97--bildpipeline); keine neue Vorschau-Serie; isolierte Erstellung [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers); technische Referenzen im Technical Brief.
+- Fehlende Produktionsmotive über befugte Bildfunktion; Materialpriorität, Sharp/SVGO, Budget, Weg gemäß [P7A.9.7](#p7a97--bildproduktion-und-aufbereitung); keine neue Vorschau-Serie; isolierte Erstellung [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers); technische Referenzen im Technical Brief.
 - Premium für anspruchsvolle Erstumsetzung, komplexe Unterseiten, Animationen, schwierige Fehler; Standard für Einfaches; strukturierte Änderungen möglichst regelbasiert. Selbstprüfung ersetzt unabhängige QA **nicht**; **keine** eigene Live-Freigabe.
 
 ### P7A.12.5 · Unabhängige Qualitätssicherung
@@ -629,7 +629,7 @@ Eingang: gewählter Entwurf, Creative Brief, Designprofil, freigegebene Inhalte,
 Bewertung des **tatsächlichen** Ergebnisses unabhängig anhand Auftrag, bestätigter Angaben, Briefs und Bilder. Automatisierung zuerst, visuelle/fachliche KI ergänzend. Vor Auswahl: Eigenständigkeit der Entwürfe; danach: Treue zur gewählten Idee und Benutzbarkeit betroffener Seiten. **Keine** Vereinheitlichung aus Geschmacksgründen.
 
 - Technik passend zuordnen: Playwright, Pixelmatch, Lychee, Nu Html Checker, Lighthouse, axe-core; Impeccable, Vercel Web Design Guidelines, Claude SEO gemäß [P7A.9](#p7a9--rahmen-variante-c-schlank) gezielt; Sprachprüfung [P7A.9.18](#p7a918--sprachdateien-und-übersetzungsqualität). Liste ≠ Pflicht jedes Werkzeugs bei jeder Änderung.
-- Visuelle Prüfungen mit Bildverständnis; komplexe Bewertungen leistungsfähige Modelle; bei Erstumsetzung/individueller Entwicklung anderes geeignetes Modell gemäß [P7.16](P7-Modelle-und-Kosten.md#p716--unabhängige-qa); kein zweiter Anbieter vorgeschrieben.
+- Visuelle Prüfungen mit Bildverständnis; komplexe Bewertungen leistungsfähige Modelle; bei Erstumsetzung/individueller Entwicklung gemäß [P7.16](P7-Modelle-und-Kosten.md#p716--unabhängige-qa) ein anderes geeignetes Modell **bevorzugen**; kein zweiter Anbieter vorgeschrieben.
 - Befunde mit Fundstelle, Zustand, Auswirkung, Schwere, erwarteter Abhilfe; QA meldet/sperrt; ändert Website, Budgets und Veröffentlichung **nicht**.
 - Backend bündelt Befunde nach Zuständigkeit: Technik/Layout → Developer; grundlegende Gestaltung → Art Director + Developer; Texte/Übersetzung → Content; Bilder je Ursache → Art Director/Bildfunktion; unklare Kundenangaben → MIA. Kritische Befunde sperren Freigabe und eskalieren zuständig.
 - Nacharbeit auf betroffene Bereiche; indirekt beeinflusste Abläufe erneut prüfen. [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4B.9](P4B-Skills.md#p4b9--korrekturschleifen-und-eskalation), [P6.9](P6-KI-Rollen.md#p69--unabhängige-qa) unverändert. Keine Umgehung durch Teilaufträge; keine zusätzliche Kundenbelastung für MAGICKS-Fehler.
@@ -640,7 +640,7 @@ Bewertung des **tatsächlichen** Ergebnisses unabhängig anhand Auftrag, bestät
 
 Übergeordnete Playbooks kombinieren wiederverwendbare Schritte ([P4B.6](P4B-Skills.md#p4b6--playbooks-und-arbeitsabläufe)). Backend führt verbindlichen Auftragsstand. Pro Schritt: Zuständigkeit, zulässige Skills/Daten, Modelloptionen, Kostenprüfung/Reservierung, Voraussetzungen, Reihenfolge, Wiederverwendung, mögliche Parallelität, Prüfungen, Freigaben, Stopp, Eskalation. Nur unabhängige Schritte parallel. Rollen liefern Ergebnisse und dürfen nächste Schritte **empfehlen** — **keine** freie Erweiterung von Rollen, Aufträgen oder Budgets.
 
-[P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben)–[P6.16](P6-KI-Rollen.md#p616--kosten-und-messung), [P7A.9.1](#p7a91--auftragssteuerung-audit-01)–[2](#p7a92--warteschlange-und-wiederanlauf) bleiben maßgeblich. Erneute Zustellung ohne zweite Wirkung. Ungeklärte kostenpflichtige Ausgänge gesperrt; Audit-02-Ausnahme deaktiviert. Kundenentscheidungen ohne laufende KI-Kosten abwartbar. Rechte, Status, Fristen, Kontingente, Preise aus Backend. Produktive KI nur über **MAGICKS AI Gateway**.
+[P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben)–[P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway), [P7A.9.1](#p7a91--auftragssteuerung-audit-01)–[2](#p7a92--warteschlange-und-wiederanlauf) bleiben maßgeblich. Erneute Zustellung ohne zweite Wirkung. Ungeklärte kostenpflichtige Ausgänge gesperrt; Audit-02-Ausnahme deaktiviert. Kundenentscheidungen ohne laufende KI-Kosten abwartbar. Rechte, Status, Fristen, Kontingente, Preise aus Backend. Produktive KI nur über **MAGICKS AI Gateway**.
 
 **Owner-Beschluss — Einsicht im AI Center (geplant, P10-Detail offen):**
 
@@ -650,7 +650,7 @@ Im **AI Center** ([P4B.14](P4B-Skills.md#p4b14--ai-center-im-master-admin)) soll
 | --- | --- | --- |
 | **KI-Teams & Agenten → Playbooks** | Wie arbeitet MAGICKS aktuell bei dieser Auftragsart? | Name, Zweck, Einsatzbereich, Auslöser, produktive Version, Versionshistorie, Rollen, vollständiger Ablauf inkl. Bedingungen, Alternativen, parallele Zweige, Rücksprünge, Abbruch |
 | **Aufklappbarer Schritt** | Wer macht was, womit, unter welchen Bedingungen? | Zweck, Verantwortliche/Mitwirkende, Fähigkeit (Alltagssprache), Skills/Versionen, Pflicht/Bedarf, Werkzeuge, Modelloptionen/regelbasiert, Daten/Briefs, Rechte, Voraussetzungen, Budget, Ergebnisse, Empfänger, QA, Freigabe |
-| **Aufträge → Details** | Was passierte in diesem Auftrag? | Playbook-Version, chronologischer Verlauf, aktueller Schritt/Zuständigkeit, tatsächliche Skills/Werkzeuge/Modelle, Übergaben/Ergebnisse, Dauer, Token, Kostenstatus, QA, Korrekturen, nächste Aktion |
+| **Aufträge → Details** | Was passierte in diesem Auftrag? | Playbook-Version, chronologischer Verlauf, aktueller Schritt/Zuständigkeit, tatsächlich genutzte Skills, Werkzeuge und Modelle mit verfügbaren Versionen, freigegebene Übergaben und Ergebnisse, Dauer, Token, Kostenstatus, QA, Korrekturen, nächste Aktion |
 | **Bei Abweichungen** | Warum Warten oder Überspringen? | Nachvollziehbarer Grund (Wiederverwendung, fehlende Bestätigung, Budget, QA-Sperre); erledigt/laufend/ausstehend/übersprungen/blockiert unterscheidbar |
 
 **Versionen:** Anzeige = produktiver Stand; Git-Entwurf/offener PR **nicht** als aktiv. Ältere Aufträge behalten tatsächliche Versionen. Zulässige Fähigkeit ≠ Nachweis der Nutzung. Ohne produktive Version Zustand klar benennen. Keine fingierten Auftragsdaten.
@@ -673,14 +673,14 @@ Fachliche Schritte — keine feste Zahl von KI-Aufrufen. Bedingungen der Fachkap
 | 6 | Vorschautexte | Content-Funktion | Kreative Ansprache je Richtung auf Content Brief. |
 | 7 | Bildentwürfe | Art Director, Bildfunktion | Nach Freigabe/Budget drei Startseitenentwürfe; keine Unterseitenprogrammierung in Akquise. |
 | 8 | Entwürfe prüfen | Unabhängige QA | Unterschiede, Qualität, Passung; freigabefähiger Stand vor Kundensichtung. |
-| 9 | Auswahl und Bestellung | Kunde, MIA, Backend | Auswahl, verbindliche Bestellung, Zahlungsmittel vor Programmierung; keine vorzeitige Website-Miete. |
+| 9 | Auswahl und Bestellung | Kunde, MIA, Backend | Auswahl, verbindliche Bestellung und Prüfung des hinterlegten Zahlungsmittels vor der Programmierung; keine vorzeitige Website-Miete. |
 | 10 | SEO-Recherche | Art Director, Backend | Vor finaler Struktur/Texte Keyword-/Wettbewerbsanalyse; Wiederverwendung je Zweck. |
 | 11 | Vollständige Inhalte | Content-Funktion | Gewählte Richtung, Seiten, Übersetzungen gemäß Auftrag. |
 | 12 | Programmierung | Website Developer | Isolierte Umsetzung, interaktive Startseite, Korrekturen/Unterseiten [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39), [P5.6](P5-Aenderungen.md#p56--korrekturen-nach-bestellung-bis-erstveröffentlichung); Art Director bei Bedarf; Selbstprüfung. |
 | 13 | Ergebnis prüfen | Unabhängige QA | Technisch, visuell, fachlich auf relevanten Viewports. |
 | 14 | Korrekturen bei Bedarf | Backend, Fachrollen | Befunde bündeln, gezielt beheben, Prüfungen wiederholen; keine Freigabe bei Blockern. |
-| 15 | Kundenfreigabe | Kunde, MIA, Backend | Freigabemodus; manuell Standard; Auto-Veröffentlichung nur bei Kundenwahl [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe). |
-| 16 | Veröffentlichung und Übergabe | Backend, MIA | Stand sichern, veröffentlichen, HTTPS/Funktionen; kritische Fehler [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe); Mietbeginn bei Erstveröffentlichung auf Kundendomain; MIA übergibt. |
+| 15 | Kundenfreigabe | Kunde, MIA, Backend | Freigabemodus und gültige Fassung prüfen. Standard ist die manuelle Kundenfreigabe. Automatische Veröffentlichung nur nach bestandener QA und bei ausdrücklicher Kundenwahl gemäß [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe). |
+| 16 | Veröffentlichung und Übergabe | Backend, MIA | Stand sichern, veröffentlichen, Erreichbarkeit, HTTPS und Funktionen prüfen. Bei kritischen Fehlern nach [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe) verfahren und erneut prüfen. Nur die erste erfolgreiche Veröffentlichung auf der Kundendomain startet die Miete einmalig. Fehlversuche und spätere Updates lösen keinen Mietbeginn aus. MIA übergibt das Ergebnis. |
 
 **Kürzerer Ablauf (Beispiel):** Fahrzeug in bestehenden Katalog — nur nötige Schritte: Berechtigung/Paket/Kontingent, Daten/Bilder, betroffene Bereiche, QA/Freigabe, Veröffentlichung. Strukturierte Eingaben können **ohne** kostenpflichtigen KI-Aufruf auskommen; Kontingent nach [P5](P5-Aenderungen.md). QA, Versionsschutz, Freigaben bleiben.
 
@@ -815,15 +815,15 @@ Fachliche Schritte — keine feste Zahl von KI-Aufrufen. Bedingungen der Fachkap
 | **PF-P7A-54** · **GEPLANT** | P7A.12.1 | Anspruchsvoller Einwand vs. einfache Kontingentfrage unterschiedlich; Beratung im Modellrahmen; verbindliche Zahl aus Backend |
 | **PF-P7A-55** · **GEPLANT** | P7A.12.2 | Drei getrennte kreative Kontexte teilen Research Brief; Markenregeln; eigenständige Kompositionen; keine dreifache Recherche je Zweck |
 | **PF-P7A-56** · **GEPLANT** | P7A.12.2 | „Überrasch mich“: drei Startseitenentwürfe nach Schutzprüfungen; QA erkennt Farbvarianten; keine vierte Gratisvariante, keine vorzeitige Programmierung |
-| **PF-P7A-57** · **GEPLANT** | P7A.12.3 | Drei Headlines passend zur Bildidee; Fakten konsistent; Vollproduktion erst nach Auswahl, Auftrag, Zahlungsmittel |
+| **PF-P7A-57** · **GEPLANT** | P7A.12.3 | Drei Headlines passend zur Bildidee; Fakten konsistent; Vollproduktion erst nach Auswahl, verbindlicher Bestellung und Zahlungsmittelprüfung |
 | **PF-P7A-58** · **GEPLANT** | P7A.12.3 | Übersetzung lässt Bedingung aus → Befund; kritischer ungeklärter Fehler sperrt Freigabe |
 | **PF-P7A-59** · **GEPLANT** | P7A.12.4 | Kontaktseite: geprüfte Formulartechnik, individuelle Gestaltung; kein Routinen-Bildentwurf |
 | **PF-P7A-60** · **GEPLANT** | P7A.12.4 | Flottenseite mit Sonderinszenierung → Developer zieht Art Director gezielt; Stil und Budgetgrenzen gewahrt |
 | **PF-P7A-61** · **GEPLANT** | P7A.12.5 | Mehrere Befunde nach Zuständigkeit gebündelt; Übersetzungskorrektur mit visueller Nachkontrolle indirekter Auswirkung |
-| **PF-P7A-62** · **GEPLANT** | P7A.12.5 | Kritischer Befund blockiert trotz knappen Budgets; QA ändert/veröffentlicht nicht; keine Auto-Budgeterhöhung, keine Extra-Kundenbelastung |
-| **PF-P7A-63** · **GEPLANT** | P7A.12.6 | Master Admin sieht aktive Version und 16 Schritte des Beispielablaufs ohne Auftrag; Schritt mit Verantwortung, Fähigkeiten, Bedingungen, Prüfungen; offener PR nicht aktiv |
-| **PF-P7A-64** · **GEPLANT** | P7A.12.6 | Nach Versionswechsel allgemeine Ansicht neu; älterer Auftrag behält tatsächlichen Ablauf inkl. ausgelassener/blockierter Schritte und Gründe |
+| **PF-P7A-62** · **GEPLANT** | P7A.12.5 | Kritischer Befund blockiert trotz knappen Budgets; QA ändert/veröffentlicht nicht; keine Endlosschleife, keine automatische Budgeterhöhung, keine zusätzliche Kundenbelastung |
+| **PF-P7A-63** · **GEPLANT** | P7A.12.6 | Master Admin sieht aktive Version und 16 Schritte des Beispielablaufs ohne Auftrag; jeder Schritt mit Verantwortung, Fähigkeiten, Bedingungen, Übergaben und Prüfungen; offener PR nicht aktiv |
+| **PF-P7A-64** · **GEPLANT** | P7A.12.6 | Nach Versionswechsel allgemeine Ansicht neu; älterer Auftrag zeigt weiterhin seinen tatsächlichen Ablauf mit damaligen Versionen und Kosten sowie die Gründe für ausgelassene und blockierte Schritte |
 | **PF-P7A-65** · **GEPLANT** | P7A.12.6 | Keine freie Bearbeitung in Leseansicht; Betriebssteuerung nutzbar; ohne Befugnis keine Einsicht; keine Geheimnisse/fremde Kundendaten |
-| **PF-P7A-66** · **GEPLANT** | P7A.12.6 | Strukturierte Katalogergänzung nur nötige Schritte; ungenutzter Skill nicht als ausgeführt; erneute Zustellung ohne Doppeleffekt; Prüfungen/Freigaben wirksam |
+| **PF-P7A-66** · **GEPLANT** | P7A.12.6 | Strukturierte Katalogergänzung nur nötige Schritte; ungenutzter Skill nicht als ausgeführt; erneute Zustellung erzeugt weder einen zweiten Eintrag noch doppelten Verbrauch; Prüfungen/Freigaben wirksam |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).
