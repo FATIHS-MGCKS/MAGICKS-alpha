@@ -25,7 +25,8 @@ Dieses Kapitel bündelt P4.1–P4.13 inkl. **P4.3.1** und **P4.7.1**. Technische
 - **Classic, Creative, Signature** und **„Überrasch mich“** als delegierte Stilwahl — **paketübergreifend**
 - **Drei** individuelle Bildkonzepte (nicht vier bei „Überrasch mich“ — keine vierte Gratisvariante)
 - Gleiche Art Direction und strukturierte Designvorgaben für Bild und spätere Entwicklung; anschließend visuell vergleichen
-- Modelle und Skills: **OFFEN** (P4B/P7)
+- Modelle und Skills: Kandidatenauswahl und Testplan **beschlossen** in [P7A.14](P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung). Nachweise aus P7B und eine gesonderte produktive Freigabe bleiben erforderlich.
+- **Stilberatung:** MIA bietet vor der Bilderstellung eine individuelle Beratung an. Kunden wählen freiwillig ([P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung), [P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen))
 
 ## P4.3 · Wirtschaftlichkeit und Standardisierung
 
@@ -46,6 +47,8 @@ Art Director recherchiert vor Bildgenerierung das Unternehmen (auch Input für P
 ## P4.5 · Designprofil
 
 **BESCHLOSSEN:** Pro Website ein **verbindliches, versioniertes Designprofil**: Logo-Vorgaben, Farben, Typografie, Raster, Abstände, Buttons, Schatten, Rundungen, Bildsprache, Bewegung, Ausschlüsse, Änderungsverlauf.
+
+MIA erfasst bestätigte Vorlieben, gewünschte Stilproben und Ausschlüsse getrennt. Die bevorzugte Wirkung hat Vorrang. Eine Stilprobe belegt genau einen der drei Entwürfe. Ausschlüsse gelten für alle drei, auch bei „Überrasch mich“. Beim Überspringen bleiben bestätigte Vorgaben erhalten ([P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung)).
 
 **BESCHLOSSEN:** Keine zusätzlichen Schrift-/Designlizenzen **einplanen**. Spätere Änderungen aktualisieren das Profil.
 

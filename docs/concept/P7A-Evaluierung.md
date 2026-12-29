@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A in Bearbeitung** · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** fachlich **beschlossen** (22/22) · **P7A.10**–**P7A.13** fachlich **beschlossen** (4+4+6+6 Teilentscheidungen) · **P7A.14 nicht gestartet** · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
+**Status:** **zur Owner-Prüfung** · **P7A fachlich abgeschlossen** (Planung) · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** **beschlossen** (22/22) · **P7A.10**–**P7A.14** **beschlossen** (4+4+6+6+14 Teilentscheidungen) · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
-**Entscheidungs-Snapshot:** **2026-12-29** (`MAGICKS_P7A_13_CHECKPOINT`; Vorgänger PR #12 / `MAGICKS_P7A_12_CHECKPOINT`)
+**Entscheidungs-Snapshot:** **2026-12-29** (`MAGICKS_P7A_14_CHECKPOINT`; Vorgänger PR #13 / `MAGICKS_P7A_13_CHECKPOINT`)
 
-**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-13-001** … **DEC-P7A-13-006**; P7A.12: **DEC-P7A-12-001** … **006** ([REGISTER](../decisions/REGISTER.md))
+**Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-14-001** … **DEC-P7A-14-014**; **DEC-P7A-13-001** … **006**; P7A.12: **DEC-P7A-12-001** … **006** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung, nicht automatisch starten):** **P7A.14** — Kandidaten für praktische Tests in P7B auswählen.
+**Nächster Gesprächspunkt (nach Owner-Prüfung und Merge, gesonderter Auftrag):** **P7B-Planung** — keine automatische Ausführung.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -589,12 +589,15 @@ MIA ist Verkäuferin, Beraterin und erster persönlicher Eindruck ([P6.2](P6-KI-
 - **Besonderer Bedarf:** Branche, komplexe Einwände, Reklamationen, umfangreiche Änderungen. Research Brief nutzen; gezielte Rückfragen; Recherche/Kreativität beim Art Director; Backend vermittelt gezielte Fachfragen.
 - **Übergabe:** Bestätigte Fakten, verbindliche Wünsche, offene Fragen und unverbindliche MIA-Ideen unterscheidbar ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben)). Designvorschlag bindet Art Director erst nach Kundenbestätigung als Vorgabe.
 - **Modellklassen (Planung):** Einfache Auskünfte regelbasiert/Economy; normale Beratung Standard; anspruchsvolle kreative Beratung starkes Modell; komplexe Argumentation/Einwände bei Bedarf Premium. **P7B** vergleicht identische Gespräche mit unterschiedlichen Modellklassen und mit/ohne relevante Skills (Richtigkeit, Verständlichkeit, Einwandbehandlung, Kreativität, Abschlussorientierung, Dauer, Kosten). **Kein** Testauftrag aus diesem PR.
+- **Stilberatung vor Bilderstellung:** MIA bietet sie an. Kunden wählen freiwillig. Bestätigte Angaben bleiben im Briefing und Designprofil erhalten ([P7A.14.5](#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung), [P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen)).
 
 ### P7A.12.2 · Art Director
 
 **BESCHLOSSEN** · **Variante C** · [DEC-P7A-12-002](../decisions/REGISTER.md#dec-p7a-12-002)
 
 Gemeinsamer **Research Brief** und Strategie pro Projekt. Verantwortung: Recherche, Positionierung, Content Brief, gestalterische Leitung, Bildanweisungen. **Drei eigenständige Leitideen** je in **getrenntem kreativen Arbeitskontext** zu eigenem Creative Brief — gemeinsame Fakten, Markenregeln, Seitenstruktur und Ziele konsistent; Recherche **einmal** je Zweck; **keine** drei Dauerrollen.
+
+Die bestätigten Grenzen aus der [Stilberatung](#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung) gelten für alle drei Arbeitskontexte. Der Art Director ordnet eine gewünschte Stilprobe genau einem Creative Brief zu.
 
 - Taste 2.6 bevorzugter Ausgang; Branding, UI/UX, Typografie, Bildsprache, Komposition als Kern; Marketing Skills, Recherche, imagegen-skills, Motion gezielt; native Suche und GPT Researcher gemäß [P7A.9.4](#p7a94--recherche-und-webseiteninhalte); **keine** routinemäßige kostenpflichtige SEO-Abfrage in der Vorschau.
 - [P4.2](P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte), [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39): Classic, Creative, Signature, „Überrasch mich“ als Stilwahl; drei Richtungen begründen **keine** festen Branchenvorlagen. Drei Startseitenentwürfe; **keine** vierte Gratisvariante; **keine** Programmierung vor Auswahl, verbindlicher Bestellung und Zahlungsmittelprüfung.
@@ -790,14 +793,175 @@ Vollständige Einordnung aller **53** Kandidaten plus **Z**. Nur relevante Besta
 - Owner-Beispiele: Sharp/Playwright Native; Taste/Marketing Skills Extended; MAGICKS AI Gateway Custom; DeerFlow/AutoGPT Referenz; GPT Researcher Prüfkandidat; Langfuse Reserve. Reihenfolge [P4B.4](P4B-Skills.md#p4b4--eigene-und-erweiterte-skills). Zweite Gateway-Schicht verworfen.
 - Tabelle = **Arbeitsfassung** zur Owner-Prüfung; **keine** 54 Einzelbeschlüsse. Native/Extended = vorgesehener Umgang **bei Eignung**. Lizenzvorprüfung 01–53: **40 Grün, 9 Gelb, 1 Orange, 3 Grau, 0 Rot**; **Z** separat. [OQ-18](../OPEN-QUESTIONS.md) offen.
 
-**Außerhalb Inventarnummern:** eigenes Backend, MAGICKS AI Gateway (Custom), OpenRouter (Marktstart), DataForSEO; Hostinger/Docker/gVisor/Daytona [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) ohne neue IDs. Zustellweg einheitlich; pg-boss oder PGMQ je Betriebsumgebung. **P7A.14** Kandidatenauswahl unverändert offen.
+**Außerhalb Inventarnummern:** eigenes Backend, MAGICKS AI Gateway (Custom), OpenRouter (Marktstart), DataForSEO; Hostinger/Docker/gVisor/Daytona [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) ohne neue IDs. Zustellweg einheitlich; pg-boss oder PGMQ je Betriebsumgebung. Testkandidaten und Reihenfolge: [P7A.14](#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung).
 
 ---
 
-**P7A.14** (Kandidatenauswahl für P7B-Tests) ist **nicht gestartet** — erst nach Owner-Freigabe dieses Stands (**P7A.13** beschlossen).
+## P7A.14 · Kandidatenauswahl für P7B und Abschluss der Vorprüfung
+
+**BESCHLOSSEN** · **2026-12-29** · Vierzehn Teilentscheidungen mit den jeweils genannten Testkandidaten — **[DEC-P7A-14-001](../decisions/REGISTER.md#dec-p7a-14-001)** … **[DEC-P7A-14-014](../decisions/REGISTER.md#dec-p7a-14-014)**.
+
+**Fachlicher Stand:** **P7A** Planung **abgeschlossen** (zur Owner-Prüfung dieses Snapshots). Ausgewählte Prüfkandidaten und Testpläne begründen **weder** technische Eignung **noch** produktive Freigabe. Reale Messwerte, produktive Modellwahl und freigegebene Testbudgets liegen **nicht** in diesem PR vor.
+
+**Prüfrahmen:** Planungsentscheidungen und geplante Prüffälle (**PF-P7A-81**–**110**). **P7B** ist **nicht gestartet** — erst nach Owner-Prüfung, Merge und **gesondertem Auftrag**. Workstream **MAGICKS Insights** bleibt separat eingeplant.
+
+### Empfohlene Tests (übergreifender Rahmen)
+
+Im geplanten **Master Admin → AI Center → Test Studio → Empfohlene Tests** stehen alle Kandidaten **vor** dem ersten Lauf. Name, dauerhafte Auffindbarkeit und **freiwillige** Nutzung sind beschlossen. Das Test Studio bleibt **eine** der sieben fachlichen Seiten ([P4B.14](P4B-Skills.md#p4b14--ai-center-im-master-admin)) — keine zusätzliche Seite, kein zweiter Konfigurationseditor (UI → **P10**).
+
+Auch hoch priorisierte Vergleiche, Varianten, Folgerunden, Projektstufen und persönliche Bewertungen sind **ohne Pflichtbestätigung** verschiebbar oder überspringbar. Ein offener Eintrag blockiert **nicht** Aufträge oder Veröffentlichung einer ansonsten freigegebenen Website. **Keine** automatische Ausführung, kein Testzwang, keine künstliche Überfälligkeit. Überspringen ≠ bestanden. Technische, fachliche, rechtliche, finanzielle und sicherheitsbezogene **Pflichten**, unabhängige QA und nötige Freigabenachweise bleiben verbindlich ([P4B.12](P4B-Skills.md#p4b12--magicks-test-studio), [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe)).
+
+Vorhaben, Fragestellung, Rolle, Priorität, Varianten, Bearbeitungsstand, offene Bewertungen und nächste Schritte anzeigen. Je Lauf: vorgesehene und **tatsächliche** Rollen, Playbook, Modelle, Skills, Werkzeuge und Versionen; Kosten inkl. Fehlversuchen; Dauer; Befunde; persönliche Bewertung. Fehlende Messwerte **ausstehend**. Ergebnisse, Empfehlungen, begründete Entscheidung und **tatsächlich aktive** Fassung unterscheiden. Historische Zuordnung bei Versionswechsel erhalten. **Keine** automatische Übernahme von Testsiegern. [OQ-22](../OPEN-QUESTIONS.md) (Aufbewahrung/Löschung Testdaten) **offen**.
+
+**Darstellung (Vorschlag):** Filter „Offen“, „Für später“, „Übersprungen“; Wechsel zur aktiven Konfiguration unter „KI-Teams & Agenten“. Automatische Prüfung und persönliche Bewertung **getrennt**. Bei Blindbewertungen Varianten erst **nach** eigenem Urteil auflösen.
+
+Bestehende Regeln aus [P4B.12](P4B-Skills.md#p4b12--magicks-test-studio), [P7](P7-Modelle-und-Kosten.md), **P7A.9–13** und Audit **01–04** gelten. Fiktive oder zulässige Testdaten, serverseitig **isoliert**, kontrollierte Zugriffe, **keine** echten Kundenwirkungen. Reale kostenpflichtige KI-Tests nur mit ausdrücklicher Owner-Budgetfreigabe über **MAGICKS AI Gateway**. **OpenRouter** einziger externer Modellweg zum vorgesehenen Start. **Promptfoo** nur gezielt **lokal** in **P7B**, Telemetrie aus. **Langfuse** Reserve.
+
+Bei jedem Vergleich: Ziel, Varianten, gleich gehaltene Bedingungen, Auswertung, Grenzen, offene Entscheidung. Bevorzugte Testkandidaten = **Arbeitshypothesen**. **Keine** erfundenen Sieger, Messwerte, Preise, Tarife, Schwellen, Lizenzen oder verbindlichen UI-Felder.
+
+### P7A.14.1 · Priorisierung
+
+**BESCHLOSSEN** · **Variante C** · [DEC-P7A-14-001](../decisions/REGISTER.md#dec-p7a-14-001) · **PF-P7A-81**, **PF-P7A-82**
+
+Rollen- und Skill-Zuordnung aus [P7A.9](#p7a9--rahmen-variante-c-schlank) und [P7A.12](#p7a12--fähigkeiten-den-rollen-und-playbooks-zuordnen) bleibt. Zuerst **zentrale** Fähigkeiten für Qualität und Betrieb; zusätzliche Kandidaten bei konkretem Erkenntnisgewinn; Reserven nur bei begründetem Bedarf. **MIA** (Verkauf, Erstkontakt, kreative Beratung) **höchste** Priorität. Jede kostenpflichtige Untersuchung braucht eine **konkrete Entscheidungsfrage**. Vereinbarte P7B-Vergleiche bleiben. Priorität innerhalb eines Bereichs und freiwillige Teststufen ([P7A.14.14](#p7a1414--testumfang-und-reihenfolge)) ergänzen einander.
+
+### P7A.14.2 · MIA
+
+**BESCHLOSSEN** · **M1–M4** · [DEC-P7A-14-002](../decisions/REGISTER.md#dec-p7a-14-002) · **PF-P7A-83**, **PF-P7A-84**
+
+**M1** Standard ohne zusätzliche Beratungshilfen · **M2** dasselbe Standardmodell mit Hilfen · **M3** Premium ohne · **M4** Premium mit Hilfen. Pro Klasse zunächst **eine** Modellversion, weitere nur bei konkretem Bedarf. Identische Gesprächssituationen, bestätigte Daten, Produktwissen, MAGICKS-Regeln, Backend- und Pricebook-Informationen. M2/M4: freigegebene beratungsrelevante Ausschnitte (z. B. [Taste](#p7a96--leitidee-und-gestaltungsstil), Marketing Skills) — **keine** ganzen Fachrollen oder Ausführungsrechte.
+
+Zunächst **blind** bewerten. M1/M2 und M3/M4 zeigen Beitrag der Hilfen; M2/M4 den Unterschied der Modellklassen. Natürlichkeit, Fachlichkeit, Einwandbehandlung, passende Angebote, Begründung von Stil/Branche/Markenwirkung > reine KI-Kosten. Antwortzeit und Ist-Kosten je Gespräch inkl. Fehlversuchen getrennt. Beispiele: Einwand Website-Miete, kräftiges Markenorange, unzulässige Rankinggarantie.
+
+### P7A.14.3 · Unternehmens- und Branchenrecherche
+
+**BESCHLOSSEN** · **R1–R3, R3 bevorzugt, R4 bei Bedarf** · [DEC-P7A-14-003](../decisions/REGISTER.md#dec-p7a-14-003) · **PF-P7A-85**, **PF-P7A-86**
+
+**R1** native Internetrecherche · **R2** GPT Researcher · **R3** bevorzugt native Suche mit gezielter Vertiefung durch GPT Researcher bei Lücken/Widersprüchen · **R4** Firecrawl bedingt für schwer lesbare Inhalte (Lizenzvorbehalt). Ohne Bedarf **kein** fehlender Pflichtlauf.
+
+R1–R3: gleiche Frage, Ausgangslage, Budgetgrenze, Bewertung, möglichst gleiche Modellversion. Abweichungen, tatsächliche Vertiefung, Zusatzkosten dokumentieren. Kumulierte Planwerte [P7A.9.4](#p7a94--recherche-und-webseiteninhalte) — **kein** Zähler-Neustart. Bei ausreichender Evidenz Stopp.
+
+**Rollen:** Art Director verantwortlich; MIA klärt Kundenangaben; Backend Wege/Rechte/Wiederverwendung/Kosten; QA unabhängig. **Ein** Research Brief je Variante für alle drei Richtungen. Angaben: Kundenangaben, belegte Tatsachen, Einschätzungen, Widersprüche, offene Fragen, Quelle, Abrufzeit, Region, Aktualität. Bewertung: Unternehmensdaten, Branche, Wettbewerb, falsche Angaben, Quellenqualität, Nutzbarkeit des Briefs, Zeit, Kosten.
+
+### P7A.14.4 · Art Direction
+
+**BESCHLOSSEN** · **T1–T4, T2 bevorzugt** · [DEC-P7A-14-004](../decisions/REGISTER.md#dec-p7a-14-004) · **PF-P7A-87**, **PF-P7A-88**
+
+**T1** MAGICKS allein · **T2** bevorzugt mit Taste 2.6 · **T3** Anthropic frontend-design · **T4** UI UX Pro Max. Je Zusatzvariante **eine** Designanleitung. Gleiche Markenregeln, Research Brief, Bildmodell, Bedingungen je Runde. Vollständiger interner Vergleich: je Variante **drei** eigenständige Startseitenbilder — **zwölf** in Runde eins. **Blind** bewerten. Optional zwei stärkste Ansätze mit **anderer** Branche und je drei Entwürfen. Eigenständigkeit, Kreativität, Markentreue, Branchenverständnis, Muster, visuelle Premiumqualität, Kosten. Kundenvorschau: **drei** Entwürfe ([P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39)).
+
+### P7A.14.5 · Eigenständigkeit der Entwürfe und persönliche Stilberatung
+
+**BESCHLOSSEN** · **A/B, B bevorzugt** · [DEC-P7A-14-005](../decisions/REGISTER.md#dec-p7a-14-005) · **PF-P7A-89**–**PF-P7A-92**
+
+**A** drei Leitideen in **einem** gemeinsamen KI-Kontext · **B** bevorzugt **drei getrennte** kreative Arbeitskontexte für denselben Art Director. Gemeinsame Fakten, ein Research Brief, Markenstrategie, bestätigte Wünsche/Ausschlüsse, Ziele, Inhalte, Modell-/Skill-Versionen, Budgetrahmen. Je Idee eigener **Creative Brief**. **Keine** drei Dauerrollen, **keine** dreifache Recherche. Vergleich A/B **getrennt** von T1–T4. QA prüft Ideen. Blindvergleich für Master Admin. Auswertung: Gestaltung, Gemeinsamkeiten, Eigenständigkeit, Dauer, Kontext-/Tokenverbrauch, Gesamtkosten.
+
+**Stilberatung durch MIA (bestätigte Architekturergänzung).** MIA bietet vor der Bilderstellung eine individuelle Beratung an. Kunden wählen freiwillig. Eindeutige Wünsche übernimmt MIA ohne weitere Pflichtfrage. Bei Unklarheit empfiehlt sie Richtungen nach Marke, Branche, Zielgruppe und gewünschter Wirkung. Galerie und Referenzen zur Stilanalyse sind optional. Die Anzahl der Vorschläge ist offen. Es gibt keine abschließende Stilliste, keinen zusätzlichen Bildlauf und keine zusätzliche Pflichtfreigabe. Classic, Creative, Signature und „Überrasch mich“ bleiben erhalten ([P4.2](P4-Website-Engine.md#p42--stilwahl-und-bildkonzepte)).
+
+- Eine bevorzugte Wirkung hat Vorrang. Die drei Leitideen bleiben eigenständig.
+- „Würde ich gern sehen“ belegt genau einen der drei Entwürfe.
+- Ausdrückliche Ausschlüsse gelten für alle drei Richtungen, auch bei „Überrasch mich“. „Kein Luxus“ schließt beispielsweise eine VIP-Inszenierung überall aus.
+- Delegieren lässt dem Art Director Spielraum innerhalb der bestätigten Grenzen. Überspringen fügt keine Vorliebe hinzu und erhält frühere Vorgaben.
+
+[MIA](#p7a121--mia) hält Vorlieben, Stilproben und Ausschlüsse getrennt im Briefing fest. Bestätigte Vorgaben fließen ins versionierte [Designprofil](P4-Website-Engine.md#p45--designprofil) ein ([P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen)). Der Art Director übergibt die gemeinsamen Grenzen an alle drei Kontexte und die Stilprobe an genau eine Richtung. Die unabhängige QA prüft die Entwürfe vor der Kundensichtung gegen diese Vorgaben.
+
+### P7A.14.6 · Content Specialist
+
+**BESCHLOSSEN** · **Testkandidat C bevorzugt** · [DEC-P7A-14-006](../decisions/REGISTER.md#dec-p7a-14-006) · **PF-P7A-93**, **PF-P7A-94**
+
+**A** Content auf Art Director + Website Developer verteilt · **B** eigener Content Specialist je Fall · **C** bevorzugt Zuschaltung nach Umfang/Komplexität. Content-Fähigkeit in **allen** Varianten vorhanden. MIA Fakten; Art Director Content Brief. Gleiche Fakten, Aufgaben, Zielgruppen, Markenregeln, Sprachen — **keine** erfundenen Aussagen. Einfache und komplexe Fälle getrennt; bei **C** vorgesehenen/tatsächlichen Einsatz samt Grund sichtbar.
+
+Vorschau: nur Startseitentexte je Richtung. Vollproduktion der gewählten Richtung nach Auswahl, Bestellung und Zahlungsmittelprüfung. Sprachqualität, Natürlichkeit, Verkaufspsychologie, SEO/GEO, Lokalisierung, Nacharbeit, Dauer, Token und Gesamtkosten bewerten. [OQ-24](../OPEN-QUESTIONS.md) endgültige Rollenentscheidung **offen**.
+
+### P7A.14.7 · Bildgenerierung
+
+**BESCHLOSSEN** · **In Stufe 1 ist C bevorzugt** · [DEC-P7A-14-007](../decisions/REGISTER.md#dec-p7a-14-007) · **PF-P7A-95**, **PF-P7A-96**
+
+**Zwei freiwillige Stufen.** Stufe 1: gleiches Bildmodell/-version, Motiv, Referenzen, Formate, Markenregeln, Ausschlüsse, Budget. **A** direkte Anweisungen · **B** mit imagegen-skills · **C** bevorzugt imagegen-skills + individueller Creative Brief. A/B = Skill-Beitrag; B/C = Brief-Beitrag. Verantwortung Art Director.
+
+In Stufe 2 wird die ausgewählte Vorgehensweise je Anwendungsfall mit geeigneten Bildmodellen von Google und OpenAI über freigegebene Wege verglichen. Dieselbe Anweisung und dieselben erlaubten Referenzen verwenden. Technische Abweichungen sowie Kosten erfolgloser Läufe dokumentieren. Eine blinde Beurteilung vor Auflösung der Modellnamen ist vorgeschlagen. Kein automatischer Folgelauf. Die Vorgaben aus [P7A.9.7](#p7a97--bildproduktion-und-aufbereitung) und zu Inventar **Z** bleiben erhalten.
+
+Je Aufgabe Bildqualität, gegebenenfalls Fotorealismus, Originalität, Markentreue, Konsistenz über Bildserien und gezielte Änderungen bewerten. Fehler, Korrekturbedarf, Dauer und tatsächliche Kosten je nutzbarem Ergebnis einschließlich Fehlversuchen und Nacharbeit getrennt ausweisen.
+
+### P7A.14.8 · Website-Vorschau
+
+**BESCHLOSSEN** · **Testkandidat C bevorzugt** · [DEC-P7A-14-008](../decisions/REGISTER.md#dec-p7a-14-008) · **PF-P7A-97**, **PF-P7A-98**
+
+Der [Kundenumfang nach P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) bleibt gleich. Drei Startseitenentwürfe für Desktop und Smartphone ergeben sechs Darstellungen mit bis zu **18 Ansichten**. **A** teilt sechs Gesamtbilder jeweils in einen oberen, mittleren und unteren Abschnitt. **B** erzeugt 18 Abschnitte einzeln. **C** startet mit sechs Gesamtbildern und erzeugt bei einem belegten Mangel nur betroffene Abschnitte neu. Briefs, Inhalte, Referenzen, Formate und Qualitätsziele konstant halten. Möglichst dieselbe Modellversion verwenden.
+
+Schärfe, Lesbarkeit, Übergänge, Konsistenz beider Geräte, Dauer, tatsächliche Modellaufrufe, Wiederholungen, Ist-Kosten je Entwurf/gesamt. A/C können gleiche Basis teilen — Ausgangskosten in **beiden** Vergleichen sichtbar, Testbudget **einmal**. Ohne Mangel bleibt Nachbesserungsnutzen ungetestet. Die Zahl der Ansichten bestimmt die Zahl der Aufrufe nicht. Interne Fehlersanierung verbraucht keine der beiden gebündelten Kundenkorrekturrunden. [OQ-09](../OPEN-QUESTIONS.md) **offen**.
+
+### P7A.14.9 · Website Developer
+
+**BESCHLOSSEN** · **Testkandidat C bevorzugt** · [DEC-P7A-14-009](../decisions/REGISTER.md#dec-p7a-14-009) · **PF-P7A-99**, **PF-P7A-100**
+
+**A** verwendet Standard für alle Modellaufgaben, **B** durchgehend Premium. **C** setzt Premium für anspruchsvolle Erstumsetzungen, komplexe Unterseiten, aufwendige Animationen und schwierige Fehlerkorrekturen ein. Standard übernimmt einfache Modellaufgaben. Strukturierte Änderungen möglichst regelbasiert ausführen. Für alle Varianten denselben Entwurf, dieselben Referenzbilder, Briefs, Designvorgaben, Inhalte, technischen Vorgaben, Skills und wiederverwendbaren Funktionen nutzen. **C** verwendet die Modellversionen aus A und B. Die Zuordnung vorab festhalten und die tatsächliche Version je Schritt erfassen.
+
+Bei anspruchsvoller Erstumsetzung hat Qualität Vorrang. Die gerenderten Ansichten auf Desktop, Tablet und Smartphone mit den Vorgaben vergleichen. Markentreue und Eigenständigkeit der Unterseiten, Animationen, Interaktionen, Codequalität, Wartbarkeit, Performance und Barrierefreiheit prüfen. Erststand und korrigierten Stand getrennt beurteilen. Je Aufgabe Fehler, Nacharbeit, Dauer und Gesamtkosten erfassen. Als Beispiel dieselbe einfache Folgeaufgabe am selben Ausgangsstand vergleichen. [Isolierung](#p7a922--isolierte-arbeitsumgebung-des-website-developers), Selbstprüfung und unabhängige QA bleiben erhalten. Keine eigene Live-Freigabe durch den Developer.
+
+### P7A.14.10 · Unabhängige Qualitätssicherung
+
+**BESCHLOSSEN** · **Testkandidat C bevorzugt** · [DEC-P7A-14-010](../decisions/REGISTER.md#dec-p7a-14-010) · **PF-P7A-101**, **PF-P7A-102**
+
+Alle Varianten nutzen dieselben technischen Prüfungen und eigene Prüfkontexte. **A** prüft mit demselben geeigneten Modell wie der Developer, **B** mit einem anderen leistungsfähigen Modell. **C** ergänzt die automatischen Prüfungen je nach Risiko und Komplexität. Bei anspruchsvoller Erstumsetzung und individueller Entwicklung ein anderes geeignetes Modell bevorzugen. Es besteht keine Pflicht zu einem zweiten Anbieter. Formularfunktionen automatisiert prüfen, visuelle Abweichungen mit Bildverständnis beurteilen, für komplexe Animationen ein leistungsfähiges Modell einbeziehen und für Sicherheit und Performance spezialisierte Werkzeuge nutzen. Die unabhängige [Übersetzungsprüfung](#p7a918--sprachdateien-und-übersetzungsqualität) bleibt verbindlich.
+
+Bekannte Fehler in isolierten Testwebsites; Fehlerliste bis Auswertung verborgen; Kontrollfälle für Fehlalarme. Kritische Befunde sperren Freigabe ([P6.9](P6-KI-Rollen.md#p69--unabhängige-qa)).
+
+Je Verfahren erkannte und übersehene Fehler, Schwere, Fehlalarme, Zeit und Kosten inklusive Klärungsaufwand anzeigen. Doppelte Meldungen zum gleichen Fehler zusammenführen. Zusätzliche Funde vor der Wertung mit der Fehlerliste abgleichen und fachlich prüfen. Die QA meldet Befunde. Das Backend weist die Nacharbeit zu. Betroffene und indirekt beeinflusste Abläufe erneut prüfen.
+
+### P7A.14.11 · Übersetzung
+
+**BESCHLOSSEN** · **Testkandidat C bevorzugt** · [DEC-P7A-14-011](../decisions/REGISTER.md#dec-p7a-14-011) · **PF-P7A-103**, **PF-P7A-104**
+
+**A** übersetzt mit Standard, **B** mit Premium. **C** wählt die Modellklasse nach Textkomplexität und setzt Premium für anspruchsvolle Marketing- und Fachtexte ein. Alle drei Varianten erhalten eine unabhängige Premiumgegenprüfung. Bei B prüft ein anderes Premiummodell, bei C möglichst ein anderes geeignetes freigegebenes Modell. Gleiche freigegebene Quellen, Zielsprachen, Regionen, Fachbegriffe und Markenregeln verwenden. Das Prüfmodell möglichst konstant halten und die Modellversionen je Schritt festhalten.
+
+Bedeutung, natürliche Sprache, Grammatik, kulturelle Wirkung, Ton, Fachlichkeit, Preise, Zeiten, Fristen, Leistungsumfang, Auslassungen, erfundene Angaben, Schlüssel, Platzhalter und Layout prüfen. „Ab 49 €“ darf keine Festpreiszusage werden. Vorbereitete Testfehler gesondert kennzeichnen. Je Text und Sprache Erstfassung, erkannte, übersehene, korrigierte, neu verursachte und verbleibende Fehler, Zeit, Korrekturrunden und Kosten erfassen.
+
+[P7A.9.18](#p7a918--sprachdateien-und-übersetzungsqualität) gilt in allen Paketen für jede neue oder geänderte Website-Übersetzung. Technische, sprachliche und visuelle Prüfung, maximal zwei automatische Korrekturrunden. Ungeklärte oder kritische Fälle bleiben gesperrt. Kritische Rechts- und Vertragstexte brauchen zusätzlich eine menschliche Freigabe. MIA-Chats weiterhin risikobasiert prüfen.
+
+### P7A.14.12 · AI Gateway und Ausfallsicherheit
+
+**BESCHLOSSEN** · **Sechs Störfälle** · [DEC-P7A-14-012](../decisions/REGISTER.md#dec-p7a-14-012) · **PF-P7A-105**, **PF-P7A-106**
+
+Zuerst **sechs Fälle ohne** kostenpflichtige Aufrufe **simulieren**; reale Modelltests erst nach gesonderter Budgetfreigabe. Simulation ≠ Nachweis Anbieterverhalten.
+
+1. Einzelmodell ausgefallen. Erst nach Klärung des Vorversuchs und erneuter Prüfung von Rechten, Daten und Budget einen freigegebenen Ersatzweg nutzen. Andernfalls pausieren.
+2. OpenRouter vollständig ausgefallen. Betroffene KI-Schritte mit gesichertem Zwischenstand pausieren. Live-Websites und unabhängige Funktionen bleiben nutzbar. Keine eigenmächtige Direktanbindung.
+3. Unklarer Ausgang nach Zeitüberschreitung. Schritt sperren, Reservierung erhalten und Anbieterstatus abgleichen. Verspätetes Ergebnis genau einmal zuordnen. Kein kostenpflichtiger Versuch auf Verdacht.
+4. Budget ausgeschöpft. Weitere betroffene kostenpflichtige Aufrufe vor dem Versand stoppen. Grund und nächsten zulässigen Schritt anzeigen.
+5. Preis gestiegen. Eine bekannte Erhöhung schon vor Bestätigung des Einkaufsverzeichnisses konservativ einrechnen. Bei fehlender Deckung anhalten. Kunden-Pricebook unverändert.
+6. Dienst wieder verfügbar. Auftrag, Fassung, Mandant, Rechte, Sperren, Wege, Budget, Zeitfenster und bisherige Wirkung gemäß [P7A.13.5](#p7a135--ausfall-und-wiederaufnahme) erneut prüfen. Nur erforderliche Schritte und Folgeprüfungen ab letztem gültigen Stand wiederaufnehmen.
+
+Im AI Center Ursache, Soll/Ist, Wirkung, Versuche, Modell, Anbieter- und Ersatzwege, Sperrgrund, Kostenstatus, Ergebnis und nächste Aktion je Fall anzeigen. Schätzung, Reservierung, Anbietermeldung und Abrechnung getrennt abgleichen. Tatsächliche Kosten je Versuch einmal erfassen und dem Kunden die Leistung nur einmal anrechnen. MAGICKS-Fehler gehen nicht zulasten des Kunden. Keine verdeckten Wiederholungen oder automatischen Anbieterwechsel. Die Ausnahme aus Audit 02 bleibt deaktiviert. Zahlung, Mail und Veröffentlichung sind von ihr immer ausgeschlossen. [OQ-25](../OPEN-QUESTIONS.md) bleibt für offene Nachweise bestehen.
+
+### P7A.14.13 · Drei freiwillige Praxistests
+
+**BESCHLOSSEN** · **Drei fiktive Projekte** · [DEC-P7A-14-013](../decisions/REGISTER.md#dec-p7a-14-013) · **PF-P7A-107**, **PF-P7A-108**
+
+Im Test Studio sind drei fiktive Kundenprojekte einzeln sichtbar. Der Handwerksbetrieb erprobt eine einfache, wirtschaftliche Website. Die Fahrzeugvermietung verbindet Fahrzeugkatalog, umfangreiche Inhalte und individuelle Gestaltung. Das Luxushotel umfasst Premiumdesign, Mehrsprachigkeit, Animationen und anspruchsvolle Bildsprache. Keine neuen Buchungs-, Miet- oder Zahlungsprodukte.
+
+Das [Playbook](#p7a126--backend-playbooks-und-einsicht-im-master-admin) umfasst MIA-Beratung, Testdaten, simulierte Verifizierung, Recherche, drei Startseitenentwürfe mit Vorschautexten, unabhängige Prüfung und simulierte Auswahl. Bestellung und Zahlungsmittelprüfung simulieren. Erst danach folgen finale Recherche, Inhalte, Übersetzungen nach Bedarf und isolierte Programmierung der gewählten Richtung. Nach unabhängiger QA und gegebenenfalls Nacharbeit und erneuter Prüfung endet der Lauf intern mit geprüftem Stand oder dokumentiertem Hindernis. Kundenfreigabe allenfalls simuliert. Kein echter Vertrag, keine Zahlung, kein Versand, keine Rechnung, keine öffentliche Veröffentlichung und kein Mietbeginn.
+
+Je Projekt Ist-Kosten für Akquise und Produktion, Dauer einschließlich Wartezeiten, Korrekturen und Ursachen, Qualität, Individualität und nötige menschliche Eingriffe erfassen. Playbook-Fassung und tatsächliche Ausführung verknüpfen. Die Sichten nach Rollen und Arbeitsschritten zeigen dieselben Kosten und dürfen nicht addiert werden. Simulierte und unbekannte Beträge von realen Ausgaben trennen. Fiktive Aufträge erzeugen weder Umsatz noch gewonnene Kunden. P13 erhält Vergleichswerte. Aus drei Fällen keine pauschale Hochrechnung ableiten.
+
+### P7A.14.14 · Testumfang und Reihenfolge
+
+**BESCHLOSSEN** · **Fünf freiwillige Stufen** · [DEC-P7A-14-014](../decisions/REGISTER.md#dec-p7a-14-014) · **PF-P7A-109**, **PF-P7A-110**
+
+1. Kostenfreie technische Prüfungen und Simulationen
+2. Gezielte Modell-/Skillvergleiche für konkrete Fragen
+3. Drei fiktive Kundenprojekte ([P7A.14.13](#p7a1413--drei-freiwillige-praxistests))
+4. Optional Erweiterung auf **10** vergleichbare Websites
+5. Optional **30**, **50** oder **100**
+
+Alle Stufen und persönlichen Bewertungen sind freiwillige Empfehlungen. Die Zahlen sind unverbindliche Zielumfänge. Vergleichbare Projekte aus Stufe 3 einmal anrechnen. Für zehn Websites fehlen bei drei anrechenbaren Projekten sieben weitere, bei zwei noch acht. Andere Fälle bleiben in der Historie. Wiederholungen derselben Website zählen nicht erneut. Als Vorschlag die Vergleichbarkeit anhand von Umfang, Prozessschritten, Versionen und Messverfahren dokumentieren.
+
+Jede Erweiterung gesondert entscheiden. Keine automatische Aufstockung, kein Ausgabenziel. Bezahlte Tests nur mit ausdrücklicher Owner-Budgetfreigabe. Ergebnisse und Entscheidungen bleiben im Master Admin nachvollziehbar. [OQ-22](../OPEN-QUESTIONS.md) zu Aufbewahrung und Löschung bleibt offen. Kein Testsieger wird automatisch produktiv aktiviert.
 
 ---
 
+**P7B** (Planung und Ausführung) ist **nicht gestartet** — nächster Gesprächspunkt **nach** Owner-Prüfung und Merge dieses Stands, **gesonderter Auftrag**.
+
+---
 ## Inventar der Vorprüfung
 
 | Nr. | Kandidat | Einstufung | Einsatz | Lizenz oder Besonderheit |
@@ -1008,5 +1172,35 @@ Arbeitsfassung zur Owner-Prüfung — ergänzt die [Inventartabelle](#inventar-d
 | **PF-P7A-78** · **GEPLANT** | P7A.13.5 | OpenRouter fällt nach Versand einer Bildanfrage aus. Solange der Ausgang unklar ist, bleibt die Reservierung erhalten und ein Zweitversuch gesperrt. Nach Abgleich höchstens ein gültiges Ergebnis und eine Anrechnung für die Leistung. Alle tatsächlichen Versuchskosten bleiben nachvollziehbar. |
 | **PF-P7A-79** · **GEPLANT** | P7A.13.6 | 01–53 und Z je einmal in Einordnung; Z außerhalb 53er-Lizenzstatistik; Gateway ohne Inventarnummer |
 | **PF-P7A-80** · **GEPLANT** | P7A.13.6 | Grüner Prüfkandidat ≠ Produktionsfreigabe; Reserve nicht auto; verworfene Zweit-Gateway-Schicht begrenzt |
+| **PF-P7A-81** · **GEPLANT** | P7A.14.1 | Kernvergleich und begründete Reserve unterscheiden |
+| **PF-P7A-82** · **GEPLANT** | P7A.14.1 | Überspringen ohne Arbeitssperre, Pflichtprüfung bleibt |
+| **PF-P7A-83** · **GEPLANT** | P7A.14.2 | M1–M4 mit gleicher Faktenbasis und paarweisen Vergleichen |
+| **PF-P7A-84** · **GEPLANT** | P7A.14.2 | Blinde Bewertung bleibt nach Versionswechsel zuordenbar |
+| **PF-P7A-85** · **GEPLANT** | P7A.14.3 | R1–R3 mit nur einem Brief je Variante und kumuliertem Verbrauch |
+| **PF-P7A-86** · **GEPLANT** | P7A.14.3 | R4 ohne Bedarf optional, bei Bedarf Einsatz und Zusatzkosten belegen |
+| **PF-P7A-87** · **GEPLANT** | P7A.14.4 | T1–T4 blind mit je drei unterschiedlichen Ideen |
+| **PF-P7A-88** · **GEPLANT** | P7A.14.4 | Zweite Branche optional, Überspringen erhält Runde eins |
+| **PF-P7A-89** · **GEPLANT** | P7A.14.5 | Gemeinsamer und getrennter Kontext bei gleicher Strategie |
+| **PF-P7A-90** · **GEPLANT** | P7A.14.5 | Eindeutige Wünsche nicht erneut abfragen, Überspringen erhält Vorgaben |
+| **PF-P7A-91** · **GEPLANT** | P7A.14.5 | „Kein Luxus“ auch bei Delegation in allen drei Richtungen beachten |
+| **PF-P7A-92** · **GEPLANT** | P7A.14.5 | Stilprobe einmal innerhalb der drei, unabhängige Prüfung vor Kundensichtung |
+| **PF-P7A-93** · **GEPLANT** | P7A.14.6 | Einfache und anspruchsvolle Aufgabe mit A und B vergleichen |
+| **PF-P7A-94** · **GEPLANT** | P7A.14.6 | Bei C Einsatz oder Verzicht begründen, OQ-24 offen |
+| **PF-P7A-95** · **GEPLANT** | P7A.14.7 | A/B/C mit gleicher Modellversion, nur Anweisungen variieren |
+| **PF-P7A-96** · **GEPLANT** | P7A.14.7 | Bildmodelle getrennt prüfen, kein automatischer Folgelauf |
+| **PF-P7A-97** · **GEPLANT** | P7A.14.8 | Sechs Gesamtbilder gegenüber 18 Abschnitten samt Übergängen bewerten |
+| **PF-P7A-98** · **GEPLANT** | P7A.14.8 | C mit und ohne Mangel, gemeinsame Ausgangskosten einmal zählen |
+| **PF-P7A-99** · **GEPLANT** | P7A.14.9 | Anspruchsvolle Erstumsetzung im gleichen Rahmen vergleichen |
+| **PF-P7A-100** · **GEPLANT** | P7A.14.9 | Einfache Aufgabe, Modellzuordnung und Nacharbeit je Variante ausweisen |
+| **PF-P7A-101** · **GEPLANT** | P7A.14.10 | Bekannten kritischen Fehler samt möglichem Übersehen gesondert ausweisen |
+| **PF-P7A-102** · **GEPLANT** | P7A.14.10 | Zulässige Gestaltung als Kontrolle, Zusatzfund prüfen, Doppelmeldungen bündeln |
+| **PF-P7A-103** · **GEPLANT** | P7A.14.11 | Geänderte Leistungszusage und Layoutfehler erkennen |
+| **PF-P7A-104** · **GEPLANT** | P7A.14.11 | Nach zwei automatischen Runden ungeklärt, Freigabe gesperrt |
+| **PF-P7A-105** · **GEPLANT** | P7A.14.12 | Ausfall, Timeout und Wiederanlauf ohne doppelte Wirkung simulieren |
+| **PF-P7A-106** · **GEPLANT** | P7A.14.12 | Budgetstopp und Preisanstieg prüfen, Simulation und Realnachweis trennen |
+| **PF-P7A-107** · **GEPLANT** | P7A.14.13 | Drei einzeln auffindbare Projekte, simulierte Bestellung und interner Abschluss |
+| **PF-P7A-108** · **GEPLANT** | P7A.14.13 | Rollen- und Schrittkosten einmal erfassen, fiktiver Auftrag ohne Umsatz |
+| **PF-P7A-109** · **GEPLANT** | P7A.14.14 | Drei von zehn oder zwei von zehn vergleichbar, korrekt anrechnen |
+| **PF-P7A-110** · **GEPLANT** | P7A.14.14 | Keine automatische Erweiterung, Ausgabe oder Aktivierung, Historie sichtbar |
 
 Querschnitt: Abgleich mit [PF-P6-10](P6-KI-Rollen.md#geplante-prüffälle-konzept--nicht-implementiert), [PF-P7-18](P7-Modelle-und-Kosten.md#geplante-prüffälle-konzept--nicht-implementiert) und [PF-P5-10](P5-Aenderungen.md) (Mietbeginn / Reservierung).

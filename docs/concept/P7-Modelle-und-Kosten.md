@@ -1,6 +1,6 @@
 # P7 · Modelle und Kostenvergleich
 
-**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A** **in Bearbeitung** ([P7A-Evaluierung.md](P7A-Evaluierung.md); **P7A.9.1–9.22** beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Beschaffung und kostenpflichtige Tests **nicht freigegeben**
+**Status:** **zur Owner-Prüfung** · P7.1–**P7.20** vollständig **dokumentiert** und fachlich **beschlossen** (Konzept) · **P7A fachlich abgeschlossen** ([P7A.14](P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) als Planung beschlossen) · **P7B nicht gestartet** · technische Umsetzung, Beschaffung und kostenpflichtige Tests **nicht freigegeben**
 **Entscheidungsdatum:** 2026-12-26 (P7 Konsolidierung)
 
 Primäre Fachquelle für Modellstrategie, Anbieter- und Modellverwaltung, Budgetverteilung, Frühwarnung, Deckungsbeitrag, Datenklassen, Kandidatenkatalog, Bildstrategie, QA-Kostenlogik, API-Schlüssel, Ausfallsicherheit, Einkaufspreise und die **15 verbindlichen Leitprinzipien** für Modell- und Kostenplanung. Register: [DEC-P7-1-001](../decisions/REGISTER.md#dec-p7-1-001) ff.
@@ -217,6 +217,8 @@ Bei vorübergehendem Fehler **begrenzt wiederholen**; bei Anfragelimit **warten*
 Fehlerhafte Anbieter zeitweise **sperren**. Bei erschöpftem Guthaben sperren und melden; bei ungültigem Schlüssel weitere Versuche **stoppen**.
 
 Nur **freigegebene Ersatzwege** (Modelle/Anbieter) nach erneuter Budget- und Datenprüfung — andernfalls sicher **pausieren**. Ergebnisse erhalten, zentral eskalieren, selektiv wiederanlaufen; Kunden bei relevanter Verzögerung informieren. [P6](P6-KI-Rollen.md)-Mechanismen wiederverwenden.
+
+**P7B-Vorbereitung (Planung):** [P7A.14.12](P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit) sieht zuerst **Simulation** der sechs Gateway-Fälle **ohne** kostenpflichtige Aufrufe vor; reale Modelltests und Budgetfreigabe bleiben **gesondert**. Simulation und tatsächlicher Anbieternachweis getrennt darstellen ([DEC-P7A-14-012](../decisions/REGISTER.md#dec-p7a-14-012)).
 
 **Websites, Formulare, Portal und reguläre Selbstbedienung** bleiben **KI-unabhängig**.
 

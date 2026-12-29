@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.13** beschlossen **2026-12-29**; P7A.14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.14** beschlossen **2026-12-29**; P7A fachlich abgeschlossen) · P7B nicht gestartet · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.13** beschlossen (bis 29.12.2026), nächster Punkt **P7A.14**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (bis 29.12.2026); **P7B** nach gesondertem Auftrag; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -2249,7 +2249,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-29 (P7A.13.6) |
 | **Geltungsbereich** | Inventar, Integrationsplanung |
 | **Grund** | Einheitliche Lesart ohne zweite Lizenzliste; keine pauschale Produktivfreigabe |
-| **Konsequenz** | [Einordnungstabelle](../concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136); PF-P7A-79/80 **GEPLANT**; P7A.14 offen |
+| **Konsequenz** | [Einordnungstabelle](../concept/P7A-Evaluierung.md#inventar--übernahmestrategie-und-prüfstatus-p7a136); PF-P7A-79/80 **GEPLANT**; Testkandidaten → [P7A.14](../concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung) |
 | **Relevante Alternativen** | 54 Einzelbeschlüsse — **nicht** beschlossen |
 | **Abgrenzungen** | OQ-18; Lizenzfarben unverändert |
 | **Offene Details** | Vertiefte Planung nur für relevante Bestandteile |
@@ -2257,6 +2257,245 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 ---
 
+
+## DEC-P7A-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Variante C zur Priorisierung. MIA hat höchste Priorität. Jede kostenpflichtige Prüfung braucht eine konkrete Entscheidungsfrage. |
+| **Datum** | 2026-12-29 (P7A.14.1) |
+| **Geltungsbereich** | Evaluierung, Test Studio |
+| **Grund** | Zentrale Fähigkeiten zuerst prüfen und Zusatzaufwand begründen. |
+| **Konsequenz** | [P7A.14.1](../concept/P7A-Evaluierung.md#p7a141--priorisierung); PF-P7A-81/82 **GEPLANT** |
+| **Relevante Alternativen** | Kernvergleich, gezielter Zusatzvergleich oder Reserve nach Bedarf. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Reihenfolge einzelner freigegebener Vergleiche. |
+| **Quelle** | [P7A.14.1](../concept/P7A-Evaluierung.md#p7a141--priorisierung) |
+
+---
+## DEC-P7A-14-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | M1–M4 blind bei gleicher Faktenbasis vergleichen. M1/M2 und M3/M4 prüfen Beratungshilfen, M2/M4 die Modellklasse. |
+| **Datum** | 2026-12-29 (P7A.14.2) |
+| **Geltungsbereich** | MIA, Akquise |
+| **Grund** | Den Beitrag der Beratungshilfen von der Modellleistung unterscheiden. |
+| **Konsequenz** | [P7A.14.2](../concept/P7A-Evaluierung.md#p7a142--mia); PF-P7A-83/84 **GEPLANT** |
+| **Relevante Alternativen** | Standard und Premium jeweils mit oder ohne zusätzliche Beratungshilfen. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Modelle, genaue Gewichtung und Testbudget. |
+| **Quelle** | [P7A.14.2](../concept/P7A-Evaluierung.md#p7a142--mia) |
+
+---
+## DEC-P7A-14-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | R1–R3 vergleichen. R3 mit gezielter Vertiefung ist bevorzugt. R4 bleibt bedingt und unter Lizenzvorbehalt. |
+| **Datum** | 2026-12-29 (P7A.14.3) |
+| **Geltungsbereich** | Art Director, Recherche |
+| **Grund** | Rechercheaufwand und gestiegene Belegqualität je Fragestellung messen. |
+| **Konsequenz** | [P7A.14.3](../concept/P7A-Evaluierung.md#p7a143--unternehmens--und-branchenrecherche); PF-P7A-85/86 **GEPLANT** |
+| **Relevante Alternativen** | Native Suche, GPT Researcher oder beides. Firecrawl ergänzt schwer lesbare Quellen bei Bedarf. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Nachweis des Mehrwerts und Prüfung der betroffenen Lizenzen. |
+| **Quelle** | [P7A.14.3](../concept/P7A-Evaluierung.md#p7a143--unternehmens--und-branchenrecherche) |
+
+---
+## DEC-P7A-14-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | T1–T4 blind vergleichen. T2 mit Taste 2.6 ist bevorzugt. Die zwei stärksten Ansätze können in einer weiteren Branche verglichen werden. |
+| **Datum** | 2026-12-29 (P7A.14.4) |
+| **Geltungsbereich** | Art Director |
+| **Grund** | Markentreue und Eigenständigkeit auch bei einem Branchenwechsel beurteilen. |
+| **Konsequenz** | [P7A.14.4](../concept/P7A-Evaluierung.md#p7a144--art-direction); PF-P7A-87/88 **GEPLANT** |
+| **Relevante Alternativen** | MAGICKS allein oder mit jeweils einer der drei Designanleitungen. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Ergebnisse je Anleitung und Branche. |
+| **Quelle** | [P7A.14.4](../concept/P7A-Evaluierung.md#p7a144--art-direction) |
+
+---
+## DEC-P7A-14-005
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-005 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Kreativkontexte A/B vergleichen. B mit drei getrennten Kontexten ist bevorzugt. MIA bietet Stilberatung an, die Kundenauswahl ist freiwillig. |
+| **Datum** | 2026-12-29 (P7A.14.5) |
+| **Geltungsbereich** | MIA, Art Director, Designprofil |
+| **Grund** | Unterschiedliche Leitideen mit denselben bestätigten Kundenvorgaben ermöglichen. |
+| **Konsequenz** | [P7A.14.5](../concept/P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung); PF-P7A-89–92 **GEPLANT** |
+| **Relevante Alternativen** | A gemeinsam oder B getrennt. Eine Stilprobe betrifft genau eine Richtung, Ausschlüsse alle drei. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Qualitätsgewinn, Kontextverbrauch und Aufwand im Vergleich. |
+| **Quelle** | [P7A.14.5](../concept/P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung) |
+
+---
+## DEC-P7A-14-006
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-006 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Content-Fähigkeit in allen Varianten. C mit bedarfsweiser Zuschaltung eines Content Specialist ist bevorzugter Testkandidat. |
+| **Datum** | 2026-12-29 (P7A.14.6) |
+| **Geltungsbereich** | Content, Art Director |
+| **Grund** | Mehrwert der eigenen Rolle für einfache und komplexe Fälle ermitteln. |
+| **Konsequenz** | [P7A.14.6](../concept/P7A-Evaluierung.md#p7a146--content-specialist); PF-P7A-93/94 **GEPLANT** |
+| **Relevante Alternativen** | A geteilte Aufgabe, B eigene Rolle, C Zuschaltung nach Umfang und Komplexität. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | OQ-24 bleibt bis zur Auswertung offen. |
+| **Quelle** | [P7A.14.6](../concept/P7A-Evaluierung.md#p7a146--content-specialist) |
+
+---
+## DEC-P7A-14-007
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-007 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Erst Bildanweisungen A/B/C vergleichen, bevorzugt C mit imagegen-skills und individuellem Creative Brief. Danach gesondert geeignete Bildmodelle vergleichen. |
+| **Datum** | 2026-12-29 (P7A.14.7) |
+| **Geltungsbereich** | Bildproduktion |
+| **Grund** | Einfluss der Anweisungen und der Modelle getrennt bewerten. |
+| **Konsequenz** | [P7A.14.7](../concept/P7A-Evaluierung.md#p7a147--bildgenerierung); PF-P7A-95/96 **GEPLANT** |
+| **Relevante Alternativen** | Direkte Anweisungen, Skill allein oder Skill mit Brief. Geeignete Google- und OpenAI-Modelle je Einsatzfall prüfen. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Eignung, Rechte und Modellwahl je Anwendungsfall. |
+| **Quelle** | [P7A.14.7](../concept/P7A-Evaluierung.md#p7a147--bildgenerierung) |
+
+---
+## DEC-P7A-14-008
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-008 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Bis zu 18 Ansichten bei gleichem Kundenumfang. C mit sechs Gesamtbildern und gezielter Nacharbeit ist bevorzugter Testkandidat. |
+| **Datum** | 2026-12-29 (P7A.14.8) |
+| **Geltungsbereich** | Vorschau P4.7.1 |
+| **Grund** | Schärfe, Konsistenz und Kosten je vollständiger Vorschau vergleichen. |
+| **Konsequenz** | [P7A.14.8](../concept/P7A-Evaluierung.md#p7a148--website-vorschau); PF-P7A-97/98 **GEPLANT** |
+| **Relevante Alternativen** | A sechs Gesamtbilder aufteilen, B 18 Abschnitte einzeln erzeugen, C nur bei belegtem Mangel nacharbeiten. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | OQ-09 zu Modellwahl und Kosten bleibt offen. |
+| **Quelle** | [P7A.14.8](../concept/P7A-Evaluierung.md#p7a148--website-vorschau) |
+
+---
+## DEC-P7A-14-009
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-009 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Modelleinsatz des Developers vergleichen. C mit Premium für Anspruchsvolles und Standard für einfache Modellaufgaben ist bevorzugt. |
+| **Datum** | 2026-12-29 (P7A.14.9) |
+| **Geltungsbereich** | Developer, P7A.9.22 |
+| **Grund** | Qualität und Nacharbeit je Aufgabe und Modellklasse messen. |
+| **Konsequenz** | [P7A.14.9](../concept/P7A-Evaluierung.md#p7a149--website-developer); PF-P7A-99/100 **GEPLANT** |
+| **Relevante Alternativen** | A Standard, B Premium, C aufgabenbezogen. Regelbasierte Änderungen erhalten. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Tatsächliche Qualität und Kosten pro Aufgabe. |
+| **Quelle** | [P7A.14.9](../concept/P7A-Evaluierung.md#p7a149--website-developer) |
+
+---
+## DEC-P7A-14-010
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-010 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | C mit ergänzender KI nach Risiko und Komplexität ist bevorzugt. Die unabhängige Freigabe bleibt verbindlich. |
+| **Datum** | 2026-12-29 (P7A.14.10) |
+| **Geltungsbereich** | QA P6.9 |
+| **Grund** | Übersehene Fehler, Fehlalarme und Aufwand bei gleichen technischen Prüfungen vergleichen. |
+| **Konsequenz** | [P7A.14.10](../concept/P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung); PF-P7A-101/102 **GEPLANT** |
+| **Relevante Alternativen** | A gleiches Modell in getrenntem Kontext, B anderes geeignetes Modell, C risikogerecht. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Erkennungsqualität und Prüfaufwand je Verfahren. |
+| **Quelle** | [P7A.14.10](../concept/P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung) |
+
+---
+## DEC-P7A-14-011
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-011 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | C mit Übersetzung nach Textkomplexität ist bevorzugt. Alle drei Varianten nutzen eine unabhängige Premiumgegenprüfung. |
+| **Datum** | 2026-12-29 (P7A.14.11) |
+| **Geltungsbereich** | Sprachen P7A.9.18 |
+| **Grund** | Sprachqualität und verbleibende Fehler je Text und Sprache ermitteln. |
+| **Konsequenz** | [P7A.14.11](../concept/P7A-Evaluierung.md#p7a1411--übersetzung); PF-P7A-103/104 **GEPLANT** |
+| **Relevante Alternativen** | A Standard, B Premium mit anderem Premiummodell zur Prüfung, C nach Komplexität. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Modellversionen und Messwerte. Freigaberegeln nach P7A.9.18 bleiben verbindlich. |
+| **Quelle** | [P7A.14.11](../concept/P7A-Evaluierung.md#p7a1411--übersetzung) |
+
+---
+## DEC-P7A-14-012
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-012 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Sechs Störfälle zuerst simulieren. Gezielte reale Aufrufe erfordern eine gesonderte Budgetfreigabe. |
+| **Datum** | 2026-12-29 (P7A.14.12) |
+| **Geltungsbereich** | Gateway P7.18 |
+| **Grund** | Fehlerbehandlung, Kostenstatus und Wiederaufnahme ohne doppelte Wirkung beurteilen. |
+| **Konsequenz** | [P7A.14.12](../concept/P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit); PF-P7A-105/106 **GEPLANT** |
+| **Relevante Alternativen** | Simulation der Schutzregeln und nachgelagerter Realnachweis des Anbieterverhaltens. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | OQ-25 für verbleibende Nachweise. Ausnahme aus Audit 02 deaktiviert. |
+| **Quelle** | [P7A.14.12](../concept/P7A-Evaluierung.md#p7a1412--ai-gateway-und-ausfallsicherheit) |
+
+---
+## DEC-P7A-14-013
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-013 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Drei freiwillige fiktive Kundenprojekte für Handwerksbetrieb, Fahrzeugvermietung und Luxushotel mit simulierten Bestellungen. |
+| **Datum** | 2026-12-29 (P7A.14.13) |
+| **Geltungsbereich** | Test Studio |
+| **Grund** | Zusammenspiel und Ist-Kosten je Projekt ohne Kundenwirkung nachvollziehen. |
+| **Konsequenz** | [P7A.14.13](../concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests); PF-P7A-107/108 **GEPLANT** |
+| **Relevante Alternativen** | Praxisprojekte ergänzen Einzelvergleiche und bleiben einzeln überspringbar. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Messwerte für P13. Keine pauschale Hochrechnung oder öffentliche Veröffentlichung. |
+| **Quelle** | [P7A.14.13](../concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) |
+
+---
+## DEC-P7A-14-014
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-14-014 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Fünf freiwillige Teststufen. Vergleichbare Praxisprojekte einmal auf die Zehnerstufe anrechnen. Jede Erweiterung gesondert entscheiden. |
+| **Datum** | 2026-12-29 (P7A.14.14) |
+| **Geltungsbereich** | Test Studio, P13 |
+| **Grund** | Vergleichswerte ohne Doppelzählung, automatische Ausweitung oder Auftragsblockade sammeln. |
+| **Konsequenz** | [P7A.14.14](../concept/P7A-Evaluierung.md#p7a1414--testumfang-und-reihenfolge); PF-P7A-109/110 **GEPLANT** |
+| **Relevante Alternativen** | Stufen überspringen, verschieben oder bei Bedarf auf insgesamt 10, 30, 50 oder 100 Websites erweitern. |
+| **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe in diesem PR |
+| **Offene Details** | Umfang und Budget je Freigabe. OQ-22 offen. Keine automatische Produktivaktivierung. |
+| **Quelle** | [P7A.14.14](../concept/P7A-Evaluierung.md#p7a1414--testumfang-und-reihenfolge) |
+
+---
 ## Pflege
 
 Neue Beschlüsse: neue `DEC-…` ID, Datum, Quelle, ggf. `Ersetzt`-Verweis. Agenten ändern BESCHLOSSEN nur mit Owner-Auftrag ([AGENTS.md](../../AGENTS.md)).

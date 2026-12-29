@@ -5,7 +5,7 @@
 
 Primäre Fachquelle für produktive KI-Rollen (MIA, Art Director, Developer, QA, Content-Fähigkeiten), Übergaben, Berechtigungen, Not-Aus, internes AI Gateway, Recherche, Skill-Auswahl und den Leitsatz **KI nur bei tatsächlichem Mehrwert**. Register: [DEC-P6-1-001](../decisions/REGISTER.md#dec-p6-1-001) ff.
 
-**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A.9.1–9.22** + **P7A.10**–**P7A.13** beschlossen; nächster Punkt **P7A.14**) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
+**Abgrenzungen:** Architektur & Governance [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance) · Skills & AI Center [P4B](P4B-Skills.md) · QA [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) · Akquise [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) · Änderungen & Kontingente [P5](P5-Aenderungen.md) · Modell & Kosten [P7](P7-Modelle-und-Kosten.md) · Evaluierung **[P7A](P7A-Evaluierung.md)** (**P7A fachlich abgeschlossen**; **P7B** nicht gestartet) · Benchmark **P7B** · Transparenz ARCH-28 in [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien)
 
 **Leitsatz (übergreifend):** **KI nur bei tatsächlichem Mehrwert** — ausführlich [P6.20](#p620--ki-nur-bei-tatsächlichem-mehrwert); verankert in [AGENTS.md](../../AGENTS.md) und [GRUNDLAGEN](../foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung).
 
@@ -81,7 +81,7 @@ Master Admin steuert Kampagnen, Zeiträume, empfehlbare Zusatzleistungen, Aktion
 
 Individuelle **Recherche** und **kreative Leitung** mit gezielten Kontrollpunkten. Branche, Markt, Wettbewerber, Zielgruppe, Kundenmaterial und gewünschte Wirkung auswerten.
 
-**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben.
+**Drei eigenständige Richtungen** samt Bildgenerierungsanweisungen gemäß [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) und [P4B.7](P4B-Skills.md#p4b7--art-direction-und-kreative-intelligenz). Pro Richtung ein **Creative Brief** mit Leitidee, Farben, Typografie, Hierarchie, Seitenkomposition, Bildsprache, Medien, Desktop/Mobile, Animation und Interaktion, Besonderheiten, zu vermeidenden Mustern und Umsetzungsvorgaben. Gemeinsame Grenzen aus MIA-Briefing und versioniertem Designprofil ([P3.5](P3-Kundenreise.md#p35--designwünsche-und-referenzen), [P7A.14.5](P7A-Evaluierung.md#p7a145--eigenständigkeit-der-entwürfe-und-persönliche-stilberatung)). Der Art Director ordnet eine gewünschte Stilprobe genau einer Richtung zu.
 
 Gewählter Brief und ausgewählte Bilder bilden die **verbindliche Gestaltungsgrundlage** für Developer und QA. Bei **erheblichen Abweichungen** erneut beteiligen.
 
@@ -124,6 +124,8 @@ Individuelle **responsive** Umsetzung innerhalb freigegebener Technik, Paketgren
 Eigener Prüfungskontext mit Anforderungen, bestätigten Entscheidungen, relevanten Briefs, Bildern und **tatsächlichem Ergebnis**. **Erstbewertung unabhängig** von der Argumentation des Developers.
 
 Technische Selbstprüfung plus **unabhängige Gegenprüfung** gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) und [P4B.8–P4B.9](P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik). Automatisierte Tests **zuerst**; bei Bedarf visuelle und fachliche KI-Prüfung.
+
+Vor der Kundensichtung kontrolliert die unabhängige QA die gemeinsamen Vorgaben und Ausschlüsse in allen drei Entwürfen sowie die Zuordnung einer gewünschten Stilprobe zu genau einem Entwurf. Der [Vergleich der Prüfverfahren](P7A-Evaluierung.md#p7a1410--unabhängige-qualitätssicherung) bleibt freiwillig.
 
 | Ergebnis | Folge |
 | --- | --- |
@@ -290,9 +292,9 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 
 **BESCHLOSSEN** (Planungsreihenfolge) · ([DEC-P6-18-001](../decisions/REGISTER.md#dec-p6-18-001))
 
-**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**P7A.9.1–P7A.9.22**, **P7A.10**–**P7A.13** beschlossen). **Nächster Gesprächspunkt:** **P7A.14** — nicht automatisch starten. **P7B** erst nach Abschluss **P7A.14**. Dieses Kapitel **startet weder P7A.14 noch P7B**.
+**P7** Modelle und Kostenvergleich (P7.1–P7.20) ist dokumentiert; **P7A** in [P7A-Evaluierung.md](P7A-Evaluierung.md) (**fachlich abgeschlossen**, **P7A.14** beschlossen **2026-12-29**). **P7B** erst nach **gesondertem Auftrag** — nicht automatisch starten. Dieses Kapitel **startet P7B nicht**.
 
-**P7A — 14 Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10**–**P7A.13 beschlossen** · **P7A.14 nicht gestartet** · **P7B nicht gestartet**
+**P7A — Planungspunkte (Rahmen P6.18):** P7A.1–8 dokumentiert · **P7A.9** (**9.1–9.22** beschlossen) · **P7A.10**–**P7A.14 beschlossen** · **P7B nicht gestartet** · Test Studio / **Empfohlene Tests** [P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen)
 
 | Nr. | Thema |
 | --- | --- |
@@ -309,7 +311,7 @@ Tiefe nach Bedarf, Paket, vorhandenen Informationen und Budget; Rahmen administr
 | **P7A.11** | Infrastruktur- und Betriebskosten |
 | **P7A.12** | Fähigkeiten den Rollen und Playbooks zuordnen |
 | **P7A.13** | Übernahme- und Integrationsstrategie **(beschlossen)** |
-| **P7A.14** | Kandidaten für praktische Tests in P7B auswählen |
+| **P7A.14** | Kandidaten für P7B und Abschluss der Vorprüfung (**beschlossen**) |
 
 **Startliste erweiterbar.** GitHub-**Kandidaten** (keine Freigabe): u. a. `bytedance/deer-flow`, `Significant-Gravitas/AutoGPT`, `affaan-m/ECC`, `assafelovic/gpt-researcher`, `obsidianmd/obsidian-skills` sowie bisherige [P4B.3](P4B-Skills.md#p4b3--externe-skills)-Quellen inkl. Leonxlnx/taste-skill, emilkowalski/skills mit ui-research, jakubkrehel/make-interfaces-feel-better, batuhankarasakal/Skills, Jakubantalik/Libraries.dev.
 
