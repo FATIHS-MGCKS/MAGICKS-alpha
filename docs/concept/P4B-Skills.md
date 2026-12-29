@@ -92,7 +92,7 @@ Bestehendes zuerst prüfen; Erweiterung vor Neuentwicklung; keine unnötigen For
 
 Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill-Inhalte und -Zuweisungen, Playbooks, Eskalationslogik, Qualitäts- und Sicherheitsrichtlinien, **Zulässigkeit** von Modellen je Aufgabe, grundlegende Berechtigungsregeln.
 
-**Im Master Admin einsehbar (Read-only):** Agentenübersicht; Namen/Beschreibung; Aufgaben; vollständige Prompt-Vorlagen und Instruktionen; Skills und freigegebene Inhalte; Playbooks; Modell/Anbieter; Berechtigungen; Eskalation; Versionshistorie; Betriebsstatus; Kosten/Verbrauch; Qualitätskennzahlen.
+**Im Master Admin einsehbar (Read-only):** Agentenübersicht; Namen/Beschreibung; Aufgaben; vollständige Prompt-Vorlagen und Instruktionen; Skills und freigegebene Inhalte; **Playbooks in voller fachlicher Tiefe** (aktive produktive Version, Schritte inkl. Bedingungen, Skills, Prüfungen — [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)); Modell/Anbieter; Berechtigungen; Eskalation; Versionshistorie; Betriebsstatus; Kosten/Verbrauch; Qualitätskennzahlen.
 
 **Im Master Admin betrieblich steuerbar (ohne Änderung geschützter Instruktionen):** Budgets/Limits; zulässige Korrekturgrenzen ([P4B.9](#p4b9--korrekturschleifen-und-eskalation)); **Auswahl, Deaktivierung und kontrollierte Reaktivierung** von Haupt- und Ersatzmodellen **nur aus git-freigegebenen Optionen** je Aufgabe ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)); Aktivierung/Deaktivierung; beschlossene Stop-Funktionen; **globaler KI-Not-Aus**.
 
@@ -113,6 +113,8 @@ Systemprompt-Vorlagen, Agenteninstruktionen, Rollen, Verantwortlichkeiten, Skill
 **Beispiel Art Director (verkürzt):** Briefing → Zulässigkeit → Branche/Zielgruppe → Wettbewerb → Gestaltungsrichtungen → Skills wählen → Budget prüfen → drei Richtungen → Bildgenerierung → unabhängige Prüfung → Kundenauswahl. [P4.7.1](P4-Website-Engine.md#p471--akquise-vorschau-ersetzt-p31-p38-p39) bleibt maßgeblich.
 
 **Kontrollschritte** technisch durchsetzen. **Kreative Freiheit** u. a. bei Designrichtung, Typografie, Farbe, Bildsprache, Animation, Komposition. **Keine Freiheit** bei Sicherheit, Datenschutz, Mandantentrennung, Berechtigungen, Kosten, Missbrauchsschutz, QA, Vertrag/Veröffentlichung. Playbooks versioniert im **Quellcode**.
+
+**Rollen und Abläufe (P7A.12):** Fähigkeiten sind Rollen und Playbook-Schritten zugeordnet — MIA, Art Director, Content-Funktion, Developer und unabhängige QA mit bedarfsgerechten Skills ([P7A.12.1](P7A-Evaluierung.md#p7a121--mia)–[12.5](P7A-Evaluierung.md#p7a125--unabhängige-qualitätssicherung)). Dokumentationsbeispiel **„Website erstellen“** mit **16 fachlichen Schritten** und kürzerer Katalogvariante: [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin).
 
 ---
 
@@ -202,7 +204,7 @@ Technische Speicher- und Kontextarchitektur: **OFFEN** (keine konkrete Speichert
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P4B-11-001](../decisions/REGISTER.md#dec-p4b-11-001))
 
-Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktions-/Prompt-/Skill-/Playbook-Versionen, Kosten, QA-Ergebnisse. **Git** wiederverwenden — keine zusätzliche Versionsplattform. Keine Auto-Updates externer Skills; Änderungen nur Cursor/Git; Tests vor Aktivierung; Rollback eigener Versionen; Historie im Master Admin.
+Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktions-/Prompt-/Skill-/Playbook-Versionen, Kosten, QA-Ergebnisse. **Git** wiederverwenden — keine zusätzliche Versionsplattform. Im AI Center: **aktive Playbook-Regeln** vs. **tatsächlich genutzte Version je Auftrag** unterscheidbar ([P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)); offene Git-Entwürfe nicht als produktiv anzeigen. Keine Auto-Updates externer Skills; Änderungen nur Cursor/Git; Tests vor Aktivierung; Rollback eigener Versionen; Historie im Master Admin.
 
 **Abgrenzung:** [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) = **Kundenwebsite**; P4B.11 = **KI-Fähigkeiten**. Keine Garantie alter **externer** Modellversionen; keine vollständige deterministische Reproduzierbarkeit generativer Ergebnisse. Veröffentlichte Websites werden durch Skill-Updates **nicht** automatisch neu erstellt.
 
@@ -280,8 +282,8 @@ MAGICKS erfasst relevante Qualitäts- und Leistungskennzahlen automatisch (mögl
 | Seite | Inhalt |
 | --- | --- |
 | **1 Übersicht** | Status, aktive Aufträge, Kosten, Warnungen, Kennzahlen |
-| **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, Playbooks, Modelle, Rechte, Versionen — **Read-only** Instruktionen ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration)) |
-| **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; Fortschritt; Kosten; Korrekturen; Eskalation |
+| **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, **Playbooks (produktiv, vollständiger Ablauf, aufklappbare Schritte)**, Modelle, Rechte, Versionen — **Read-only** ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration), [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)) |
+| **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; **Playbook-Version und chronologische Schritte** (tatsächliche Skills/Modelle, ausgelassen/blockiert mit Grund); Fortschritt; Kosten; Korrekturen; Eskalation ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben)) |
 | **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite |
 | **5 Qualität & Optimierung** | Kennzahlen, Fehler, Trends, Vorschläge, Versionsvergleiche |
 | **6 Kosten & Budgets** | Verbrauch, Grenzen, Ziel/Max, Verteilung, Testbudgets, Wirtschaftlichkeit |

@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22** und **P7A.10** beschlossen; **P7A.11** beschlossen **2026-12-29**; P7A.12–14 offen) · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** (P7A.9.1–**9.22**, **P7A.10**–**P7A.12** beschlossen **2026-12-29**; P7A.13–14 offen) · P7-Konsolidierung **2026-12-26**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -1133,7 +1133,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Datum** | 2026-12-26 (P6.18) |
 | **Geltungsbereich** | Roadmap P7, P7A, P7B und Technologieevaluierung |
 | **Grund** | **P7.1–P7.20** ist dokumentiert; **P7A** liefert die Vorprüfung vor **P7B** und vor endgültiger Übernahme — informierte Integration statt voreiliger Frameworks/Skills; **startet P7B/Implementierung nicht** |
-| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10** und **P7A.11** beschlossen (bis 29.12.2026), nächster Punkt **P7A.12**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
+| **Konsequenz** | P7A vor P7B; [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) — **P7A.9.1–9.22**, **P7A.10**–**P7A.12** beschlossen (bis 29.12.2026), nächster Punkt **P7A.13**; Kandidaten **keine Produktivfreigaben** ohne Nachweis; Vorprüfung vs. P7B-Tests trennen |
 | **Relevante Alternativen** | — |
 | **Abgrenzungen** | P4B.3 externe Skills; P6.16 Gateway; P7B Benchmarks |
 | **Offene Details** | Ergebnisse und Freigaben je Kandidat nach P7A |
@@ -2038,6 +2038,114 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | P8 Cloudflare-Option; OQ-01 Hosting offen |
 | **Offene Details** | Topologie, gemeinsamer Produktiv-VPS |
 | **Quelle** | [P7A.11.4](../concept/P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) |
+
+---
+
+## DEC-P7A-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Erweiterte Variante C** — MIA: Beratung, Einwandbehandlung, bedarfsgerechte Skills/Modellklassen; Übergaben unterscheidbar |
+| **Datum** | 2026-12-29 (P7A.12.1) |
+| **Geltungsbereich** | MIA, Akquise, Support |
+| **Grund** | Professioneller erster Eindruck ohne Überladung jeder Unterhaltung mit Design-/Dev-Inhalten |
+| **Konsequenz** | Preise/Kontingente aus Backend; P7B-Vergleich Modell/Skills; PF-P7A-53/54 **GEPLANT** |
+| **Relevante Alternativen** | Minimale FAQ-MIA — **verworfen** |
+| **Abgrenzungen** | [P6.2](../concept/P6-KI-Rollen.md), [P6.5](../concept/P6-KI-Rollen.md), [P6.10](../concept/P6-KI-Rollen.md) |
+| **Offene Details** | Konkrete Modellzuordnung je Gesprächstyp → P7B |
+| **Quelle** | [P7A.12.1](../concept/P7A-Evaluierung.md#p7a121--mia) |
+
+---
+
+## DEC-P7A-12-002
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-002 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Art Director: ein Research Brief, drei getrennte kreative Kontexte/Creative Briefs |
+| **Datum** | 2026-12-29 (P7A.12.2) |
+| **Geltungsbereich** | Akquise, Vorschau, Recherche |
+| **Grund** | Eigenständige Entwürfe ohne dreifache Dauerrecherche |
+| **Konsequenz** | Drei Startseitenentwürfe; QA auf Eigenständigkeit; P7B-Vergleich Ausarbeitung; PF-P7A-55/56 **GEPLANT** |
+| **Relevante Alternativen** | Eine Rolle, drei sequentielle Prompts ohne getrennte Kontexte — verworfen für P7B-Vergleich |
+| **Abgrenzungen** | [P4.7.1](../concept/P4-Website-Engine.md), [P7A.9.4](../concept/P7A-Evaluierung.md) |
+| **Offene Details** | Taste/imagegen-Kombinationen → P7B |
+| **Quelle** | [P7A.12.2](../concept/P7A-Evaluierung.md#p7a122--art-director) |
+
+---
+
+## DEC-P7A-12-003
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-003 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Content-Funktion: Vorschautexte je Richtung; Vollproduktion erst nach Bestellung/Zahlungsmittel |
+| **Datum** | 2026-12-29 (P7A.12.3) |
+| **Geltungsbereich** | Texte, Lokalisierung, SEO-Inhalte |
+| **Grund** | Überzeugende Vorschau ohne dreifache Vollproduktion |
+| **Konsequenz** | Content Brief durch Art Director; [P7A.9.18](../concept/P7A-Evaluierung.md); P7B mit/ohne eigene Rolle; PF-P7A-57/58 **GEPLANT** |
+| **Relevante Alternativen** | Volltexte bereits in Akquise — **verworfen** |
+| **Abgrenzungen** | OQ-24 fünfte Rolle offen |
+| **Offene Details** | Organisationsform Content Specialist → P7B |
+| **Quelle** | [P7A.12.3](../concept/P7A-Evaluierung.md#p7a123--content-funktion) |
+
+---
+
+## DEC-P7A-12-004
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-004 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Website Developer: eigenständige Unterseiten; Art Director bei besonderem Gestaltungsbedarf |
+| **Datum** | 2026-12-29 (P7A.12.4) |
+| **Geltungsbereich** | Erstellung, Änderungen, Technik |
+| **Grund** | Effizienz ohne Qualitätsverlust; keine Bildserie je Unterseite |
+| **Konsequenz** | [P7A.9.22](../concept/P7A-Evaluierung.md); Selbstprüfung ≠ QA-Freigabe; PF-P7A-59/60 **GEPLANT** |
+| **Relevante Alternativen** | Jede Unterseite durch Art Director — **verworfen** als Standard |
+| **Abgrenzungen** | [P4.7.1](../concept/P4-Website-Engine.md), [P5.6](../concept/P5-Aenderungen.md) |
+| **Offene Details** | Libraries.dev-Einsatz → P7B |
+| **Quelle** | [P7A.12.4](../concept/P7A-Evaluierung.md#p7a124--website-developer) |
+
+---
+
+## DEC-P7A-12-005
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-005 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Unabhängige QA: Werkzeugmix, Befundbündelung, Eskalation ohne Selbstheilung |
+| **Datum** | 2026-12-29 (P7A.12.5) |
+| **Geltungsbereich** | Qualität, Freigabe, Korrekturen |
+| **Grund** | Treue zum Auftrag ohne Geschmacksvereinheitlichung |
+| **Konsequenz** | [P4.11](../concept/P4-Website-Engine.md), [P4B.9](../concept/P4B-Skills.md), [P6.9](../concept/P6-KI-Rollen.md); PF-P7A-61/62 **GEPLANT** |
+| **Relevante Alternativen** | Nur Lighthouse — **verworfen** |
+| **Abgrenzungen** | P7A.9-Prüfhilfen Kandidaten, nicht Pflicht je Änderung |
+| **Offene Details** | Schwellen/Gewichtung automatischer Checks → P7B/P10 |
+| **Quelle** | [P7A.12.5](../concept/P7A-Evaluierung.md#p7a125--unabhängige-qualitätssicherung) |
+
+---
+
+## DEC-P7A-12-006
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P7A-12-006 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | **Variante C** — Backend-Playbooks; Master Admin: **aktives Playbook in voller Tiefe** und **Auftragsausführung** im AI Center einsehbar (geplant) |
+| **Datum** | 2026-12-29 (P7A.12.6) |
+| **Geltungsbereich** | Playbooks, AI Center, Versionen |
+| **Grund** | Betriebstransparenz ohne zweiten Editor oder fingierte Daten |
+| **Konsequenz** | 16-Schritt-Beispiel „Website erstellen“; [P4B.5/6/11/14](../concept/P4B-Skills.md), [P6.10](../concept/P6-KI-Rollen.md); UI P10; PF-P7A-63–66 **GEPLANT** |
+| **Relevante Alternativen** | Nur Auftragsliste ohne Playbooktiefe — **verworfen** |
+| **Abgrenzungen** | Keine Bearbeitung in UI; Kosten ohne Rohdaten-Doppelbestand ([P7A.11](../concept/P7A-Evaluierung.md)) |
+| **Offene Details** | Navigation, Gestaltung P10 |
+| **Quelle** | [P7A.12.6](../concept/P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin) |
 
 ---
 
