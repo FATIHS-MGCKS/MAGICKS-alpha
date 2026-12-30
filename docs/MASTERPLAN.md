@@ -86,7 +86,7 @@
 
 **Primärdokument:** [P7B-Testlabor.md](concept/P7B-Testlabor.md) · Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001) · **PF-P7B-01**–**27** **GEPLANT**
 
-**Fortschritt (30.12.2026):** **P7B.1–P7B.27** dokumentiert (Bewertung, Kosten, MIA, Content-Vergleich **OQ-24**, Bild, Vorschau, Developer, QA, Übersetzung, Ausfälle **ohne Simulator**, Praxistests, Änderungen, Wirtschaftlichkeit, **Ergebnisse & Empfehlungen**). **Praktische Vergleiche und kostenpflichtige Läufe ausstehend** — gesonderte Testbudget-Freigabe. **P7B-Gesamtphase nicht abgeschlossen.**
+**Fortschritt (30.12.2026):** **P7B.1–P7B.27** dokumentiert (Bewertung, Kosten, MIA, Content-Vergleich **OQ-24**, Bild, Vorschau, Developer, QA, Übersetzung, Ausfälle **ohne eigene Simulatoroberfläche**, Praxistests, Änderungen, Wirtschaftlichkeit, **Ergebnisse & Empfehlungen**). **Praktische Vergleiche und kostenpflichtige Läufe ausstehend** — gesonderte Testbudget-Freigabe. **P7B-Gesamtphase nicht abgeschlossen.**
 
 **Zweck:** Tatsächlichen Aufwand messen, **bevor** Produktionsbudgets final festgelegt werden ([P0B.13](foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung)). **Nach P7A** und Modellgespräch **P7**.
 
@@ -110,7 +110,7 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 **Als Nächstes** im [Testlabor](concept/P4B-Skills.md#oq-24--wer-schreibt-die-website-texte) die [drei Varianten](concept/P7A-Evaluierung.md#p7a146--content-specialist) vergleichen. Ergebnisse und Empfehlung vorlegen. Der Owner entscheidet anschließend ausdrücklich über A, B oder C. Ein abgeschlossener oder übersprungener Test lässt [OQ-24](OPEN-QUESTIONS.md) offen.
 
-**Nach der Auswahl** einen gesonderten Dokumentationsauftrag für die gesamte Architektur einplanen. P4, P4B, P6, P7 und P7A auf betroffene Aussagen prüfen. Rollen, Skills, Rechte, Übergaben, Playbooks, Modelle, Kosten, AI Center, Hilfe, Prüffälle und Masterplan konsistent abgleichen. Nur betroffene Festlegungen ändern, Ersetzungen im Entscheidungsregister nachvollziehbar kennzeichnen und die Auswahl mit OQ-24 verknüpfen. Die Aktivierung bleibt ein eigener Schritt.
+**Nach der Auswahl** einen gesonderten Dokumentationsauftrag für die gesamte Architektur einplanen. P4, P4B, P6, P7, P7A und P7B auf betroffene Aussagen prüfen. Rollen, Skills, Rechte, Übergaben, Playbooks einschließlich Schritt 6 und 11, Modelle, Kosten, AI Center, Hilfe, Prüffälle und Masterplan konsistent abgleichen. Nur betroffene Festlegungen ändern, Ersetzungen im Entscheidungsregister nachvollziehbar kennzeichnen und die Auswahl mit OQ-24 verknüpfen. Die Aktivierung bleibt ein eigener Schritt.
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 

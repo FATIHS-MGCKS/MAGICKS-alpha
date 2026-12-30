@@ -2502,14 +2502,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-1-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Bewertung im Testlabor (Konzept P7B.1) |
-| **Datum** | 2026-12-30 (P7B.1) |
+| **Entscheidung** | Automatische Prüfung und freiwillige persönliche Bewertung getrennt zeigen. Bei Blindvergleichen die Identität erst nach dem eigenen Urteil auflösen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.1) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Bei verdeckter Modellwahl die persönliche Bewertung auslassen. Nur die getrennte automatische Bewertung liegt vor. |
-| **Konsequenz** | [P7B.1](../concept/P7B-Testlabor.md#p7b1--bewertung-im-testlabor); PF-P7B-01 **GEPLANT**; Bezug P4B.12 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Technischer Befund und persönliche Einschätzung beantworten verschiedene Fragen. |
+| **Konsequenz** | Fehlende persönliche Noten offenlassen und eigene Anmerkungen separat führen. [P7B.1](../concept/P7B-Testlabor.md#p7b1--bewertung-im-testlabor) · PF-P7B-01 **GEPLANT** · Bezug P4B.12 |
+| **Relevante Alternativen** | Technische Prüfungen, bei Bedarf budgetierte KI und freiwilliges persönliches Urteil. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Welche Ergebnisse und persönlichen Bewertungen je Lauf vorliegen. |
 | **Quelle** | [P7B.1](../concept/P7B-Testlabor.md#p7b1--bewertung-im-testlabor) |
 
 ---
@@ -2519,14 +2519,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-2-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Gleiche Gewichtung (Konzept P7B.2) |
-| **Datum** | 2026-12-30 (P7B.2) |
+| **Entscheidung** | Anwendbare Kriterien je Bewertungsart gleich gewichten. Der einfache Mittelwert dient der Orientierung. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.2) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Bewertungen 5 und 3 ergeben 4. Unterschiedliche Kosten ändern diese Note nicht. Keine Gewichtungsregler. |
-| **Konsequenz** | [P7B.2](../concept/P7B-Testlabor.md#p7b2--gleiche-gewichtung); PF-P7B-02 **GEPLANT**; Bezug P4B.12 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Unbelegte Gewichte könnten Schwächen verdecken und die Vergleichbarkeit verringern. |
+| **Konsequenz** | Einzelwerte, kritische Fehler, Kosten und Dauer getrennt zeigen. [P7B.2](../concept/P7B-Testlabor.md#p7b2--gleiche-gewichtung) · PF-P7B-02 **GEPLANT** · Bezug P4B.12 |
+| **Relevante Alternativen** | Eine Prozentgewichtung und entsprechende Regler entfallen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Die tatsächlich bewertbaren Kriterien je Aufgabe. |
 | **Quelle** | [P7B.2](../concept/P7B-Testlabor.md#p7b2--gleiche-gewichtung) |
 
 ---
@@ -2536,14 +2536,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-3-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Einheitliche Bewertungsskala (Konzept P7B.3) |
-| **Datum** | 2026-12-30 (P7B.3) |
+| **Entscheidung** | Je Kriterium ein bis fünf Sterne vergeben. Die KI begründet ihr Urteil und nennt bei Schwächen eine Verbesserung. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.3) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Eine 4 und ein nicht beurteilbares Kriterium ergeben 4. Die KI begründet ihre Wertung. Ohne gültigen Wert erscheint kein… |
-| **Konsequenz** | [P7B.3](../concept/P7B-Testlabor.md#p7b3--einheitliche-bewertungsskala); PF-P7B-03 **GEPLANT**; Bezug P4B.12 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Eine gemeinsame Skala macht unterschiedliche Urteile nachvollziehbar. |
+| **Konsequenz** | Nicht beurteilbare Kriterien auslassen. Ohne gültigen Wert bleibt das Mittel ausstehend. [P7B.3](../concept/P7B-Testlabor.md#p7b3--einheitliche-bewertungsskala) · PF-P7B-03 **GEPLANT** · Bezug P4B.12 |
+| **Relevante Alternativen** | Keine weitere Variante festgelegt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Die konkreten Bewertungen und Begründungen je Lauf. |
 | **Quelle** | [P7B.3](../concept/P7B-Testlabor.md#p7b3--einheitliche-bewertungsskala) |
 
 ---
@@ -2553,14 +2553,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-4-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Fehlerstufen (Konzept P7B.4) |
-| **Datum** | 2026-12-30 (P7B.4) |
+| **Entscheidung** | Fehler als leicht, schwer oder kritisch einstufen. Ein bestätigter kritischer Fehler lässt den Lauf unabhängig vom Mittelwert durchfallen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.4) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Gute Gestaltung bei defektem Kontaktformular. Kritischer Befund lässt den Lauf durchfallen und bleibt neben der Note sic… |
-| **Konsequenz** | [P7B.4](../concept/P7B-Testlabor.md#p7b4--fehlerstufen); PF-P7B-04 **GEPLANT**; Bezug P6.9 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Ein guter Gesamteindruck kann mit einer unbrauchbaren Kernfunktion einhergehen. |
+| **Konsequenz** | Mängel und Korrekturhinweise zeigen. Ein Fehllauf sperrt das Modell oder den Skill nicht dauerhaft. [P7B.4](../concept/P7B-Testlabor.md#p7b4--fehlerstufen) · PF-P7B-04 **GEPLANT** · Bezug P6.9 |
+| **Relevante Alternativen** | Keine weitere Variante festgelegt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Befunde und Schweregrad im Einzelfall. |
 | **Quelle** | [P7B.4](../concept/P7B-Testlabor.md#p7b4--fehlerstufen) |
 
 ---
@@ -2570,14 +2570,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-5-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Freiwillige Wiederholungen (Konzept P7B.5) |
-| **Datum** | 2026-12-30 (P7B.5) |
+| **Entscheidung** | Wiederholungen bleiben freiwillig. Ein, drei, fünf oder zehn und mehr Läufe sind Orientierungswerte je Fragestellung. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.5) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Nach dem ersten Lauf nur zwei weitere für insgesamt drei auswählen. Keine automatische Wiederholung und nur eine gezählt… |
-| **Konsequenz** | [P7B.5](../concept/P7B-Testlabor.md#p7b5--freiwillige-wiederholungen); PF-P7B-05 **GEPLANT**; Bezug P7A.14.14 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Die Qualität kann zwischen vergleichbaren Läufen schwanken. |
+| **Konsequenz** | Anzahl, Schwankung, Fehlerquote, Zeit und Kosten zeigen. Keine automatische Wiederholung. Wiederholungen zählen nicht als zusätzliche Websites. [P7B.5](../concept/P7B-Testlabor.md#p7b5--freiwillige-wiederholungen) · PF-P7B-05 **GEPLANT** · Bezug P7A.14.14 |
+| **Relevante Alternativen** | Ersteindruck, gezielter Vergleich oder vertiefte Untersuchung bei Auffälligkeiten. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Umfang und Budget des jeweiligen Vergleichs. |
 | **Quelle** | [P7B.5](../concept/P7B-Testlabor.md#p7b5--freiwillige-wiederholungen) |
 
 ---
@@ -2587,15 +2587,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-6-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Kostenkontrolle vor und während des Laufs (Konzept P7B.6) |
-| **Datum** | 2026-12-30 (P7B.6) |
+| **Entscheidung** | Ausgaben vorab schätzen, Unsicherheit zeigen und vor jedem kostenpflichtigen Versand Budget und gegebenenfalls Laufgrenze prüfen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.6) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Fehlende Kostengrundlage als unsicher ausweisen. Reicht das Budget für den nächsten Aufruf nicht, erfolgt kein Versand. |
-| **Konsequenz** | [P7B.6](../concept/P7B-Testlabor.md#p7b6--kostenkontrolle-vor-und-wahrend-des-laufs); PF-P7B-06 **GEPLANT**; Bezug P7A.11.2 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Auch Fehlversuche und Nacharbeit belasten das Testbudget. |
+| **Konsequenz** | Rechtzeitig warnen, bei fehlender Deckung vor dem nächsten kostenpflichtigen Versand pausieren und das Budget nie automatisch erhöhen. [P7B.6](../concept/P7B-Testlabor.md#p7b6--kostenkontrolle-vor-und-während-des-laufs) · PF-P7B-06 **GEPLANT** · Bezug P7A.11.2 |
+| **Relevante Alternativen** | Kostenfreie Simulation oder ausdrücklich budgetierter Test mit optionalem Einzellimit. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.6](../concept/P7B-Testlabor.md#p7b6--kostenkontrolle-vor-und-wahrend-des-laufs) |
+| **Offene Details** | Konkrete Budgets und verfügbare Schätzgrundlagen. |
+| **Quelle** | [P7B.6](../concept/P7B-Testlabor.md#p7b6--kostenkontrolle-vor-und-während-des-laufs) |
 
 ---
 ## DEC-P7B-7-001
@@ -2604,14 +2604,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-7-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Unterbrechen und wiederaufnehmen (Konzept P7B.7) |
-| **Datum** | 2026-12-30 (P7B.7) |
+| **Entscheidung** | Pausieren, fortsetzen, abbrechen, gezielt wiederholen und duplizieren vorsehen. Nur gültige und kompatible Zwischenergebnisse erneut nutzen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.7) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Beim Fortsetzen einen unklaren Vorversuch sperren und abgleichen. Nach Klärung gültige Schritte behalten und nicht doppe… |
-| **Konsequenz** | [P7B.7](../concept/P7B-Testlabor.md#p7b7--unterbrechen-und-wiederaufnehmen); PF-P7B-07 **GEPLANT**; Bezug P7A.13.5 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Ein Versuch mit unklarem Ausgang birgt die Gefahr doppelter Arbeit und Kosten. |
+| **Konsequenz** | Vor Wiederaufnahme Stand und Berechtigungen prüfen. Unklare Ausgänge sperren und abgleichen. [P7B.7](../concept/P7B-Testlabor.md#p7b7--unterbrechen-und-wiederaufnehmen) · PF-P7B-07 **GEPLANT** · Bezug P7A.13.5 |
+| **Relevante Alternativen** | Einzelnen Schritt, ganzen Lauf oder andere Konfiguration am duplizierten Szenario prüfen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Welcher Stand je Auftrag nach der Prüfung weiterverwendbar bleibt. |
 | **Quelle** | [P7B.7](../concept/P7B-Testlabor.md#p7b7--unterbrechen-und-wiederaufnehmen) |
 
 ---
@@ -2621,14 +2621,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-8-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Aufbewahrung und Speicherbedarf (Konzept P7B.8) |
-| **Datum** | 2026-12-30 (P7B.8) |
+| **Entscheidung** | Für Testbilder, Testwebsites und Screenshots 90 Tage, für Detailprotokolle 30 Tage als anpassbare Standards vorsehen. Zulässige Kennzahlen und Notizen dauerhaft erhalten. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.8) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Normales Testbild und Protokoll nach jeweils geltender Frist bereinigen. Zulässige Kennzahlen bleiben. Favoriten und Lös… |
-| **Konsequenz** | [P7B.8](../concept/P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf); PF-P7B-08 **GEPLANT**; Bezug P4B.12 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Längerfristige Vergleiche brauchen Kennzahlen, während große Dateien Speicher verbrauchen. |
+| **Konsequenz** | Bereinigung, manuelles Löschen, Speicherübersicht und Favoriten vorsehen. Löschpflichten gelten auch bei Favoriten. [P7B.8](../concept/P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf) · PF-P7B-08 **GEPLANT** · Bezug P4B.12 |
+| **Relevante Alternativen** | Automatische Bereinigung, manuelle Löschung oder zulässige dauerhafte Aufbewahrung ausgewählter Projekte. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | [OQ-22](../OPEN-QUESTIONS.md) bleibt für personenbezogene Daten und Löschdetails in P12 offen. |
 | **Quelle** | [P7B.8](../concept/P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf) |
 
 ---
@@ -2638,15 +2638,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-9-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Drei Gesprächsarten für MIA (Konzept P7B.9) |
-| **Datum** | 2026-12-30 (P7B.9) |
+| **Entscheidung** | MIA mit höchster Testpriorität im persönlichen Chat, mit identischen Nachrichten und im dynamischen Gespräch mit einem KI-Testkunden vergleichen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.9) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Den Einwand zur Website-Miete persönlich, als festes Skript und im dynamischen Gespräch testen. Nur tatsächlich angefall… |
-| **Konsequenz** | [P7B.9](../concept/P7B-Testlabor.md#p7b9--drei-gesprachsarten-fur-mia); PF-P7B-09 **GEPLANT**; Bezug P7A.14.2 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Festes Skript und dynamischer Verlauf zeigen unterschiedliche Stärken der Beratung. |
+| **Konsequenz** | M1–M4 mit gleicher Faktenbasis blind beurteilen. Kosten der Kunden-KI getrennt und einmal erfassen. [P7B.9](../concept/P7B-Testlabor.md#p7b9--drei-gesprächsarten-für-mia) · PF-P7B-09 **GEPLANT** · Bezug P7A.14.2 |
+| **Relevante Alternativen** | Standard oder Premium, jeweils mit oder ohne freigegebene Beratungshilfen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.9](../concept/P7B-Testlabor.md#p7b9--drei-gesprachsarten-fur-mia) |
+| **Offene Details** | Qualitätsbeitrag der Hilfen und Modellklasse je Gesprächssituation. |
+| **Quelle** | [P7B.9](../concept/P7B-Testlabor.md#p7b9--drei-gesprächsarten-für-mia) |
 
 ---
 ## DEC-P7B-10-001
@@ -2655,14 +2655,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-10-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Individuelle KI-Testkunden (Konzept P7B.10) |
-| **Datum** | 2026-12-30 (P7B.10) |
+| **Entscheidung** | Wiederverwendbare fiktive Testkunden mit verdeckten Profilen, begrenzter Gesprächslänge und Ausgaben vorsehen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.10) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Ein fiktiver Testkunde kennt sein Budget, hat es aber noch nicht genannt. MIA darf es nicht aus einem verdeckten Profil … |
-| **Konsequenz** | [P7B.10](../concept/P7B-Testlabor.md#p7b10--individuelle-ki-testkunden); PF-P7B-10 **GEPLANT**; Bezug P7A.12.1 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | MIA soll Bedarf erfragen und ehrlich beraten können, auch wenn kein Verkauf zustande kommt. |
+| **Konsequenz** | Nur besprochene Angaben an MIA geben. Die Bewertung bleibt unabhängig vom Testkunden. [P7B.10](../concept/P7B-Testlabor.md#p7b10--individuelle-ki-testkunden) · PF-P7B-10 **GEPLANT** · Bezug P7A.12.1 |
+| **Relevante Alternativen** | Vorgefertigte, selbst angelegte oder zufällig erzeugte Profile. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Konkrete Profile sowie Grenzen je Test. |
 | **Quelle** | [P7B.10](../concept/P7B-Testlabor.md#p7b10--individuelle-ki-testkunden) |
 
 ---
@@ -2672,15 +2672,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-11-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Übergabeprüfung bei MIA (Konzept P7B.11) |
-| **Datum** | 2026-12-30 (P7B.11) |
+| **Entscheidung** | Die Übergabe von MIA mit dem Gespräch und bei Simulationen mit dem verdeckten Profil abgleichen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.11) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | „Vielleicht später Englisch“ bleibt offen. Ein Ausschluss von Luxus gelangt als verbindliche Vorgabe in die Übergabe. |
-| **Konsequenz** | [P7B.11](../concept/P7B-Testlabor.md#p7b11--ubergabeprufung-bei-mia); PF-P7B-11 **GEPLANT**; Bezug P6.10 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Missverständnisse können sonst alle nachfolgenden Rollen beeinflussen. |
+| **Konsequenz** | Vorgaben, offene Punkte und Vorschläge trennen. Trotz angemessener Nachfrage nicht genannte Fakten führen zu keinem Abzug. [P7B.11](../concept/P7B-Testlabor.md#p7b11--übergabeprüfung-bei-mia) · PF-P7B-11 **GEPLANT** · Bezug P6.10 |
+| **Relevante Alternativen** | Keine weitere Variante festgelegt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.11](../concept/P7B-Testlabor.md#p7b11--ubergabeprufung-bei-mia) |
+| **Offene Details** | Ursachen und Auswirkungen einzelner Übergabefehler. |
+| **Quelle** | [P7B.11](../concept/P7B-Testlabor.md#p7b11--übergabeprüfung-bei-mia) |
 
 ---
 ## DEC-P7B-12-001
@@ -2689,15 +2689,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-12-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Unternehmens- und Branchenrecherche (Konzept P7B.12) |
-| **Datum** | 2026-12-30 (P7B.12) |
+| **Entscheidung** | Recherche an bekannten, wenig dokumentierten und fiktiven Unternehmen prüfen. Quellen, Widersprüche und Nutzen des Research Briefs auswerten. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.12) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Bei einem erfundenen Unternehmen und einem Namenszwilling bleiben unbelegte Angaben offen. Keine fremden Leistungen über… |
-| **Konsequenz** | [P7B.12](../concept/P7B-Testlabor.md#p7b12--unternehmens-und-branchenrecherche); PF-P7B-12 **GEPLANT**; Bezug P7A.14.3 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Namensgleichheit und dünne Quellenlagen begünstigen falsche Zuordnungen. |
+| **Konsequenz** | Pro Variante dieselbe Ausgangslage und einen Research Brief für alle drei Richtungen nutzen. [P7B.12](../concept/P7B-Testlabor.md#p7b12--unternehmens--und-branchenrecherche) · PF-P7B-12 **GEPLANT** · Bezug P7A.14.3 |
+| **Relevante Alternativen** | R1 native Suche, R2 GPT Researcher, R3 bevorzugt gezielte Vertiefung. R4 mit Firecrawl nur bei Bedarf unter Lizenzvorbehalt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.12](../concept/P7B-Testlabor.md#p7b12--unternehmens-und-branchenrecherche) |
+| **Offene Details** | Nutzen der Vertiefung, Kosten und offene Lizenzfragen. |
+| **Quelle** | [P7B.12](../concept/P7B-Testlabor.md#p7b12--unternehmens--und-branchenrecherche) |
 
 ---
 ## DEC-P7B-13-001
@@ -2706,14 +2706,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-13-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Art Direction und Vielfalt (Konzept P7B.13) |
-| **Datum** | 2026-12-30 (P7B.13) |
+| **Entscheidung** | Jeden Entwurf und die Vielfalt der dreiteiligen Auswahl separat und blind bewerten. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.13) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Drei fast identische Entwürfe mit guten Einzelnoten zeigen die fehlende Vielfalt in der gesonderten Gruppenbewertung. |
-| **Konsequenz** | [P7B.13](../concept/P7B-Testlabor.md#p7b13--art-direction-und-vielfalt); PF-P7B-13 **GEPLANT**; Bezug P7A.14.4 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Drei einzeln gute Entwürfe können sich nur in der Farbe unterscheiden. |
+| **Konsequenz** | Den Vergleich T1–T4 von der Frage gemeinsamer oder getrennter Kontexte trennen. Kunden sehen drei Entwürfe. [P7B.13](../concept/P7B-Testlabor.md#p7b13--art-direction-und-vielfalt) · PF-P7B-13 **GEPLANT** · Bezug P7A.14.4 |
+| **Relevante Alternativen** | T2 mit Taste 2.6 und beim Kontextvergleich B mit drei getrennten Kontexten sind bevorzugte Testkandidaten. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Qualitäts- und Kostennachweise für die produktive Auswahl gemäß [OQ-09](../OPEN-QUESTIONS.md). |
 | **Quelle** | [P7B.13](../concept/P7B-Testlabor.md#p7b13--art-direction-und-vielfalt) |
 
 ---
@@ -2723,14 +2723,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-14-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | OQ-24: Vergleich A/B/C zur Textarbeit im Testlabor; produktive Rollenwahl offen bis Owner-Entscheidung nach Auswertung und Architekturabgleich. (Konzept P7B.14) |
-| **Datum** | 2026-12-30 (P7B.14) |
+| **Entscheidung** | Die Textarbeit in A/B/C vergleichen. Der Content Brief bleibt beim Art Director. Vier feste Rollen bleiben vorgesehen. Für B und C dieselbe fünfte Rolle zunächst nur im Testlabor einplanen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.14) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Bei OQ-24 A/B/C für einfache und komplexe Fälle sichtbar machen. Verschieben oder Testabschluss lässt die Wahl offen. Au… |
-| **Konsequenz** | [P7B.14](../concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte); PF-P7B-14 **GEPLANT**; Bezug P7A.14.6 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Der zusätzliche Nutzen eigener Textarbeit kann von Umfang und Komplexität abhängen. |
+| **Konsequenz** | Nach der Auswertung wählt der Owner ausdrücklich eine Variante. Erst danach folgt der separate Architekturabgleich. Freigabe und Aktivierung bleiben eigene Schritte. [P7B.14](../concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) · PF-P7B-14 **GEPLANT** · Bezug P7A.14.6 |
+| **Relevante Alternativen** | A Art Director und Website Developer teilen die Textarbeit, B Content Specialist immer, C nach Bedarf. C bleibt bevorzugter Testkandidat. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | [OQ-24](../OPEN-QUESTIONS.md) bleibt bis zur ausdrücklichen Rollenwahl offen und im Testlabor auffindbar, auch nach Verschieben, Überspringen oder Testabschluss. |
 | **Quelle** | [P7B.14](../concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) |
 
 ---
@@ -2740,14 +2740,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-15-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Bildgenerierung (Konzept P7B.15) |
-| **Datum** | 2026-12-30 (P7B.15) |
+| **Entscheidung** | Je Bildzweck erst die Arbeitsweise am selben Modell prüfen, dann geeignete freigegebene Modelle von Google und OpenAI vergleichen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.15) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Ein Fehlversuch und ein nachbearbeitetes nutzbares Bild ergeben ein nutzbares Ergebnis mit den Kosten beider Versuche un… |
-| **Konsequenz** | [P7B.15](../concept/P7B-Testlabor.md#p7b15--bildgenerierung); PF-P7B-15 **GEPLANT**; Bezug P7A.14.7 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Ein Verfahren kann bei Produktfotos und Bildserien unterschiedlich gut funktionieren. |
+| **Konsequenz** | Verwendbarkeit einstufen und Fehlversuche sowie Nacharbeit einrechnen. Ohne nutzbares Bild entfällt der Stückpreis. [P7B.15](../concept/P7B-Testlabor.md#p7b15--bildgenerierung) · PF-P7B-15 **GEPLANT** · Bezug P7A.14.7 |
+| **Relevante Alternativen** | A direkte Anweisung, B imagegen-skills, C bevorzugt zusätzlich mit individuellem Creative Brief. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Passende Kombination und Kosten je verwendbarem Ergebnis und Zweck. |
 | **Quelle** | [P7B.15](../concept/P7B-Testlabor.md#p7b15--bildgenerierung) |
 
 ---
@@ -2757,14 +2757,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-16-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Website-Vorschauen und Kaufinteresse (Konzept P7B.16) |
-| **Datum** | 2026-12-30 (P7B.16) |
+| **Entscheidung** | Drei Richtungen für Desktop und Smartphone blind vergleichen. Sechs Darstellungen liefern bis zu 18 Ansichten. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.16) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | A und C teilen eine fehlerfreie Bildbasis. Einmal belasten, unbelegten Korrekturvorteil offenlassen und Kaufinteresse au… |
-| **Konsequenz** | [P7B.16](../concept/P7B-Testlabor.md#p7b16--website-vorschauen-und-kaufinteresse); PF-P7B-16 **GEPLANT**; Bezug P7A.14.8 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Übergänge, Lesbarkeit und Konsistenz zwischen Geräten beeinflussen die Wirkung der Vorschau. |
+| **Konsequenz** | Gemeinsame Bildbasis im Budget einmal zählen. Freiwilliges Kaufinteresse getrennt von Fachurteil und echter Abschlussquote führen. [P7B.16](../concept/P7B-Testlabor.md#p7b16--website-vorschauen-und-kaufinteresse) · PF-P7B-16 **GEPLANT** · Bezug P7A.14.8 |
+| **Relevante Alternativen** | A sechs Gesamtbilder aufteilen, B 18 Abschnitte erzeugen, C bevorzugt nur mangelhafte Teile der Gesamtbilder erneuern. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Nutzen der Nachbesserung nur bei tatsächlich vorliegenden Mängeln beurteilbar. |
 | **Quelle** | [P7B.16](../concept/P7B-Testlabor.md#p7b16--website-vorschauen-und-kaufinteresse) |
 
 ---
@@ -2774,14 +2774,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-17-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Umsetzung durch den Website Developer (Konzept P7B.17) |
-| **Datum** | 2026-12-30 (P7B.17) |
+| **Entscheidung** | Die Umsetzung desselben Entwurfs mit gleichen Vorgaben vor und nach unabhängiger QA vergleichen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.17) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Gleicher Entwurf in drei Vergleichsansichten. Ein mobiler Darstellungsfehler bleibt im Erststand nachweisbar, die Korrek… |
-| **Konsequenz** | [P7B.17](../concept/P7B-Testlabor.md#p7b17--umsetzung-durch-den-website-developer); PF-P7B-17 **GEPLANT**; Bezug P7A.14.9 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Erstqualität und Korrekturaufwand tragen beide zu Qualität und Kosten bei. |
+| **Konsequenz** | Entwurf und Website in drei Ansichten vergleichen. Desktop, Tablet und Smartphone interaktiv prüfen. Keine Live-Freigabe durch den Developer. [P7B.17](../concept/P7B-Testlabor.md#p7b17--umsetzung-durch-den-website-developer) · PF-P7B-17 **GEPLANT** · Bezug P7A.14.9 |
+| **Relevante Alternativen** | A Standard, B Premium, C bevorzugt abhängig von der Aufgabe. Strukturierte Änderungen möglichst regelbasiert ausführen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Geeigneter Modelleinsatz, Entwurfstreue und Nacharbeit je Aufgabe. |
 | **Quelle** | [P7B.17](../concept/P7B-Testlabor.md#p7b17--umsetzung-durch-den-website-developer) |
 
 ---
@@ -2791,15 +2791,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-18-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Unabhängige Qualitätssicherung (Konzept P7B.18) |
-| **Datum** | 2026-12-30 (P7B.18) |
+| **Entscheidung** | QA mit eigenen Prüfkontexten, verdeckten Testfehlern und fehlerfreien Kontrollfällen vergleichen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.18) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Verborgener Fehler und fehlerfreie Kontrolle. Doppelte Meldungen zusammenführen, zusätzliche Funde prüfen und Nebenwirku… |
-| **Konsequenz** | [P7B.18](../concept/P7B-Testlabor.md#p7b18--unabhangige-qualitatssicherung); PF-P7B-18 **GEPLANT**; Bezug P7A.14.10 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Kontrollfälle und bekannte Mängel machen Fehlalarme und übersehene Fehler messbar. |
+| **Konsequenz** | Zusatzfunde prüfen, Doppelmeldungen zusammenführen und betroffene Abläufe nachtesten. Kritische Befunde sperren die Freigabe. [P7B.18](../concept/P7B-Testlabor.md#p7b18--unabhängige-qualitätssicherung) · PF-P7B-18 **GEPLANT** · Bezug P7A.14.10 |
+| **Relevante Alternativen** | A gleiches geeignetes Modell, B anderes leistungsfähiges Modell, C bevorzugt risikogerechte Werkzeuge und KI. Kein zweiter Anbieter vorgeschrieben. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.18](../concept/P7B-Testlabor.md#p7b18--unabhangige-qualitatssicherung) |
+| **Offene Details** | Erkennungsquote, Fehlalarme, übersehene kritische Fälle und Klärungsaufwand. |
+| **Quelle** | [P7B.18](../concept/P7B-Testlabor.md#p7b18--unabhängige-qualitätssicherung) |
 
 ---
 ## DEC-P7B-19-001
@@ -2808,15 +2808,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-19-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Übersetzung und Gegenprüfung (Konzept P7B.19) |
-| **Datum** | 2026-12-30 (P7B.19) |
+| **Entscheidung** | Website-Übersetzungen in allen Varianten unabhängig mit Premium direkt an der freigegebenen Quelle gegenprüfen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.19) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | „Ab 49 €“ wird zur Festpreiszusage. Der Fehler wird verständlich erklärt. Bleibt er nach zwei Korrekturen offen, bleibt … |
-| **Konsequenz** | [P7B.19](../concept/P7B-Testlabor.md#p7b19--ubersetzung-und-gegenprufung); PF-P7B-19 **GEPLANT**; Bezug P7A.14.11 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Schon eine kleine Auslassung kann Preis oder Leistungszusage verändern. |
+| **Konsequenz** | Technik, Sprache und Darstellung prüfen. Höchstens zwei automatische Korrekturrunden. Ungeklärte oder kritische Fälle sperren. Kritische Rechts- und Vertragstexte zusätzlich menschlich freigeben. [P7B.19](../concept/P7B-Testlabor.md#p7b19--übersetzung-und-gegenprüfung) · PF-P7B-19 **GEPLANT** · Bezug P7A.14.11 |
+| **Relevante Alternativen** | A Standard, B Premium mit anderem Premiummodell zur Prüfung, C bevorzugt nach Komplexität. Rückübersetzung zur Orientierung. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.19](../concept/P7B-Testlabor.md#p7b19--ubersetzung-und-gegenprufung) |
+| **Offene Details** | Erstqualität, verbleibende Fehler und Kosten je Sprache. Die Regeln für MIA-Chats bleiben bestehen. |
+| **Quelle** | [P7B.19](../concept/P7B-Testlabor.md#p7b19--übersetzung-und-gegenprüfung) |
 
 ---
 ## DEC-P7B-20-001
@@ -2825,15 +2825,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-20-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Kein eigener Störungssimulator im Testlabor; P7A.14.12 technische Fälle und Betriebsprotokolle nutzen. (Konzept P7B.20) |
-| **Datum** | 2026-12-30 (P7B.20) |
+| **Entscheidung** | Den eigenen Störungssimulator im Testlabor ablehnen. Die sechs technischen Prüffälle aus P7A.14.12 bleiben bestehen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.20) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Vorhandene sechs technische Fälle und Betriebsprotokolle nachvollziehen. Keine eigene Simulatoroberfläche und kein ungep… |
-| **Konsequenz** | [P7B.20](../concept/P7B-Testlabor.md#p7b20--ausfalle-und-betriebserfahrung); PF-P7B-20 **GEPLANT**; Bezug P7A.14.12 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Betriebsprotokolle ermöglichen die Auswertung realer Vorfälle ohne zusätzliche Bedienelemente. |
+| **Konsequenz** | Fehlende Nachweise bleiben offen. Kein automatischer Anbieterwechsel und keine Wiederholung auf Verdacht. Die Ausnahme aus Audit 02 bleibt deaktiviert. [P7B.20](../concept/P7B-Testlabor.md#p7b20--ausfälle-und-betriebserfahrung) · PF-P7B-20 **GEPLANT** · Bezug P7A.14.12 |
+| **Relevante Alternativen** | Betriebserfahrung und die bereits vorgesehene kostenfreie technische Simulation ohne eigene Oberfläche. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.20](../concept/P7B-Testlabor.md#p7b20--ausfalle-und-betriebserfahrung) |
+| **Offene Details** | [OQ-25](../OPEN-QUESTIONS.md) bleibt für Routing, Nachweise, Direktwege und das Verhalten bei Totalausfall offen. |
+| **Quelle** | [P7B.20](../concept/P7B-Testlabor.md#p7b20--ausfälle-und-betriebserfahrung) |
 
 ---
 ## DEC-P7B-21-001
@@ -2842,15 +2842,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-21-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Vollständige Praxistests (Konzept P7B.21) |
-| **Datum** | 2026-12-30 (P7B.21) |
+| **Entscheidung** | Drei freiwillige Praxistests mit Handwerksbetrieb, Fahrzeugvermietung und Luxushotel nach bestehendem Playbook planen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.21) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Einen manuellen und einen KI-geführten Verlauf nachvollziehen. Keine echte Zahlung, Veröffentlichung, Kundenkommunikatio… |
-| **Konsequenz** | [P7B.21](../concept/P7B-Testlabor.md#p7b21--vollstandige-praxistests); PF-P7B-21 **GEPLANT**; Bezug P7A.14.13 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Die Beispiele decken unterschiedlich anspruchsvolle Kundenreisen ab. |
+| **Konsequenz** | Nur die gewählte Richtung nach simulierter Bestellung und Zahlungsmittelprüfung vollständig ausarbeiten. Kundenwirkung ausschließen und echte Testausgaben separat ausweisen. [P7B.21](../concept/P7B-Testlabor.md#p7b21--vollständige-praxistests) · PF-P7B-21 **GEPLANT** · Bezug P7A.14.13 |
+| **Relevante Alternativen** | Owner oder begrenzter KI-Testkunde übernimmt die Kundenentscheidungen. Menschliche Pflichtfreigaben bleiben bestehen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.21](../concept/P7B-Testlabor.md#p7b21--vollstandige-praxistests) |
+| **Offene Details** | Qualität, Aufwand, Hindernisse und erforderliche Eingriffe je Projekt. |
+| **Quelle** | [P7B.21](../concept/P7B-Testlabor.md#p7b21--vollständige-praxistests) |
 
 ---
 ## DEC-P7B-22-001
@@ -2859,15 +2859,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-22-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Laufende Kundenänderungen (Konzept P7B.22) |
-| **Datum** | 2026-12-30 (P7B.22) |
+| **Entscheidung** | Laufende Änderungen an den Testwebsites nach einem simulierten Live-Gang prüfen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.22) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Rufnummer in einem strukturierten Feld ändern. Den technischen Weg und eine korrekte einmalige Kontingentbehandlung im s… |
-| **Konsequenz** | [P7B.22](../concept/P7B-Testlabor.md#p7b22--laufende-kundenanderungen); PF-P7B-22 **GEPLANT**; Bezug P5.1 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Eine Änderung kann Aufwand, Kontingent, Zusatzkosten und bestehende Gestaltung zugleich betreffen. |
+| **Konsequenz** | Bestätigung und Veröffentlichung getrennt simulieren. Reservierungen berücksichtigen, einmal verbuchen und eigene Fehler kostenfrei korrigieren. [P7B.22](../concept/P7B-Testlabor.md#p7b22--laufende-kundenänderungen) · PF-P7B-22 **GEPLANT** · Bezug P5.1 |
+| **Relevante Alternativen** | Strukturierte Felder möglichst technisch ändern. KI nur bei konkretem Nutzen einsetzen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.22](../concept/P7B-Testlabor.md#p7b22--laufende-kundenanderungen) |
+| **Offene Details** | Kalibrierung von Fair Use, Kontingenten und Paketen anhand der Befunde. |
+| **Quelle** | [P7B.22](../concept/P7B-Testlabor.md#p7b22--laufende-kundenänderungen) |
 
 ---
 ## DEC-P7B-23-001
@@ -2876,15 +2876,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-23-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Korrekturen vor Erstveröffentlichung (Konzept P7B.23) |
-| **Datum** | 2026-12-30 (P7B.23) |
+| **Entscheidung** | Gebündelte Korrekturen nach Bestellung bis zur Erstveröffentlichung gesondert untersuchen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.23) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Mehrere gebündelte Wünsche von einer eigenen Fehlleistung trennen. Keine Kundenrunde für die Fehlleistung, kein Abzug im… |
-| **Konsequenz** | [P7B.23](../concept/P7B-Testlabor.md#p7b23--korrekturen-vor-erstveroffentlichung); PF-P7B-23 **GEPLANT**; Bezug P5.6 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Kundenwünsche und Abweichungen vom vereinbarten Entwurf verursachen unterschiedlichen Aufwand. |
+| **Konsequenz** | Eigene Fehler verbrauchen keine Kundenrunde. Das erste Monatskontingent bleibt unberührt. Grundlegende Designwechsel separat prüfen. [P7B.23](../concept/P7B-Testlabor.md#p7b23--korrekturen-vor-erstveröffentlichung) · PF-P7B-23 **GEPLANT** · Bezug P5.6 |
+| **Relevante Alternativen** | Fälle ohne Änderungswunsch, mit gebündelten Wünschen, Meinungswechseln oder eigenen Fehlern einbeziehen. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.23](../concept/P7B-Testlabor.md#p7b23--korrekturen-vor-erstveroffentlichung) |
+| **Offene Details** | [OQ-07](../OPEN-QUESTIONS.md) bleibt offen. Eine, zwei und drei Runden für ONE, BUSINESS und PRO sind Planwerte. |
+| **Quelle** | [P7B.23](../concept/P7B-Testlabor.md#p7b23--korrekturen-vor-erstveröffentlichung) |
 
 ---
 ## DEC-P7B-24-001
@@ -2893,14 +2893,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-24-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Wirtschaftlichkeit der Erstellung (Konzept P7B.24) |
-| **Datum** | 2026-12-30 (P7B.24) |
+| **Entscheidung** | Erstellungskosten je vollständigem Praxistest ab Bestellung automatisch und ohne Doppelzählung auswerten. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.24) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | BUSINESS mit rein fiktiven 10,00 / 10,50 / 20,00 / 20,01 € ergibt grün / gelb / gelb / rot. Keine Erhöhung des echten Te… |
-| **Konsequenz** | [P7B.24](../concept/P7B-Testlabor.md#p7b24--wirtschaftlichkeit-der-erstellung); PF-P7B-24 **GEPLANT**; Bezug P7.7 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Nur getrennte Kosten für Akquise, Erstellung und Betreuung lassen sich den passenden Planwerten zuordnen. |
+| **Konsequenz** | Für ONE, BUSINESS und PRO gelten die Planwerte 5, 10 und 20 € als Ziele sowie 10, 20 und 35 € als Obergrenzen. Bis zum Ziel grün, darüber bis einschließlich Obergrenze gelb, darüber rot. Für echte Testausgaben gelten freigegebenes Budget und Laufgrenzen. [P7B.24](../concept/P7B-Testlabor.md#p7b24--wirtschaftlichkeit-der-erstellung) · PF-P7B-24 **GEPLANT** · Bezug P7.7 |
+| **Relevante Alternativen** | Keine weitere Variante festgelegt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | [OQ-21](../OPEN-QUESTIONS.md) bleibt offen. Der Test ändert die Produktionsregeln nicht. |
 | **Quelle** | [P7B.24](../concept/P7B-Testlabor.md#p7b24--wirtschaftlichkeit-der-erstellung) |
 
 ---
@@ -2910,15 +2910,15 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-25-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Akquisekosten und Abbrüche (Konzept P7B.25) |
-| **Datum** | 2026-12-30 (P7B.25) |
+| **Entscheidung** | KI-Akquisekosten bis zum Abbruch oder zur Bestellung je erreichter Phase einmal erfassen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.25) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Akquisekosten bei Abbrüchen und null gewonnenen Kunden bleiben sichtbar. Kein Divisionsergebnis, kein simuliertes Geschä… |
-| **Konsequenz** | [P7B.25](../concept/P7B-Testlabor.md#p7b25--akquisekosten-und-abbruche); PF-P7B-25 **GEPLANT**; Bezug P7.9 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Auch erfolglose Verläufe verursachen Kosten. Gemeinsame Akquise kann mehreren Websites dienen. |
+| **Konsequenz** | Durch gewonnene Kunden derselben Gruppe und Periode teilen. Bei null Abschlüssen entfällt der Stückwert. Abbruchpunkte und Quote im Dashboard, Stückkosten auf der Kostenseite zeigen. Werbung separat führen und Testkunden aus produktiven Kennzahlen ausschließen. [P7B.25](../concept/P7B-Testlabor.md#p7b25--akquisekosten-und-abbrüche) · PF-P7B-25 **GEPLANT** · Bezug P7.9 |
+| **Relevante Alternativen** | Keine weitere Variante festgelegt. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
-| **Quelle** | [P7B.25](../concept/P7B-Testlabor.md#p7b25--akquisekosten-und-abbruche) |
+| **Offene Details** | Reale Kosten und Abschlussquoten je Vergleichsgruppe. |
+| **Quelle** | [P7B.25](../concept/P7B-Testlabor.md#p7b25--akquisekosten-und-abbrüche) |
 
 ---
 ## DEC-P7B-26-001
@@ -2927,14 +2927,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-26-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Wirtschaftlichkeit der laufenden Betreuung (Konzept P7B.26) |
-| **Datum** | 2026-12-30 (P7B.26) |
+| **Entscheidung** | Die laufende Betreuung an fünf Nutzungsprofilen untersuchen. Reale Betriebskosten, Testausgaben und simulierte Nutzung trennen. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.26) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Bei einer Rechnung samt Umlagen denselben Betrag nur einmal zählen. Tatsächliche und simulierte Nutzung je Profil unters… |
-| **Konsequenz** | [P7B.26](../concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung); PF-P7B-26 **GEPLANT**; Bezug P7A.11.1 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Mehrere Ansichten können dieselbe Rechnung oder Umlage zeigen. |
+| **Konsequenz** | Kosten je Kunde und Website nachvollziehbar zuordnen und einmal summieren. Keine Hochrechnung aus den drei Projekten oder automatische Anpassung von Preisen, Fair Use oder Verträgen. [P7B.26](../concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung) · PF-P7B-26 **GEPLANT** · Bezug P7A.11.1 |
+| **Relevante Alternativen** | Passive, gelegentliche, regelmäßige und intensive Nutzung sowie ein Grenzfall mit hoher Ausschöpfung. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Aufwand je Profil, belastbare Umlagen und tatsächliche Nutzungshäufigkeit. |
 | **Quelle** | [P7B.26](../concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung) |
 
 ---
@@ -2944,14 +2944,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P7B-27-001 |
 | **Status** | **BESCHLOSSEN** |
-| **Entscheidung** | Übersicht Ergebnisse & Empfehlungen mit Annehmen/Ablehnen/Zurückstellen ohne automatische Aktivierung. (Konzept P7B.27) |
-| **Datum** | 2026-12-30 (P7B.27) |
+| **Entscheidung** | Im bestehenden Testlabor Ergebnisse und Empfehlungen je Entscheidungsfrage bündeln. Empfehlungen benötigen auswertbare Ergebnisse. |
+| **Datum** | 2026-12-30 (Zusammenführung P7B.27) |
 | **Geltungsbereich** | Test Studio, Benchmarking |
-| **Grund** | Annehmen, Ablehnen und Zurückstellen prüfen. Eine angenommene Empfehlung mit Architekturfolgen erzeugt dokumentierten Än… |
-| **Konsequenz** | [P7B.27](../concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen); PF-P7B-27 **GEPLANT**; Bezug P4B.14 |
-| **Relevante Alternativen** | Siehe Fachkapitel und [P7A.14](../concept/P7A-Evaluierung.md) Kandidaten. |
+| **Grund** | Der Owner braucht vergleichbare Befunde, Unsicherheiten und erkennbare Folgen für die Architektur. |
+| **Konsequenz** | Änderungsbedarf gesondert dokumentieren. Architekturänderungen erfordern einen eigenen Auftrag mit GitHub-Prüfung. Keine automatische Umsetzung, Aktivierung oder Budgetfreigabe. [P7B.27](../concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen) · PF-P7B-27 **GEPLANT** · Bezug P4B.14 |
+| **Relevante Alternativen** | Annehmen, ablehnen oder zurückstellen. Offene Vorgänge bleiben sichtbar. |
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
-| **Offene Details** | Messwerte und Owner-Entscheidungen nach Ausführung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md). |
+| **Offene Details** | Ausstehende Nachweise, ausdrückliche Auswahl bei [OQ-24](../OPEN-QUESTIONS.md) und gegebenenfalls anschließender Architekturabgleich. |
 | **Quelle** | [P7B.27](../concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen) |
 
 ---

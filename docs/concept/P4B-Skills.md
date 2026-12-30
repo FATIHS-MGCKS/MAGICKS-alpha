@@ -374,4 +374,6 @@ Alle **GEPLANT** — keine bestandenen Produkttests behaupten.
 
 ## Offene Detailentscheidungen (Auswahl)
 
-Endgültige Skill-Auswahl/Lizenzen; Anbieter/Modelle; konkrete Prompts; geschützte Ablage Produktionsinstruktionen; technische Projektgedächtnis- und Versionsimplementierung; finale Korrekturgrenzen; QA-Skalen; Budgetverteilung; Bildbudgets; Benchmark-Methodik; Testdaten-Aufbewahrung; UI-Details AI Center und Test Studio — siehe auch [OPEN-QUESTIONS.md](../OPEN-QUESTIONS.md). **Nicht** als OFFEN darstellen, was oben **BESCHLOSSEN** ist.
+Offen bleiben insbesondere die endgültige Skill- und Lizenzauswahl, Anbieter und Modelle im Rahmen der beschlossenen Anbindung, konkrete Prompts und deren geschützte Ablage, die technische Umsetzung von Projektgedächtnis und Versionierung, finale Korrekturgrenzen, Budgetverteilung, Bildbudgets sowie UI-Details von AI Center und Test Studio. Siehe [offene Fragen](../OPEN-QUESTIONS.md).
+
+Für das Testlabor stehen die gleich gewichtete Bewertung und die Skala in [P7B.2](P7B-Testlabor.md#p7b2--gleiche-gewichtung) und [P7B.3](P7B-Testlabor.md#p7b3--einheitliche-bewertungsskala) fest. Die Aufbewahrungsstandards aus [P7B.8](P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf) sind vereinbart. OQ-22 bleibt für personenbezogene Daten und Löschdetails in P12 offen.
