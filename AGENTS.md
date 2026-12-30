@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7A.14** beschlossen, Entscheidungs-Snapshot 2026-12-29)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7A_14_CHECKPOINT`; Vorgänger PR #13 / `MAGICKS_P7A_13_CHECKPOINT`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7B.1–P7B.27** dokumentiert, Entscheidungs-Snapshot 2026-12-30)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P7B_27_CHECKPOINT`; Vorgänger PR #14 / `MAGICKS_P7A_14_CHECKPOINT`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -18,10 +18,11 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 4. [docs/concept/P5-Aenderungen.md](docs/concept/P5-Aenderungen.md) — **Primäre Fachquelle** Änderungen & Vertrag (P5.1–P5.20)
 5. [docs/concept/P6-KI-Rollen.md](docs/concept/P6-KI-Rollen.md) — **Primäre Fachquelle** KI-Rollen & Governance (P6.1–P6.20, P6.19.1)
 6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
-7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (inkl. Audit 01–04); **P7B** nicht gestartet
-8. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-9. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-10. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (inkl. Audit 01–04)
+8. [docs/concept/P7B-Testlabor.md](docs/concept/P7B-Testlabor.md) — **Primäre Fachquelle** P7B-Planung **P7B.1–P7B.27**; **Ausführung** kostenpflichtiger Tests **ausstehend**
+9. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+11. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -39,7 +40,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung und Merge, gesonderter Auftrag):** **P7B-Planung** — keine automatische Ausführung. **P7A** Planung fachlich **abgeschlossen** (2026-12-29); **P7B** ungestartet; Workstream **MAGICKS Insights** eingeplant (**OFFEN**).
+**Nächster Gesprächspunkt:** Owner-Prüfung **P7B.1–P7B.27** — **keine** automatische P7B-Ausführung, **kein** P8/Implementierungsstart. **P7A** fachlich **abgeschlossen** (2026-12-29); Workstream **MAGICKS Insights** (**OFFEN**).
 
 **Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
 

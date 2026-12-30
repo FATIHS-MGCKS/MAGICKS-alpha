@@ -305,7 +305,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Status:** zur Owner-Prüfung (Snapshot **2026-12-29**, `MAGICKS_P7A_14_CHECKPOINT`). **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen; **P7A** Planung fachlich **abgeschlossen**. **Nächster Gesprächspunkt nach Freigabe:** **P7B-Planung** — [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md); **P7B**/Implementierung nicht automatisch starten.
+**Stand vom 30.12.2026** · `MAGICKS_P7B_27_CHECKPOINT` · **Zur Owner-Prüfung**
+
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. Die Planung [P7B.1–P7B.27](../concept/P7B-Testlabor.md) ist dokumentiert. Praktische Vergleiche, eine ausdrückliche Budgetfreigabe und die produktive Rollenwahl aus [OQ-24](../concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) stehen aus. Die Gesamtphase P7B bleibt offen. Der nächste Schritt ist die Prüfung dieses Zwischenstands durch den Owner. Der Checkpoint startet weder Tests noch Implementierung oder Folgephasen.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
