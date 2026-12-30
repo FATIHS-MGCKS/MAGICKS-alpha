@@ -49,7 +49,7 @@ Preise, technische Architektur, Anbieter und Implementierung bleiben gesonderten
 
 **BESCHLOSSEN:** Abo monatlich kündbar. Saisonbetriebe können gegen reduzierte Gebühr pausieren (~**10 €** als früherer Richtwert — **P2.8** mit **9,90 €** Startwert präzisiert).
 
-**OFFEN in P2:** Preis, Dauer, Domainverwaltung, Hinweisseite, Wiederaufnahme, Abrechnungszeitpunkt, Tarifwechsel, Jahreszahlung.
+Die [Pausenregel in P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) sieht eine unbegrenzte Pausendauer mit monatlicher Kündbarkeit, den Erhalt der Domain, wählbare Pausenseiten und die gebührenfreie Wiederaufnahme vor. Einzelheiten zur zeitanteiligen Abrechnung, zu Zusatzabos und Jahresguthaben bleiben offen. Erst eine bestätigte Kündigung löst die Regeln aus [P8.17](P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) aus.
 
 ## P1.6 · Kündigung oder Ablöse
 
@@ -79,7 +79,7 @@ Preise, technische Architektur, Anbieter und Implementierung bleiben gesonderten
 - Die **90 Tage** sind eine **Wiederherstellungsfrist** für den Website-**Projektstand** — **keine** Kündigungsfrist und **kein** Ersatz für die **Pause** (siehe P2.8).
 - Die Frist beginnt **nach Vertragsende** (Kündigung), nicht während einer aktiven Mietperiode.
 
-**Separat zu regeln:** Domainverlängerung, Zahlungsausfall und Kündigungswahl — Konzept [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website)–[P8.21](P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz); laufende E-Mail-Dienste [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung); Erinnerungen und Aufbewahrung weiterhin P9/P12/**OFFEN** für Detailfristen.
+Für Domainwahl, Restlaufzeit und Verlängerung gelten [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) bis [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). Zahlungsausfälle werden gemäß [P8.21](P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) behandelt. Laufende [Maildienste](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung) und [technische Sicherungen](P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) haben eigene Regeln. Vertragsdetails und Löschkonzept sind noch offen.
 
 ## P1.8 · Support und Automatisierung
 
@@ -125,4 +125,4 @@ Je Fall: einmalige Kosten, laufende Kosten, menschliche Zeit, Deckungsbeitrag ge
 
 ## Arbeitsweise (Repository)
 
-**BESCHLOSSEN:** MAGICKS-alpha eigenständig; Live-Seite, CRM, SYNQDRIVE unangetastet; KVM-4 nur SYNQDRIVE; Supabase/Metronic Kandidaten. Dieses Kapitel erteilt **keine** Freigabe für Käufe, Migration, Implementierung, Deployment.
+**BESCHLOSSEN:** MAGICKS-alpha eigenständig; Live-Seite, CRM, SYNQDRIVE unangetastet. Der bestehende KVM 4 bleibt SYNQDRIVE vorbehalten. Für MAGICKS ist ein eigener Hostinger-VPS mit PostgreSQL gemäß [P8.1](P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) geplant. Supabase ist optional und Metronic bleibt ein Kandidat. Dieses Kapitel erteilt **keine** Freigabe für Käufe, Migration, Implementierung, Deployment.

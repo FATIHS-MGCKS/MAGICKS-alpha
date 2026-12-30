@@ -467,31 +467,42 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 **Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-28-001
 
-### Fall: Owner prüft Domainnamen ohne Kauf
+### Domain prüfen, ohne sie zu bestellen
 
-**Regel:** [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway) **Manuelle Domainabfrage** — gleicher Abfragedienst wie MIA; Verfügbarkeit und **interne** Einkaufspreise; **keine** Bestellung, **keine** Registrierung. Unklarer Providerstatus sichtbar machen.
+Unter **Masterdaten → Domain-Gateway** prüft der Owner Namen und Endungen über denselben Dienst wie MIA. Verfügbarkeit und interne Einkaufspreise sind einsehbar. Eine unklare Antwort bleibt als solche sichtbar. Die Abfrage reserviert und kauft keine Domain. Bei geändertem Preis oder geänderter Verfügbarkeit ist vor dem Auftrag erneut die Zustimmung des Kunden nötig. Siehe [P8.4](../concept/P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway) und [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten--domain-gateway).
 
-**Admin:** Abfrage aus der Konfigurationsoberfläche — **nicht** aus einer Kundenkarte heraus unbemerkt kostenpflichtig auslösen.
+### Domain verbinden oder übertragen
 
-### Fall: Eingehender oder ausgehender Domaintransfer
+Bei der externen Verbindung bleibt der bisherige Anbieter für die Verlängerung zuständig. Für einen eingehenden Transfer prüft MAGICKS zuerst Rechte, Preis, bestehende DNS-Einträge und Maildienste. Der Kunde bestätigt den Wechsel gemäß [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) und gibt den Transfercode geschützt im Kundenportal ein. Bei unklarem Status erst den Anbieterstand abgleichen. Es gibt keinen automatischen Postfachumzug. Für die Mitnahme erhebt MAGICKS 0 € eigene Transfergebühr. Fremdkosten sind getrennt zu klären. Siehe [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung), [P8.13](../concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden) bis [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus).
 
-**Regel:** Eingehend [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) — Transfercodes nur im **Kundenportal**, kritische Bestätigung [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz); kein Doppelversuch bei unklarem Status [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung). Ausgehend: Kundenwahl [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website); MAGICKS-Transfergebühr **0 €** [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus).
+### Aktiver PRO-Vertrag mit zwei Domains
 
-### Fall: Verlängerung der Inklusivdomain (aktiver Vertrag)
+Wie in ONE und BUSINESS verlängert MAGICKS die verwaltete Inklusivdomain des aktiven Vertrags automatisch ohne Zusatzrechnung. Die zweite reguläre Standarddomain kostet als Startwert **39,90 € netto jährlich im Voraus**. Für ihre Verlängerung zählen die Vereinbarung, die vorherige Preisankündigung und die vereinbarte Vorauszahlung. Siehe [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) und [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust).
 
-**Regel:** [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) — bei aktivem ONE/BUSINESS/PRO **automatisch** verlängern, **keine** Zusatzrechnung für die enthaltene Standarddomain.
+### Im Januar bezahlt, Website endet im März
 
-### Fall: Website gekündigt, Zusatzdomain im Voraus bezahlt
+Nach bestätigter Kündigung wird die automatische Verlängerung der an die Website gebundenen Domains ausgeschaltet und beim Anbieter kontrolliert. Die im Januar für ein Jahr bezahlte Zusatzdomain bleibt bis zum Ende dieser Jahresperiode verfügbar. Erst bei ausdrücklicher Wahl der eigenständigen Verwaltung werden für das Folgejahr **79,90 € netto im Voraus** fällig. Alternativ sind Mitnahme oder bewusstes Auslaufen möglich. Fristen und Folgen für Maildienste anzeigen. Bei drohendem Verlust rechtzeitig erinnern und eskalieren. Bereits eigenständige Verträge bleiben unberührt. Siehe [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) bis [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust).
 
-**Regel:** [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) — automatische Verlängerung am Website-Abo **aus**; bezahlte Zusatzdomain bleibt bis Periodenende; danach **79,90 €** eigenständige Verwaltung nur nach **ausdrücklicher** Wahl [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus).
+### Verlängerung schlägt fehl
 
-### Fall: Zahlungsverzug oder Anbieterfehler bei Verlängerung
+- Bei Anbieterfehler oder fehlendem MAGICKS-Guthaben den Vorfall mit höchster Priorität bearbeiten. Bei Verlustgefahr den Owner persönlich informieren. Unbekannten Status vor jeder Wiederholung abgleichen. Guthaben wird zum Start manuell aufgeladen. Siehe [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) und [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung).
+- Bei Kundenzahlungsausfall an die Zahlung erinnern und eine sichere Aktualisierung des Zahlungsmittels anbieten. Eine begrenzte Überbrückung kommt für die geschuldete Inklusivdomain zuverlässiger Bestandskunden infrage. Kritische Fälle entscheidet der Owner. Siehe [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz).
 
-**Regel:** [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) — geschäftskritischer Vorfall; [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) kontrollierte Kulanz. Guthabenwarnung [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung).
+### DNS, HTTPS und Betriebsstatus
 
-### Fall: DNS / HTTPS / Monitoring-Lücke / Wiederherstellung
+DNS-Änderungen werden im Kundenportal vorab auf Folgen für Website und Mail geprüft. Berechtigte bestätigen kritische Änderungen erneut. Frühere Einstellungen sollen wiederherstellbar sein. Zertifikate werden automatisch verwaltet. Ohne erfolgreiche HTTPS-Prüfung beginnt die Website-Miete nicht. Siehe [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) und [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung).
 
-**Regel:** DNS im Portal [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal); HTTPS automatisch [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung). Lokale Prometheus/Grafana [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) — bei Ausfall der lokalen Überwachung **Alarmierungslücke** dokumentieren. Backups Restic auf getrenntem Speicher [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-Restic); drei Aufbewahrungsfristen [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle); Wiederanlauf-Ziele 2/4/8 h **Planwerte**, nicht garantiert [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf).
+Unter **Systemstatus & Monitoring** sieht der Master Admin betroffene Projekte, gemeinsame Ursachen und den Verlauf. Prometheus und Grafana laufen in der Planung lokal. Bei vollständigem VPS-Ausfall kann auch die Alarmierung ausfallen. Eine unabhängige Außenüberwachung bleibt offen. Siehe [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung).
+
+### Welche Wiederherstellung ist gemeint?
+
+| Bedarf | Geplanter Ablauf |
+| --- | --- |
+| Frühere Fassung einer aktiven Website | ONE 7, BUSINESS 30, PRO 90 Tage. Vollständige Rücknahme innerhalb der tariflichen Historie als neue rücknehmbare Fassung gemäß [P8.3](../concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand). |
+| Reaktivierung oder nachträgliche Ablöse | 90 Tage ab Vertragsende gemäß [P5.20](../concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende). Die Frist ist unabhängig von der Domainlaufzeit. |
+| Technische Störung | Unter **Backups & Wiederherstellung** Zielprojekt, Stand, Folgen und Freigabe prüfen. Die getrennten Restic-Sicherungen haben eigene Fristen. Sie erweitern die Kundenhistorie nicht. Siehe [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle). |
+
+Bei Totalausfall muss der Wiederanlauf auch ohne Master Admin funktionieren. Die Ziele für Kundenwebsites, Plattform und Gesamtsystem liegen bei 2, 4 und 8 Stunden für denselben Ausfall. Das sind interne Planwerte ohne Garantie gemäß [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf).
 
 ---
 
