@@ -255,6 +255,8 @@ MAGICKS-Fehler und nachweisbare Abweichungen → **kostenlos** korrigieren; unbe
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P5-19-001](../decisions/REGISTER.md#dec-p5-19-001))
 
+Eine Pause allein deaktiviert die Domainverlängerung nicht. Für die Abgrenzung zur Kündigung gilt [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website). Die Konditionen einzelner Zusatzabos während der Pause sind noch offen.
+
 Während Pause: Portal nutzen, Inhalte **ansehen**, eigene Medien im Speicherrahmen hochladen, Änderungsentwürfe **speichern**, Wiederaufnahme planen. **Keine** reguläre KI-Produktion, **keine** Veröffentlichung neuer Kundenänderungen, **kein** neues Monatskontingent. Konflikte mit geplanten Änderungen prüfen. Verpasste Termine **nicht** automatisch nachholen. Nach Reaktivierung und Auftragsbestätigung bearbeiten. Umfang administrativ steuerbar.
 
 [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) **erhalten** inkl. Hinweisseite/Saisonseite, Domain, SSL, Backup, ruhende externe Synchronisierung, **gebührenfreie** Wiederaufnahme.
@@ -268,6 +270,8 @@ Während Pause: Portal nutzen, Inhalte **ansehen**, eigene Medien im Speicherrah
 **Laufzeit bis Periodenende:** Website **online**. Reguläre Änderungen, Selbstverwaltung und Kontingente bis dahin verfügbar. Laufende Pause wird durch Kündigung **nicht** automatisch aufgehoben. Vor Nachkauf auf Vertragsende **hinweisen**. **Keine** neuen Aufträge mit Fertigstellung **nach** Vertragsende; **keine** Termine danach. Laufende Aufträge **individuell**. Änderungsauftrag **verlängert** Vertrag **nicht** automatisch.
 
 **Nach Vertragsende:** gemietete Website **offline**. Keine regulären Änderungen, kein weiterer Verbrauch im beendeten Abo. Inhaltszugriff **nur lesend** im vorgesehenen Rahmen. Eigene Inhalte **exportieren**; Domain **unabhängig** von Website-Ablöse übertragbar. Ablöse und Reaktivierung gemäß [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität) bis **90 Tage** ab Vertragsende.
+
+Bei bestätigter Kündigung wird die automatische Verlängerung der an die Website gebundenen, von MAGICKS verwalteten Domains deaktiviert. Separat bezahlte Domainlaufzeiten und eigenständige Verträge bleiben gewahrt. Die anschließende kostenpflichtige Verwaltung bedarf einer ausdrücklichen Wahl. Für Kündigungsoptionen, Fristen und externe Zuständigkeit gelten [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website), [P8.17](P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) und [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). Die technische Aufbewahrung aus [P8.27](P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) erweitert das 90-Tage-Fenster nicht.
 
 Kündigungsrücknahme vor Ablauf, Reaktivierung nach Ende und gekaufte Website mit optionalem Hosting **fachlich trennen**. **Keine** unbegrenzte Aufbewahrung; **keine** automatische Löschung **aller** Daten am Tag 90 ableiten ([OQ-14](../OPEN-QUESTIONS.md) erhalten).
 

@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-30** (`MAGICKS_P7B_27_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.28** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-30** (`MAGICKS_P8_28_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -10,13 +10,17 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P7B · Fortschritt
 
-**P7B.1–P7B.27** dokumentiert — [P7B-Testlabor.md](concept/P7B-Testlabor.md), Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001), **PF-P7B-01**–**27** **GEPLANT**. **Praktische Vergleiche und kostenpflichtige Testläufe ausstehend** — gesonderte Testbudget-Freigabe. **Nächster Schritt:** Owner-Prüfung dieses Zwischenstands; **kein** automatischer Start von P8 oder Implementierung.
+**P7B.1–P7B.27** dokumentiert — [P7B-Testlabor.md](concept/P7B-Testlabor.md), Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001), **PF-P7B-01**–**27** **GEPLANT**. **Praktische Vergleiche und kostenpflichtige Testläufe ausstehend** — gesonderte Testbudget-Freigabe.
+
+## P8 · Fortschritt
+
+**P8.1–P8.28** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](decisions/REGISTER.md#dec-p8-28-001), **PF-P8-01**–**28** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung; **kein** automatischer Start von P8.29, P8B, P9 oder Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
-| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | P8/P9/P14 nach Anbietervergleich; [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09; **Planungsrichtung** Developer-VPS [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001) — **keine** finale Anbieter-/Topologiefreigabe |
-| OQ-02 | Mail/Domains Altbestand magicks.de vs. synqdrive.eu | Betrieb, Kosten | P0/P8, Owner-Ops |
-| OQ-03 | Internationale Hauptdomain und Länderpreise | Umsatz, Compliance | P1.3, P2.6, P12 |
+| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | **Teilweise geklärt (Konzept):** eigener [Hostinger-VPS](concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), eigene PostgreSQL, Supabase **optional** ([DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001)). **Offen:** Eignungs-, Last-, Isolations- und Betriebsnachweise, endgültige Sicherheitstopologie, Metronic — [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09; Isolation [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001); P9/P14 |
+| OQ-02 | Mail/Domains Altbestand magicks.de vs. synqdrive.eu | Betrieb, Kosten | P0; Kunden-Domain-Regeln in [P8](concept/P8-Hosting-und-Domains.md) **ersetzen** Altbestands-MAGICKS-Domains **nicht** — Owner-Ops |
+| OQ-03 | Internationale Hauptdomain und Länderpreise | Umsatz, Compliance | P1.3, P2.6, P12; Kundendomains [P8.9](concept/P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start) |
 | OQ-04 | mobile.de Zugang, Rechte, Sync, Kosten | Recht, Produktversprechen | P4C, vor Freischaltung BUSINESS/PRO |
 | OQ-05 | Zählweise übersetzte Seiten und Katalogdetailseiten | Tarifgrenzen, Support | P4/P4C |
 | OQ-06 | **Konkrete** Fair-Use-Grenzen (Tages-/Monatslimits, Bilder/Alternativen) | Marge, Missbrauch | Rahmen **beschlossen** [P5.2](concept/P5-Aenderungen.md#p52--fair-use-und-kostengünstige-bearbeitung); Frühwarn-Schwellen illustrativ [P7.8](concept/P7-Modelle-und-Kosten.md#p78--frühwarnung); Messplan [P7B.22](concept/P7B-Testlabor.md#p7b22--laufende-kundenänderungen)/[P7B.26](concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung) |
@@ -27,18 +31,31 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 | OQ-11 | SEO/Statistik „Basis vs. erweitert“ nach P4.10 | Missverständnisse im Vertrieb | **Erstrecherche SEO/GEO** in **allen Paketen** [DEC-P7A-9-11-001](decisions/REGISTER.md#dec-p7a-9-11-001); **Grund-Besucherstatistik** paketgestaffelt [DEC-P7A-9-12-001](decisions/REGISTER.md#dec-p7a-9-12-001), [P7A.9.12](concept/P7A-Evaluierung.md#p7a912--besucherstatistik) (sichtbare Historie als Planwert je Paket — ONE 30 Tage, BUSINESS 90 Tage, PRO 12 Monate); verbleibend: **Pricebook-Texte**, Umami-Betrieb/P12, Insights-Metriken **OFFEN** |
 | OQ-12 | Erneute Gratisgeneration nach 90 Tagen (Interessent) | Missbrauch vs. Conversion | P4.7.1, Owner-Entscheid |
 | OQ-13 | Logo 49,90 € / 3 Entwürfe — finale Freischaltung | Recht, Marge | P3.6, P11 |
-| OQ-14 | Löschkonzept nach 90 Tagen post-Kündigung | DSGVO, Kundenwunsch | [P0B.11](foundation/GRUNDLAGEN.md#p0b11--aufbewahrung); [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) **keine** pauschale Tag-90-Löschung ableiten; P9, P12 |
+| OQ-14 | Löschkonzept für die Zeit nach dem 90-Tage-Fenster ab Vertragsende | DSGVO, Kundenwunsch | [P0B.11](foundation/GRUNDLAGEN.md#p0b11--aufbewahrung); [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) **keine** pauschale Tag-90-Löschung ableiten; P9, P12 · [P8.27](concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) |
 | OQ-15 | Automatisierungsquote Support | Personalbedarf | Rahmen [P6.20](concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert); Zielquoten **OFFEN**; P13 |
-| OQ-16 | Export/Ablöse: Formulare, Live-Kataloge, externe Anbindungen | Ablöse-Umsatz, Streit | **P4.13** Rahmen beschlossen; Details P8/P12/P14 |
-| OQ-17 | Versionsverwaltung: technische Betriebsdetails | Incidents, Kosten | **P4.12** beschlossen; [P5.13](concept/P5-Aenderungen.md#p513--änderungsverlauf-und-rücknahme) Rücknahme vs. Neuarbeit **OFFEN**; Feintuning P9/P10 |
+| OQ-16 | Export/Ablöse: Formulare, Live-Kataloge, externe Anbindungen | Ablöse-Umsatz, Streit | **P4.13** Rahmen beschlossen; Details P8/P12/P14 · [P8.14](concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) |
+| OQ-17 | Versionsverwaltung: technische Betriebsdetails | Incidents, Kosten | **P4.12** beschlossen; [P5.13](concept/P5-Aenderungen.md#p513--änderungsverlauf-und-rücknahme) Rücknahme vs. Neuarbeit **OFFEN**; Feintuning P9/P10 · [P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) |
 | OQ-18 | Endgültige Auswahl und Lizenzfreigabe **einzelner** externer Skill-Kandidaten | Compliance | [P4B.3](concept/P4B-Skills.md#p4b3--externe-skills), [P7.14](concept/P7-Modelle-und-Kosten.md#p714--kandidatenkatalog), [P6.18/P7A](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) Rahmen **beschlossen**; Auswahl **OFFEN** |
 | OQ-19 | Auth-Anbieter Registrierung/Verifizierung | Sicherheit, Kosten | P9, P12; [P0B.4](foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) |
-| OQ-20 | Zahlungsanbieter, Steuern, Jahresabo-Erstattung | Cashflow, Recht | P11, P2.7 |
+| OQ-20 | Zahlungsanbieter, Steuern, Jahresabo-Erstattung | Cashflow, Recht | P11, P2.7 · [P8.16](concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) |
 | OQ-21 | Detailregel Zielkosten vs. harte Obergrenze bei KI-Erstellung | Marge vs. Qualität | Der Rahmen aus [P7.7](concept/P7-Modelle-und-Kosten.md#p77--budgetverteilung) ist beschlossen. Die Detailregel bleibt offen. Siehe [P4B.15](concept/P4B-Skills.md#p4b15--kostensteuerung-der-ki-teams) und die geplante Einordnung in [P7B.24](concept/P7B-Testlabor.md#p7b24--wirtschaftlichkeit-der-erstellung). |
 | OQ-22 | Test Studio: Aufbewahrung/Löschung Testdaten und -artefakte | Datenschutz, Kosten | **Festgelegt (Konzept):** Fristen in [P7B.8](concept/P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf) (90 Tage Artefakte, 30 Tage Protokolle, Kennzahlen dauerhaft im zulässigen Rahmen); **OFFEN:** personenbezogene Löschpflichten und Detailregeln **P12** |
 | OQ-23 | Gekaufte Restkontingente und Reservierungen über Vertragsende | Streit, Erwartung | [P5.5](concept/P5-Aenderungen.md#p55--nachbuchungen), [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) — **OFFEN** |
 | OQ-24 | Wer schreibt die Website-Texte? A · Art Director und Developer, B · Content Specialist immer, C · Content Specialist bei Bedarf | Qualität, Kosten, Lokalisierung, Nacharbeit | **OFFEN** · [Masterplan](MASTERPLAN.md#oq-24--content-specialist) · [P7B.14](concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) · [Testlabor](concept/P4B-Skills.md#oq-24--wer-schreibt-die-website-texte) → Auswertung → ausdrückliche Owner-Auswahl → Architekturabgleich. Bis dahin gelten [P6.1](concept/P6-KI-Rollen.md#p61--organisation) und [P6.7](concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief). |
 | OQ-25 | AI-Gateway: Routing, Nachweise, spätere Direkt-APIs | Lock-in, Kosten | OpenRouter ist als Startanbindung beschlossen ([DEC-P7A-9-19-001](decisions/REGISTER.md#dec-p7a-9-19-001), [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway), [P7.2](concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie)). Beschaffung, Nachweise je Aufruf, Direktwege und Praxis bei Totalausfall bleiben **offen**. [P7B.20](concept/P7B-Testlabor.md#p7b20--ausfälle-und-betriebserfahrung) sieht Betriebserfahrung und technische Prüffälle ohne eigene Simulatoroberfläche vor. |
+
+## P8 · Noch offene Nachweise (Auswahl)
+
+Die folgenden Nachweise betreffen die Planung bis P8.28. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
+
+| Thema | Verbleibende Klärung |
+| --- | --- |
+| Hosting und Anbieter | Standort, tatsächliche Kosten, Kapazität und Isolation gemäß OQ-01 und [P8.1](concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau)–[P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten). Für [P8.5](concept/P8-Hosting-und-Domains.md#p85--zwei-direkt-eingeplante-anbieter) und [P8.6](concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung) fehlen API-Nachweise, Resellerbedingungen, effektive Preise und Fristen je Endung. |
+| Domain und DNS | Kosten und Voraussetzungen bei Transfer, bestehendes Mailrouting, Wiederherstellung vorheriger DNS-Einträge und HTTPS-Sonderfälle gemäß [P8.13](concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden), [P8.14](concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer), [P8.22](concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) und [P8.23](concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung). Die Exportgrenzen nach OQ-16 bleiben bestehen. |
+| Preise und Verträge | Für [P8.10](concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) und [P8.15](concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website)–[P8.21](concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) sind Sonderpreise, Vorauszahlung, Pause, Zahlungsfehler, Eskalation, Kulanz, Erstattungen und die Abwicklung bei abweichenden Domain- und Website-Laufzeiten in P11 bis P11C und P12 zu klären. OQ-20 und OQ-23 bleiben für ihre eigenen Themen offen. |
+| Schutz und Rechte | Monatliche Kündbarkeit bleibt das Startmodell. Eine kurze Mindestlaufzeit ist nur eine Option. P12 prüft Zweck, Zulässigkeit und Löschung einer möglichen Kopiererkennung nach 30, 60 und 90 Tagen gemäß [P8.12](concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite). |
+| Überwachung | Unabhängige Erkennung und Alarmierung bei vollständigem VPS-Ausfall gemäß [P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung). Grafana Cloud Free ist zurückgestellt. |
+| Sicherungen und Wiederanlauf | Unabhängiger Zugriff, Kapazität, gezielte Wiederherstellung, Löschung und Umgang mit zurückgespielten Daten nach OQ-14 und OQ-17 sowie [P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). Messbeginn, erreichbare Wiederanlaufzeiten und tolerierbarer Datenverlust sind nachzuweisen. |
 
 ## Bekannte Konfliktprüfung
 

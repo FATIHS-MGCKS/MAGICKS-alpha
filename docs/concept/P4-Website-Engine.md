@@ -127,7 +127,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 
 **BESCHLOSSEN** ([DEC-P4-12-001](../decisions/REGISTER.md#dec-p4-12-001)):
 
-Jede **erfolgreiche Veröffentlichung** erzeugt eine nachvollziehbare **Version**: Website-Code, Inhalte, Medienreferenzen, Designprofil und technische Konfiguration mit Änderungsbeschreibung, Auslöser, Zeitpunkt, Freigabestatus und Vorschau. Medien wiederverwenden. Technische Sicherungen **getrennt** führen. Ältere Stände nach Frist bereinigen; weiter benötigte Dateien erhalten.
+Jede **erfolgreiche Veröffentlichung** erzeugt eine nachvollziehbare **Version**: Website-Code, Inhalte, Medienreferenzen, Designprofil und technische Konfiguration mit Änderungsbeschreibung, Auslöser, Zeitpunkt, Freigabestatus und Vorschau. Medien wiederverwenden. Technische Sicherungen **getrennt** führen ([P8.25](P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)). Ältere Stände nach Frist bereinigen; weiter benötigte Dateien erhalten. **Live-Umschaltung, Rollback** und erster Mietbeginn: [P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand).
 
 **Im aktiven Abo:** ONE **7**, BUSINESS **30**, PRO **90** Tage (wie P2.2 Versionshistorie). Kunde wählt über Portal oder MIA, sieht Vorschau und Auswirkungen, **bestätigt**.
 

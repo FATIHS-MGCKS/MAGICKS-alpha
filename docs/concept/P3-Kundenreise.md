@@ -112,7 +112,7 @@ Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen
 | Phase | Regel |
 | --- | --- |
 | Vor Bestellung | **Verfügbarkeit** prüfen |
-| Nach Bestellung | **Kostenpflichtige Registrierung** erst nach verbindlicher Bestellung und **Prüfung des hinterlegten Zahlungsmittels** |
+| Nach Bestellung | **Kostenpflichtige Registrierung** erst nach verbindlicher Bestellung, **Prüfung des hinterlegten Zahlungsmittels**, nötiger Bestätigung und gegebenenfalls vereinbarter Vorauszahlung gemäß [P8.4](P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway) |
 | Laufend | **Registrierung** und **reguläre Verlängerung** werden intern **kostentechnisch getrennt** geprüft und kalkuliert |
 
 **BESCHLOSSEN — Abrechnung gegenüber dem Kunden:**
@@ -128,7 +128,7 @@ Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen
 | --- | ---: | ---: | ---: |
 | Standarddomain | 15 € | 15 € | 25 € |
 
-Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer automatischen Zusatzrechnung für die enthaltene Standarddomain. Startwerte administrativ änderbar. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. Anbietervergleich und Sonderfälle: **P8**.
+Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer automatischen Zusatzrechnung für die enthaltene Standarddomain. Startwerte administrativ änderbar. Bei externer DNS-Verwaltung erfolgt die Einrichtung geführt oder bei unterstützter Schnittstelle und ausreichenden Rechten automatisiert. Vorhandene Maildienste bleiben gemäß [P8.13](P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden) und [P8.14](P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) geschützt. **Fachliche Quelle:** Domain-Gateway, drei Wege (Neuregistrierung, Verbindung ohne Transfer, freiwilliger Transfer), Preise und Verlängerung — [P8.4](P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway)–[P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). **Website-Mietbeginn** getrennt von Domain-Vorauszahlungen ([P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P3.12](#p312--veröffentlichung-und-übergabe)).
 
 ## P3.12 · Veröffentlichung und Übergabe
 

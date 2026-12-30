@@ -6,10 +6,10 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (Planung **abgeschlossen**) · **P7B.1–P7B.27** (dokumentiert) |
-| **Entscheidungs-Snapshot** | **2026-12-30** (`MAGICKS_P7B_27_CHECKPOINT`) |
+| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (Planung **abgeschlossen**) · **P7B.1–P7B.27** · **P8.1–P8.28** (dokumentiert) |
+| **Entscheidungs-Snapshot** | **2026-12-30** (`MAGICKS_P8_28_CHECKPOINT`) |
 | **Status** | **zur Owner-Prüfung** |
-| **Nächster Gesprächspunkt** | Owner-Prüfung [P7B](docs/concept/P7B-Testlabor.md) — **Ausführung** kostenpflichtiger Tests **ausstehend** |
+| **Nächster Gesprächspunkt** | Owner-Prüfung [P8](docs/concept/P8-Hosting-und-Domains.md) — Betrieb/Beschaffung **ausstehend**; P7B-**Ausführung** ebenfalls **ausstehend** |
 | **Leitsatz** | **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert)) |
 | **Implementierung** | **Nicht freigegeben** — [AGENTS.md](AGENTS.md) |
 
@@ -24,7 +24,8 @@
 7. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — Modelle, Kosten, Budget, 15 Leitprinzipien
 8. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — P7A-Vorprüfung und Auditkorrekturen
 9. [docs/concept/P7B-Testlabor.md](docs/concept/P7B-Testlabor.md) — Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen
-10. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
-11. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+10. [docs/concept/P8-Hosting-und-Domains.md](docs/concept/P8-Hosting-und-Domains.md) — Hosting, Domains, Veröffentlichung, Monitoring, Backups
+11. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
+12. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 
 *Your business. Our magic.*

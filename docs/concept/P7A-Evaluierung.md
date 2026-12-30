@@ -169,6 +169,8 @@ Freigabe im Quellcode = erlaubte Optionen; betriebliche Auswahl = was das Gatewa
 
 ### P7A.9.2 · Warteschlange und Wiederanlauf
 
+Für Domainaufträge konkretisieren [P8.6](P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung), [P8.19](P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) und [P8.28](P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf) den Abgleich vor einer Wiederaufnahme bei unbekanntem Ausgang.
+
 **BESCHLOSSEN** · **27.12.2026** · Variante C (schlank) · [DEC-P7A-9-2-001](../decisions/REGISTER.md#dec-p7a-9-2-001)
 
 Warteschlange bestimmt **wann** eine Aufgabe ansteht; das Backend entscheidet **ob** sie noch erforderlich, zulässig und wirtschaftlich vertretbar ist.
@@ -401,6 +403,8 @@ MAGICKS steuert Anbieterwege, Datenklassen, Modellwahl, Budget und Reservierung.
 
 ### P7A.9.22 · Isolierte Arbeitsumgebung des Website Developers
 
+Der geplante gemeinsame Betrieb nach [P8.1](P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) und [P8.2](P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten) setzt die nachstehenden Nachweise voraus. Die Planung allein erlaubt keinen produktiven Betrieb.
+
 **BESCHLOSSEN** · [DEC-P7A-9-22-001](../decisions/REGISTER.md#dec-p7a-9-22-001) · **Docker**, **gVisor**, **Daytona** (nachrangig) haben **keine** Inventarnummern **01–53** — hier **kein** pauschaler Lizenzstatus.
 
 **Richtung:** möglichst wenige Anbieter; **selbst gehostete, kurzlebige** Umgebungen. Bevorzugtes Startmodell: **eigener Hostinger-VPS** nur für MAGICKS — **SYNQDRIVE-VPS ausgeschlossen**; Agenturauftritt unangetastet. **Planwerte:** Docker für Dienste, gVisor zusätzliche Isolation, **KVM 4** mögliche Größe, zunächst **ein** gleichzeitiger Entwicklungsauftrag; weitere Aufträge warten über [P7A.9.2](#p7a92--warteschlange-und-wiederanlauf). **Kein** dauerhafter Dev-Server je Kunde. PostgreSQL/Supabase, Auth, Live-Hosting, Topologie → **P8/P9/P14** — **keine** Freigabe gemeinsamen Produktiv-VPS ohne Nachweis.
@@ -501,6 +505,8 @@ Verteilung Backend vs. statische Seite, Infrastruktur, Schnittstellen und Dev-Ab
 
 ### P7A.11.1 · Hybride Kostenerfassung und Wirtschaftlichkeitsanalyse
 
+Bei Domains gelten die Deckungsrechnung aus [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) und die Trennung von Guthabenbewegung und Verbrauch aus [P8.20](P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung).
+
 **BESCHLOSSEN** · [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001)
 
 Vom Unternehmen bis zur **einzelnen Website** nachvollziehbar: welche Produkte, Leistungen und Arbeitsschritte Kosten verursachen — einschließlich sichtbarer **KI-** und **Infrastruktur**anteile. Zwei Websites im selben Tarif können stark abweichen.
@@ -563,7 +569,7 @@ Kapazitätsentscheidungen: CPU, RAM, Speicher, Warteschlangen, Erstellungsdauer,
 3. **Jede Kapazitätserweiterung erfordert ausdrückliche Owner-Freigabe.** Keine Auto-Buchung, Tarifänderung oder Budgeterhöhung; keine eigenmächtige Qualitätsabsenkung. Budgetsperren bleiben.
 4. Live-Websites vor Auswirkungen von Erstellung/Tests schützen; einfache Überwachung und Empfehlungen; keine komplexe Vorrat-Infrastruktur, **keine** neuen numerischen Schwellenwerte.
 
-[P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) maßgeblich: Hostinger-VPS bevorzugt, ein Dev-Slot Startplanwert, SYNQDRIVE ausgeschlossen. Anbieter, Topologie, Last-/Isolationsnachweise **offen**. Cloudflare in **P8** prüfbar. **Keine** Vorentscheidung gemeinsamer Produktivserver oder Hardware.
+Für MAGICKS sind ein eigener Hostinger-VPS und ein Entwicklungsslot zum Start vorgesehen ([P8.1](P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.2](P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten)). Der bestehende SYNQDRIVE-Server bleibt ausgeschlossen. Die Nachweise für Topologie, Last und Isolation gemäß [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) stehen vor einer Betriebsfreigabe aus.
 
 
 ## P7A.12 · Fähigkeiten den Rollen und Playbooks zuordnen
