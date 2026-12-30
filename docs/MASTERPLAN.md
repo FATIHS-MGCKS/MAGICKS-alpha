@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** (**P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen) · **2026-12-29** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **2026-12-30** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -19,7 +19,7 @@
 | **P4C** | Kataloge & Integrationen | SPÄTER |
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
-| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung — **nicht gestartet**; **nach** Owner-Freigabe P7A.14 und **gesondertem Auftrag** |
+| **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung **P7B.1–P7B.27** dokumentiert ([P7B-Testlabor](concept/P7B-Testlabor.md)); **Ausführung** kostenpflichtiger Vergleiche **ausstehend** |
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** **P7B-Planung** (nach Owner-Prüfung und Merge von P7A.14)
-**Nicht automatisch starten:** **P7B**, Implementierung oder kostenpflichtige Tests ohne neuen Owner-Auftrag.
+**Nächster Gesprächspunkt:** Owner-Prüfung des P7B-Zwischenstands (**P7B.1–P7B.27**)
+**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, **P8**, MAGICKS Insights oder kostenpflichtige Tests ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
 
@@ -50,6 +50,7 @@
 | [concept/P6-KI-Rollen.md](concept/P6-KI-Rollen.md) | P6.1–P6.20 inkl. P6.19.1, P7A.1–14, PF-P6 |
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
+| [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -58,9 +59,9 @@
 
 **Primärdokument:** [P7A-Evaluierung.md](concept/P7A-Evaluierung.md) · Einplanung [P6.18](concept/P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen)
 
-**Fortschritt (29.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10**–**P7A.14** **beschlossen** — u. a. [DEC-P7A-14-001](decisions/REGISTER.md#dec-p7a-14-001) … **DEC-P7A-14-014** (Testkandidaten, fünf freiwillige Stufen, drei Praxistests); Audit 01–04 erhalten. **P7A** Planung fachlich **abgeschlossen**. **P7B** ungestartet.
+**Fortschritt (29.12.2026):** P7A.1–P7A.8 dokumentiert; **P7A.9.1–P7A.9.22** **beschlossen**; **P7A.10**–**P7A.14** **beschlossen** — u. a. [DEC-P7A-14-001](decisions/REGISTER.md#dec-p7a-14-001) … **DEC-P7A-14-014** (Testkandidaten, fünf freiwillige Stufen, drei Praxistests); Audit 01–04 erhalten. **P7A** Planung fachlich **abgeschlossen**.
 
-**Nächster Gesprächspunkt:** **P7B-Planung** — gesonderter Auftrag.
+**Nächster Gesprächspunkt:** [P7B](concept/P7B-Testlabor.md) (dokumentiert) — Owner-Prüfung; **keine** automatische Testausführung.
 
 ## MAGICKS Insights (Planungsworkstream)
 
@@ -83,6 +84,10 @@
 
 ## P7B · Benchmarking (Planung)
 
+**Primärdokument:** [P7B-Testlabor.md](concept/P7B-Testlabor.md) · Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001) · **PF-P7B-01**–**27** **GEPLANT**
+
+**Fortschritt (30.12.2026):** **P7B.1–P7B.27** dokumentiert (Bewertung, Kosten, MIA, Content-Vergleich **OQ-24**, Bild, Vorschau, Developer, QA, Übersetzung, Ausfälle **ohne Simulator**, Praxistests, Änderungen, Wirtschaftlichkeit, **Ergebnisse & Empfehlungen**). **Praktische Vergleiche und kostenpflichtige Läufe ausstehend** — gesonderte Testbudget-Freigabe. **P7B-Gesamtphase nicht abgeschlossen.**
+
 **Zweck:** Tatsächlichen Aufwand messen, **bevor** Produktionsbudgets final festgelegt werden ([P0B.13](foundation/GRUNDLAGEN.md#p0b13--kosten-und-messung)). **Nach P7A** und Modellgespräch **P7**.
 
 Beratung, Recherche, Art Direction, Bildvorschau-Varianten, Text, Programmierung, Responsive, QA, Wiederholungen, Änderungen und Übersetzungen **getrennt** betrachten. Modell, Qualität, Kosten, Zeit, Fehlläufe, Ausreißer und Gesamtkosten je gewonnenem Kunden.
@@ -93,7 +98,19 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 **Aus P4B beschlossene P7B-Bezüge:** externe Skills Wirtschaftlichkeit ([P4B.3](concept/P4B-Skills.md#p4b3--externe-skills)); Native/Extended/Custom-Vergleich ([P4B.4](concept/P4B-Skills.md)); Art-Direction-Modellmix ([P4B.7](concept/P4B-Skills.md)); mehrstufige QA-Kosten ([P4B.8](concept/P4B-Skills.md)); Korrekturgrenzen als **Planwerte** ([P4B.9](concept/P4B-Skills.md)); **MAGICKS Test Studio** Architektur und Methodik ([P4B.12](concept/P4B-Skills.md)); Budgetverteilungsbeispiel **nicht** als Produktion ([P4B.15](concept/P4B-Skills.md)). **Aus P5:** Fair-Use-Zahlen, Post-Order-Runden, Ruhe-Fristen, Treuestaffel Redesign — **Planwerte**, Kalibrierung P7B. Kostenpflichtige Testläufe und API-Aufrufe: **gesonderte Owner-Freigabe** — nicht durch Doku-PR.
 
-**Aus P7A.12 beschlossene P7B-Vergleiche (noch nicht gestartet):** MIA-Beratung mit unterschiedlichen Modellklassen und mit/ohne relevante Skills ([P7A.12.1](concept/P7A-Evaluierung.md#p7a121--mia)); gemeinsame vs. getrennte kreative Ausarbeitung der drei Richtungen ([P7A.12.2](concept/P7A-Evaluierung.md#p7a122--art-director)); Content-Funktion mit vs. ohne eigene Rolle ([P7A.12.3](concept/P7A-Evaluierung.md#p7a123--content-funktion), [OQ-24](OPEN-QUESTIONS.md)).
+**Aus P7A.12 beschlossene P7B-Vergleiche (geplant, Ausführung ausstehend):** MIA-Beratung ([P7A.12.1](concept/P7A-Evaluierung.md#p7a121--mia), [P7B.9](concept/P7B-Testlabor.md#p7b9--drei-gesprächsarten-für-mia)); Art Direction ([P7A.12.2](concept/P7A-Evaluierung.md#p7a122--art-director), [P7B.13](concept/P7B-Testlabor.md#p7b13--art-direction-und-vielfalt)); Content-Funktion ([P7A.12.3](concept/P7A-Evaluierung.md#p7a123--content-funktion), [P7B.14](concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte), [OQ-24](#oq-24--content-specialist)).
+
+### OQ-24 · Content Specialist
+
+**P7B.14 · Vergleich ausstehend · Rollenentscheidung offen.** Wer schreibt die Website-Texte? Bis zur Entscheidung gelten [vier feste Rollen](concept/P6-KI-Rollen.md#p61--organisation). Der Art Director verantwortet weiterhin den [Content Brief](concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief). Eine fünfte Rolle ist zunächst nur für den Vergleich im Testlabor vorgesehen.
+
+- **A** – Art Director und Website Developer teilen sich die Textarbeit.
+- **B** – Ein Content Specialist schreibt die Texte bei jedem Projekt.
+- **C** – Derselbe Content Specialist wird je nach Umfang und Komplexität zugeschaltet. C ist der bisher bevorzugte Testkandidat. Die Auswahl für den Produktivbetrieb bleibt offen.
+
+**Als Nächstes** im [Testlabor](concept/P4B-Skills.md#oq-24--wer-schreibt-die-website-texte) die [drei Varianten](concept/P7A-Evaluierung.md#p7a146--content-specialist) vergleichen. Ergebnisse und Empfehlung vorlegen. Der Owner entscheidet anschließend ausdrücklich über A, B oder C. Ein abgeschlossener oder übersprungener Test lässt [OQ-24](OPEN-QUESTIONS.md) offen.
+
+**Nach der Auswahl** einen gesonderten Dokumentationsauftrag für die gesamte Architektur einplanen. P4, P4B, P6, P7 und P7A auf betroffene Aussagen prüfen. Rollen, Skills, Rechte, Übergaben, Playbooks, Modelle, Kosten, AI Center, Hilfe, Prüffälle und Masterplan konsistent abgleichen. Nur betroffene Festlegungen ändern, Ersetzungen im Entscheidungsregister nachvollziehbar kennzeichnen und die Auswahl mit OQ-24 verknüpfen. Die Aktivierung bleibt ein eigener Schritt.
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 
@@ -134,6 +151,8 @@ Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](c
 
 **Aus P7A.14 (beschlossen, Konzept):** **Empfohlene Tests** im Test Studio (freiwillig, fünf Stufen, einmalige Anrechnung vergleichbarer Projekte), persönliche Stilberatung MIA, Testkandidaten je Rolle — UI **P10**, Ausführung **P7B** ([P7A.14](concept/P7A-Evaluierung.md#p7a14--kandidatenauswahl-für-p7b-und-abschluss-der-vorprüfung)).
 
+Unter **Master Admin → AI Center → Test Studio** die Bereiche **Empfohlene Tests** (u. a. [OQ-24](#oq-24--content-specialist)) und **Ergebnisse & Empfehlungen** ([P7B.27](concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen)) — Teststand, ausstehende Owner-Entscheidung und aktive Fassung getrennt; Annehmen ohne automatische Aktivierung.
+
 **Aus P7A.13.4/13.5 (beschlossen, Konzept):** Zusätzlich geplant: **Versionen und Updates** (aktive Fassung, Unterschiede, betroffene laufende Aufträge, Historie, sichere Rückkehr) sowie **Ausfall/Wiederaufnahme** (Fehler, Versuche, Kostenstatus, Sperrgrund, nächster zulässiger Schritt) — verknüpft mit Test Studio, Qualität und Aktivitätsprotokoll ([P7A.13.4](concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme), [DEC-P7A-13-004](decisions/REGISTER.md#dec-p7a-13-004) / **005**, [HILFE.md](admin/HILFE.md)).
 
 Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
@@ -144,7 +163,7 @@ Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach 
 
 Bei den [drei fiktiven Praxistests](concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) sind tatsächliche Testkosten von simulierten Bestellungen zu trennen. Rollen- und Schrittsummen sind Sichten auf dieselben Ausgaben. Die Testprojekte erzeugen weder Umsatz noch gewonnene Kunden.
 
-Nach **P7B**-Messwerten Szenarien und Wachstum betrachten (Mittelwert, Median, Ausreißer); im Betrieb mit Ist-Daten nachschärfen. **P7A.11.1** stellt keine erfundenen Durchschnittskosten oder feste Website-Prognosen bereit. Verweis: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse).
+Planungsgrundlage nach Testläufen: [P7B.24](concept/P7B-Testlabor.md#p7b24--wirtschaftlichkeit-der-erstellung) Erstellungskosten, [P7B.25](concept/P7B-Testlabor.md#p7b25--akquisekosten-und-abbrüche) Akquise, [P7B.26](concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung) laufende Betreuung — **keine** Hochrechnung aus den ersten drei Projekten allein. Nach **P7B**-Messwerten Szenarien betrachten; im Betrieb mit Ist-Daten nachschärfen. **P7A.11.1** stellt keine erfundenen Durchschnittskosten bereit. Verweis: [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse).
 
 ## P12B · Rechtstexte (Planung)
 

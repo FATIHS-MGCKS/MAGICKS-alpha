@@ -1,12 +1,12 @@
 # P7A · Evaluierung externer Kandidaten und Skills (Vorprüfung)
 
-**Status:** **zur Owner-Prüfung** · **P7A fachlich abgeschlossen** (Planung) · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** **beschlossen** (22/22) · **P7A.10**–**P7A.14** **beschlossen** (4+4+6+6+14 Teilentscheidungen) · **P7B nicht gestartet** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
+**Status:** **zur Owner-Prüfung** · **P7A fachlich abgeschlossen** (Planung) · P7.1–P7.20 dokumentiert · **P7A.9.1–P7A.9.22** **beschlossen** (22/22) · **P7A.10**–**P7A.14** **beschlossen** (4+4+6+6+14 Teilentscheidungen) · **[P7B.1–P7B.27](P7B-Testlabor.md)** dokumentiert; praktische Vergleiche **ausstehend** · Workstream **MAGICKS Insights** eingeplant (**OFFEN**)
 
 **Entscheidungs-Snapshot:** **2026-12-29** (`MAGICKS_P7A_14_CHECKPOINT`; Vorgänger PR #13 / `MAGICKS_P7A_13_CHECKPOINT`)
 
 **Primäre Quelle** für P7A-Fortschritt; Einplanung [P6.18](P6-KI-Rollen.md#p618--evaluierung-vor-benchmarking-p7a-verbindlich-einplanen) · Register: **DEC-P7A-14-001** … **DEC-P7A-14-014**; **DEC-P7A-13-001** … **006**; P7A.12: **DEC-P7A-12-001** … **006** ([REGISTER](../decisions/REGISTER.md))
 
-**Nächster Gesprächspunkt (nach Owner-Prüfung und Merge, gesonderter Auftrag):** **P7B-Planung** — keine automatische Ausführung.
+**Nächster Gesprächspunkt:** [P7B-Testlabor](P7B-Testlabor.md) Owner-Prüfung — keine automatische Testausführung.
 
 Die vier **Auditnummern 01–04** dienen **nur der Herkunft** — es sind **keine** zusätzlichen Planungspunkte oder Dateien. Fachliche Quellen für die Korrekturen 02–04 bleiben die jeweiligen Kapitel.
 
@@ -803,7 +803,7 @@ Vollständige Einordnung aller **53** Kandidaten plus **Z**. Nur relevante Besta
 
 **Fachlicher Stand:** **P7A** Planung **abgeschlossen** (zur Owner-Prüfung dieses Snapshots). Ausgewählte Prüfkandidaten und Testpläne begründen **weder** technische Eignung **noch** produktive Freigabe. Reale Messwerte, produktive Modellwahl und freigegebene Testbudgets liegen **nicht** in diesem PR vor.
 
-**Prüfrahmen:** Planungsentscheidungen und geplante Prüffälle (**PF-P7A-81**–**110**). **P7B** ist **nicht gestartet** — erst nach Owner-Prüfung, Merge und **gesondertem Auftrag**. Workstream **MAGICKS Insights** bleibt separat eingeplant.
+**Prüfrahmen:** Planungsentscheidungen und geplante Prüffälle (**PF-P7A-81**–**110**). **P7B.1–P7B.27** sind dokumentiert ([P7B-Testlabor](P7B-Testlabor.md), **PF-P7B-01**–**27** **GEPLANT**); kostenpflichtige **Ausführung** bleibt ausstehend. Workstream **MAGICKS Insights** bleibt separat eingeplant.
 
 ### Empfohlene Tests (übergreifender Rahmen)
 
@@ -959,7 +959,7 @@ Jede Erweiterung gesondert entscheiden. Keine automatische Aufstockung, kein Aus
 
 ---
 
-**P7B** (Planung und Ausführung) ist **nicht gestartet** — nächster Gesprächspunkt **nach** Owner-Prüfung und Merge dieses Stands, **gesonderter Auftrag**.
+**P7B**-Planung (**P7B.1–P7B.27**) ist dokumentiert — nächster Schritt Owner-Prüfung; **Ausführung** und Produktivaktivierung **nicht** automatisch.
 
 ---
 ## Inventar der Vorprüfung

@@ -214,7 +214,7 @@ Pro Auftrag nachvollziehbar: Anbieter, Modell, Modellversionskennung, Instruktio
 
 **P7A.9.21:** Zentrales Test Studio bleibt maßgeblich; **Promptfoo** nur **lokal** und gezielt in **P7B** ([DEC-P7A-9-21-001](../decisions/REGISTER.md#dec-p7a-9-21-001)) — keine automatische Übernahme des „Testsiegers“ in Produktion.
 
-**BESCHLOSSEN** · **Variante C** · Marktstart **vorgesehen** · Detailplanung **P7B** ([DEC-P4B-12-001](../decisions/REGISTER.md#dec-p4b-12-001))
+**BESCHLOSSEN** · **Variante C** · Marktstart **vorgesehen** · Detailplanung [P7B](P7B-Testlabor.md) **P7B.1–P7B.27 dokumentiert**; Ausführung ausstehend ([DEC-P4B-12-001](../decisions/REGISTER.md#dec-p4b-12-001))
 
 Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). Abschnitt **„Empfohlene Tests“** ([P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen)): alle Kandidaten dauerhaft auffindbar, **freiwillig** — Verschieben/Überspringen ohne Auftragsblockade ([DEC-P7A-14-014](../decisions/REGISTER.md#dec-p7a-14-014)). Vollständige Customer Journey simulierbar; Teilbereiche separat testbar. Dieselbe **fachliche** Anwendungslogik wie Produkt — **keine** zweite Plattform. Backend erkennt und **isoliert** Testkontext (nicht nur clientseitig). Reale KI und kostenpflichtige Generierung nur mit **freigegebenem Testbudget** — **keine Freigabe durch diesen Doku-PR**.
 
@@ -231,15 +231,33 @@ Zentraler Master-Admin-Bereich auf **einer Seite** (Abschnitte/Tabs zulässig). 
 - **Automatisierte** Qualitätsbewertung
 - **Persönliche** Bewertung durch Master Admin inkl. **Anmerkungen** und **Verbesserungsvorschläge**
 
-**Vorgesehene Bewertungskategorien (Skalen/Gewichtung → P7B):**
+**Vorgesehene Bewertungskategorien** (1–5-Sterne-Skala, gleiche Gewichtung, Fehlerstufen — [P7B.1](P7B-Testlabor.md#p7b1--bewertung-im-testlabor)–[P7B.4](P7B-Testlabor.md#p7b4--fehlerstufen)):
 
 1. Design · 2. Individualität · 3. Mobile Darstellung · 4. Benutzerfreundlichkeit · 5. Entwurfstreue · 6. Gesamteindruck · 7. Technische Qualität
 
 **Vergleich/Wiederholung:** abgeschlossene Läufe erneut ausführen; gleiche Unternehmensdaten und — soweit möglich — gleiche Kundenentscheidungen; andere vorbereitete KI-Konfiguration; Ergebnisse nebeneinander; **Blindbewertung** (Konfigurationsidentität erst nach persönlicher Bewertung); Testhistorie auf derselben zentralen Seite; Kosten, Qualität und Dauer gemeinsam vergleichen.
 
-**Sicherheit/Kosten (verbindlich):** keine echten Vertragsabschlüsse, Zahlungen oder Domainregistrierungen; keine E-Mails an echte Kunden; keine produktiven Kundenänderungen; **keine** Veröffentlichung auf Kundendomains; **keine öffentliche** Veröffentlichung von Testwebsites; **keine** Verfälschung produktiver Geschäftskennzahlen; **keine** Auswirkungen auf produktive Kundenabrechnungen; tatsächliche Testkosten vollständig erfassen; separates, einstellbares Testbudget mit Kontrolle vor kostenpflichtigen Aufrufen; **keine** automatische Übernahme von Gewinnerkonfigurationen; **keine** automatische Produktivschaltung. Aufbewahrung/Löschung Testartefakte: **OFFEN** / P7B.
+**Sicherheit/Kosten (verbindlich):** keine echten Vertragsabschlüsse, Zahlungen oder Domainregistrierungen; keine E-Mails an echte Kunden; keine produktiven Kundenänderungen; **keine** Veröffentlichung auf Kundendomains; **keine öffentliche** Veröffentlichung von Testwebsites; **keine** Verfälschung produktiver Geschäftskennzahlen; **keine** Auswirkungen auf produktive Kundenabrechnungen; tatsächliche Testkosten vollständig erfassen; separates, einstellbares Testbudget mit Kontrolle vor kostenpflichtigen Aufrufen ([P7B.6](P7B-Testlabor.md#p7b6--kostenkontrolle-vor-und-während-des-laufs)); **keine** automatische Übernahme von Gewinnerkonfigurationen; **keine** automatische Produktivschaltung. Aufbewahrung/Löschung: [P7B.8](P7B-Testlabor.md#p7b8--aufbewahrung-und-speicherbedarf); personenbezogene Details **OFFEN** / P12 ([OQ-22](../OPEN-QUESTIONS.md)).
 
 Konfigurationen nur über [P4B.5](#p4b5--agenteninstruktionen-und-konfiguration) (Cursor) — **nicht** im Test Studio bearbeiten.
+
+### OQ-24 · Wer schreibt die Website-Texte?
+
+Geplanter Eintrag unter **Master Admin → AI Center → Test Studio → Empfohlene Tests**. Der Eintrag bleibt über **OQ-24** auffindbar, auch nach Verschieben, Überspringen oder Abschluss eines Laufs. [Masterplan P7B.14](../MASTERPLAN.md#oq-24--content-specialist) und [offene Frage](../OPEN-QUESTIONS.md) gehören zum selben Vergleich. Fachdetail: [P7B.14](P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte).
+
+| Anzeige | Inhalt vor dem ersten Lauf |
+| --- | --- |
+| Teststand | Empfohlen · noch nicht durchgeführt |
+| Auswahl für den Produktivbetrieb | Offen · der Owner entscheidet nach der Auswertung |
+| Varianten | A · geteilte Textarbeit / B · eigene Rolle bei jedem Projekt / C · eigene Rolle nach Bedarf |
+| Ergebnis und Empfehlung | Ausstehend |
+| Nächster Schritt | Einfache und komplexe Fälle vergleichen. Nach der Auswahl folgt der Architekturabgleich. |
+
+Für B und C dieselbe versionierte Testrolle verwenden. Der Art Director verantwortet in allen drei Varianten den Content Brief. Bei C vorgesehenen und tatsächlichen Einsatz samt Grund anzeigen. Die [Vorschautexte und die vollständigen Inhalte](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin) getrennt beurteilen. Für die Vollproduktion gilt weiterhin nur die gewählte Richtung nach Bestellung und Zahlungsmittelprüfung, im Test jeweils simuliert.
+
+Je Variante dieselben bestätigten Fakten, Zielgruppen, Aufgaben, Sprachen und Markenvorgaben verwenden. Natürlichkeit, Verkaufswirkung, verständliche Zielgruppenansprache, Individualität, Markensprache, Faktentreue, Lokalisierung, SEO/GEO und Zusammenspiel mit dem Design vergleichen. Generische KI-Floskeln und nötige Nacharbeit sichtbar machen. Dauer, Token und Gesamtkosten inklusive Fehlversuchen separat ausweisen. Es gelten [P7A.14.6](P7A-Evaluierung.md#p7a146--content-specialist) und [DEC-P7A-14-006](../decisions/REGISTER.md#dec-p7a-14-006).
+
+Ein Ergebnis darf die Auswahl nicht automatisch setzen. Die Empfehlung bleibt freiwillig und blockiert keine Kundenaufträge. Die tatsächlich aktive Fassung separat ausweisen. Bei ausgelassenen Tests bleiben die Messwerte ausstehend.
 
 ---
 
@@ -284,7 +302,7 @@ MAGICKS erfasst relevante Qualitäts- und Leistungskennzahlen automatisch (mögl
 | **1 Übersicht** | Status, aktive Aufträge, Kosten, Warnungen, Kennzahlen |
 | **2 KI-Teams & Agenten** | Rollen, Instruktionen, Skills, **Playbooks (produktiv, vollständiger Ablauf, aufklappbare Schritte)**, Modelle, Rechte, Versionen — **Read-only** ([P4B.5](#p4b5--agenteninstruktionen-und-konfiguration), [P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)) |
 | **3 Aufträge** | Laufend/abgeschlossen/fehlgeschlagen; **Playbook-Version und chronologische Schritte** (tatsächliche Skills/Modelle/Werkzeuge, ausgelassen/blockiert mit Grund); Fortschritt; Kosten; Korrekturen; Eskalation; **Ausfall/Wiederaufnahme** ([P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P7A.13.5](P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme)) |
-| **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite inkl. **Empfohlene Tests** ([P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen)) |
+| **4 Test Studio** | Vollständig [P4B.12](#p4b12--magicks-test-studio) — **eine** zentrale Seite inkl. **Empfohlene Tests** und **Ergebnisse & Empfehlungen** ([P7A.14](P7A-Evaluierung.md#empfohlene-tests-übergreifender-rahmen), [P7B.27](P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen)) |
 | **5 Qualität & Optimierung** | Kennzahlen, Fehler, Trends, Vorschläge, Versionsvergleiche |
 | **6 Kosten & Budgets** | Verbrauch, Grenzen, Ziel/Max, Verteilung, Testbudgets, Wirtschaftlichkeit |
 | **7 Aktivitätsprotokoll** | Agentenaktionen, Fehler, Eskalation, Versionen, Admin-Eingriffe — [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) wiederverwenden, **keine** zweite Audit-Infrastruktur |
