@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** (P7A.9.1–**9.11** beschlossen) · **2026-12-28** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.28** dokumentiert · **2026-12-30** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -460,6 +460,38 @@ Register: [DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7
 - **Mehr Kapazität nur mit Freigabe:** Bei dauerhaft voller Erstellung wartet der nächste Auftrag; **keine** automatische Server-Buchung und **keine** Absenkung der Qualität ohne Ihre Entscheidung ([P7A.11.4](../concept/P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau)).
 
 Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7A-11-004**.
+
+---
+
+## Domains, Veröffentlichung, Betrieb (P8 — Planung)
+
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-28-001
+
+### Fall: Owner prüft Domainnamen ohne Kauf
+
+**Regel:** [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway) **Manuelle Domainabfrage** — gleicher Abfragedienst wie MIA; Verfügbarkeit und **interne** Einkaufspreise; **keine** Bestellung, **keine** Registrierung. Unklarer Providerstatus sichtbar machen.
+
+**Admin:** Abfrage aus der Konfigurationsoberfläche — **nicht** aus einer Kundenkarte heraus unbemerkt kostenpflichtig auslösen.
+
+### Fall: Eingehender oder ausgehender Domaintransfer
+
+**Regel:** Eingehend [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) — Transfercodes nur im **Kundenportal**, kritische Bestätigung [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz); kein Doppelversuch bei unklarem Status [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung). Ausgehend: Kundenwahl [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website); MAGICKS-Transfergebühr **0 €** [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus).
+
+### Fall: Verlängerung der Inklusivdomain (aktiver Vertrag)
+
+**Regel:** [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) — bei aktivem ONE/BUSINESS/PRO **automatisch** verlängern, **keine** Zusatzrechnung für die enthaltene Standarddomain.
+
+### Fall: Website gekündigt, Zusatzdomain im Voraus bezahlt
+
+**Regel:** [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) — automatische Verlängerung am Website-Abo **aus**; bezahlte Zusatzdomain bleibt bis Periodenende; danach **79,90 €** eigenständige Verwaltung nur nach **ausdrücklicher** Wahl [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus).
+
+### Fall: Zahlungsverzug oder Anbieterfehler bei Verlängerung
+
+**Regel:** [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) — geschäftskritischer Vorfall; [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) kontrollierte Kulanz. Guthabenwarnung [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung).
+
+### Fall: DNS / HTTPS / Monitoring-Lücke / Wiederherstellung
+
+**Regel:** DNS im Portal [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal); HTTPS automatisch [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung). Lokale Prometheus/Grafana [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) — bei Ausfall der lokalen Überwachung **Alarmierungslücke** dokumentieren. Backups Restic auf getrenntem Speicher [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-Restic); drei Aufbewahrungsfristen [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle); Wiederanlauf-Ziele 2/4/8 h **Planwerte**, nicht garantiert [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf).
 
 ---
 

@@ -563,7 +563,7 @@ Kapazitätsentscheidungen: CPU, RAM, Speicher, Warteschlangen, Erstellungsdauer,
 3. **Jede Kapazitätserweiterung erfordert ausdrückliche Owner-Freigabe.** Keine Auto-Buchung, Tarifänderung oder Budgeterhöhung; keine eigenmächtige Qualitätsabsenkung. Budgetsperren bleiben.
 4. Live-Websites vor Auswirkungen von Erstellung/Tests schützen; einfache Überwachung und Empfehlungen; keine komplexe Vorrat-Infrastruktur, **keine** neuen numerischen Schwellenwerte.
 
-[P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) maßgeblich: Hostinger-VPS bevorzugt, ein Dev-Slot Startplanwert, SYNQDRIVE ausgeschlossen. Anbieter, Topologie, Last-/Isolationsnachweise **offen**. Cloudflare in **P8** prüfbar. **Keine** Vorentscheidung gemeinsamer Produktivserver oder Hardware.
+[P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) maßgeblich: Hostinger-VPS bevorzugt, ein Dev-Slot Startplanwert, SYNQDRIVE ausgeschlossen. Anbieter, Topologie, Last-/Isolationsnachweise **offen**. Konkrete Hosting-/Domain-Planung: [P8.1](P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), gemeinsamer Produktivbetrieb [P8.2](P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten). **Keine** Vorentscheidung ohne Nachweis.
 
 
 ## P7A.12 · Fähigkeiten den Rollen und Playbooks zuordnen

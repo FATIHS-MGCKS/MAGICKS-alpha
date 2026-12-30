@@ -21,7 +21,7 @@
 
 **BESCHLOSSEN:** Hosting, eine Standarddomain, HTTPS und KI-Betreuung in allen Mietpaketen vorgesehen. Monatsmodell zum Periodenende kündbar.
 
-**OFFEN:** welche internationalen Domainendungen der Grundpreis abdeckt.
+**BESCHLOSSEN (Konzept, teilweise präzisiert in P8):** Feste Standardendungen **.de, .at, .ch, .eu, .com** ([P8.9](P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start)); weitere reguläre Endungen nur als Inklusivdomain, wenn Registrierung **und** Verlängerung in das jährliche Paketbudget passen ([P8.8](P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen)). Internationale **MAGICKS-Hauptdomain** und Länderfreigabe bleiben getrennte Themen ([OPEN-QUESTIONS](../OPEN-QUESTIONS.md)).
 
 ## P2.2 · Paketumfang und Leistungsgrenzen
 
@@ -59,6 +59,8 @@ Kostenarten und Margenlogik bleiben maßgeblich; **hybride Zuordnung** und Maste
 
 **PLANWERT:** 80 % Marge vor Akquise/Fixkosten. Direktkosten inkl. Zahlung, Domainanteil, Hosting, Support. Nur Rest für laufende KI-Aufträge.
 
+**Ergänzung P8.11:** In der **Belastungsrechnung** den in P2.3 enthaltenen **Domain-Jahresanteil** für denselben Zeitraum **herausrechnen**, wenn der volle Jahres-Einkauf der inklusiven Domain einmalig erfasst wird — keine Doppelzählung von Liquidität und periodenbezogener Auswertung. Details und Rechenbeispiel: [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat).
+
 **BESCHLOSSEN:** Vor kostenpflichtigen Schritten Budget prüfen und reservieren (auch parallel). Agenten erhöhen Limits nicht selbst; bei Überschreitung Eskalation; interne Fehlkalkulation löst keine Zusatzbuchung aus.
 
 Warnschwellen/Modelle: **P6**, **P7**.
@@ -85,7 +87,8 @@ Warnschwellen/Modelle: **P6**, **P7**.
 | Weitere Inhaltsseite | 2,90 € | monatlich |
 | Weitere Sprache | 4,90 € | monatlich |
 | Weitere 50 Katalogeinträge | 4,90 € | monatlich |
-| Weitere Domain | 1,90 € | monatlich |
+| Weitere reguläre Standarddomain (aktive Mietwebsite) | 39,90 € | **jährlich im Voraus** ([P8.16](P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus)) |
+| Eigenständige Standarddomain mit Verwaltung | 79,90 € | **jährlich im Voraus** ([P8.16](P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus)) |
 | Weiteres Kontaktformular | 0,99 € | monatlich |
 | mobile.de für BUSINESS | 9,90 € | monatlich, bedingt |
 | 10 Standardänderungen | 4,90 € | einmalig |
@@ -93,6 +96,8 @@ Warnschwellen/Modelle: **P6**, **P7**.
 | Redesign ONE / BUSINESS / PRO | **99 € / 149 € / 199 €** | einmalig (Netto-**Planwerte**, [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen), [DEC-P5-12-001](../decisions/REGISTER.md#dec-p5-12-001); frühere Redesign-Vorschläge historisch nur im Register) |
 
 **BESCHLOSSEN:** Website beim Redesign bis Freigabe online. Treuerabatt-Staffel und Wartezeiten: [P5.12](P5-Aenderungen.md#p512--redesign-mit-treuevorteilen). Zusatzkauf nur mit Zustimmung; bei Grenzüberschreitung Optionen mit Preis zeigen.
+
+**Hinweis Domains:** Der frühere Vorschlag „Weitere Domain 1,90 € monatlich“ ist für Domainprodukte **überholt** ([P8.16](P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus)). Monatliche Posten in dieser Tabelle (Seiten, Sprachen, Pause usw.) bleiben unverändert. Premiumdomains und Sonderaufpreis: [P8.10](P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag).
 
 ## P2.6 · Internationale Preise
 
@@ -219,6 +224,8 @@ Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) od
 
 ### Weitere wirtschaftliche Prüfungen
 
+**Ergänzung P8.11:** Deckungsrechnung der ersten Monatsrate inkl. **einmaligem** Jahres-Domainanteil der Inklusivdomain — siehe [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat). P2.10-Planwerte hier bleiben; die Domain-Ergänzung verändert keine pauschale Rentabilitätszusage.
+
 **OFFEN / später:** Nach Markt, Tarif, Kanal und Startmonat realisierte Beiträge inkl. Abwanderung prüfen. Bei mehreren Websites pro Kunde gemeinsame Werbekosten nur **einmal** zuordnen.
 
 **P5 und P7** prüfen zusätzlich, ob versprochene Kontingente bei hoher Nutzung in die direkten Kosten passen.
@@ -227,7 +234,7 @@ Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) od
 
 ## P2.11 · Master Admin und Pricebook
 
-**BESCHLOSSEN:** Der Master Admin verwaltet Produkte, Pakete, Preise, **Leistungsberechtigungen**, Add-ons, Rabatte, Verträge, Abrechnung, KI-Budgets, Wachstumsziele, Empfehlungen, Rentabilität und **Änderungshistorie**. Kommerzielle Grenzen müssen **ohne Codeänderung** bearbeitbar sein.
+**BESCHLOSSEN:** Der Master Admin verwaltet Produkte, Pakete, Preise, **Leistungsberechtigungen**, Add-ons, Rabatte, Verträge, Abrechnung, KI-Budgets, Wachstumsziele, Empfehlungen, Rentabilität und **Änderungshistorie**. Kommerzielle Grenzen müssen **ohne Codeänderung** bearbeitbar sein. Domain-Startpreise und Inklusivbudgets: [P8.8](P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen)–[P8.16](P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus); Bedienung **Domain-Gateway** [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway).
 
 ### Vertragsversionierung und Bestandskundenschutz
 

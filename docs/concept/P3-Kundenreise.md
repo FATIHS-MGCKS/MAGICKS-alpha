@@ -128,7 +128,7 @@ Korrekturen **nach** Bestellung bis Erstveröffentlichung: [P5.6](P5-Aenderungen
 | --- | ---: | ---: | ---: |
 | Standarddomain | 15 € | 15 € | 25 € |
 
-Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer automatischen Zusatzrechnung für die enthaltene Standarddomain. Startwerte administrativ änderbar. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. Anbietervergleich und Sonderfälle: **P8**.
+Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer automatischen Zusatzrechnung für die enthaltene Standarddomain. Startwerte administrativ änderbar. DNS und HTTPS automatisiert; bestehende Maildienste beim Wechsel berücksichtigen. **Fachliche Quelle:** Domain-Gateway, drei Wege (Neuregistrierung, Verbindung ohne Transfer, freiwilliger Transfer), Preise und Verlängerung — [P8.4](P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway)–[P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). **Website-Mietbeginn** getrennt von Domain-Vorauszahlungen ([P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P3.12](#p312--veröffentlichung-und-übergabe)).
 
 ## P3.12 · Veröffentlichung und Übergabe
 

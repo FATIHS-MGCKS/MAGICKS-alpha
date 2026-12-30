@@ -79,7 +79,7 @@ Preise, technische Architektur, Anbieter und Implementierung bleiben gesonderten
 - Die **90 Tage** sind eine **Wiederherstellungsfrist** für den Website-**Projektstand** — **keine** Kündigungsfrist und **kein** Ersatz für die **Pause** (siehe P2.8).
 - Die Frist beginnt **nach Vertragsende** (Kündigung), nicht während einer aktiven Mietperiode.
 
-**Separat zu regeln (OFFEN):** Domainverlängerung, laufende E-Mail-Dienste, Erinnerungen, Sicherungskopien, Aufbewahrung von Rechnungsdaten.
+**Separat zu regeln:** Domainverlängerung, Zahlungsausfall und Kündigungswahl — Konzept [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website)–[P8.21](P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz); laufende E-Mail-Dienste [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung); Erinnerungen und Aufbewahrung weiterhin P9/P12/**OFFEN** für Detailfristen.
 
 ## P1.8 · Support und Automatisierung
 

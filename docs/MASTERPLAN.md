@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **2026-12-30** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.28** dokumentiert · **2026-12-30** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -20,7 +20,7 @@
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung **P7B.1–P7B.27** dokumentiert ([P7B-Testlabor](concept/P7B-Testlabor.md)); **Ausführung** kostenpflichtiger Vergleiche **ausstehend** |
-| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung — siehe unten |
+| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.28** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)); Betrieb/Beschaffung **ausstehend** |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
 | **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** Owner-Prüfung des P7B-Zwischenstands (**P7B.1–P7B.27**)
-**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, **P8**, MAGICKS Insights oder kostenpflichtige Tests ohne gesonderte Owner-Freigabe.
+**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.28**)
+**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, **P8.29/P8B/P9** oder MAGICKS Insights ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
 
@@ -51,6 +51,7 @@
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
+| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.28 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, PF-P8-01–28 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -114,7 +115,19 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 
-**Einplanung (noch nicht gestartet):** Hosting und Veröffentlichung inkl. **Domain-Gateway**; Zusammenhang mit Auftragssteuerung und Warteschlange ([P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf)) — **keine** technische Festlegung in dieser Doku.
+**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](decisions/REGISTER.md#dec-p8-28-001) · **PF-P8-01**–**28** **GEPLANT**
+
+**Status:** **P8.1–P8.28** als Konzept dokumentiert (**2026-12-30**), **zur Owner-Prüfung**. Vorgänger: PR **#15** (P7B.27). **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
+
+**Startrichtung (Konzept):** Eigener **Hostinger-VPS** für MAGICKS (SYNQDRIVE-KVM ausgeschlossen, [DEC-P0-001](decisions/REGISTER.md#dec-p0-001)); gemeinsamer Webserver mit **strikt getrennten Kundenprojekten** und isolierter KI-Erstellung ([P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), Nachweise [P7A.9.22](concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers)). **Versionsbasierte Veröffentlichung**, Rückkehr zum letzten sicheren Stand, **einmaliger Mietbeginn** bei erster erfolgreicher Live-Schaltung ([P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), P3.12, P4.12).
+
+**Domain-Gateway:** Zentraler Dienst mit **INWX** (bevorzugt) und **Openprovider** ab Start ([P8.4](concept/P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway)–[P8.6](concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung)). Drei Wege: **Neuregistrierung**, **externe Verbindung ohne Transfer**, **freiwilliger Transfer** ([P8.13](concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden)–[P8.14](concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer)). Master Admin **Masterdaten → Domain-Gateway** mit fünf Bedienbereichen ([P8.7](concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway)) — UI in **P10**.
+
+**Preise & Verträge:** Inklusivdomain, Budgets und Standardendungen in P2/P8 ([P8.8](concept/P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen)–[P8.10](concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag)); jährliche Zusatzdomain **39,90 €** und eigenständige Verwaltung **79,90 €** im Voraus ([P8.16](concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus)) — **kein** monatliches 1,90 €-Modell mehr. Kündigung, Restlaufzeit und Verlängerung ([P8.15](concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website)–[P8.19](concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall)) — Abrechnungsdetails **P11**.
+
+**Betrieb:** Lokale **Prometheus/Grafana**-Überwachung auf dem VPS; **Grafana Cloud Free zurückgestellt** ([P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung)) — Risiko **Alarmierungslücke** bei Ausfall der lokalen Überwachung dokumentiert. **Restic** auf getrenntem Speicher (z. B. Hetzner BX11), konfigurierbare Intervalle und drei unabhängige Aufbewahrungsfristen ([P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)–[P8.27](concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle)). Wiederanlauf-Ziele **2/4/8 h** als **interne Planwerte**, nicht garantiert ([P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf)).
+
+**Ausbaureihenfolge (Planwerte):** Zunächst ein VPS; bedarfsabhängig u. a. Cloudflare Free für eigene Dienste, später Cloudflare for SaaS vor Hostinger-Ursprung, separater Dev/Test-VPS, Objektspeicher, schrittweise Auslagerung einzelner Websites, eigener PostgreSQL-VPS, Redundanz ([P8.1](concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P7A.11.4](concept/P7A-Evaluierung.md#p7a114--einordnung-zum-ausbau)).
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
@@ -154,6 +167,8 @@ Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](c
 Unter **Master Admin → AI Center → Test Studio** die Bereiche **Empfohlene Tests** (u. a. [OQ-24](#oq-24--content-specialist)) und **Ergebnisse & Empfehlungen** ([P7B.27](concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen)) — Teststand, ausstehende Owner-Entscheidung und aktive Fassung getrennt; Annehmen ohne automatische Aktivierung.
 
 **Aus P7A.13.4/13.5 (beschlossen, Konzept):** Zusätzlich geplant: **Versionen und Updates** (aktive Fassung, Unterschiede, betroffene laufende Aufträge, Historie, sichere Rückkehr) sowie **Ausfall/Wiederaufnahme** (Fehler, Versuche, Kostenstatus, Sperrgrund, nächster zulässiger Schritt) — verknüpft mit Test Studio, Qualität und Aktivitätsprotokoll ([P7A.13.4](concept/P7A-Evaluierung.md#p7a134--updates-und-versionswechsel), [P7A.13.5](concept/P7A-Evaluierung.md#p7a135--ausfall-und-wiederaufnahme), [DEC-P7A-13-004](decisions/REGISTER.md#dec-p7a-13-004) / **005**, [HILFE.md](admin/HILFE.md)).
+
+**Aus P8 (beschlossen, Konzept):** Geplant u. a. **Masterdaten → Domain-Gateway** ([P8.7](concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway)), **Systemstatus & Monitoring** ([P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung)), **Backups & Wiederherstellung** ([P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)–[P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf)), **Wirtschaftlichkeit und Kosten** inkl. Domain-Guthaben ([P8.20](concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung), [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse)); Kundenportal **DNS** und Domainstatus ([P8.22](concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal)).
 
 Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
 
@@ -209,7 +224,8 @@ P0 Bestand → P0B Grundlagen
 | --- | --- |
 | 35 Architekturprinzipien | [GRUNDLAGEN P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) |
 | Agenten- und CI-Risiko | [P0B.15](foundation/GRUNDLAGEN.md#p0b15--durchsetzung-agenten-und-künftige-ci), [AGENTS.md](../AGENTS.md) |
-| Versionen & Wiederherstellung | P4.12, [DEC-P4-12-001](decisions/REGISTER.md#dec-p4-12-001); Änderungshistorie P5.13 |
+| Versionen & Wiederherstellung | P4.12, [DEC-P4-12-001](decisions/REGISTER.md#dec-p4-12-001); live-Umschaltung & Rollback [P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand); Änderungshistorie P5.13 |
+| Domains, Gateway, Hosting | [P8](concept/P8-Hosting-und-Domains.md), P2.5/P2.11, P3.11–P3.12 |
 | Ablöse & Export | P4.13, [DEC-P4-13-001](decisions/REGISTER.md#dec-p4-13-001); Vertragsende P5.20 |
 | Kontingente & Fair Use | P2.4, [P5](concept/P5-Aenderungen.md) |
 | KI-Rollen & Leitsatz | [P6](concept/P6-KI-Rollen.md), [P0B.7](foundation/GRUNDLAGEN.md#p0b7--ki-governance) |
@@ -221,9 +237,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P7A_11_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8_28_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-29 |
-| Vorgänger | PR #10 / `MAGICKS_P7A_10_CHECKPOINT` (`5c57743`) |
+| Entscheidungs-Snapshot | 2026-12-30 |
+| Vorgänger | PR **#15** / `MAGICKS_P7B_27_CHECKPOINT` — Merge verifiziert `3b43976` |
+
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

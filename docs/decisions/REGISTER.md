@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept P0B–P7.20 **dokumentiert** · **P7A** fachlich abgeschlossen (**2026-12-29**) · **P7B.1–P7B.27** beschlossen (Konzept, **2026-12-30**) · Ausführung P7B **ausstehend** · P7-Konsolidierung **2026-12-26**
+**Stand:** Konzept P0B–P7B · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.28** beschlossen (Konzept, **2026-12-30**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -2953,6 +2953,482 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Keine Testausführung, keine Budgetfreigabe, keine Produktivaktivierung durch Planung |
 | **Offene Details** | Ausstehende Nachweise, ausdrückliche Auswahl bei [OQ-24](../OPEN-QUESTIONS.md) und gegebenenfalls anschließender Architekturabgleich. |
 | **Quelle** | [P7B.27](../concept/P7B-Testlabor.md#p7b27--ergebnisse-und-empfehlungen) |
+
+---
+## DEC-P8-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-1-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-VPS**. Richtgröße KVM 4 mit vier virtuellen CPUs, 16 GB RAM und 200 GB Speicher als Planwert. Der vorhandene gleichnamige SYNQDRIVE-Server bleibt ausgeschlossen, siehe DEC-P0-001. Plattform, Backend, eigene PostgreSQL-Datenbank, Kundenwebsites und isolierte KI-Erstellung sollen anfangs auf diesem einen neuen System lau… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.1) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Der bestehende SYNQDRIVE-Server trägt denselben Tarifnamen. Nur ein separates MAGICKS-System kommt infrage. Ungeklärte Isolation verhindert die Betriebsfreigabe. Ein Engpass löst eine Empfehlung ohne … |
+| **Konsequenz** | [P8.1](../concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) · **PF-P8-01** **GEPLANT** · Bezug DEC-P0-001, P7A.9.22, P7A.11.4 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.1](../concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.1](../concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) |
+
+---
+## DEC-P8-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-2-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Ein gemeinsamer Webserver bedient mehrere Kundenwebsites. Jede Website erhält einen eigenen Projektbereich für Dateien, Medien, Entwürfe und Versionen. Eine freigegebene Domain führt eindeutig zum richtigen Projekt. Unklare oder fremde Zuordnungen dürfen keine fremde Website ausliefern. Gemeinsame PostgreSQL-Datenbank mit strikter Mandanten-, Projekt- und Rechteprüfung. Kontaktformulare, Statis… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.2) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Zwei Projekte und zwei gleichzeitige Erstellungsaufträge. Das zweite wartet bei einem Slot. Eine fremde Domain, Datei oder Datenbank bleibt unzugänglich. QA und Vorschau bleiben getrennt. |
+| **Konsequenz** | [P8.2](../concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten) · **PF-P8-02** **GEPLANT** · Bezug P0B.6, P7A.9.2, P7A.9.22 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.2](../concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.2](../concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten) |
+
+---
+## DEC-P8-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-3-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Jede Änderung als getrennte Fassung vorbereiten. Die bisherige Website bleibt während Erstellung und Prüfung online. Nur die konkret geprüfte Fassung nach unabhängiger QA und erforderlicher Freigabe umschalten. Regulär bestätigt der Kunde. Eine automatische Veröffentlichung ist nur bei ausdrücklicher Wahl und bestandener Pflichtprüfung zulässig. Vorherigen Stand sichern. Danach Erreichbarkeit, … |
+| **Datum** | 2026-12-30 (Zusammenführung P8.3) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Fehler nach dem Umschalten stellt die letzte intakte Version wieder her. Beim Erstversuch ohne Vorgänger gibt es keine Miete. Zwei identische spätere Erfolgsmeldungen starten zusammen nur eine Mietper… |
+| **Konsequenz** | [P8.3](../concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) · **PF-P8-03** **GEPLANT** · Bezug P3.12, P4.11–12, P5.9 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.3](../concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.3](../concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) |
+
+---
+## DEC-P8-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-4-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Ein zentraler Dienst bündelt die Anbieteranbindungen. Er prüft Verfügbarkeit sowie Registrierungs-, Transfer- und Verlängerungskosten, koordiniert Registrierung, Verlängerung, Transfer, DNS und HTTPS und schützt vorhandene Mailkonfigurationen. MIA, Kundenportal und Master Admin verwenden denselben kontrollierten Ablauf entsprechend ihren Rechten. Bestehende Domains lassen sich ohne Transfer ver… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.4) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | MIA prüft eine Wunschdomain. Die Abfrage löst weder eine Reservierung noch einen Kauf aus. Vor der Bestellung ändert sich der Preis. Erneut bestätigen lassen, keine Bestellung oder Website-Miete durch… |
+| **Konsequenz** | [P8.4](../concept/P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway) · **PF-P8-04** **GEPLANT** · Bezug P3.11, DEC-GEM-002 und DEC-GEM-003 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.4](../concept/P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.4](../concept/P8-Hosting-und-Domains.md#p84--schlankes-magicks-domain-gateway) |
+
+---
+## DEC-P8-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-5-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | INWX und Openprovider werden beide ab dem geplanten Start vollständig für das Domain-Gateway vorgesehen. INWX ist der bevorzugte Hauptanbieter. Openprovider ist von Beginn an aktive Alternative und Ersatzweg und kann für einzelne Endungen die erste Wahl sein. Die frühe Überlegung, nur einen Anbieter zu integrieren, ist damit überholt. Keine automatische Übertragung bestehender Bestände. Vor rea… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.5) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Beide Startanbieter sind in der Planung vorhanden. Ein bestehender Bestand bleibt beim zuständigen Registrar, selbst wenn der andere Anbieter günstiger wäre. |
+| **Konsequenz** | [P8.5](../concept/P8-Hosting-und-Domains.md#p85--zwei-direkt-eingeplante-anbieter) · **PF-P8-05** **GEPLANT** · Bezug P0B.1, P8.6 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.5](../concept/P8-Hosting-und-Domains.md#p85--zwei-direkt-eingeplante-anbieter). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.5](../concept/P8-Hosting-und-Domains.md#p85--zwei-direkt-eingeplante-anbieter) |
+
+---
+## DEC-P8-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-6-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | | Endung | Bevorzugt bei neuer Registrierung | Vorab freigebbarer Ersatzweg | | --- | --- | --- | | .de | INWX | Openprovider | | .at | INWX | Openprovider | | .ch | INWX | Openprovider | | .eu | INWX | Openprovider | | .com | Openprovider | INWX | |
+| **Datum** | 2026-12-30 (Zusammenführung P8.6) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Vor Versand darf bei bestätigtem Ausfall ein erlaubter Ersatzweg greifen. Nach unklarer Antwort auf einen versandten .com-Auftrag beim zuständigen Anbieter abgleichen. Keine zweite Bestellung, keine a… |
+| **Konsequenz** | [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung) · **PF-P8-06** **GEPLANT** · Bezug P8.4–5, P7A.13.5 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.6](../concept/P8-Hosting-und-Domains.md#p86--anbieterauswahl-je-domainendung) |
+
+---
+## DEC-P8-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-7-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Plane im Master Admin eine Seite mit fünf Bereichen. Verweise aus P10 und HILFE auf diese fachliche Grundlage. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.7) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Der Owner sucht einen Namen über mehrere Endungen. Freie, belegte und ungeklärte Ergebnisse sowie interne Einkaufspreise und Vorschläge bleiben unterscheidbar. Keine Registrierung und keine Preisgabe … |
+| **Konsequenz** | [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway) · **PF-P8-07** **GEPLANT** · Bezug P0B.4, P0B.12, P10 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.7](../concept/P8-Hosting-und-Domains.md#p87--masterdaten-domain-gateway) |
+
+---
+## DEC-P8-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-8-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Jede gemietete Website umfasst eine reguläre Standarddomain. Die festen Endungen gemäß P8.9 sind grundsätzlich inklusive. Weitere unterstützte reguläre Endungen kommen als Inklusivdomain infrage, wenn sowohl die Registrierung als auch die reguläre Verlängerung jeweils in das interne Jahresbudget passen. Beide prüfen, auch bei einer günstigen Einführungsaktion. Das Addieren zweier verschiedener … |
+| **Datum** | 2026-12-30 (Zusammenführung P8.8) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine weitere reguläre Endung außerhalb der festen Liste kostet im Beispiel 5 € im ersten und 22 € im Folgejahr. Die Aufnahme als Inklusivdomain scheitert bei ONE am Folgepreis. Bei PRO passt sie unter… |
+| **Konsequenz** | [P8.8](../concept/P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen) · **PF-P8-08** **GEPLANT** · Bezug P2.1, P3.11 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.8](../concept/P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.8](../concept/P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen) |
+
+---
+## DEC-P8-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-9-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Für ONE, BUSINESS und PRO gilt als feste Startliste **.de, .at, .ch, .eu und .com**. Das gilt für reguläre Registrierungen im Rahmen der jeweiligen Vergabebedingungen. Premiumangebote getrennt prüfen. Geringfügige Einkaufssteigerungen führen bei diesen Standardendungen zu keinem automatischen Aufpreis. Bei wirtschaftlichen Abweichungen intern warnen und die Liste oder Konditionen kontrolliert i… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.9) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine reguläre .com kostet beim zugelassenen Ersatzanbieter beispielhaft 15,50 €. Für die enthaltene ONE-Standarddomain entsteht daraus keine automatische Nachforderung. Separaten Premiumfall prüfen. |
+| **Konsequenz** | [P8.9](../concept/P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start) · **PF-P8-09** **GEPLANT** · Bezug P2.11, P8.8 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.9](../concept/P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.9](../concept/P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start) |
+
+---
+## DEC-P8-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-10-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Für die gewünschte Hauptdomain mit zulässigem Aufpreis gilt als Startregel ein **Aufschlag von 30 % auf den positiven Mehrbetrag über dem Paketbudget**. Er ist im Master Admin konfigurierbar. Registrierung und Verlängerung getrennt kalkulieren. Berücksichtige zuerst die Inklusivregeln P8.8–9. Beispiel für ONE bei 45,00 € netto Jahreseinkauf einer aufpreispflichtigen Domain und 15,00 € Budget er… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.10) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | 45 € abzüglich 15 € Budget ergeben bei 30 % Aufschlag 39,00 € für die aufpreispflichtige Hauptdomain. Ohne Zustimmung bleibt die Buchung aus. Ein regulärer Zusatzdomainpreis wird nicht auf dieses Beis… |
+| **Konsequenz** | [P8.10](../concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) · **PF-P8-10** **GEPLANT** · Bezug P2.5, P2.11, P3.11 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.10](../concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.10](../concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) |
+
+---
+## DEC-P8-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-11-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Das Monatsmodell bleibt zum Periodenende kündbar. Die inklusive Standarddomain wird mit der Website finanziert. Ziel ist, die gesamten jährlichen Einkaufskosten für diese Domain bereits aus der ersten Monatsrate zu decken. Vor der ersten Registrierung und bei jeder Jahresverlängerung die tatsächlich anstehende Verpflichtung, Rabatte, Erstellungs- und Direktkosten sowie die Wirtschaftlichkeit de… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.11) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Bei ONE, 29,90 € Listenpreis, 15 € Jahresbudget und 10 € Ersterstellung bleiben unter den genannten Annahmen 0,17 €. Jahreskosten genau einmal zählen. Rabattbedingte Unterdeckung sichtbar lassen. |
+| **Konsequenz** | [P8.11](../concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) · **PF-P8-11** **GEPLANT** · Bezug P2.3, P2.10, P7A.11.1 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.11](../concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.11](../concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) |
+
+---
+## DEC-P8-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-12-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Dokumentiere vier Schutzebenen und ihre Grenzen. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.12) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine mögliche spätere Ähnlichkeitsprüfung ist bis zur rechtlichen Klärung vorgemerkt. Ein Hinweis veranlasst höchstens eine menschliche Prüfung. Eigene Inhalte und Domain bleiben verfügbar. Keine auto… |
+| **Konsequenz** | [P8.12](../concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite) · **PF-P8-12** **GEPLANT** · Bezug P1.6–P1.7, P4.13, P5.20 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.12](../concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.12](../concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite) |
+
+---
+## DEC-P8-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-13-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | MIA erfragt die vorhandene Domain und die betroffenen Dienste. Aktuelle DNS-Konfiguration, Zuständigkeit und vorhandene E-Mail-Wege prüfen. Falls eine unterstützte Schnittstelle und die erforderliche Berechtigung vorliegen, die freigegebene Einrichtung automatisieren. Sonst eine individuelle Schritt-für-Schritt-Anleitung anbieten. Die geführte Einrichtung steht als Startweg bereit. Weitere Dire… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.13) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Ein Kunde möchte sein externes Mailangebot behalten und nur die Website verbinden. Ohne unterstützte API führt eine Anleitung durch die notwendigen Änderungen. Keine Portierung. Zuordnung, Mailwege un… |
+| **Konsequenz** | [P8.13](../concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden) · **PF-P8-13** **GEPLANT** · Bezug P3.11, P0B.4 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.13](../concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.13](../concept/P8-Hosting-und-Domains.md#p813--bestehende-domain-ohne-transfer-verbinden) |
+
+---
+## DEC-P8-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-14-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | MIA erfasst den Transferwunsch. Vorab Domain, Rechte, Voraussetzungen, Kosten, bisherige DNS-Konfiguration sowie mögliche Abhängigkeiten von Hosting-, Mail- und Fremddiensten prüfen. Nötige Transfercodes geschützt im Kundenportal erfassen. Codes gehören weder in MIA-Gespräche noch in Protokolle oder Berichte. Kritische Aktion gemäß P0B.4 erneut bestätigen. Kundenbestätigung nach Darstellung der… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.14) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Ein freiwilliger Transfer könnte bestehende Postfächer betreffen. Vor Versand klären, neu authentifizieren und bestätigen lassen. Kein Code im Chat oder Log. Keine Kündigung des Altvertrags, keine dop… |
+| **Konsequenz** | [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) · **PF-P8-14** **GEPLANT** · Bezug P3.11, P0B.4, P0B.12 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) |
+
+---
+## DEC-P8-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-15-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Beim Kündigen die Folgen für jede betroffene Domain und verbundene Postfächer einzeln verständlich darstellen. Diese Wege anbieten. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.15) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Der Kunde kündigt die Website und möchte seine E-Mail behalten. Alle vier Domainoptionen mit Folgen anzeigen. Ohne Entscheidung erinnern und eskalieren. Keine kostenpflichtige Umbuchung. Die Pause ble… |
+| **Konsequenz** | [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) · **PF-P8-15** **GEPLANT** · Bezug P1.6–P1.7, P5.19–20 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.15](../concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) |
+
+---
+## DEC-P8-16-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-16-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Übernimm diese bestätigten, im Pricebook konfigurierbaren **Netto-Startwerte je Domain**. P2.1, P2.5 und P2.11 entsprechend angleichen. Die reguläre Website-Miete bleibt monatlich kündbar. Die zusätzlich bezahlten Domainleistungen haben eigene zwölfmonatige Perioden. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.16) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine enthaltene und zwei reguläre Zusatzdomains ergeben zusammen 79,80 € netto jährliche Zusatzkosten. Eine unabhängige Standardverwaltung kostet 79,90 € pro Jahr. Website-Miete bleibt separat monatli… |
+| **Konsequenz** | [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) · **PF-P8-16** **GEPLANT** · Bezug P2.1, P2.5, P2.11, P8.10 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.16](../concept/P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) |
+
+---
+## DEC-P8-17-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-17-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Bei bestätigter Kündigung der Website die automatische Verlängerung **der ans Website-Abo gebundenen, von MAGICKS verwalteten Domains** deaktivieren. Den Status beim Anbieter abgleichen und unklare Fälle eskalieren. Bis zum bezahlten Ende zugesagte Leistungen aufrechterhalten. Eine bereits bezahlte Zusatzdomain bleibt bis zum Ende ihrer eigenen bezahlten Periode verfügbar. Kein rückwirkender Pr… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.17) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Januar bezahlt, Website-Ende im März. Die gebundene Zusatzdomain bleibt bis Periodenende verfügbar, ihre Verlängerung ist abgeschaltet. Kein neuer Preis ohne Wahl. Separat abgeschlossene Verträge blei… |
+| **Konsequenz** | [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) · **PF-P8-17** **GEPLANT** · Bezug P5.20, P8.15–16 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) |
+
+---
+## DEC-P8-18-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-18-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | | Vertragslage | Verhalten | | --- | --- | | Aktives ONE, BUSINESS oder PRO | Die von MAGICKS verwaltete enthaltene Standarddomain automatisch verlängern. Keine neue Kostenbestätigung für die enthaltene Leistung und keine Zusatzrechnung. | | Aktive Zusatzdomain mit vereinbarter Verlängerung | Vorab Preis ankündigen. Nach vereinbarter Vorauszahlung zur Verlängerung 39,90 € jährlich als Startwert… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.18) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Aktives PRO verlängert die enthaltene Domain automatisch. Die zweite Domain folgt der bestätigten Jahresvereinbarung. Bei gekündigter Bindung gilt die fristgerechte Warnkette. Ohne neue Wahl keine kos… |
+| **Konsequenz** | [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) · **PF-P8-18** **GEPLANT** · Bezug P8.15–17 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) |
+
+---
+## DEC-P8-19-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-19-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Die Fristen, Zahlungs- und Guthabenvoraussetzungen frühzeitig prüfen. Wenn eine geschuldete Verlängerung an einem technischen Fehler oder einem MAGICKS-Guthabenproblem scheitert, sofort im Master Admin mit höchster Priorität anzeigen. Bei drohendem Domainverlust den Owner persönlich benachrichtigen. Kontrollierte, begrenzte Wiederholungen nach eindeutigem Fehlschlag. Bei unklarem Status abgleic… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.19) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Der Anbieter antwortet nach Verlängerungsauftrag nicht eindeutig. Vorfall kritisch eskalieren und abgleichen. Kein Blindversuch beim zweiten Anbieter. Bestätigten Erfolg dokumentieren. Kein MAGICKS-Fe… |
+| **Konsequenz** | [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) · **PF-P8-19** **GEPLANT** · Bezug P0B.12, P8.6 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) |
+
+---
+## DEC-P8-20-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-20-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Je Anbieter verfügbares Guthaben, Preisstand und Währung, fällige Verlängerungen, reservierte neue Bestellungen, verbleibende Deckung oder Fehlbetrag, konfigurierbaren Sicherheitspuffer und Warnstufe im Domain-Gateway zeigen. Ein Betrachtungszeitraum von 30 Tagen ist ein Planungsbeispiel. Je Verpflichtung nur noch unberücksichtigte Beträge abziehen. Vom Anbieter bereits gebundene Beträge nicht … |
+| **Datum** | 2026-12-30 (Zusammenführung P8.20) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | 80 € Guthaben, 95 € fällige Verlängerungen und 10 € noch unberücksichtigte Reservierungen ergeben −25 € vor Puffer. Warnung ohne Auto-Aufladung. Nach manueller Aufladung nur den eigentlichen Verbrauch… |
+| **Konsequenz** | [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung) · **PF-P8-20** **GEPLANT** · Bezug P0B.13, P7A.11.1 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.20](../concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung) |
+
+---
+## DEC-P8-21-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-21-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Vor Verlängerung frühzeitig den Zahlungsstand prüfen. Bei fehlgeschlagener Abbuchung Erinnerungen, sichere Aktualisierung des Zahlungsmittels und kontrollierte neue Zahlungsversuche im Rahmen von P11/P11B vorsehen. Bei zuverlässigen Bestandskunden kann MAGICKS die Kosten für eine geschuldete, enthaltene Standarddomain innerhalb konfigurierter Grenzen überbrücken. Bei kritischen Fällen rechtzeit… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.21) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Bei fehlgeschlagener Abbuchung kann eine enthaltene Domain nach den Kulanzregeln geschützt werden. Eine Zusatzdomain ohne erfolgreiche Vorauszahlung löst keinen regulären Verlängerungskauf aus. Frist … |
+| **Konsequenz** | [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) · **PF-P8-21** **GEPLANT** · Bezug P8.18–20, P11/P11B |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.21](../concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) |
+
+---
+## DEC-P8-22-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-22-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Im einfachen Modus externe Dienste verbinden, Weiterleitungen und Subdomains einrichten, Verifizierungseinträge hinzufügen und über MIA Hilfe erhalten. Den Expertenmodus mit vollständiger DNS-Verwaltung nur berechtigten Benutzern zugänglich machen. Änderungen vorab technisch prüfen, Auswirkungen auf Website, Verifizierung und bestehende Maildienste verständlich anzeigen, kritische Änderungen ge… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.22) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine DNS-Änderung könnte Mail stören. Auswirkungen anzeigen, Berechtigung und erneute Identitätsbestätigung prüfen. Vorherigen Stand und kontrollierte Rücknahme nachvollziehbar halten. |
+| **Konsequenz** | [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) · **PF-P8-22** **GEPLANT** · Bezug P0B.4, P0B.12, P8.13 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) |
+
+---
+## DEC-P8-23-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-23-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Alle Website-Pakete umfassen HTTPS. Bevorzugte Planung mit Let's Encrypt und etablierter Zertifikatsverwaltung auf dem MAGICKS-VPS. Hauptdomains, Zusatzdomains, Subdomains und HTTPS-Weiterleitungen einbeziehen. Automatisierte Ausstellung, HTTP-Weiterleitung auf HTTPS und rechtzeitige Erneuerung. Keine gesonderte Zertifikatsgebühr. Spätere Cloudflare-Anbindung berücksichtigen. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.23) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Eine Kundendomain liefert Inhalte, HTTPS ist aber ungültig. Keine erfolgreiche Erstveröffentlichung und kein Mietbeginn. Erneuerungsfehler werden sichtbar. Erst der verifizierte Erfolg startet die Mie… |
+| **Konsequenz** | [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung) · **PF-P8-23** **GEPLANT** · Bezug P3.12, P8.3 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung) |
+
+---
+## DEC-P8-24-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-24-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | | Für den Start lokal vorgesehen | Aufgabe | | --- | --- | | Prometheus | Betriebsmetriken erfassen und speichern | | Grafana | Technische Dashboards und Auswertung | | Node Exporter | CPU, Arbeitsspeicher, Datenträger und Netzwerk des Servers | | Blackbox Exporter | Erreichbarkeit, HTTPS und DNS der zu prüfenden Ziele | | Grafana Alerting | Warnregeln, gebündelte Benachrichtigungen und Eskalat… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.24) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Viele Fehler mit derselben Ursache bündeln. Beim Komplettausfall des einzigen VPS ist die unabhängige Außenalarmierung noch offen. Keine aktivierte Grafana Cloud und keine zugesicherte Meldung aus dem… |
+| **Konsequenz** | [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) · **PF-P8-24** **GEPLANT** · Bezug P0B.1, P10 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) |
+
+---
+## DEC-P8-25-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-25-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Sichere im Konzept Datenbanken, Websites, Medien, Kundendateien und Systemkonfigurationen automatisiert, verschlüsselt und außerhalb des produktiven VPS. Hinzu kommt eine regelmäßige Gesamtsicherung. Das zunächst allgemein genannte tägliche Datenbankbackup ist durch den **stündlichen Startwert P8.27** präzisiert. Keine zweite unabhängige tägliche Datenbankpipeline als Pflicht erfinden. Einzelpr… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.25) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Ein einzelnes Projekt aus einem Sicherungsstand wiederherstellen. Keine anderen Mandanten verändern. Aktuelle operative Daten und getroffene Schutzentscheidungen bewahren bzw. vor Freigabe abgleichen. |
+| **Konsequenz** | [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) · **PF-P8-25** **GEPLANT** · Bezug P0B.11, P4.12 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) |
+
+---
+## DEC-P8-26-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-26-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Vorgesehen sind ein dedizierter MAGICKS-VPS bei Hostinger, die verfügbaren Hostinger-Sicherungen als zusätzliche Ebene sowie **Hetzner Storage Box BX11** mit geplantem Standort Deutschland und **Restic** für externe verschlüsselte Sicherungen. Übertragung geänderter Datenbestandteile, Integritätsprüfung und selektive Wiederherstellung einplanen. Zugriff auf Wiederherstellung und Löschung absich… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.26) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Der Originalserver und das Portal fehlen. Zugriff auf getrenntes Backup und notwendige Schlüssel ist über die Notfallvorsorge geplant. Beschaffung, tatsächlicher Zugriff und Wiederherstellung sind noc… |
+| **Konsequenz** | [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) · **PF-P8-26** **GEPLANT** · Bezug P7A.11.4, P8.25 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) |
+
+---
+## DEC-P8-27-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-27-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Alle folgenden Werte sind bestätigte **Startwerte**. Intervalle, Aufbewahrung und Warnschwellen sollen später ohne Codeänderung im Master Admin konfigurierbar sein. Rechte, Auswirkungen, Protokollierung und das noch zu prüfende Löschkonzept berücksichtigen. |
+| **Datum** | 2026-12-30 (Zusammenführung P8.27) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Die aktive Historie von ONE ist abgelaufen. Ein älterer technischer Sicherungsstand erzeugt keine zusätzliche Kundenhistorie. Monatsproben und die 90 Tage nach Vertragsende getrennt prüfen. |
+| **Konsequenz** | [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle) · **PF-P8-27** **GEPLANT** · Bezug P1.7, P4.12, P5.20 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs-und-aufbewahrungsintervalle) |
+
+---
+## DEC-P8-28-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-28-001 |
+| **Status** | **BESCHLOSSEN** |
+| **Entscheidung** | Zum Start kein dauerhaft bezahlter Ersatzserver. Ein Ausfall wird nach dem geplanten Notfallverfahren und mit den erforderlichen Freigaben bearbeitet. Die Wiederherstellung muss auch ohne Zugriff auf den ausgefallenen Master Admin möglich sein. Das Notfallverfahren, die notwendigen Zugänge und die Schlüsselwiederherstellung außerhalb der betroffenen Infrastruktur vorsehen. Diese Datei erteilt k… |
+| **Datum** | 2026-12-30 (Zusammenführung P8.28) |
+| **Geltungsbereich** | Hosting, Domains, Veröffentlichung, Betrieb |
+| **Grund** | Komplettausfall ohne Zugriff auf den Master Admin. Wiederaufbau aus externem Stand, Abgleich offener Zahlungen und Domainaufträge, Web-, DNS- und HTTPS-Prüfung sowie Freigabe nachvollziehen. Ziele 2/4… |
+| **Konsequenz** | [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf) · **PF-P8-28** **GEPLANT** · Bezug P8.3, P8.24–27 |
+| **Relevante Alternativen** | Siehe Fachkapitel und Querverweise in [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). |
+| **Abgrenzungen** | Keine Implementierung, keine Beschaffung, keine Betriebsfreigabe durch Planung |
+| **Offene Details** | Nachweise, Provider-Freigaben und Umsetzung — siehe [OPEN-QUESTIONS](../OPEN-QUESTIONS.md) und Fachkapitel. |
+| **Quelle** | [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf) |
 
 ---
 ## Pflege

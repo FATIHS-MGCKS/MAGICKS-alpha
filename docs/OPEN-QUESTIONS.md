@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-30** (`MAGICKS_P7B_27_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.28** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-30** (`MAGICKS_P8_28_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -10,13 +10,17 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P7B · Fortschritt
 
-**P7B.1–P7B.27** dokumentiert — [P7B-Testlabor.md](concept/P7B-Testlabor.md), Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001), **PF-P7B-01**–**27** **GEPLANT**. **Praktische Vergleiche und kostenpflichtige Testläufe ausstehend** — gesonderte Testbudget-Freigabe. **Nächster Schritt:** Owner-Prüfung dieses Zwischenstands; **kein** automatischer Start von P8 oder Implementierung.
+**P7B.1–P7B.27** dokumentiert — [P7B-Testlabor.md](concept/P7B-Testlabor.md), Register [DEC-P7B-1-001](decisions/REGISTER.md#dec-p7b-1-001) … [DEC-P7B-27-001](decisions/REGISTER.md#dec-p7b-27-001), **PF-P7B-01**–**27** **GEPLANT**. **Praktische Vergleiche und kostenpflichtige Testläufe ausstehend** — gesonderte Testbudget-Freigabe.
+
+## P8 · Fortschritt
+
+**P8.1–P8.28** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](decisions/REGISTER.md#dec-p8-28-001), **PF-P8-01**–**28** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung; **kein** automatischer Start von P8.29, P8B, P9 oder Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
-| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | P8/P9/P14 nach Anbietervergleich; [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09; **Planungsrichtung** Developer-VPS [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001) — **keine** finale Anbieter-/Topologiefreigabe |
-| OQ-02 | Mail/Domains Altbestand magicks.de vs. synqdrive.eu | Betrieb, Kosten | P0/P8, Owner-Ops |
-| OQ-03 | Internationale Hauptdomain und Länderpreise | Umsatz, Compliance | P1.3, P2.6, P12 |
+| OQ-01 | Supabase/Metronic/Hosting-Anbieter und Mandantentrennung | Kosten, Lock-in, DSGVO | **Teilweise geklärt (Konzept):** eigener [Hostinger-VPS](concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), eigene PostgreSQL, Supabase **optional** ([DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001)). **Offen:** Eignungs-, Last-, Isolations- und Betriebsnachweise, endgültige Sicherheitstopologie, Metronic — [P0B.1](foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien) ARCH-06/09; Isolation [DEC-P7A-9-22-001](decisions/REGISTER.md#dec-p7a-9-22-001); P9/P14 |
+| OQ-02 | Mail/Domains Altbestand magicks.de vs. synqdrive.eu | Betrieb, Kosten | P0; Kunden-Domain-Regeln in [P8](concept/P8-Hosting-und-Domains.md) **ersetzen** Altbestands-MAGICKS-Domains **nicht** — Owner-Ops |
+| OQ-03 | Internationale Hauptdomain und Länderpreise | Umsatz, Compliance | P1.3, P2.6, P12; Kundendomains [P8.9](concept/P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start) |
 | OQ-04 | mobile.de Zugang, Rechte, Sync, Kosten | Recht, Produktversprechen | P4C, vor Freischaltung BUSINESS/PRO |
 | OQ-05 | Zählweise übersetzte Seiten und Katalogdetailseiten | Tarifgrenzen, Support | P4/P4C |
 | OQ-06 | **Konkrete** Fair-Use-Grenzen (Tages-/Monatslimits, Bilder/Alternativen) | Marge, Missbrauch | Rahmen **beschlossen** [P5.2](concept/P5-Aenderungen.md#p52--fair-use-und-kostengünstige-bearbeitung); Frühwarn-Schwellen illustrativ [P7.8](concept/P7-Modelle-und-Kosten.md#p78--frühwarnung); Messplan [P7B.22](concept/P7B-Testlabor.md#p7b22--laufende-kundenänderungen)/[P7B.26](concept/P7B-Testlabor.md#p7b26--wirtschaftlichkeit-der-laufenden-betreuung) |
@@ -39,6 +43,10 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 | OQ-23 | Gekaufte Restkontingente und Reservierungen über Vertragsende | Streit, Erwartung | [P5.5](concept/P5-Aenderungen.md#p55--nachbuchungen), [P5.20](concept/P5-Aenderungen.md#p520--kündigung-und-vertragsende) — **OFFEN** |
 | OQ-24 | Wer schreibt die Website-Texte? A · Art Director und Developer, B · Content Specialist immer, C · Content Specialist bei Bedarf | Qualität, Kosten, Lokalisierung, Nacharbeit | **OFFEN** · [Masterplan](MASTERPLAN.md#oq-24--content-specialist) · [P7B.14](concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) · [Testlabor](concept/P4B-Skills.md#oq-24--wer-schreibt-die-website-texte) → Auswertung → ausdrückliche Owner-Auswahl → Architekturabgleich. Bis dahin gelten [P6.1](concept/P6-KI-Rollen.md#p61--organisation) und [P6.7](concept/P6-KI-Rollen.md#p67--content-fähigkeiten-und-content-brief). |
 | OQ-25 | AI-Gateway: Routing, Nachweise, spätere Direkt-APIs | Lock-in, Kosten | OpenRouter ist als Startanbindung beschlossen ([DEC-P7A-9-19-001](decisions/REGISTER.md#dec-p7a-9-19-001), [P6.16](concept/P6-KI-Rollen.md#p616--internes-ai-gateway), [P7.2](concept/P7-Modelle-und-Kosten.md#p72--anbieterstrategie)). Beschaffung, Nachweise je Aufruf, Direktwege und Praxis bei Totalausfall bleiben **offen**. [P7B.20](concept/P7B-Testlabor.md#p7b20--ausfälle-und-betriebserfahrung) sieht Betriebserfahrung und technische Prüffälle ohne eigene Simulatoroberfläche vor. |
+
+## P8 · Noch offene Nachweise (Auswahl)
+
+Provider-API-Nachweise, Resellerbedingungen und effektive Einkaufspreise je Endung ([P8.5](concept/P8-Hosting-und-Domains.md#p85--zwei-direkt-eingeplante-anbieter)). Transfer-, Verlängerungs- und Zahlungsausfall-Sonderfälle inkl. Rechts-/Vertragsgestaltung (P11/P12). Optionale kurze Mindestlaufzeit Website ([P8.12](concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite)). Kopiererkennung 30/60/90 Tage — Zulässigkeit P12. Externe Überwachung bei lokaler Ausfalllage ([P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung)). Messbare Wiederanlaufzeit und tolerierbarer Datenverlust ([P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf)) — **keine** erprobten Garantien dokumentiert.
 
 ## Bekannte Konfliktprüfung
 

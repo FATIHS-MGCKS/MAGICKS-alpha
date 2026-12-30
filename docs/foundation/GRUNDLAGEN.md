@@ -305,9 +305,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 30.12.2026** · `MAGICKS_P7B_27_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 30.12.2026** · `MAGICKS_P8_28_CHECKPOINT` · **Zur Owner-Prüfung**
 
-Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. Die Planung [P7B.1–P7B.27](../concept/P7B-Testlabor.md) ist dokumentiert. Praktische Vergleiche, eine ausdrückliche Budgetfreigabe und die produktive Rollenwahl aus [OQ-24](../concept/P7B-Testlabor.md#p7b14--wer-schreibt-die-website-texte) stehen aus. Die Gesamtphase P7B bleibt offen. Der nächste Schritt ist die Prüfung dieses Zwischenstands durch den Owner. Der Checkpoint startet weder Tests noch Implementierung oder Folgephasen.
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (Vorgänger PR #15) und [P8.1–P8.28](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus; [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von P8.29, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
