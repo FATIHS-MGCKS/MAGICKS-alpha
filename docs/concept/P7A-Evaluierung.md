@@ -477,7 +477,7 @@ Das **MAGICKS AI Gateway** prüft je Auftrag Datenbedarf sowie die freigegebene 
 
 **Beispiel Kontaktformular:** Wiederverwendbare Technik übernimmt Eingabeprüfung, Spam-Schutz, sichere Projektzuordnung und Übergabe an den vorgesehenen Versandweg. Seite erhält vereinbarte Felder, Empfänger, Sprache und Rückmeldungen; Typografie, Farben, Texte, Anordnung, Animation und Interaktion **markenindividuell**. Empfänger und Projektgrenzen bleiben unter Backend-Kontrolle.
 
-Die wiederverwendbare Technik berücksichtigt [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). Empfängerfreigaben, Vorlagen und Anhangsgrenzen je Projekt und Formular prüfen. Das Aussehen bleibt projektspezifisch.
+Die wiederverwendbare Technik berücksichtigt [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen). Empfängerfreigaben, Vorlagen und Anhangsgrenzen je Projekt und Formular prüfen. Das Aussehen bleibt projektspezifisch.
 
 - Weitere Kandidaten je Auftrag: Einwilligungen, Statistik, technische SEO, Bildverarbeitung, Sprachwechsel, Karten, Kataloge — optional nur bei Bedarf/Freigabe; **keine** neuen Paketleistungen.
 - [P4.1](P4-Website-Engine.md#p41--individuelle-erstellung-mit-vorgefertigten-funktionen) und [P4.3](P4-Website-Engine.md#p43--wirtschaftlichkeit-und-standardisierung) inkl. [P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt) beibehalten: **keine** Pflicht-Komponentenbibliothek, **keine** Wiederverwendungsquote, **keine** Einheitslayouts. KI konzentriert sich auf individuelle Teile; geprüfte Logik nicht je Kunde neu erzeugen.
@@ -572,6 +572,8 @@ Kapazitätsentscheidungen: CPU, RAM, Speicher, Warteschlangen, Erstellungsdauer,
 4. Live-Websites vor Auswirkungen von Erstellung/Tests schützen; einfache Überwachung und Empfehlungen; keine komplexe Vorrat-Infrastruktur, **keine** neuen numerischen Schwellenwerte.
 
 Für MAGICKS sind ein eigener Hostinger-VPS und ein Entwicklungsslot zum Start vorgesehen ([P8.1](P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.2](P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten)). Der bestehende SYNQDRIVE-Server bleibt ausgeschlossen. Die Nachweise für Topologie, Last und Isolation gemäß [P7A.9.22](#p7a922--isolierte-arbeitsumgebung-des-website-developers) stehen vor einer Betriebsfreigabe aus.
+
+Für die Betriebsprüfungen nach [P8.58](P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) zunächst höchstens eine ressourcenintensive Hintergrundprüfung gleichzeitig als Planwert vorsehen. Im Zusammenspiel mit der Erstellung Last und Isolation vorab nachweisen. Zusätzliche Aufträge laufen über [P7A.9.2](#p7a92--warteschlange-und-wiederanlauf). Playwright, Lighthouse und Lychee gezielt einsetzen. Den Live-Betrieb schützen, nachrangige Aufgaben bei Bedarf verschieben und die Pflicht-QA vor jeder Freigabe erhalten.
 
 
 ## P7A.12 · Fähigkeiten den Rollen und Playbooks zuordnen

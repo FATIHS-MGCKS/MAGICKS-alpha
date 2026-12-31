@@ -44,7 +44,7 @@
 
 \* *Interpretation: siehe [DEC-P4-10-001](../decisions/REGISTER.md#dec-p4-10-001)*
 
-**Formulare auf Kundenwebsites.** Die Weiterleitung an verifizierte Empfänger, der optionale Ersatzweg und der Spam-Schutz sind in allen drei Mietpaketen enthalten. Bestätigungsmail an Besucher und Anhänge sind je Formular optional, standardmäßig ausgeschaltet und ohne Aufpreis. Bei Anhängen gelten Dateianzahl und Gesamtgröße gleichzeitig. Die konfigurierbaren Grenzen gelten je Anfrage und sind unabhängig vom Bilderkontingent. Der Preisvorschlag für ein weiteres Formular in [P2.5](#p25--zusatzleistungen) bleibt davon unberührt. Zustellung, Schutz und Fristen nach [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge).
+**Formulare auf Kundenwebsites.** Die Weiterleitung an verifizierte Empfänger, der optionale Ersatzweg und der Spam-Schutz sind in allen drei Mietpaketen enthalten. Bestätigungsmail an Besucher und Anhänge sind je Formular optional, standardmäßig ausgeschaltet und ohne Aufpreis. Bei Anhängen gelten Dateianzahl und Gesamtgröße gleichzeitig. Die konfigurierbaren Grenzen gelten je Anfrage und sind unabhängig vom Bilderkontingent. Der Preisvorschlag für ein weiteres Formular in [P2.5](#p25--zusatzleistungen) bleibt davon unberührt. Zustellung, Schutz und Fristen nach [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen).
 
 **BESCHLOSSEN:** Impressum und Datenschutz **zusätzlich** zu Inhaltsseitenlimit. Galerien, WhatsApp, Karten, Social-Links, externe Terminbuchung für alle Pakete. Keine MAGICKS-Werbung auf Kundenwebsites.
 
@@ -254,6 +254,8 @@ Die Deckungsrechnung aus [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-webs
 
 Die Paketgrenzen für Anhänge aus [P8.42](P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) sind über das Pricebook erweiterbar. Für Erweiterungen sind keine Preise beschlossen. Im Master Admin die Kosten für Versand, Prüfung, Speicherung und Übertragung getrennt von geschätzten Einsparungen nach [P8.38](P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) ausweisen.
 
+Die Grenzen je Anfrage und der Gesamtverbrauch je Paket sind getrennt. Für [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) bleiben die Werte bis zu Kosten- und Lastmessungen offen. Individuelle Erhöhungen im Master Admin ermöglichen. Das Erreichen einer Grenze löst keinen kostenpflichtigen Zukauf aus.
+
 ### Vertragsversionierung und Bestandskundenschutz
 
 **BESCHLOSSEN:**
@@ -297,6 +299,8 @@ Siehe auch [REGISTER](../decisions/REGISTER.md).
 Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklicher Kostenbestätigung**. Pricebook konfigurierbar. Interner Support zählt nicht. **Keine** zusätzlichen KI- oder Änderungskontingente durch Zusatznutzer.
 
 **Beispiel (Abnahme P0B.16):** ONE mit Owner plus einer weiteren Person → 1,99 € monatlich zusätzlich nach Zustimmung, **gleiches** Website-Kontingent. BUSINESS mit Owner plus zwei weiteren Personen → **drei Plätze enthalten**.
+
+Der reine Abruf eines geschützten Formularanhangs mit Einmalcode nach [P8.44](P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) ist in ONE, BUSINESS und PRO ohne Aufpreis enthalten. Er zählt nicht als zusätzlicher Portalbenutzer und erfordert kein MAGICKS-Mail-Postfach. Die Preise und Zustimmungsregeln für echte zusätzliche Benutzer gelten unverändert.
 
 ### MAGICKS Mail (Zusatzprodukt)
 
