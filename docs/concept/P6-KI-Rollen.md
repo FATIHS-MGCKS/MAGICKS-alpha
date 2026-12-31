@@ -238,6 +238,8 @@ Pro Rolle **und** Aktion gemäß [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-go
 
 Backend setzt Grenzen durch. AI Center: Matrix, Werkzeuge, Datenzugriffe, Freigaben und Grenzen **lesbar**. Master Admin darf **einschränken** und innerhalb **ursprünglich freigegebener** Grenzen **reaktivieren** — **keine** Rechteerweiterung über Quellcode-Vorgaben. **Haupt- und Ersatzmodelle** je Aufgabe dürfen **nur aus git-freigegebenen Optionen** gewählt, deaktiviert und kontrolliert reaktiviert werden ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)). **Keine** freie Neuzuweisung von Skills, Prompts, Prioritäten oder Sicherheitsregeln ([P6.19.1](#p6191--administrative-grenzen)). Eingriffe protokollieren.
 
+**Spätere Betriebsassistenz.** Die drei Bedienmodi aus [P8.67](P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) gelten je Aktion innerhalb dieser Matrix. Beraten erlaubt Lesen und Empfehlen, Unterstützen erfordert vor Ausführung eine menschliche Bestätigung, Autonom bleibt auf freigegebene Aktionen im Rahmen von A3 beschränkt. A4 ist in keinem Modus delegierbar. Der interne Assistent ist von MIA getrennt und ändert die produktive Rollenplanung zum Start nicht.
+
 ---
 
 ## P6.15 · Not-Aus und kontrollierter Wiederanlauf
@@ -247,6 +249,8 @@ Backend setzt Grenzen durch. AI Center: Matrix, Werkzeuge, Datenzugriffe, Freiga
 Abschalten **global** oder nach Anbieter, Modell, Rolle, Skill, Funktion, Kundenprojekt und Geschäftsbereich. **Kostenlose Akquise** unabhängig vom Bestandsbetrieb stoppbar.
 
 **Globale Sperre** stoppt KI einschließlich MIA und Generierung. **Sollen verfügbar bleiben:** nicht betroffene statische Seiten, Kontaktformulare, Portale, Vertragsverwaltung, Abrechnung, Supportformular, sichere technische Selbstpflege ([P5.11](P5-Aenderungen.md#p511--meine-inhalte-selbstverwaltung)).
+
+Für den späteren Assistenten nach [P8.67](P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) gilt dieselbe KI-Sperre. Der direkte Notfallalarm gemäß [P8.50](P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) und die festen Backend-Regeln gemäß [P8.66](P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) bleiben unabhängig von der KI.
 
 Begonnene kostenpflichtige Aufrufe möglichst **abbrechen**; andernfalls Status und Kosten **abgleichen**.
 

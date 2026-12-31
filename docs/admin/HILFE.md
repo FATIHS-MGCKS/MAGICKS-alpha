@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.58** dokumentiert · **2026-12-31** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.67** dokumentiert · **2026-12-31** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-58-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-67-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -561,11 +561,11 @@ Die Zeitwerte sind die vorgesehenen Startwerte aus [P8.37](../concept/P8-Hosting
 
 ### Wer erfährt von einem Ausfall?
 
-- **Owner.** Bei bestätigtem Ausfall sofort intern alarmieren. Bei Totalausfall soll dich der externe Dienst direkt per E-Mail und Telegram erreichen. SMS und Anruf sind anfangs deaktiviert. HetrixTools ist der bevorzugte Kandidat. Eignung und Kosten müssen vor Einsatz geprüft werden. Siehe [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) und [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners).
+- **Owner.** Bei bestätigtem Ausfall erhältst du sofort einen internen Alarm. E-Mail und SMS sind die geplanten Startkanäle. Telegram ist zurückgestellt. Bei Totalausfall muss dich ein externer Dienst direkt erreichen, selbst wenn VPS und KI ausfallen. HetrixTools ist ein Prüfkandidat. SMS-Anbieter, Zuordnung zu Alarmstufen, Kosten und genaue Erinnerungsintervalle sind offen. Siehe [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung), [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) und [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent).
 - **Betroffene Kunden.** Bei fortdauerndem Website-Ausfall sind ein Portalhinweis nach 5 Minuten, eine E-Mail nach 15 Minuten und ein Update nach 60 Minuten vorgesehen. Danach folgen alle zwei Stunden weitere Meldungen. Bei Behebung enden die Folgemeldungen. Bereits informierte Kunden erhalten eine Entwarnung. Siehe [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen).
 - **Bei vollständigem Serverausfall.** Ein unabhängiger Versandweg soll die Kunden erreichen, auch wenn das Portal ausfällt. Beim Wiederanlauf zuerst die bereits gesendeten Meldungen abgleichen. Cloudflare Workers und Resend sind dafür Prüfkandidaten. Siehe [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall).
 
-**Wann beginnen die Kundenfristen?** Diese Entscheidung ist offen. Der Vorschlag, ab der Bestätigung zu zählen, kann bei später Erkennung zu einer deutlich späteren Mail führen. Der Prüfzeitpunkt und der tatsächliche Beginn einer Störung können auseinanderliegen. Vermeide gegenüber Kunden eine Zusage, dass sie spätestens 15 Minuten nach Ausfallbeginn eine Mail erhalten.
+**Wann beginnen die Kundenfristen?** Ist der tatsächliche Beginn zuverlässig belegt, zählt er. Sonst zählt der Zeitpunkt, zu dem MAGICKS den Ausfall bestätigt. Wird um 10:30 Uhr ein seit 10:01 Uhr belegter Ausfall bestätigt, sind Portalhinweis und E-Mail bereits fällig. Die Stufen werden zusammengefasst und die Mail geht sofort einmal heraus. Ist der Beginn unbekannt, wird die Mail bei anhaltender Störung um 10:45 Uhr fällig. Deine Quittierung beeinflusst diese Zeiten nicht. Siehe [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen).
 
 ### Was steht auf der Statusseite?
 
@@ -584,6 +584,28 @@ Das interne Ziel von 99,9 % gilt für die letzten 365 Tage, bei neuen Websites a
 Drei gemeinsame Ziele werden extern jede Minute geprüft. Für jede Kundenwebsite ist lokal **alle 30 Minuten** eine leichte Prüfung einschließlich Antwortzeit vorgesehen. Du kannst das Intervall im Master Admin ändern. Bei Auffälligkeiten wird vorübergehend häufiger geprüft. Kurze Störungen zwischen zwei Messungen können unentdeckt bleiben.
 
 Eine Veröffentlichung löst sofort eine Prüfung der ausgelieferten Fassung aus. Nach einer Änderung am Kontaktformular wird gezielt dieses Formular geprüft. Bei einer Beschwerde kannst du die passende Prüfung selbst anstoßen. Die verpflichtende Qualitätssicherung vor Freigaben bleibt bestehen. Siehe [P8.58](../concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen).
+
+### Wie unterscheide ich einen Verdacht von einem Ausfall?
+
+Unter **Systemstatus & Monitoring** prüfst du die betroffene Funktion, die Zeit und die Quelle des Befunds. Bei einem Fehler ist zuerst eine lokale Wiederholung nach 30 Sekunden vorgesehen. Bei erneutem Fehler folgt die externe Gegenprüfung, bei Unklarheit eine weitere Prüfung nach 90 Sekunden ab dem ersten Hinweis. Fehlt die externe Einzelprüfung, beachte die internen Vergleichsbefunde. Ein Widerspruch löst eine interne Warnung aus. Siehe [P8.59](../concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbestätigung) und [P8.62](../concept/P8-Hosting-und-Domains.md#p862--interne-ersatzprüfung-bei-fehlender-externer-gegenprüfung).
+
+Während eines bestätigten Ausfalls wird in den ersten 15 Minuten jede Minute geprüft, danach alle 5 Minuten. **„Wiederherstellung läuft“** bedeutet, dass die erste Prüfung erfolgreich war. Nach 60 Sekunden muss eine zweite Prüfung die Erholung bestätigen. Scheitert sie, laufen die bisherigen Fristen weiter. Nach Bestätigung gilt wieder der normale Takt. Die Zeiten sind einstellbare Startwerte. Siehe [P8.60](../concept/P8-Hosting-und-Domains.md#p860--wiederherstellung-und-automatische-entwarnung) und [P8.61](../concept/P8-Hosting-und-Domains.md#p861--prüfintervalle-während-eines-bestätigten-ausfalls).
+
+### Warum sehe ich trotz erreichbarer Website eine Warnung?
+
+Ab drei bestätigten Ausfällen in 60 Minuten weist eine zusätzliche Warnung auf Instabilität hin. Öffne die verknüpften Vorfälle und vergleiche die einzelnen Ausfallzeiten. Ein Fehler im Formular kann eine gezielte Prüfung anstoßen, auch wenn die Startseite erreichbar ist. Prüfe deshalb, welche Funktion betroffen war. Siehe [P8.63](../concept/P8-Hosting-und-Domains.md#p863--wiederkehrende-kurzstörungen) und [P8.64](../concept/P8-Hosting-und-Domains.md#p864--ereignisbasierte-fehlererkennung-zwischen-prüfungen).
+
+### Warum fehlen ältere Einzelmessungen?
+
+Die geplante Aufbewahrung aus [P8.65](../concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) hält einzelne Messwerte sieben Tage vor. Danach kannst du je nach Alter noch stündliche, tägliche oder monatliche Zusammenfassungen und die Störungshistorie sehen. Eine Messlücke bleibt erkennbar. Kontrolliere vor einer Änderung der Fristen den Speicherverbrauch und die Pflichten zur Löschung. Eine spätere Verlängerung stellt bereits entfernte Rohwerte nicht wieder her.
+
+### Was passiert nach einem Reparaturversuch?
+
+Prüfe bei der Störung, welche Maßnahme freigegeben war, was ausgeführt wurde und mit welchem Ergebnis. Zum Start ist höchstens ein automatischer Versuch je Störung vorgesehen. Auch die automatische Rückkehr zur vorherigen Version zählt. Nach einem Fehlschlag wirst du sofort informiert. Du kannst einzelne automatische Maßnahmen deaktivieren. Eine erneute Aktivierung innerhalb der zulässigen Grenzen gibt für diesen Vorfall keinen weiteren automatischen Versuch frei. Siehe [P8.66](../concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung).
+
+### Welche Aufgaben soll der interne Assistent später übernehmen?
+
+Der geplante Betriebsassistent aus [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) ist für dich als Owner gedacht. MIA bleibt für Kunden zuständig. Pro freigegebener Aktion sollst du zwischen **Beraten**, **Unterstützen** nach deiner Bestätigung und **Autonom** innerhalb fester Vorgaben wählen können. Erfordert eine Aktion ausdrücklich menschliche Freigabe, bleibt diese Pflicht bestehen. Die Assistentenfunktion gehört zur späteren Planung. Der direkte Notfallalarm arbeitet unabhängig davon.
 
 ---
 

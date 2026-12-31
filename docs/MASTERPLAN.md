@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.58** dokumentiert · **2026-12-31** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.67** dokumentiert · **2026-12-31** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -20,7 +20,8 @@
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung **P7B.1–P7B.27** dokumentiert ([P7B-Testlabor](concept/P7B-Testlabor.md)); **Ausführung** kostenpflichtiger Vergleiche **ausstehend** |
-| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.58** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)); Betrieb/Beschaffung **ausstehend** |
+| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.67** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)); Betrieb/Beschaffung **ausstehend** |
+| **KI-Betriebsassistent** | [Persönlicher Assistent des Owners](#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Eigener künftiger Planungsworkstream gemäß [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). Schnittstellen bei der Architektur berücksichtigen. Umsetzung später. |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
 | **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
@@ -32,8 +33,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.58**)
-**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, **P8.59/P8B/P9** oder MAGICKS Insights ohne gesonderte Owner-Freigabe.
+**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.67**)
+**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, weitere P8-Punkte, **P8B/P9**, MAGICKS Insights oder den KI-Betriebsassistenten ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
 
@@ -51,7 +52,7 @@
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
-| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.58 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung und Verfügbarkeit, PF-P8-01–58 |
+| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.67 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung, Verfügbarkeit, Störungsprüfung, Selbstheilung und Alarmierung, PF-P8-01–67 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -115,9 +116,9 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 
-**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-58-001](decisions/REGISTER.md#dec-p8-58-001) · **PF-P8-01**–**58** **GEPLANT**
+**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-67-001](decisions/REGISTER.md#dec-p8-67-001) · **PF-P8-01**–**67** **GEPLANT**
 
-**Status:** **P8.1–P8.58** als Konzept dokumentiert (**2026-12-31**), **zur Owner-Prüfung**. Der Zwischenstand ergänzt PR **#17** (P8.1–P8.43). Die Gesamtphase P8 bleibt offen. **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
+**Status:** **P8.1–P8.67** als Konzept dokumentiert (**2026-12-31**), **zur Owner-Prüfung**. Der Zwischenstand ergänzt PR **#18** (P8.1–P8.58) um neun Punkte und aktualisiert P8.50 und P8.51. Die Gesamtphase P8 bleibt offen. **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
 
 **Startrichtung (Konzept):** Eigener **Hostinger-VPS** für MAGICKS (SYNQDRIVE-KVM ausgeschlossen, [DEC-P0-001](decisions/REGISTER.md#dec-p0-001)); gemeinsamer Webserver mit **strikt getrennten Kundenprojekten** und isolierter KI-Erstellung ([P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), Nachweise [P7A.9.22](concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers)). **Versionsbasierte Veröffentlichung**, Rückkehr zum letzten sicheren Stand, **einmaliger Mietbeginn** bei erster erfolgreicher Live-Schaltung ([P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), P3.12, P4.12).
 
@@ -143,8 +144,8 @@ Bei passender Portalberechtigung erfolgt der direkte Abruf. Andernfalls geht ein
 
 **Meldungen und Wartung** ([P8.49](concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) bis [P8.54](concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung))
 
-- Lokal nach [P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) überwachen. Vor Produktion den unabhängigen Alarmweg einrichten und prüfen. HetrixTools ist bevorzugter Kandidat, UptimeRobot die Alternative. Für den Owner sind E-Mail und Telegram vorgesehen. Kostenpflichtige SMS und Anrufe bleiben deaktiviert.
-- Kunden bei fortbestehendem Ausfall gestaffelt informieren. Startwerte sind 5 Minuten für den Portalhinweis, 15 Minuten für die E-Mail, 60 Minuten für das erste Update und danach 2 Stunden zwischen weiteren Updates. Nach Behebung entwarnen. **Fristbeginn für Kundenmeldungen offen.** Bestätigung als Bezug ist ein Vorschlag. Die interne Meldung erfolgt sofort nach Bestätigung.
+- Lokal nach [P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) überwachen. Vor Produktion den unabhängigen Alarmweg einrichten und prüfen. HetrixTools ist bevorzugter Kandidat, UptimeRobot die Alternative. Für den Owner E-Mail und SMS gemäß [P8.50](concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) und [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) vorsehen. Telegram bleibt zurückgestellt. Den direkten Notfallalarm unabhängig von KI und VPS nachweisen. Anbieter, Kosten, SMS-Zuordnung und genaue Erinnerungsintervalle sind offen.
+- Kunden bei fortbestehendem Ausfall gestaffelt informieren. Startwerte sind 5 Minuten für den Portalhinweis, 15 Minuten für die E-Mail, 60 Minuten für das erste Update und danach 2 Stunden zwischen weiteren Updates. Nach Behebung entwarnen. Gemäß [P8.51](concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) ab zuverlässig belegtem Ausfallbeginn zählen, sonst ab Bestätigung. Bei Bestätigung fällige Stufen zusammenfassen und eine bereits fällige Mail sofort einmal senden. Intern sofort nach Bestätigung alarmieren.
 - Beim Ausfall des VPS einen unabhängigen Dienst auf Abruf mit minimaler Empfängerzuordnung und Versandabgleich vorsehen. Cloudflare Workers und Resend sind Prüfkandidaten. Die öffentliche Statusseite unter status.magicks.de unabhängig betreiben und von den privaten Projektansichten trennen.
 - Wartung zeitlich flexibel planen, bei erwarteten Einschränkungen möglichst 48 Stunden im Voraus informieren. Dringende Sicherheitsupdates bleiben möglich. Überschreitungen lösen den Störungsprozess aus.
 
@@ -154,7 +155,28 @@ Für Kundenwebsites gelten 99,9 % über die letzten 365 Tage als internes Ziel. 
 
 Die Plattform, das Backend und eine Referenzwebsite werden im Konzept extern je Minute geprüft. **Einzelne Kundenwebsites starten bei 30 Minuten**, lokal über Prometheus und Blackbox Exporter einschließlich Antwortzeit. Kürzere Prüfintervalle bei Auffälligkeiten, anschließend zurück zum Normalwert. Umfangreiche Prüfungen sind ereignisbezogen oder manuell. Keine routinemäßigen Browser-Volltests. Die unabhängige Freigabeprüfung bleibt Pflicht.
 
+**Störungen erkennen und beheben** ([P8.59](concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbestätigung) bis [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent))
+
+- **Verdacht und Bestätigung.** Nach 30 Sekunden lokal nachprüfen, bei erneutem Fehler extern gegenprüfen, bei Unklarheit nach 90 Sekunden erneut prüfen. Fehlt die externe Einzelprüfung, mehrere aussagekräftige interne Befunde nach [P8.62](concept/P8-Hosting-und-Domains.md#p862--interne-ersatzprüfung-bei-fehlender-externer-gegenprüfung) verwenden. Widersprüche intern melden.
+- **Prüftakt und Entwarnung.** Nach Bestätigung 15 Minuten lang minütlich prüfen, danach alle 5 Minuten. Nach dem ersten Erfolg 60 Sekunden später erneut prüfen. Erst dann schließen, zuvor Informierte einmal entwarnen und zum Normalintervall zurückkehren. Bei erneutem Fehler die ursprünglichen Fristen beibehalten.
+- **Stabilität und Daten.** Ab drei bestätigten Ausfällen innerhalb von 60 Minuten warnen. Zeiten einzeln zählen. Betriebssignale gemäß [P8.64](concept/P8-Hosting-und-Domains.md#p864--ereignisbasierte-fehlererkennung-zwischen-prüfungen) gezielt prüfen und Messdaten nach [P8.65](concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) gestaffelt aufbewahren. Messlücken erhalten.
+- **Selbstheilung.** Zum Start höchstens ein vorab freigegebener automatischer Reparaturversuch je Störung nach [P8.66](concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung). Das Backend kontrolliert die Ausführung und protokolliert das Ergebnis. Bei Fehlschlag sofort eskalieren. Die Regeln gelten ohne KI.
+
+Die genannten Zeiten und Schwellen sind konfigurierbare Startwerte. Die Pflichten zur Freigabe und unabhängigen Alarmierung bleiben bestehen.
+
 **Nachweise vor Betrieb.** Die Schutzziele und Meldewege, der tatsächliche Ressourcenverbrauch, die Auswertung bei Messlücken und die mit P12 zu prüfenden Rechte und Pflichten sind bei den [offenen Nachweisen](OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) erfasst. Eine Anbieterwahl, Kostenfreigabe oder Vertragszusage ergibt sich daraus nicht.
+
+## Persönlicher KI-Betriebsassistent · Künftiger Planungsworkstream
+
+**Beschlossenes Zielbild gemäß [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent).** Der Owner soll einen eigenen internen Chatbot erhalten, getrennt von MIA. Dieser kann später Störungen untersuchen, Auslastung und Kosten erklären, Schritte empfehlen und im freigegebenen Umfang Maßnahmen veranlassen. Der Workstream umfasst damit auch Betriebsaufgaben außerhalb des Monitorings. Zeitpunkt und Umsetzung sind offen.
+
+| Zeitpunkt | Planungsauftrag |
+| --- | --- |
+| Bereits bei der Architektur | In P9 und P14 kontrollierte interne Verwaltungsfunktionen, zentrale Aktionsrechte und nachvollziehbare Entscheidungen berücksichtigen. Das [AI Gateway](concept/P6-KI-Rollen.md#p616--internes-ai-gateway) mit OpenRouter für spätere KI-Aufrufe nutzen. |
+| Zum Marktstart | Direkter Notfallalarm auch bei KI- oder VPS-Ausfall, konfigurierbare Eskalation und begrenzte Selbstheilung nach [P8.66](concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung). Der Chatbot ist keine Startvoraussetzung. |
+| Eigene spätere Detailplanung | Aktionskatalog, Datenzugriffe, menschliche Bestätigungen, Not-Aus, Betriebsnachweise und Kosten festlegen. Pro Aktion im Master Admin Beraten, Unterstützen oder Autonom gemäß [P6.14](concept/P6-KI-Rollen.md#p614--berechtigungsmatrix) vorsehen. |
+
+A4 bleibt an ausdrückliche menschliche Freigabe gebunden. Der Assistent darf weder den automatischen Versuch aus [P8.66](concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) wiederholen noch die Kundenfristen verändern. OQ-24 und die vier festen Rollen für die Website-Erstellung bleiben unberührt. Es gibt keine Freigabe für die Entwicklung oder den Start dieses Workstreams.
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
@@ -175,6 +197,8 @@ Für P9 bleiben die Mandantentrennung in PostgreSQL, Rechte für Hintergrundauft
 P9 konkretisiert die Zuordnung bestätigter Dateien zu Projekten und Versionen, die fortlaufende Datenbanksicherung und die kontrollierte Wiederaufnahme nach [P8.29](concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) bis [P8.33](concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb). Für [P8.35](concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) sind Zustellstatus, eindeutige Vorgangsnummern, Verifizierung, Versandweg, Löschung und zeitlich begrenzter Zugriff zu planen. Besucheranfragen, MAGICKS-Plattformmails und Kundenpostfächer bleiben getrennt.
 
 Für [P8.44](concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) bis [P8.48](concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) die Prüfung je Datei und Projekt, Codeversand, Zustandswechsel, Speichergrenzen und Löschläufe ausarbeiten. Für [P8.49](concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) bis [P8.54](concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung) externe Alarmierung, minimale aktuelle Empfängerzuordnung, Versandabgleich und Bedienbarkeit ohne den VPS nachweisen. Den Steuerungsteil von [P8.58](concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) im eigenen Backend planen. Für zusätzliche Aufträge den vorhandenen Weg nach [P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) nutzen. Keine zweite Warteschlange aufbauen.
+
+Für [P8.59](concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbestätigung) bis [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) pro Vorfall Befunde, Fristbeginn und Versandstatus, Reparaturversuch und Ergebnis konsistent führen. Im Backend doppelte Ausführung bei konkurrierenden Meldungen, Wiederanlauf und einem Wechsel des Versandwegs verhindern. Unabhängige Außenalarmierung erhalten. Aufbewahrung und automatische Bereinigung mit P12 abstimmen.
 
 ### Planungsnotiz · Transaktionsmails der MAGICKS-Plattform (Vormerkung)
 
@@ -215,6 +239,7 @@ Unter **Master Admin → AI Center → Test Studio** die Bereiche **Empfohlene T
 - **Systemstatus & Monitoring.** Betroffene Projekte, lokale und externe Befunde, Intervalle, Schwellen, Alarmkanäle, Ruhezeiten, aktuelle Zustände, Verläufe und gezielte Prüfungen gemäß [P8.49](concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) bis [P8.51](concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) und [P8.56](concept/P8-Hosting-und-Domains.md#p856--messzeiträume-und-auswertung-der-verfügbarkeit) bis [P8.58](concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) zeigen. Die Schnittstelle des Anbieters bestimmt, welche externen Einstellungen direkt verwaltbar sind.
 - **Kommunikation und Wartung.** Versandstatus aus [P8.52](concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) abgleichen, öffentliche Informationen und manuelle Meldungen gemäß [P8.53](concept/P8-Hosting-und-Domains.md#p853--öffentliche-statusseite-und-private-betriebsansichten) steuern. Wartungskalender, Zeitzonen, Verantwortliche, Wiederherstellungsplan und tatsächliche Ausfallzeit nach [P8.54](concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung) erfassen.
 - **Kundenportal.** Nur eigene freigegebene Projekte, Betriebszustände, betroffene Dienste und Verlauf anzeigen. Das interne Ziel aus [P8.55](concept/P8-Hosting-und-Domains.md#p855--internes-verfügbarkeitsziel-für-kundenwebsites) klar von gemessenen Werten trennen.
+- **Störungsverlauf.** Für [P8.59](concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbestätigung) bis [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) Verdacht, Befunde, fehlende externe Prüfungen, Stabilität, Erinnerungen, Reparaturversuch, Entwarnung und Speicherverbrauch im Master Admin anzeigen. Zeitwerte und freigegebene Maßnahmen einzeln verwalten. Die Assistentenmodi bleiben Gegenstand der späteren Planung.
 
 Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
 
@@ -227,6 +252,8 @@ Die erste Monatsrate und das Risiko einer Frühkündigung werden je Auftrag gem�
 Für [P8.38](concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) bis [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) Versand, Prüfung, Speicherung und Übertragung auf Basis der tatsächlichen Nutzung ermitteln. Die enthaltenen Leistungen erzeugen keinen eigenen Aufpreis. Die geschätzten vermiedenen Versandkosten separat ausweisen. Ein späterer zweiter Backup-Anbieter nach [P8.31](concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko) erfordert eine eigene Entscheidung.
 
 Für [P8.44](concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) bis [P8.48](concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) tatsächliche Speicher-, Übertragungs-, Prüf- und Versandkosten je Website auswerten. Bei [P8.49](concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) bis [P8.54](concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung) den externen Prüfumfang, die Meldekanäle, Notfallversand und Statusseite kalkulieren. Kosten eines Limits oder Anbieters erst nach Nachweis und gesonderter Freigabe berücksichtigen. Keine automatische Buchung. Die Anzahl eingesparter Prüfungen in [P8.58](concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) ist kein Beleg für eine gleich hohe Kostenersparnis.
+
+Für [P8.65](concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) bis [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) die tatsächlichen Speicher- und SMS-Kosten je Anbieter und Versandmenge untersuchen. Erst bei Planung des Assistenten dessen zusätzliche KI-Kosten gesondert bewerten.
 
 Bei den [drei fiktiven Praxistests](concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) sind tatsächliche Testkosten von simulierten Bestellungen zu trennen. Rollen- und Schrittsummen sind Sichten auf dieselben Ausgaben. Die Testprojekte erzeugen weder Umsatz noch gewonnene Kunden.
 
@@ -289,11 +316,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P8_58_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8_67_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
 | Entscheidungs-Snapshot | 2026-12-31 |
-| Vorgänger | PR **#17** / `MAGICKS_P8_43_CHECKPOINT` — Merge verifiziert `5c70495` |
+| Vorgänger | PR **#18** / `MAGICKS_P8_58_CHECKPOINT` · Merge verifiziert [`f50ce28`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/18) |
 
-**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`).
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

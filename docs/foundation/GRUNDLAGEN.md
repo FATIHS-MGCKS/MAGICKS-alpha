@@ -193,6 +193,8 @@ A4 ist eine **Freigabepflicht**. Verboten ohne Erlaubnis: eigenmächtige Vertrag
 
 Zentrale Rollenübersicht: Zuständigkeit, erlaubte Daten, Modelle/Versionen, Skills, Befugnisse, Kosten, Risiko, Prüfkriterien, Eskalation, Aktivstatus. Abschaltung global oder nach Anbieter, Modell, Rolle, Skill, Mandant, Funktion. Veröffentlichte statische Websites sollen erreichbar bleiben. MIA kommuniziert zentral. Kunden sehen transparent gekennzeichnete KI-Rollen und **tatsächliche** Arbeitsschritte. Rollen erfordern **keine** dauerhaft getrennten Prozesse.
 
+Der spätere interne Betriebsassistent nach [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) ist von MIA getrennt. Seine Modi je Aktion bleiben an [P6.14](../concept/P6-KI-Rollen.md#p614--berechtigungsmatrix) gebunden. Die Selbstheilung nach [P8.66](../concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) und der direkte Notfallalarm müssen ohne KI funktionieren.
+
 ---
 
 ## P0B.8 · Barrierefreiheit
@@ -242,7 +244,10 @@ Plattformbetrieb, Vertragsbeziehung und Kundenwebsite **getrennt**. Vorgesehene 
 | Nachrichtentext im Kundenkontaktformular | Nur zustellungsbedingt. Ab Eingang höchstens 72 Stunden als Startwert. Bei bestätigter Übergabe für das Unternehmen sofort automatisch löschen ([P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes)). |
 | Ungesendete Dateien im Besucherformular | Entfernen oder ausdrücklicher Abbruch sofort. Automatische Löschung nach 60 Minuten Inaktivität als Startwert. Keine reguläre Sicherung und keine Mediathek ([P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads)). |
 | Anhänge angenommener Besucheranfragen | Startwert sieben Tage ab bestätigter Übergabe für das Unternehmen zuzüglich der vorherigen Wartezeit. Früher löschbar. Bei endgültigem Fehlschlag ohne Übergabe spätestens 72 Stunden nach Eingang löschen ([P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge)). |
-| Technische Fehlerprotokolle | 30 Tage |
+| Allgemeine technische Fehlerprotokolle | 30 Tage |
+| Technische Fehlerprotokolle des Monitorings | 14 Tage gemäß [P8.65](../concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) |
+| Monitoring-Messdaten | Einzelwerte 7 Tage, stündliche Zusammenfassungen 30 Tage, tägliche 365 Tage und monatliche 3 Jahre gemäß [P8.65](../concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) |
+| Störungshistorie und Ausfallzeiten | 3 Jahre gemäß [P8.65](../concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) |
 | Sicherheitsprotokolle | 90 Tage |
 | Rechnungen | nach anwendbarer Frist |
 
@@ -311,9 +316,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 31.12.2026** · `MAGICKS_P8_58_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 31.12.2026** · `MAGICKS_P8_67_CHECKPOINT` · **Zur Owner-Prüfung**
 
-Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.58](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.44–P8.58 ergänzen den Stand aus PR #17. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus; [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von P8.59, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.67](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.59–P8.67 ergänzen PR #18 und konkretisieren die Alarmierung und den Fristbeginn. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von weiteren P8-Punkten, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
