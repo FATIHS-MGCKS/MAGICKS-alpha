@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.43 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.43** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.58 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.58** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -3390,9 +3390,9 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Geltungsbereich** | Überwachung und Alarmierung |
 | **Grund** | Ressourcen und Dienste sollen mit überschaubarem Aufwand sichtbar werden. Ein Totalausfall kann die lokale Überwachung selbst treffen. |
 | **Konsequenz** | Die Ansicht **Systemstatus & Monitoring** im Master Admin bündelt gemeinsame Störungen, zeigt betroffene Websites, Zertifikate, Ursachen und Wiederherstellungen und verweist auf technische Details. Prüffall **PF-P8-24** ist **GEPLANT**. |
-| **Relevante Alternativen** | Unabhängige Außenüberwachung bleibt als späterer Ausbau offen. Ein Ersatzanbieter wurde nicht gewählt. |
+| **Relevante Alternativen** | Nur lokale Überwachung oder ein eigener zweiter Server. Die frühere Offenheit des Zeitpunkts der Außenüberwachung ist durch [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) konkretisiert. |
 | **Abgrenzungen** | Keine garantierte externe Alarmierung. Besucherstatistik und P7B-Testlabor bleiben getrennt. |
-| **Offene Details** | Die Erkennung und Alarmierung beim vollständigen VPS-Ausfall ist noch ungelöst. |
+| **Offene Details** | Anbieter und Nachweise der externen Erkennung und Alarmierung gemäß [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung), [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) und [P8.58](../concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) stehen aus. |
 | **Quelle** | [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3518,7 +3518,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Schwellenwerte im Master Admin steuern und einen zweiten unabhängigen Anbieter als Ausbauoption vorsehen. Der Owner entscheidet über seine Aktivierung. Prüffall **PF-P8-31** ist **GEPLANT**. |
 | **Relevante Alternativen** | Ein durchgehend aktiver zweiter Anbieter und ein Betrieb ohne weitere Einschränkungen wurden zurückgestellt. |
 | **Abgrenzungen** | Das Restrisiko eines Doppelausfalls wird bewusst akzeptiert. Kein garantierter Schutz bei Ausfall beider Systeme. |
-| **Offene Details** | Ausbaubedarf anhand der Kundenzahl, Wirtschaftlichkeit und des Schutzbedarfs prüfen. Die externe Alarmierung bleibt offen. |
+| **Offene Details** | Ausbaubedarf anhand der Kundenzahl, Wirtschaftlichkeit und des Schutzbedarfs prüfen. Die Wirksamkeit der unabhängigen Alarmierung aus [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) und [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) ist noch nachzuweisen. |
 | **Quelle** | [P8.31](../concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3572,7 +3572,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Betroffene Kunden und Versandhistorie anzeigen, Schwellen und mehrsprachige Vorlagen pflegen, Sondermitteilungen ermöglichen und nach einer gemeldeten Störung Entwarnung geben. Prüffall **PF-P8-34** ist **GEPLANT**. |
 | **Relevante Alternativen** | Eine Nachricht bei jedem internen Fehler und ausschließlich interne Kommunikation wurden verworfen. |
 | **Abgrenzungen** | Bestätigter Datenverlust wird persönlich eskaliert und gesondert kommuniziert. Verbindliche Informationspflichten bleiben unabhängig von Einstellungen. |
-| **Offene Details** | Zeitgrenzen, Alarmierung bei VPS-Ausfall und Prüfung der Kommunikationspflichten in P12. |
+| **Offene Details** | [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) legt die Meldestufen fest. Fristbeginn, Nachweis des unabhängigen Kundenversands nach [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) und Prüfung der Kommunikationspflichten in P12 bleiben offen. |
 | **Quelle** | [P8.34](../concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3698,7 +3698,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Speicherbedarf und Kosten im Master Admin anzeigen. Automatische Löschung gemäß P8.43 einplanen. Prüffall **PF-P8-41** ist **GEPLANT**. |
 | **Relevante Alternativen** | Direkte Mailanhänge oder dauerhafte Aufnahme in die Kundenmediathek. |
 | **Abgrenzungen** | Keine automatische KI-Auswertung und keine Anrechnung auf das Bilderkontingent. Sensible Dokumente erfordern gesonderte Prüfung. |
-| **Offene Details** | Prüfverfahren, Fehlerfälle, Zugriffsschutz, zulässige Typen und sensible Inhalte in P9 und P12 klären. |
+| **Offene Details** | Zugang, Formatauswahl, Fehler und temporäre Dateien sind in [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) bis [P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads) konkretisiert. Prüfverfahren, konkrete Office-Varianten und sensible Inhalte in P9 und P12 klären. |
 | **Quelle** | [P8.41](../concept/P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3716,7 +3716,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Beide Grenzen zusammen prüfen, bei Überschreitung den Grund anzeigen und spätere Erweiterungen über das Pricebook ermöglichen. Prüffall **PF-P8-42** ist **GEPLANT**. |
 | **Relevante Alternativen** | Einheitliche Grenze für alle Pakete oder Größenlimit nur je Einzeldatei. |
 | **Abgrenzungen** | Die Zahl enthaltener Formulare bleibt 1, 3 und 10. Der Vorschlag für weitere Formulare ist unabhängig von Dateianhängen. |
-| **Offene Details** | Größenberechnung, Gesamtverbrauch, Speicher, Übertragung, Bereinigung und Wirtschaftlichkeit vor dem Marktstart prüfen. |
+| **Offene Details** | Größenberechnung, Gesamtgrenzen nach [P8.48](../concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen), Speicher, Übertragung, Bereinigung und Wirtschaftlichkeit vor dem Marktstart prüfen. |
 | **Quelle** | [P8.42](../concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3734,8 +3734,278 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Das Ablaufdatum mit Uhrzeit in der Mail anzeigen. Vorzeitige Löschung durch den berechtigten Kunden erlauben. Bei Ablauf automatisch löschen und nach jeder Löschung den Zugriff unterbinden. Prüffall **PF-P8-43** ist **GEPLANT**. |
 | **Relevante Alternativen** | Frist ab Upload oder erst ab dem ersten Download. |
 | **Abgrenzungen** | Der Nachrichtentext wird nach bestätigter Übergabe sofort gelöscht. Die Wartezeit kann zur Abruffrist hinzukommen. Es entsteht kein Archiv. |
-| **Offene Details** | Nachweis des Ablaufzeitpunkts bei verzögerter Übergabe, unklare Rückmeldungen, Löschkonzept, Sicherungen und Zugriffsschutz in P9 und P12 klären. |
+| **Offene Details** | Nachweis des Ablaufzeitpunkts bei verzögerter Übergabe, unklare Rückmeldungen, Löschkonzept, Sicherungen und technische Umsetzung des Zugangs nach [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) in P9 und P12 klären. |
 | **Quelle** | [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-44-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-44-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Geschützte Anhänge lassen sich mit passender Portalberechtigung direkt oder mit Einmalcode an die für diese Anfrage autorisierte Empfängeradresse abrufen. Alle drei Pakete enthalten beide Wege. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.44) |
+| **Geltungsbereich** | Zugriff auf Formularanhänge |
+| **Grund** | Eine weitergeleitete E-Mail soll für sich genommen keine Dateien freigeben. Ein reiner Abruf soll keinen zusätzlichen Portalplatz erfordern. |
+| **Konsequenz** | Projekt, Freigabe, Ablauf und Löschstatus prüfen. Im Master Admin Zugriffe, Auffälligkeiten, Verbrauch und Kosten anzeigen und Codegrenzen einstellbar machen. Prüffall **PF-P8-44** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein frei nutzbarer Link oder ein verpflichtendes Portalbenutzerkonto für jeden Abruf. |
+| **Abgrenzungen** | Keine neuen Portalrechte, keine Fristverlängerung und keine reguläre Einsicht in Inhalte durch den Master Admin. Der Code setzt Zugriff auf das Empfängerpostfach voraus. |
+| **Offene Details** | Codegültigkeit, Versuchslimits, Widerruf, Adresswechsel und sensible Dateien in P9 und P12 prüfen. |
+| **Quelle** | [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-45-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-45-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei aktivierten Anhängen sind JPG, JPEG, PNG, WebP, HEIC und PDF standardmäßig vorgesehen. Word und Excel sind nach zusätzlicher Sicherheitsprüfung optional. Archive und ausführbare Dateien bleiben ausgeschlossen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.45) |
+| **Geltungsbereich** | Zulässige Dateiformate je Formular |
+| **Grund** | Branchen haben unterschiedliche Anforderungen an die eingereichten Unterlagen. |
+| **Konsequenz** | Der Master Admin begrenzt die Auswahl global. Kunden konfigurieren innerhalb dieser Auswahl die Formate pro Formular. Prüffall **PF-P8-45** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur Bilder und PDF oder pauschale Aktivierung aller Office-Formate. |
+| **Abgrenzungen** | Anhänge bleiben standardmäßig aus. Videos sind eine spätere Option. Grenzen je Anfrage und gesonderte Prüfung sensibler Inhalte bleiben bestehen. |
+| **Offene Details** | Konkrete Office-Varianten und Eignung der Prüfverfahren für jedes erlaubte Format klären. |
+| **Quelle** | [P8.45](../concept/P8-Hosting-und-Domains.md#p845--zulässige-dateiformate-je-formular) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-46-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-46-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei einem fehlerhaften Anhang bleiben Text und gültige Dateien erhalten. Ersetzen oder Entfernen ist möglich. Der Versand ohne betroffene Datei erfordert eine bewusste Bestätigung. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.46) |
+| **Geltungsbereich** | Fehler bei einzelnen Anhängen |
+| **Grund** | Ein einzelner Fehler soll weder die ganze Anfrage vernichten noch unbemerkt unvollständige Unterlagen erzeugen. |
+| **Konsequenz** | Betroffene Datei und Grund anzeigen, Ersatz erneut prüfen und Fehler statistisch erfassen. Prüffall **PF-P8-46** ist **GEPLANT**. |
+| **Relevante Alternativen** | Gesamte Anfrage abweisen oder unbemerkt nur einen Teil versenden. |
+| **Abgrenzungen** | Die Sicherheitsprüfung und die Paketgrenzen bleiben wirksam. Ausstehende Prüfungen bewirken keine Freigabe. |
+| **Offene Details** | Rückmeldung bei verzögerter oder technisch nicht verfügbarer Prüfung und zugängliche Fehlerdarstellung konkretisieren. |
+| **Quelle** | [P8.46](../concept/P8-Hosting-und-Domains.md#p846--fehler-bei-einzelnen-anhängen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-47-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-47-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ungesendete Formulardateien nach anfangs 60 Minuten Inaktivität automatisch löschen. Entfernte Dateien und bei ausdrücklichem Abbruch alle zugehörigen temporären Dateien sofort löschen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.47) |
+| **Geltungsbereich** | Bereinigung nicht abgesendeter Uploads |
+| **Grund** | Abgebrochene Besucheranfragen sollen keinen dauerhaft belegten Speicher hinterlassen. |
+| **Konsequenz** | Frist, Speicherverbrauch und Bereinigung im Master Admin abbilden. Ungesendete Dateien aus regulärer Sicherung und Kundenmediathek heraushalten. Prüffall **PF-P8-47** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein Tag Aufbewahrung oder allein das Schließen des Browserfensters als Löschsignal. |
+| **Abgrenzungen** | Nach Annahme gelten die Zustell- und Abruffristen aus P8.37 und P8.43. Keine Änderung der Sicherungsziele für bestätigte Projektdateien. |
+| **Offene Details** | Letzte Aktivität, Ausschluss aus regulären Sicherungen und Übergang in eine angenommene Anfrage bei gleichzeitig fälliger Bereinigung absichern. |
+| **Quelle** | [P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-48-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-48-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Je Paket konfigurierbare Gesamtgrenzen, Warnungen und Überwachung der gesamten VPS-Belegung vorsehen. Bei kritischer Last zunächst neue Anhänge begrenzen und Anfragen ohne Dateien weiter ermöglichen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.48) |
+| **Geltungsbereich** | Gesamtverbrauch und Speichergrenzen |
+| **Grund** | Viele einzeln zulässige Uploads können zusammen Speicherreserven des gemeinsamen Servers aufbrauchen. |
+| **Konsequenz** | Verbrauch, Verlauf, Tages- und Monatsvolumen, Auffälligkeiten und tatsächliche Kosten je Kunde und Website zeigen. Individuelle Erhöhungen im Master Admin ermöglichen. Prüffall **PF-P8-48** ist **GEPLANT**. |
+| **Relevante Alternativen** | Starre Kontingente oder unbegrenzte Nutzung ohne wirksame Gesamtgrenze. |
+| **Abgrenzungen** | Kein automatischer Zukauf. Bestehende Grenzen je Anfrage und Löschfristen bleiben wirksam. Eine positive Eingangsbestätigung setzt weiterhin erfolgreiche Speicherung voraus. |
+| **Offene Details** | Paketwerte, Warnschwellen, Wiederfreigabe und Kosten anhand praktischer Messungen bestimmen. |
+| **Quelle** | [P8.48](../concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-49-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-49-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die lokale Überwachung wird vor Produktionsbeginn durch unabhängige Außenüberwachung ergänzt. HetrixTools ist bevorzugter Kandidat, UptimeRobot die Alternative. Ein kostenloser Einstieg ist gewünscht. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.49) |
+| **Geltungsbereich** | Unabhängige Außenüberwachung |
+| **Grund** | Bei Ausfall des einzigen VPS kann zugleich die lokale Alarmierung ausfallen. |
+| **Konsequenz** | Die zentralen Ziele nach P8.58 von außen beobachten. Ergebnisse über die Anbieterschnittstelle in den Master Admin übernehmen und die unabhängigen Meldewege prüfen. Prüffall **PF-P8-49** ist **GEPLANT**. |
+| **Relevante Alternativen** | Rein lokale Überwachung oder dauerhaft bezahlter zweiter Monitoringserver. |
+| **Abgrenzungen** | Ergänzt DEC-P8-24-001 hinsichtlich Zeitpunkt und Umfang. Keine Anbieterbindung, keine automatische Kostenfreigabe. Die Referenzwebsite ersetzt keine Einzelprüfung. |
+| **Offene Details** | Tarifgrenzen, Intervalle, Schnittstelle, Meldewege, Ausfallfolgen und Wirksamkeit vor Produktionsbeginn prüfen. |
+| **Quelle** | [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-50-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-50-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Owner-Meldungen nach Dringlichkeit staffeln. Bei vollständigem VPS-Ausfall soll der externe Dienst den Owner direkt per E-Mail und Telegram erreichen. SMS und Anrufe bleiben anfangs aus. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.50) |
+| **Geltungsbereich** | Persönliche Alarmierung des Owners |
+| **Grund** | Ein gemeinsamer Ausfall erfordert eine verlässliche Meldung, auch ohne Zugriff auf MAGICKS. |
+| **Konsequenz** | Regeln extern hinterlegen, im Master Admin soweit unterstützt verwalten, Ursachen bündeln, bei ausbleibender Bestätigung kritische Alarme wiederholen und nach Behebung entwarnen. Prüffall **PF-P8-50** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur E-Mail oder gleichzeitige Meldung jedes Ereignisses auf allen Kanälen. |
+| **Abgrenzungen** | Die externe Owner-Alarmierung ist vom Kundenversand getrennt. Ruhezeiten dürfen kritische Ereignisse nicht unterdrücken. Kostenpflichtige Kanäle bleiben optional. |
+| **Offene Details** | Bestätigung, Wiederholung, unabhängiges Postfach, Schnittstellenumfang, Ruhezeiten und Kosten vor Einrichtung prüfen. |
+| **Quelle** | [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-51-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-51-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nach bestätigtem Ausfall intern sofort alarmieren. Für Kunden sind Portalhinweis nach 5 Minuten, E-Mail nach 15 Minuten, Aktualisierung nach 60 Minuten und anschließend alle 2 Stunden als konfigurierbare Stufen vorgesehen. Nach Behebung entwarnen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.51) |
+| **Geltungsbereich** | Zeitplan für Kundenmeldungen bei Website-Ausfällen |
+| **Grund** | Betroffene Kunden brauchen einen nachvollziehbaren Verlauf ohne Mehrfachmeldungen aus derselben Ursache. |
+| **Konsequenz** | Mehrsprachige Vorlagen, Schwellen, betroffene Kunden und Historie im Master Admin führen. Nach Wiederherstellung nur zuvor Informierte benachrichtigen und weitere Erinnerungen beenden. Prüffall **PF-P8-51** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine Kundenmail bereits nach fünf Minuten oder erstmals nach einer Stunde. |
+| **Abgrenzungen** | Präzisiert DEC-P8-34-001. Die sofortige interne Alarmierung ist bestätigt. Die 15 Minuten sind eine Meldeschwelle, kein Prüfintervall. |
+| **Offene Details** | Fristbeginn für Kundenmeldungen ausdrücklich durch den Owner klären. Der Bezug auf die Bestätigung ist ein Vorschlag. Verspätete Erkennung, verstrichene Stufen und P12 prüfen. |
+| **Quelle** | [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-52-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-52-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei vollständigem VPS-Ausfall soll ein externer Dienst auf Abruf die gestaffelten Kundenmeldungen und die Entwarnung unabhängig von der MAGICKS-Plattform übernehmen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.52) |
+| **Geltungsbereich** | Kundenversand bei vollständigem Serverausfall |
+| **Grund** | Die persönliche Meldung an den Owner erreicht die betroffenen Kunden noch nicht. Der reguläre Versandprozess kann mit dem Server ausfallen. |
+| **Konsequenz** | Minimale Empfängerzuordnung vorhalten, externe Störung übernehmen und die reguläre Verarbeitung erst nach Abgleich der Versandstände fortsetzen. Prüffall **PF-P8-52** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur manueller Notfallversand oder ein dauerhaft betriebener zweiter VPS. |
+| **Abgrenzungen** | Cloudflare Workers und Resend bleiben Prüfkandidaten. Kein vollständiger Kundendatenbestand, keine zweite automatische Zustellung. Der Wiederanlauf nach P8.28 bleibt getrennt. |
+| **Offene Details** | Zuordnung und Aktualität, Zugriffsrechte, Löschung, Zuständigkeitswechsel, Abhängigkeiten, Kosten und Ausfall des Notfalldienstes vor Produktion prüfen. |
+| **Quelle** | [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-53-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-53-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Eine unabhängige öffentliche Statusseite unter der vorgesehenen Adresse status.magicks.de ergänzt die privaten Ansichten im Kundenportal und Master Admin. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.53) |
+| **Geltungsbereich** | Öffentliche Statusseite und private Betriebsansichten |
+| **Grund** | Allgemeine Betriebsinformationen müssen auch bei einem Ausfall des Kundenportals verfügbar sein. Einzelne Kundenprojekte bleiben vertraulich. |
+| **Konsequenz** | Öffentliche Dienstzustände und Wartungen getrennt von privaten Projektwerten anzeigen. Im Master Admin Meldungen und öffentliche Inhalte steuern. Prüffall **PF-P8-53** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur Direktmeldungen oder Veröffentlichung aller einzelnen Kundenwebsites. |
+| **Abgrenzungen** | Öffentlich ausschließlich zusammengefasste Angaben. Kunden sehen ihre berechtigten Projekte. Keine Ersetzung direkter Kundenmails. |
+| **Offene Details** | Anbieteroption, eigene Domain, Erreichbarkeit und redaktionelle Pflege ohne MAGICKS-VPS sowie Kosten prüfen. |
+| **Quelle** | [P8.53](../concept/P8-Hosting-und-Domains.md#p853--öffentliche-statusseite-und-private-betriebsansichten) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-54-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-54-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Wartungen flexibel, möglichst unterbrechungsfrei und unter Berücksichtigung der Zeitzonen planen. Bei erwarteter Einschränkung möglichst 48 Stunden vorher informieren. Dringende Sicherheitsupdates jederzeit ermöglichen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.54) |
+| **Geltungsbereich** | Flexible Wartungsplanung |
+| **Grund** | Ein einziges festes Zeitfenster passt nicht zu allen Zeitzonen. Kunden sollen planbare Einschränkungen rechtzeitig kennen. |
+| **Konsequenz** | Kalender, Zuständigkeiten, betroffene Systeme, Wiederherstellungsplan, Ankündigung und tatsächliche Ausfallzeit führen. Bei Überziehung automatisch den Störungsprozess starten. Prüffall **PF-P8-54** ist **GEPLANT**. |
+| **Relevante Alternativen** | Festes wöchentliches Wartungsfenster oder ausschließlich kurzfristige Wartung nach Bedarf. |
+| **Abgrenzungen** | Nur erwartete Auswirkungen im betroffenen Zeitraum bei Alarmen berücksichtigen. Andere Fehler nicht ausblenden. Die Ankündigungsfrist ist kein Sicherheitsaufschub. |
+| **Offene Details** | Ankündigungsablauf, Zeitzonendarstellung und Übergang in den Störungsprozess im Detail klären. |
+| **Quelle** | [P8.54](../concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-55-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-55-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für Kundenwebsites gilt ein internes Ziel von 99,9 % Verfügbarkeit. Zum Start keine vertragliche Prozentgarantie und keine automatische Gutschrift allein wegen Unterschreitung des Ziels. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.55) |
+| **Geltungsbereich** | Internes Verfügbarkeitsziel für Kundenwebsites |
+| **Grund** | Der Betrieb auf zunächst einem eigenen VPS soll an einem messbaren Qualitätsziel beurteilt werden. Seine tatsächliche Verfügbarkeit ist noch nachzuweisen. |
+| **Konsequenz** | Gemessene Werte anzeigen, Wartung und ungeplante Ausfälle trennen und die Zielerreichung gemäß P8.56 auswerten. Prüffall **PF-P8-55** ist **GEPLANT**. |
+| **Relevante Alternativen** | Kein festes Qualitätsziel oder sofortige vertragliche Garantie. |
+| **Abgrenzungen** | Kein Ausschluss anderweitiger Ansprüche. Keine Änderung der Wiederanlauf- und Sicherungsziele. Spätere SLA-Angebote bleiben möglich. |
+| **Offene Details** | Vertragsregelungen und mögliche Ansprüche in P12 prüfen. Redundanz und Wirtschaftlichkeit eines späteren SLA gesondert beurteilen. |
+| **Quelle** | [P8.55](../concept/P8-Hosting-und-Domains.md#p855--internes-verfügbarkeitsziel-für-kundenwebsites) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-56-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-56-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Das interne Ziel über die letzten 365 Tage bewerten. Weitere Ansichten umfassen 24 Stunden, 7, 30 und 90 Tage. Bei neuen Websites ab erfolgreicher Veröffentlichung messen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.56) |
+| **Geltungsbereich** | Messzeiträume und Auswertung der Verfügbarkeit |
+| **Grund** | Kurze Zeitfenster zeigen aktuelle Verschlechterungen. Ein rollierendes Jahr ermöglicht die längerfristige Bewertung. |
+| **Konsequenz** | Einzelwerte und Plattformverlauf, mittlere Antwortzeiten, Häufigkeiten, Dauer, Vergleiche und Trends anzeigen. Wartung getrennt sowie die Gesamtverfügbarkeit einschließlich Wartung ausweisen. Prüffall **PF-P8-56** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur Monatswerte oder ausschließlich ein Jahreswert ohne kurzfristige Auswertungen. |
+| **Abgrenzungen** | Keine Hochrechnung vor Veröffentlichung und keine erfundenen Messdaten. Teilstörungen und unbekannte Zeiträume gesondert ausweisen. |
+| **Offene Details** | Auswertungsverfahren bei Wartung, Messlücken und überlappenden Vorfällen, Plattformaggregation und Warnschwellen klären. |
+| **Quelle** | [P8.56](../concept/P8-Hosting-und-Domains.md#p856--messzeiträume-und-auswertung-der-verfügbarkeit) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-57-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-57-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Sechs Zustände unterscheiden. Betriebsbereit, eingeschränkt, Teilstörung, ausgefallen, Wartung und unbekannt werden mit Text und ergänzender Farbe angezeigt. Vollständige Ausfälle zählen zur Ausfallzeit. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.57) |
+| **Geltungsbereich** | Betriebszustände und Teilstörungen |
+| **Grund** | Eine abrufbare Startseite kann einen defekten Kundenweg verdecken. Eine fehlende Messung belegt keinen Ausfall. |
+| **Konsequenz** | Kontrollprüfungen, getrennte Teilstörungsstatistik, Alarm bei kritischem Funktionsfehler und projektbezogene Prüfprotokolle mit einstellbaren Schwellen vorsehen. Prüffall **PF-P8-57** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur die Erreichbarkeit werten oder jeden Einzelfehler als Totalausfall einstufen. |
+| **Abgrenzungen** | Teilstörungen getrennt von Vollausfällen erfassen. Wartung und fehlende Messwerte bleiben erkennbar. Aus einem alten Erfolg folgt keine aktuelle Vollprüfung. |
+| **Offene Details** | Priorität gleichzeitiger Zustände, Aktualität der Messwerte und Kriterien für Schweregrad und Bestätigung prüfen. |
+| **Quelle** | [P8.57](../concept/P8-Hosting-und-Domains.md#p857--betriebszustände-und-teilstörungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-58-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-58-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die drei zentralen Ziele je Minute extern prüfen. Jede Kundenwebsite startet mit einer leichten lokalen Prüfung alle 30 Minuten samt Antwortzeit. Umfangreiche Prüfungen erfolgen nach Ereignis oder manuell. Bei Auffälligkeiten vorübergehend häufiger prüfen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.58) |
+| **Geltungsbereich** | Leichtgewichtige Überwachung und ereignisbasierte Prüfungen |
+| **Grund** | Der gemeinsame Auslieferungsweg lässt sich zentral beobachten. Ein individueller Fehler braucht eine gezielte Prüfung. Regelmäßige Volltests würden Ressourcen für Live-Seiten binden. |
+| **Konsequenz** | Zeitlich verteilen, vorhandene Messung und Warteschlange verwenden, zunächst höchstens eine ressourcenintensive Hintergrundprüfung gleichzeitig einplanen. Technische Betriebssignale für gezielte Nachprüfungen nutzen. Prüffall **PF-P8-58** ist **GEPLANT**. |
+| **Relevante Alternativen** | Fünf oder fünfzehn Minuten je Kundenwebsite, stündliche Einzelprüfung sowie pauschale tägliche und wöchentliche Volltests waren Alternativen. Der finale Startwert ist 30 Minuten. |
+| **Abgrenzungen** | Präzisiert DEC-P8-49-001. Keine routinemäßige KI, kein zweiter Prüfserver oder zusätzlicher Zustellweg. Pflicht-QA und Live-Prüfung bei Veröffentlichung bleiben. Die Melde- und Sicherungsfristen sind eigenständig. |
+| **Offene Details** | Last und Isolation, Prüfperspektiven, Messlücken, verkürzter Nachprüftakt und Fristbeginn gemäß P8.51 nachweisen oder entscheiden. Kein Kapazitätsversprechen. |
+| **Quelle** | [P8.58](../concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 

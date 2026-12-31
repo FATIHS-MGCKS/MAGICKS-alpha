@@ -115,7 +115,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 | Rollen | Technische Selbstprüfung + **unabhängige** Gegenprüfung mit eigenem Briefing |
 | Freigabe | Entwicklerrolle darf **nie** allein final freigeben |
 | Prüffelder | Funktion, Responsive, Gestaltung, Abgleich freigegebenem Entwurf, Inhalte, SEO/GEO, Sicherheit, Performance, Barrierefreiheit |
-| Kontaktformulare | Projektzuordnung und verifizierte Empfänger, Spam-Schutz, getrennte Besucherbestätigung und Antwortadressen mit Testdaten prüfen. Bei aktivierten Anhängen auch Freigabe, beide Paketgrenzen, Ablauf und Sperrung der Links prüfen. Siehe [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). |
+| Kontaktformulare | Projektzuordnung und verifizierte Empfänger, Spam-Schutz, getrennte Besucherbestätigung und Antwortadressen mit Testdaten prüfen. Bei aktivierten Anhängen auch Freigabe, beide Paketgrenzen, Ablauf und Sperrung der Links prüfen. Siehe [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen). |
 | Reihenfolge | Automatisierte Tests **vor** gezielten KI-Prüfungen |
 | Bewertung | PASS → Kundenpräsentation; MINOR korrigieren; MAJOR nacharbeiten; CRITICAL sperren |
 | Nach Korrektur | erneut prüfen; bei Budgetende/relevanten Fehlern eskalieren |
@@ -123,6 +123,8 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 | Steuerung | Prüfmodelle, Grenzen, Budgets im Master Admin — Betrieb **einschränken** und innerhalb freigegebener Grenzen **reaktivieren** ([P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.19.1](P6-KI-Rollen.md#p6191--administrative-grenzen)); **Haupt- und Ersatzmodelle** je Aufgabe nur aus **im Git freigegebenen** Optionen wählen/deaktivieren ([P7.3](P7-Modelle-und-Kosten.md#p73--modellverwaltung), [P7A — Audit 03](P7A-Evaluierung.md#audit-03--modellverwaltung)); **keine** UI-Änderung an Prompts, Skills, Prioritäten oder Sicherheitsregeln |
 | Skills | Spezialisierte QA-Skills **vorgesehen** — Details **P4B/P6**, keine erfundenen Ergebnisse |
 | Werkzeuge (P7A.9.13–17) | **Playwright** prüft Nutzerwege und vergleicht Bilder. **Lychee** prüft Links, Dateien und Sprungmarken. **Nu Html Checker** prüft die HTML-Struktur. Lighthouse für Labormessungen und axe-core ergänzend gemäß [P7A.9.13–9.17](P7A-Evaluierung.md#p7a913--browserabläufe). Kritische Befunde **sperren** die Freigabe. Risiko je Einsatz und gemeinsame Technik bei individueller Gestaltung: [P7A.10](P7A-Evaluierung.md#p7a10--sicherheit-datenschutz-codequalität-und-wartbarkeit). |
+
+Im laufenden Betrieb richten sich Prüfungen nach [P8.57](P8-Hosting-und-Domains.md#p857--betriebszustände-und-teilstörungen) und [P8.58](P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen). Bei einer Änderung deren Wirkung einschließlich betroffener Nutzerwege prüfen. Gemeinsame Technik zentral und abweichende Konfigurationen gezielt testen. Keine echten Anfragen, unbeabsichtigten Zahlungen oder Mails aus Tests. Die leichte Prüfung alle 30 Minuten misst Erreichbarkeit und Antwortzeit. Sie ersetzt weder die unabhängige QA noch die sofortige Live-Prüfung nach [P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand).
 
 ## P4.12 · Versionsverwaltung und Wiederherstellung
 

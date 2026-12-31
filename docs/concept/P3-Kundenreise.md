@@ -136,7 +136,7 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 
 **BESCHLOSSEN — Ablauf:**
 
-1. Vollständige Website auf mehreren Bildschirmgrößen prüfen. Links, Formularzustellung, Texte, Medien, Ladezeit, Barrierefreiheit, SEO und vereinbarte Inhalte kontrollieren. Für jedes Kontaktformular die verifizierte Hauptadresse nach [P8.36](P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse) voraussetzen. Bei aktivierten Anhängen die Regeln aus [P8.41](P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) berücksichtigen. Die Prüfung rechtlicher Seiten auf **Vorhandensein** ist keine rechtliche Freigabe.
+1. Vollständige Website auf mehreren Bildschirmgrößen prüfen. Links, Formularzustellung, Texte, Medien, Ladezeit, Barrierefreiheit, SEO und vereinbarte Inhalte kontrollieren. Für jedes Kontaktformular die verifizierte Hauptadresse nach [P8.36](P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse) voraussetzen. Bei aktivierten Anhängen die Regeln aus [P8.41](P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) bis [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) berücksichtigen. Die Prüfung rechtlicher Seiten auf **Vorhandensein** ist keine rechtliche Freigabe.
 2. Fehler innerhalb des Budgets korrigieren und erneut testen. Bei ungelösten kritischen Fehlern stoppen und eskalieren.
 3. Freigabemodus prüfen, **vorherigen Stand sichern**, auf der vereinbarten Domain veröffentlichen.
 4. **Nach Veröffentlichung:** Live-Erreichbarkeit, **HTTPS** und wesentliche Funktionen prüfen. Bei **kritischen Fehlern:** vorherigen **funktionsfähigen Stand wiederherstellen**, sofern vorhanden, **oder** Veröffentlichung stoppen und Fehler beheben.
@@ -157,6 +157,8 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 | Interne Potenzialanalyse | quartalsweise (konfigurierbar); einfache Regeln zuerst; KI nur begründet im Budget |
 | MAGICKS Insights | Add-on **14,90 €** netto/Monat (Startwert), monatlich kündbar |
 | Zusatzangebote | nur freigegebene Kanäle, gültiger Preis, Einwilligungen/Sperrfristen |
+
+Für Störungen und Wartung gelten [P8.51](P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) bis [P8.54](P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung). In der privaten Ansicht sind nur die eigenen berechtigten Projekte sichtbar. Verfügbarkeit und Betriebszustände gemäß [P8.55](P8-Hosting-und-Domains.md#p855--internes-verfügbarkeitsziel-für-kundenwebsites) bis [P8.57](P8-Hosting-und-Domains.md#p857--betriebszustände-und-teilstörungen) gehören zur Betriebsinformation. Die öffentliche Statusseite enthält nur allgemeine Angaben. Das interne Ziel von 99,9 % ist keine vertragliche Prozentgarantie. Der reguläre Prüftakt nach [P8.58](P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) ersetzt die Prüfung nach der Veröffentlichung nicht.
 
 **BESCHLOSSEN — MAGICKS Insights (Zusatzprodukt):** Ausführliche Planung im [MAGICKS-Insights-Workstream](../MASTERPLAN.md#magicks-insights-planungsworkstream) (**OFFEN**, nicht gestartet). Erstellung: [P7A.9.11](P7A-Evaluierung.md#p7a911--seo-geo-ersterstellung-und-insights).
 

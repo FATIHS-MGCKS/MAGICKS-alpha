@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.43** dokumentiert · **2026-12-31** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.58** dokumentiert · **2026-12-31** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-43-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-58-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -492,7 +492,7 @@ Nach bestätigter Kündigung wird die automatische Verlängerung der an die Webs
 
 DNS-Änderungen werden im Kundenportal vorab auf Folgen für Website und Mail geprüft. Berechtigte bestätigen kritische Änderungen erneut. Frühere Einstellungen sollen wiederherstellbar sein. Zertifikate werden automatisch verwaltet. Ohne erfolgreiche HTTPS-Prüfung beginnt die Website-Miete nicht. Siehe [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) und [P8.23](../concept/P8-Hosting-und-Domains.md#p823--automatisches-https-und-zertifikatsverwaltung).
 
-Unter **Systemstatus & Monitoring** sieht der Master Admin betroffene Projekte, gemeinsame Ursachen und den Verlauf. Prometheus und Grafana laufen in der Planung lokal. Bei vollständigem VPS-Ausfall kann auch die Alarmierung ausfallen. Eine unabhängige Außenüberwachung bleibt offen. Siehe [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung).
+Unter **Systemstatus & Monitoring** sieht der Master Admin betroffene Projekte, gemeinsame Ursachen und den Verlauf. Prometheus und Grafana laufen in der Planung lokal. Bei einem vollständigen VPS-Ausfall können beide lokalen Dienste ausfallen. Deshalb ist vor Produktionsbeginn eine unabhängige Überwachung mit direktem Alarm an den Owner nach [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) und [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) vorgesehen. Der Nachweis steht noch aus. Siehe [P8.24](../concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung).
 
 ### Welche Wiederherstellung ist gemeint?
 
@@ -537,6 +537,53 @@ Anhänge sind je Formular zunächst ausgeschaltet. Wenn der Kunde sie einschalte
 Eine Anfrage trifft am Freitag um 17 Uhr ein. Am Montag um 9 Uhr bestätigt der Maildienst die Übergabe für das Unternehmen. Jetzt wird der Text gelöscht. Der Link bleibt bis zum folgenden Montag um 9 Uhr gültig. Die E-Mail nennt den Ablaufzeitpunkt. Löscht der Kunde den Anhang früher, endet der Zugriff sofort. Bei endgültigem Fehlschlag ohne Übergabe werden Text und Anhänge spätestens am ersten Montag um 17 Uhr gelöscht. Das Beispiel nimmt eine Woche ohne Zeitumstellung und die Startwerte aus [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) an.
 
 Anzahl und Gesamtgröße sind konfigurierbar. Sicherheitsprüfung und geschützte Links sind in allen drei Mietpaketen enthalten. Im Master Admin sind Verbrauch und Kosten sichtbar. Die Dateien belegen keinen Bildplatz der Website. Es entsteht kein Nachrichtenarchiv. Siehe [P8.41](../concept/P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) und [P8.42](../concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage).
+
+### Wer kann einen Anhang öffnen?
+
+Ein weitergeleiteter Link genügt nicht. Die Empfängerin kann die Datei im Portal öffnen, wenn sie für diese Anfrage berechtigt ist. Ohne passenden Portalzugang kann sie einen Einmalcode anfordern. Er geht an die verifizierte Haupt- oder Ersatzadresse, die bei dieser Anfrage tatsächlich für die Übergabe verwendet wurde. Dafür ist kein weiterer kostenpflichtiger Benutzer nötig. Auch der Code verlängert die Abruffrist nicht. Im Master Admin siehst du die Abrufzahlen und fehlgeschlagene Versuche. Der Inhalt bleibt standardmäßig verborgen. Siehe [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge).
+
+### Was passiert mit einer unzulässigen Datei?
+
+Bei aktivierten Anhängen sind zunächst JPG, JPEG, PNG, WebP, HEIC und PDF vorgesehen. Überprüfe die zentrale Freigabe und die Einstellung des jeweiligen Formulars. Für Word und Excel ist eine zusätzliche Sicherheitsprüfung nötig. Archive und ausführbare Dateien bleiben ausgeschlossen. Siehe [P8.45](../concept/P8-Hosting-und-Domains.md#p845--zulässige-dateiformate-je-formular).
+
+Ein Besucher lädt ein Foto und eine ZIP-Datei hoch. Das Formular markiert die ZIP-Datei und erklärt den Grund. Das Foto und der Text bleiben erhalten. Der Besucher kann die Datei ersetzen oder bewusst ohne sie absenden. Siehe [P8.46](../concept/P8-Hosting-und-Domains.md#p846--fehler-bei-einzelnen-anhängen).
+
+### Welche Frist gilt für welche Datei?
+
+| Situation | Was passiert? |
+| --- | --- |
+| Das Formular bleibt offen oder das Browserfenster wird geschlossen. | Nach anfangs 60 Minuten ohne Aktivität werden die ungesendeten Dateien gelöscht. Entfernen und ausdrücklicher Abbruch wirken sofort. |
+| MAGICKS hat die Anfrage angenommen. | Die Bereinigung ungesendeter Dateien endet für diese Anfrage. Für die Zustellung gelten 72 Stunden ab Eingang. |
+| Der Maildienst bestätigt die Übergabe. | Der Nachrichtentext wird gelöscht. Für die freigegebenen Dateien beginnen sieben Tage Abrufzeit. Der Kunde kann sie früher löschen. |
+| Die Zustellung scheitert endgültig ohne Übergabe. | Text und Anhänge spätestens 72 Stunden nach Eingang löschen. Bei unklarem Status zuerst den Ausgang klären. |
+
+Die Zeitwerte sind die vorgesehenen Startwerte aus [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) und [P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads). Der Master Admin zeigt Bereinigungen, Speichernutzung und Kosten je Projekt sowie die gesamte VPS-Belegung. Bei knappem Platz zuerst neue Anhänge begrenzen. Bereits angenommene Anfragen bleiben geschützt. Eine Textanfrage bleibt möglich, solange sie sicher gespeichert werden kann. Es wird kein kostenpflichtiges Zusatzpaket automatisch gebucht. Siehe [P8.48](../concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen).
+
+### Wer erfährt von einem Ausfall?
+
+- **Owner.** Bei bestätigtem Ausfall sofort intern alarmieren. Bei Totalausfall soll dich der externe Dienst direkt per E-Mail und Telegram erreichen. SMS und Anruf sind anfangs deaktiviert. HetrixTools ist der bevorzugte Kandidat. Eignung und Kosten müssen vor Einsatz geprüft werden. Siehe [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) und [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners).
+- **Betroffene Kunden.** Bei fortdauerndem Website-Ausfall sind ein Portalhinweis nach 5 Minuten, eine E-Mail nach 15 Minuten und ein Update nach 60 Minuten vorgesehen. Danach folgen alle zwei Stunden weitere Meldungen. Bei Behebung enden die Folgemeldungen. Bereits informierte Kunden erhalten eine Entwarnung. Siehe [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen).
+- **Bei vollständigem Serverausfall.** Ein unabhängiger Versandweg soll die Kunden erreichen, auch wenn das Portal ausfällt. Beim Wiederanlauf zuerst die bereits gesendeten Meldungen abgleichen. Cloudflare Workers und Resend sind dafür Prüfkandidaten. Siehe [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall).
+
+**Wann beginnen die Kundenfristen?** Diese Entscheidung ist offen. Der Vorschlag, ab der Bestätigung zu zählen, kann bei später Erkennung zu einer deutlich späteren Mail führen. Der Prüfzeitpunkt und der tatsächliche Beginn einer Störung können auseinanderliegen. Vermeide gegenüber Kunden eine Zusage, dass sie spätestens 15 Minuten nach Ausfallbeginn eine Mail erhalten.
+
+### Was steht auf der Statusseite?
+
+Öffentlich sind unter der geplanten Adresse status.magicks.de nur übergreifende Informationen vorgesehen. Einzelne Kundendomains bleiben privat. Das Kundenportal zeigt berechtigte eigene Projekte. Du prüfst die Details aller betroffenen Projekte im Master Admin. Siehe [P8.53](../concept/P8-Hosting-und-Domains.md#p853--öffentliche-statusseite-und-private-betriebsansichten).
+
+Wenn eine geplante Wartung den Betrieb beeinträchtigt, informiere möglichst 48 Stunden vorher und beachte die Zeitzonen. Dringende Sicherheitsupdates sind jederzeit möglich. Dauert die Einschränkung über das Wartungsende hinaus an, wird daraus automatisch ein Störungsfall. Siehe [P8.54](../concept/P8-Hosting-und-Domains.md#p854--flexible-wartungsplanung).
+
+### Was sagt eine grüne Anzeige aus?
+
+Grün bedeutet betriebsbereit im zuletzt geprüften Umfang. Bei einer langsamen Website kann die Anzeige gelb sein. Ist das Kontaktformular ausgefallen, liegt trotz erreichbarer Startseite eine orange Teilstörung vor. Kritische Fehler lösen einen Alarm aus. Rot steht für Ausfall, Blau für Wartung und Grau für fehlende verlässliche Daten. Prüfe immer auch den Statustext und den Zeitpunkt. Siehe [P8.57](../concept/P8-Hosting-und-Domains.md#p857--betriebszustände-und-teilstörungen).
+
+Das interne Ziel von 99,9 % gilt für die letzten 365 Tage, bei neuen Websites ab erfolgreicher Veröffentlichung. Vergleiche zusätzlich die letzten 24 Stunden, 7, 30 und 90 Tage. Betrachte die Wartungszeiten getrennt und prüfe auch die Gesamtverfügbarkeit inklusive tatsächlicher Ausfälle während Wartungen. Messlücken bleiben als unbekannt sichtbar. Aus dem internen Ziel allein folgen zum Start weder eine vertragliche Garantie noch eine automatische Gutschrift. Siehe [P8.55](../concept/P8-Hosting-und-Domains.md#p855--internes-verfügbarkeitsziel-für-kundenwebsites) und [P8.56](../concept/P8-Hosting-und-Domains.md#p856--messzeiträume-und-auswertung-der-verfügbarkeit).
+
+### Wie oft prüft MAGICKS eine Website?
+
+Drei gemeinsame Ziele werden extern jede Minute geprüft. Für jede Kundenwebsite ist lokal **alle 30 Minuten** eine leichte Prüfung einschließlich Antwortzeit vorgesehen. Du kannst das Intervall im Master Admin ändern. Bei Auffälligkeiten wird vorübergehend häufiger geprüft. Kurze Störungen zwischen zwei Messungen können unentdeckt bleiben.
+
+Eine Veröffentlichung löst sofort eine Prüfung der ausgelieferten Fassung aus. Nach einer Änderung am Kontaktformular wird gezielt dieses Formular geprüft. Bei einer Beschwerde kannst du die passende Prüfung selbst anstoßen. Die verpflichtende Qualitätssicherung vor Freigaben bleibt bestehen. Siehe [P8.58](../concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen).
 
 ---
 

@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.43 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.58 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 43 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS-VPS, Domain-Gateway (INWX und Openprovider), Veröffentlichung und Versionen, Preis- und Vertragslogik für Domains, Monitoring, Backups, Wiederanlauf, Notbetrieb und Kontaktformulare. P8.29–P8.43 ergänzen PR #16. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 58 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS-VPS, Domain-Gateway (INWX und Openprovider), Veröffentlichung und Versionen, Preis- und Vertragslogik für Domains, Monitoring, Backups, Wiederanlauf, Notbetrieb, Kontaktformulare, Wartung und Verfügbarkeit. P8.44–P8.58 ergänzen PR #17. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-43-001](../decisions/REGISTER.md#dec-p8-43-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-58-001](../decisions/REGISTER.md#dec-p8-58-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -312,7 +312,7 @@ Status im Master Admin als **aktiv**, **ausstehend**, **Warnung** oder **kritisc
 
 Im Master Admin die Seite **Systemstatus & Monitoring** vorsehen. Gesamtzustand, Ressourcen, Antwortzeiten, Erreichbarkeit und Verfügbarkeit je Kundenwebsite, Status zentraler Funktionen, fehlgeschlagene Veröffentlichungen, Zertifikate, aktive Störungen, Ursache und Wiederherstellungsverlauf zeigen. Zugriff auf technische Detailansichten in Grafana vorsehen. Bei einer gemeinsamen Störung Warnungen bündeln und betroffene Projekte einzeln nachvollziehbar lassen. Ein Vorfall mit 500 betroffenen Websites ist ein Beispiel, keine Kapazitätszusage.
 
-**Grenze der lokalen Überwachung.** Grafana Cloud Free ist zum Start zurückgestellt. Es wird kein externer Dienst ersatzweise festgeschrieben. Unabhängige Außenüberwachung bleibt als geplanter, offener Ausbaupunkt. Bei einem vollständigen VPS-Ausfall können die lokale Überwachung und die Alarmierung gemeinsam ausfallen. Diese Lücke bleibt bis zu einer unabhängigen Außenüberwachung offen. Monitoring, Besucherstatistik nach P7A.9.12 und das Testlabor bleiben getrennte Aufgaben.
+**Grenze der lokalen Überwachung.** Grafana Cloud Free bleibt zum Start zurückgestellt. Der bisher offene Zeitpunkt ist durch [P8.49](#p849--unabhängige-außenüberwachung) präzisiert. Vor Produktionsbeginn ist die unabhängige Außenüberwachung der zentralen Ziele nach [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) vorgesehen. Anbieter und Nachweis der Alarmierung ohne VPS nach [P8.50](#p850--persönliche-alarmierung-des-owners) bleiben offen. Kundenmeldungen und unabhängige Statusseite folgen [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) bis [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten). Monitoring, Besucherstatistik nach P7A.9.12 und das Testlabor bleiben getrennte Aufgaben.
 
 ---
 
@@ -440,7 +440,7 @@ Zum Produktionsstart bleibt es bei einem externen Backup-Anbieter. Bei Ausfall b
 
 **Beispiel für die Messung im Betrieb.** War die Sicherung bei der Störung bereits zehn Minuten im Rückstand, bleiben bis zur Zielgrenze nur fünf Minuten. Der Zeitpunkt der Fehlermeldung setzt die Messung nicht zurück. Ein Ausfall über sechs Stunden bedeutet eine Gefährdung der seither nur lokal vorhandenen Änderungen. Tatsächlicher Verlust hängt davon ab, ob auch die lokale Kopie ausfällt. Die Einschränkung schützt weitere Vorgänge, schließt eine bereits entstandene Lücke aber nicht.
 
-Ein zweiter unabhängiger Anbieter wird in der Architektur berücksichtigt. Über seine spätere Aktivierung entscheidet der Owner nach Kundenzahl, Wirtschaftlichkeit oder höherem Schutzbedarf. Es erfolgt keine automatische Beschaffung oder Umschaltung. Das verbleibende Risiko bei gleichzeitigem Verlust des VPS und des einzigen Sicherungsziels ist für den Start bewusst akzeptiert. Die offene Alarmierungslücke bei Totalausfall aus [P8.24](#p824--überwachung-und-alarmierung) bleibt bestehen.
+Ein zweiter unabhängiger Anbieter wird in der Architektur berücksichtigt. Über seine spätere Aktivierung entscheidet der Owner nach Kundenzahl, Wirtschaftlichkeit oder höherem Schutzbedarf. Es erfolgt keine automatische Beschaffung oder Umschaltung. Das verbleibende Risiko bei gleichzeitigem Verlust des VPS und des einzigen Sicherungsziels ist für den Start bewusst akzeptiert. Die Lücke bei Totalausfall aus [P8.24](#p824--überwachung-und-alarmierung) besteht bis zum praktischen Nachweis der unabhängigen Alarmierung nach [P8.49](#p849--unabhängige-außenüberwachung) und [P8.50](#p850--persönliche-alarmierung-des-owners).
 
 ---
 
@@ -500,7 +500,7 @@ Die Auswirkung auf den jeweiligen Kunden bestimmt den Kommunikationsweg. Eine ge
 | Zuvor gemeldete Störung behoben | Entwarnung für die zuvor informierten Kunden |
 | Datenverlust bestätigt | Persönliche Eskalation und gesonderte Kommunikation |
 
-Im Master Admin sind konfigurierbare Benachrichtigungsschwellen, mehrsprachige Vorlagen, betroffene Kunden, Versandhistorie, manuelle Sondermitteilungen und Schutz vor mehrfachen Benachrichtigungen vorgesehen. Die genaue Schwelle für einen längeren Ausfall bleibt offen. Verbindliche Informationspflichten sind unabhängig von der technischen Einstellung in P12 zu klären. Die Fähigkeit, bei einem Totalausfall von außen zu alarmieren, ist nach [P8.24](#p824--überwachung-und-alarmierung) noch nachzuweisen.
+Im Master Admin sind konfigurierbare Benachrichtigungsschwellen, mehrsprachige Vorlagen, betroffene Kunden, Versandhistorie, manuelle Sondermitteilungen und Schutz vor mehrfachen Benachrichtigungen vorgesehen. Die Stufen stehen in [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen). Der Fristbeginn der Kundenmeldungen bleibt offen. Verbindliche Informationspflichten sind unabhängig von der technischen Einstellung in P12 zu klären. Bei einem Totalausfall sind die persönliche Alarmierung nach [P8.50](#p850--persönliche-alarmierung-des-owners) und der unabhängige Kundenversand nach [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall) getrennt nachzuweisen.
 
 ---
 
@@ -594,6 +594,8 @@ Jedes Kontaktformular startet **ohne aktivierte Anhänge**. Der Kunde kann die F
 
 Eine Werkstatt kann so etwa Schadensbilder empfangen. Für sensible Dokumente ist vorher eine gesonderte Prüfung erforderlich. Die technische Uploadfunktion ist keine pauschale Freigabe für solche Inhalte. Anhänge werden nicht automatisch durch KI ausgewertet. Das reguläre Bilderkontingent und die Kundenmediathek bleiben getrennt. Im Master Admin werden Speicherverbrauch und Kosten sichtbar. Die automatische Löschung folgt [P8.43](#p843--abruf-und-löschung-der-anhänge).
 
+Die Regeln für Zugang, Formate, abgelehnte Dateien und ungesendete Uploads stehen in [P8.44](#p844--zugriff-auf-formularanhänge) bis [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads). Die Fristen nach [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](#p843--abruf-und-löschung-der-anhänge) setzen eine angenommene Anfrage voraus.
+
 ---
 
 ## P8.42 · Inklusivumfang und Grenzen pro Anfrage
@@ -614,6 +616,8 @@ Bei ONE überschreiten zwei Dateien mit zusammen 11 MB das Gesamtlimit. Vier Dat
 
 Die Grenzen sind über das Pricebook erweiterbar. Zusätzliche Preise oder unbegrenzte Nutzung wurden nicht beschlossen. Schutz vor übermäßigem Gesamtverbrauch, tatsächliche Speicher- und Übertragungskosten sowie automatische Bereinigung sind einzuplanen. Technische und wirtschaftliche Prüfung vor Marktstart, einschließlich der genauen Größenberechnung und der Grenzen für die Gesamtnutzung. Das Entgelt für ein weiteres Formular ist ein eigener, bisher lediglich vorgeschlagener Posten in P2.5.
 
+Für den Gesamtverbrauch je Paket und den Schutz des gemeinsamen VPS gilt zusätzlich [P8.48](#p848--gesamtverbrauch-und-speichergrenzen). Bei einer gesperrten Uploadfunktion bleibt die Möglichkeit einer reinen Textanfrage gemäß [P8.35](#p835--kontaktanfragen-bei-zustellstörungen) bestehen, solange die Speicherung funktioniert.
+
 ---
 
 ## P8.43 · Abruf und Löschung der Anhänge
@@ -626,7 +630,275 @@ Während der Frist bleibt nur der geschützte Abruf der betreffenden Dateien mö
 
 **Beispiel mit verzögerter Übergabe.** Eine Anfrage geht am Freitag um 17 Uhr ein. Am Montag um 9 Uhr, nach 64 Stunden in einer Woche ohne Zeitumstellung, bestätigt der Maildienst die Übergabe. Der Nachrichtentext wird dann gelöscht. Die Datei bleibt bis zum folgenden Montag um 9 Uhr abrufbar, sofern der Kunde sie nicht früher löscht. Ohne erfolgreiche Übergabe bei endgültigem Fehlschlag endet die Aufbewahrung spätestens am ersten Montag um 17 Uhr.
 
-Die Angabe von sieben Tagen bezeichnet die Abrufzeit nach der Übergabe. Die vorherige Wartezeit kann die gesamte technische Speicherdauer verlängern. Die Downloadfunktion begründet kein dauerhaftes Nachrichtenarchiv. Löschkonzept, Umgang mit verspäteten Statusmeldungen, Sicherungskopien, Zugriffsschutz und datenschutzrechtliche Bewertung sind in P9 und P12 zu klären.
+Die Angabe von sieben Tagen bezeichnet die Abrufzeit nach der Übergabe. Die vorherige Wartezeit kann die gesamte technische Speicherdauer verlängern. Die Downloadfunktion begründet kein dauerhaftes Nachrichtenarchiv. Das Zugangsmodell steht in [P8.44](#p844--zugriff-auf-formularanhänge). Löschkonzept, verspätete Statusmeldungen, Sicherungskopien, technische Zugriffskontrolle und datenschutzrechtliche Bewertung sind in P9 und P12 zu klären.
+
+---
+
+## P8.44 · Zugriff auf Formularanhänge
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-44-001](../decisions/REGISTER.md#dec-p8-44-001) · **PF-P8-44** · **GEPLANT**
+
+Ein weitergeleiteter Link allein gibt keine Datei frei. Für ONE, BUSINESS und PRO gilt der folgende Zugang ohne Aufpreis. Die Berechtigung bezieht sich auf die konkrete Anfrage und deren Projekt. Sicherheitsfreigabe nach [P8.41](#p841--optionale-anhänge-im-kontaktformular), laufende Abruffrist und Löschstatus nach [P8.43](#p843--abruf-und-löschung-der-anhänge) gelten bei jedem Abruf.
+
+| Situation | Zugang |
+| --- | --- |
+| Im Portal angemeldet und für die betroffene Anfrage berechtigt | Direkter Abruf innerhalb der bestehenden Freigabe |
+| Kein passender Portalzugang | Abruf nach Eingabe eines einmalig verwendbaren Bestätigungscodes. Versand ausschließlich an die für diese Anfrage tatsächlich verwendete, verifizierte Hauptadresse oder die zulässige Ersatzadresse nach [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse). |
+| Link weitergeleitet, anderes Projekt oder kein gültiger Nachweis | Kein Zugriff allein aufgrund des Links, der Anmeldung in einem anderen Projekt oder einer frei eingegebenen Adresse |
+| Datei gelöscht, Frist abgelaufen oder Sicherheitsfreigabe fehlt | Kein Abruf, auch mit gültiger Sitzung oder zuvor erhaltenem Code |
+
+Der reine Dateiabruf per Code erfordert keinen weiteren kostenpflichtigen Portalbenutzer und verleiht keine Portalrechte. Ein Code verlängert die Abruffrist nicht. Wer Zugriff auf das autorisierte Postfach hat, kann auch den Code empfangen. Die Prüfung sensibler Unterlagen nach [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) und die Anforderungen aus [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) bleiben bestehen.
+
+Im Master Admin sind Zähler für erfolgreiche und fehlgeschlagene Abrufe, auffällige Zugriffsversuche, Speicherverbrauch und Versandkosten vorgesehen. Codegültigkeit und Versuchslimits sind konfigurierbar. Standardmäßig gibt es keine Einsicht in Anhänge. Konkrete Werte, Berechtigungsprüfung, Adresswechsel und Sperrung früherer Freigaben sind in P9 und P12 zu klären.
+
+---
+
+## P8.45 · Zulässige Dateiformate je Formular
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-45-001](../decisions/REGISTER.md#dec-p8-45-001) · **PF-P8-45** · **GEPLANT**
+
+Die Anhangsfunktion bleibt gemäß [P8.41](#p841--optionale-anhänge-im-kontaktformular) zunächst ausgeschaltet. Erst bei Aktivierung gilt die Standardauswahl. Der Master Admin verwaltet die global zulässigen Formate. Der Kunde darf diese Auswahl je Formular weiter einschränken und zulässige optionale Formate aktivieren.
+
+| Formatgruppe | Planung |
+| --- | --- |
+| JPG, JPEG, PNG, WebP, HEIC und PDF | Standardauswahl bei aktivierten Anhängen |
+| Word und Excel | Optional, nur nach zusätzlicher Sicherheitsprüfung und innerhalb der globalen Freigabe |
+| Videos und weitere Formate | Später prüfbar, zum Start gesperrt |
+| Ausführbare Dateien und Archive, etwa EXE, ZIP und RAR | Ausgeschlossen |
+
+Die Grenzen aus [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage) gelten auch für optionale Dateien. Eine erlaubte Endung alleine genügt nicht zur Freigabe nach [P8.41](#p841--optionale-anhänge-im-kontaktformular). Die genaue Auswahl der Office-Formate und der technische Nachweis der Dateiprüfung bleiben offen. Für sensible Inhalte gilt [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb). Eine Werkstatt darf beispielsweise auch bei global freigegebenen PDF-Dateien ihr Formular auf Bilder begrenzen.
+
+---
+
+## P8.46 · Fehler bei einzelnen Anhängen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-46-001](../decisions/REGISTER.md#dec-p8-46-001) · **PF-P8-46** · **GEPLANT**
+
+Fehler möglichst beim Hochladen melden. Die betroffene Datei klar benennen und den Grund verständlich angeben, etwa Typ, Anzahl, Gesamtgröße, Beschädigung oder abgelehnte Prüfung. Gültige Anhänge und der bereits eingegebene Text bleiben im laufenden Formular erhalten. Die Frist für ungesendete Dateien richtet sich nach [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads).
+
+Der Besucher kann die Datei ersetzen oder entfernen. Die Anfrage darf ohne die betroffene Datei nur nach bewusster Bestätigung des Besuchers versendet werden. Keine stille Entfernung und kein automatischer Teilversand. Beim Ersetzen erneut die Formate nach [P8.45](#p845--zulässige-dateiformate-je-formular) und die Grenzen nach [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage) prüfen. Ungeprüfte oder abgelehnte Dateien bleiben gesperrt. Der Master Admin sieht die fehlgeschlagenen Prüfungen als Statistik ohne Dateiinhalt.
+
+---
+
+## P8.47 · Bereinigung nicht abgesendeter Uploads
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-47-001](../decisions/REGISTER.md#dec-p8-47-001) · **PF-P8-47** · **GEPLANT**
+
+Dateien aus einem noch nicht abgesendeten Besucherformular liegen nur vorübergehend vor. Der konfigurierbare Startwert beträgt **60 Minuten Inaktivität**. Nach dieser Zeit werden die temporären Dateien automatisch gelöscht. Beim bewussten Entfernen einer Datei wird diese sofort gelöscht, beim ausdrücklichen Abbruch werden alle zugehörigen temporären Dateien gelöscht. Beim bloßen Schließen des Browsers greift die Bereinigung wegen Inaktivität.
+
+| Zustand | Maßgebliche Regel |
+| --- | --- |
+| Formular noch in Bearbeitung | Inaktivität, Entfernen oder Abbruch nach diesem Abschnitt. Keine Kundenmediathek und keine reguläre Sicherung dieser temporären Dateien. |
+| Abgesendet und erfolgreich als Anfrage angenommen | Zustellfenster nach [P8.35](#p835--kontaktanfragen-bei-zustellstörungen) und [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes). Die Bereinigung ungesendeter Uploads darf diese Anhänge nicht mehr erfassen. |
+| Übergabe an den Maildienst für das Unternehmen bestätigt | Sieben Tage Abruf als Startwert nach [P8.43](#p843--abruf-und-löschung-der-anhänge), vorbehaltlich früherer Löschung |
+| Endgültiger Fehlschlag ohne Übergabe | Löschung spätestens 72 Stunden nach Eingang. Unklare Ausgänge bleiben gemäß [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) gesondert zu klären. |
+
+Im Master Admin sind die Inaktivitätsfrist, der Speicherverbrauch und die automatischen Bereinigungen sichtbar. Das vorläufige Hochladen ist kein bestätigter Projektstand nach [P8.29](#p829--datenverlust-und-sicherungsziele). Die technische Trennung von regulären Sicherungen, der Aktivitätsnachweis und die gleichzeitige Annahme und Bereinigung sind in P9 und P12 zu prüfen.
+
+---
+
+## P8.48 · Gesamtverbrauch und Speichergrenzen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-48-001](../decisions/REGISTER.md#dec-p8-48-001) · **PF-P8-48** · **GEPLANT**
+
+Zusätzlich zu den Grenzen **je Anfrage** aus [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage) erhält jedes Mietpaket konfigurierbare Grenzen für den Gesamtverbrauch. Ausreichende Reserven für den regulären Betrieb einplanen. Zahlenwerte erst aus Tests und gemessenen Kosten ableiten. Im Master Admin sind individuelle Erhöhungen möglich.
+
+1. Speicherverbrauch und tatsächliche Speicherkosten je Kunde und Website, tägliches und monatliches Uploadvolumen, Entwicklung und Auffälligkeiten anzeigen.
+2. Ungewöhnlichen Verbrauch früh melden und auch den freien Speicher des gesamten VPS überwachen. Die Systemreserven aus [P8.30](#p830--ausfall-des-externen-sicherungsziels) berücksichtigen.
+3. Bei kritischer Auslastung vorübergehend die Annahme **neuer Anhänge** einschränken. Den Versand ohne Anhang bei verfügbarer Nachrichtenspeicherung weiter anbieten. Bereits ausgewählte Dateien nicht still verwerfen. Es gelten [P8.35](#p835--kontaktanfragen-bei-zustellstörungen) und [P8.46](#p846--fehler-bei-einzelnen-anhängen).
+4. Bereits angenommene Dateien nach ihren eigenen Fristen behandeln. Keine automatische kostenpflichtige Erweiterung. Eine Erhöhung des Paketlimits ist keine Freigabe zur Infrastrukturbeschaffung nach [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau).
+
+Speicherbelegung und übertragenes Volumen getrennt zeigen. Bei 200 Anfragen zu je 50 MB ergeben sich rechnerisch 10.000 MB Eingang an einem Tag. Daraus allein folgt weder eine feste Plattengröße noch ein Tarifpreis.
+
+---
+
+## P8.49 · Unabhängige Außenüberwachung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-49-001](../decisions/REGISTER.md#dec-p8-49-001) · **PF-P8-49** · **GEPLANT**
+
+In der Entwicklung bleibt die lokale Überwachung aus [P8.24](#p824--überwachung-und-alarmierung) vorgesehen. **Vor Produktionsbeginn** soll ein vom MAGICKS-VPS unabhängiger Dienst die Erreichbarkeit von außen prüfen und den Owner auch bei vollständigem Serverausfall erreichen. Die frühere Offenheit des Einführungszeitpunkts in DEC-P8-24-001 wird damit präzisiert. Anbieterwahl, Kosten, Konfiguration und Betriebsnachweis sind offen.
+
+**HetrixTools** ist der bevorzugte Prüfkandidat, **UptimeRobot** die Alternative. Einen kostenlosen Einstieg bevorzugen. Es ist kein zweiter eigener Überwachungsserver eingeplant. Ein kostenpflichtiger Ausbau erfordert die Zustimmung des Owners. Grafana Cloud Free bleibt zurückgestellt.
+
+Für den Start konkretisiert [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) den Umfang. Extern werden die MAGICKS-Plattform, die Erreichbarkeit des Backends und eine Referenzwebsite auf dem gemeinsamen Kunden-Webserver geprüft. Für die Kundendomains sind einzelne lokale Prüfungen vorgesehen. Die externe Referenz prüft den gemeinsamen Auslieferungsweg. Sie belegt keine externe Erreichbarkeit jeder einzelnen Kundendomain.
+
+Im Master Admin unter **Systemstatus & Monitoring** die verfügbaren Ergebnisse über die Anbieterschnittstelle zusammenführen. Erreichbarkeit, Verfügbarkeit, Ausfalldauer, Verlauf, betroffene Projekte und Alarmregeln anzeigen. Bei einem Ausfall des Master Admin müssen die externen Alarme unabhängig weiterlaufen. Vor Produktionsstart Ausfall, Entwarnung und Abgleich nach Rückkehr praktisch prüfen.
+
+---
+
+## P8.50 · Persönliche Alarmierung des Owners
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001) · **PF-P8-50** · **GEPLANT**
+
+Lokale Betriebsdaten und interne Prozesse werden über [P8.24](#p824--überwachung-und-alarmierung) überwacht. Bei Ausfall des VPS muss der externe Anbieter die kritische Meldung selbst an den Owner senden können. Der Versand darf weder den Master Admin noch einen auf dem ausgefallenen VPS laufenden Mailprozess benötigen. Die dafür nötigen Ziele und Regeln sind auch beim externen Dienst zu hinterlegen.
+
+| Dringlichkeit | Typischer Anlass | Geplanter Weg |
+| --- | --- | --- |
+| Information | Routinewartung | Anzeige im Master Admin |
+| Warnung | Speicher wird knapp | E-Mail |
+| Hoch | Einzelne Kundenwebsite ausgefallen | E-Mail und Benachrichtigung über Telegram |
+| Kritisch | Gesamter VPS ausgefallen | Unabhängige E-Mail und Telegram, optional zusätzlich SMS oder Anruf |
+
+E-Mail an ein unabhängig erreichbares Postfach und Telegram sind die vorgesehenen Startkanäle. Kostenpflichtige SMS und Anrufe bleiben zunächst deaktiviert. Gemeinsame Ursachen bündeln, betroffene Websites einzeln nachvollziehbar lassen. Kritische Vorfälle ohne Bestätigung erneut melden. Bei Wiederherstellung automatisch entwarnen. Die persönliche Alarmierung bei Sicherungsstörungen nach [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko) und die Eskalation kritischer Domainvorfälle nach [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) bleiben erhalten.
+
+Im Master Admin sollen Kanäle, Schwellen, Ruhezeiten und Wiederholungen einstellbar sein, soweit die Schnittstelle dies unterstützt. Kritische Meldungen müssen auch während Ruhezeiten durchkommen. Verfügbarkeit der Kanäle, Rückmeldung einer Bestätigung, Wiederholungen, Bündelung und synchronisierte Einstellungen beim Anbieter nachweisen. Kundenbenachrichtigungen richten sich gesondert nach [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) und [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall).
+
+---
+
+## P8.51 · Zeitplan für Kundenmeldungen bei Website-Ausfällen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-51-001](../decisions/REGISTER.md#dec-p8-51-001) · **PF-P8-51** · **GEPLANT**
+
+Für Website-Ausfälle gelten die folgenden **konfigurierbaren Startwerte**. Damit wird die bislang offene Schwelle in [P8.34](#p834--kundeninformation-bei-störungen) konkretisiert. Eine vollständige Störung, ihre Bestätigung und die Benachrichtigung sind getrennte Ereignisse.
+
+| Stufe | Aktion bei fortbestehendem Ausfall |
+| --- | --- |
+| Sofort nach Bestätigung | Intern gemäß [P8.50](#p850--persönliche-alarmierung-des-owners) alarmieren |
+| Nach 5 Minuten | Hinweis im Kundenportal, sofern erreichbar |
+| Nach 15 Minuten | Automatische E-Mail an die betroffenen Kunden |
+| Nach 60 Minuten | Erste Aktualisierung zum Bearbeitungsstand |
+| Danach alle 2 Stunden | Weitere Statusmeldung, solange der Ausfall anhält |
+| Nach Wiederherstellung | Offene Folgemeldungen stoppen und zuvor informierte Kunden automatisch benachrichtigen |
+
+Die Fünf-, Fünfzehn- und Sechzig-Minuten-Stufen beziehen sich auf denselben Ausgangspunkt. **OFFEN für den Owner bleibt der Fristbeginn der Kundenmeldungen.** Der Vorschlag, ab bestätigter Störung zu zählen, ist noch kein Beschluss. Er darf weder als Garantie ab tatsächlichem Ausfall noch als stillschweigende Verschiebung der Meldefrist umgesetzt werden. Ersten Fehlerhinweis, Bestätigung und gegebenenfalls belegbaren Ausfallbeginn getrennt dokumentieren. Eine verspätete Erkennung und bereits verstrichene Schwellen müssen ausdrücklich geregelt werden.
+
+**Beispiel zur Entscheidung.** Letzte erfolgreiche Einzelprüfung um 10:00 Uhr. Ein Ausfall um 10:01 Uhr wird erst um 10:30 Uhr erkannt und im Beispiel sofort bestätigt. Beim vorgeschlagenen Fristbeginn wäre die erste Kundenmail um 10:45 Uhr fällig. Das wären 44 Minuten nach dem tatsächlichen Ausfall. Ohne unabhängigen Beleg ist dessen genaue Anfangszeit in der Praxis unbekannt. Die Einzelprüfung nach [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) bleibt bei 30 Minuten.
+
+Vorlagen sind mehrsprachig und individuell anpassbar. Pro betroffener Kundenbeziehung und Meldestufe Mehrfachversand vermeiden, Versandverlauf und Sondermitteilungen im Master Admin vorsehen. Bei Totalausfall gilt [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall). Teilstörungen nach [P8.57](#p857--betriebszustände-und-teilstörungen) werden gesondert bewertet. Unabhängige Informationspflichten bleiben zur Prüfung in P12.
+
+---
+
+## P8.52 · Kundenversand bei vollständigem Serverausfall
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-52-001](../decisions/REGISTER.md#dec-p8-52-001) · **PF-P8-52** · **GEPLANT**
+
+Wenn der gesamte MAGICKS-VPS ausfällt, soll ein unabhängiger Dienst auf Abruf die Kommunikation aus [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) übernehmen. Cloudflare Workers und Resend sind dafür **Prüfkandidaten**. Die Vormerkung für Plattformmails in P9 und die Auswahl für diesen Notfallweg sind getrennt zu prüfen. Für diesen Zweck ist zunächst kein zweiter eigener VPS eingeplant.
+
+1. Das externe Monitoring meldet die Störung direkt an den unabhängigen Dienst. Der persönliche Alarm nach [P8.50](#p850--persönliche-alarmierung-des-owners) bleibt eigenständig.
+2. Der Dienst ermittelt anhand einer außerhalb des VPS verfügbaren Zuordnung, welche Kunden betroffen sind. Nur die für Zuordnung, Kontakt, Sprache und Versandabgleich nötigen Informationen vorsehen. Die Daten müssen bereits vor einem möglichen Ausfall verfügbar sein. Keine Formularinhalte, Anhänge oder vollständigen Kundenakten übertragen.
+3. Der zuständige Versandweg führt die Meldestufen und die Entwarnung aus. Ein vorübergehend unerreichbares Portal darf den Mailversand nicht blockieren. Mehrfache Signale zur selben Stufe dürfen keinen Doppelversand auslösen.
+4. Bei Rückkehr des VPS vor dem Fortsetzen der regulären Zustellung Vorfall, Empfänger, Meldestufe und Versandstatus abgleichen. Bei unklarem Versandstatus zuerst klären. Bereits erfolgte Meldungen oder Entwarnungen nicht erneut versenden.
+
+**OFFEN vor Produktion** sind Eignung, Kosten, Pflichtangaben, Schutz und Aktualität der minimalen Empfängerdaten, Löschung und Adressänderung, Zuständigkeitswechsel bei teilweiser Erreichbarkeit sowie das Verhalten bei Ausfall des Notfalldienstes. P9 und P12 müssen diese Punkte konkretisieren. Der Notfalldienst übermittelt Informationen. Für den Wiederaufbau des Servers gilt [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf).
+
+---
+
+## P8.53 · Öffentliche Statusseite und private Betriebsansichten
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-53-001](../decisions/REGISTER.md#dec-p8-53-001) · **PF-P8-53** · **GEPLANT**
+
+Die öffentliche Statusseite soll auch ohne MAGICKS-VPS erreichbar sein. Vorgesehene Adresse ist **status.magicks.de**. Bevorzugt die Möglichkeiten des gewählten Monitoring-Anbieters nutzen. Unabhängige Erreichbarkeit, Domainanbindung, Kosten und die Pflege während eines Ausfalls vorab prüfen.
+
+| Ansicht | Inhalt und Rechte |
+| --- | --- |
+| Öffentlich | Zusammengefasster Status von MAGICKS-Plattform, Kundenportal, Website-Hosting, KI-Diensten, Domainverwaltung und E-Mail-Diensten. Aktuelle Störungen, geplante Wartungen und historische Verfügbarkeit. Kundennamen, einzelne Kundendomains und Details zu einzelnen Projekten bleiben privat. |
+| Kundenportal | Verfügbarkeit der eigenen Website, individuelle Störungshistorie und betroffene eigene Dienste gemäß den Projektberechtigungen |
+| Master Admin | Übersicht über alle Websites und Dienste, manuelle Störungsmeldungen, Wartungsankündigungen und Steuerung der öffentlichen Informationen |
+
+Öffentlich nur zusammengefasste Informationen anzeigen, aus denen sich einzelne Kunden nicht ableiten lassen. Bei einem Totalausfall kann das Kundenportal fehlen. Die öffentliche Seite ergänzt die direkte Kundeninformation nach [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) und [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall). Darstellung und Datengrundlage richten sich nach [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit) und [P8.57](#p857--betriebszustände-und-teilstörungen).
+
+---
+
+## P8.54 · Flexible Wartungsplanung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-54-001](../decisions/REGISTER.md#dec-p8-54-001) · **PF-P8-54** · **GEPLANT**
+
+Wartungen möglichst ohne Unterbrechung durchführen. Bevorzugte Zeitfenster im Master Admin unter Berücksichtigung der Zeitzonen und der internationalen Nutzung planen. Es gibt kein starres wöchentliches Wartungsfenster. Dringende Sicherheitsupdates bleiben jederzeit möglich.
+
+| Zeitpunkt | Geplantes Vorgehen |
+| --- | --- |
+| Vorbereitung | Betroffene Systeme und Kunden, Verantwortliche, geplante Dauer und Wiederherstellungsplan im Wartungskalender festhalten |
+| Erwartete Einschränkungen | Betroffene Kunden möglichst 48 Stunden im Voraus informieren. Wartung auf der öffentlichen Statusseite nach [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten) ankündigen. |
+| Während der Arbeiten | Nur die erwarteten Auswirkungen im betroffenen Umfang bei der Alarmierung berücksichtigen. Unabhängige Fehler bleiben meldepflichtig gemäß [P8.50](#p850--persönliche-alarmierung-des-owners). |
+| Überschreitung des Wartungsfensters | Automatisch den regulären Störungsprozess nach [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) einleiten. Den Vorfall mit der Wartung verknüpfen. |
+| Abschluss | Wiederherstellung prüfen, Status aktualisieren, tatsächliche Ausfallzeit und Verlauf in der Wartungshistorie erfassen |
+
+Die Ankündigungszeit ist ein Planungsziel. Sie darf ein dringendes Sicherheitsupdate nicht blockieren. Ein reserviertes Wartungsfenster allein zählt noch nicht als Ausfall. Die tatsächliche Einschränkung wird nach [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit) und [P8.57](#p857--betriebszustände-und-teilstörungen) ausgewiesen.
+
+---
+
+## P8.55 · Internes Verfügbarkeitsziel für Kundenwebsites
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-55-001](../decisions/REGISTER.md#dec-p8-55-001) · **PF-P8-55** · **GEPLANT**
+
+Für die Kundenwebsites gilt ein **internes Qualitätsziel von 99,9 %**. Die Bewertung erfolgt gemäß [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit). Die gemessene Verfügbarkeit ist im Master Admin und für die eigene Website im Kundenportal sichtbar.
+
+Zum Marktstart wird keine vertragliche Prozentgarantie als Service Level Agreement (SLA) angeboten. Allein eine Unterschreitung des internen Ziels löst keine automatische Gutschrift aus. Vertragsgestaltung und etwaige Ansprüche sind in P12 zu prüfen. Aus diesem Ziel lässt sich kein Ausschluss anderer Ansprüche ableiten.
+
+Geplante Wartungen und ungeplante Ausfälle getrennt erfassen. Wiederanlaufzeiten aus [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) und Datenverlustziele aus [P8.29](#p829--datenverlust-und-sicherungsziele) betreffen andere Fragen und sind keine Verfügbarkeitsgarantie. Spätere SLA-Angebote bei geeigneter Redundanz und nachgewiesenem Betrieb bleiben eine Option.
+
+---
+
+## P8.56 · Messzeiträume und Auswertung der Verfügbarkeit
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-56-001](../decisions/REGISTER.md#dec-p8-56-001) · **PF-P8-56** · **GEPLANT**
+
+Für das Ziel aus [P8.55](#p855--internes-verfügbarkeitsziel-für-kundenwebsites) gilt ein **rollierendes Fenster von 365 Tagen**. Zusätzlich werden die **letzten 24 Stunden, 7, 30 und 90 Tage** ausgewertet. Für eine neue Website beginnt die Messung mit ihrer erfolgreichen Veröffentlichung nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand). Vorherige Zeiträume weder ergänzen noch als störungsfreie Zeit anrechnen. Bei kürzerer Laufzeit den tatsächlich erfassten Zeitraum kenntlich machen.
+
+- Geplante Wartung und ungeplante Ausfallzeit getrennt ausweisen. Zusätzlich die tatsächliche Gesamtverfügbarkeit **einschließlich der Ausfallzeiten während Wartungen** zeigen. Dauer einer Ankündigung und tatsächliche Nichterreichbarkeit unterscheiden.
+- Je Website die Datenbasis, Ausfallhäufigkeit und Dauer sichtbar machen. Der Master Admin sieht außerdem Gesamtverfügbarkeit der Plattform, durchschnittliche Antwortzeiten, historische Diagramme, Vergleichszeiträume und Warnungen bei negativer Entwicklung.
+- Teilstörungen gemäß [P8.57](#p857--betriebszustände-und-teilstörungen) separat erfassen. Fehlende Messwerte als unbekannt kennzeichnen. Ein positives Stichprobenergebnis belegt nur den beobachteten Zeitpunkt. Ein kurzer Ausfall zwischen zwei Messungen kann unerkannt bleiben.
+- **OFFEN** sind die genaue Berechnung bei Messlücken, Abgrenzung des Ausfallbeginns und -endes, Behandlung überlappender Wartung und Störung, Bezugsgröße der Zielbewertung bei Wartung, Aggregation der Plattformwerte und Warnschwellen. Keine Scheingenauigkeit aus dem Prüftakt ableiten.
+
+**Rechenbeispiel.** Bei zwei Stunden nachgewiesener Nichterreichbarkeit und ansonsten durchgehend nachgewiesener Verfügbarkeit ohne Wartung ergeben sich über 30 Tage rund 99,72 % und über 365 Tage rund 99,98 %. Der Monatswert zeigt eine Auffälligkeit, obwohl der Jahreswert das interne Ziel erreicht. Das Beispiel ist keine Betriebsmessung.
+
+---
+
+## P8.57 · Betriebszustände und Teilstörungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-57-001](../decisions/REGISTER.md#dec-p8-57-001) · **PF-P8-57** · **GEPLANT**
+
+Der beobachtete Zustand wird mit verständlichem Text und ergänzender Farbe dargestellt. Der Umfang der Prüfung und ihr Zeitpunkt müssen erkennbar bleiben. Ein erreichbarer Webserver allein belegt nicht, dass alle Funktionen arbeiten.
+
+| Zustand | Farbe | Beispiel und Behandlung |
+| --- | --- | --- |
+| Betriebsbereit | Grün | Die überwachten Funktionen arbeiten im zuletzt geprüften Umfang. |
+| Eingeschränkt | Gelb | Erhöhte Ladezeit oder einzelne fehlende Bilder. Einschränkung kenntlich machen. |
+| Teilstörung | Orange | Kontaktformular oder wichtige Unterseite ausgefallen. Separat erfassen und bei kritischem Funktionsfehler alarmieren. |
+| Ausgefallen | Rot | Website nicht erreichbar oder vollständig unbenutzbar. Bestätigte Ausfallzeit erfassen. |
+| Wartung | Blau | Angekündigte Arbeiten nach [P8.54](#p854--flexible-wartungsplanung). Tatsächliche Einschränkungen zusätzlich dokumentieren. |
+| Unbekannt | Grau | Keine zuverlässigen Messdaten. Weder Verfügbarkeit noch Totalausfall behaupten. |
+
+Kontrollprüfungen sollen Fehlalarme reduzieren. Kritische Funktionsfehler gemäß [P8.50](#p850--persönliche-alarmierung-des-owners) melden, auch wenn die Startseite antwortet. Teilstörungen separat auswerten, ohne automatisch die gesamte Website als ausgefallen zu zählen. Im Master Admin Prüfintervalle und Schwellenwerte verwalten. Einzelne Befunde und Prüfprotokolle je Website einsehen. Die für den jeweiligen Nachweis angemessenen Prüfungen stehen in [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen). Keine routinemäßige Vollprüfung aller Funktionen aus der Zustandsanzeige ableiten.
+
+---
+
+## P8.58 · Leichtgewichtige Überwachung und ereignisbasierte Prüfungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-58-001](../decisions/REGISTER.md#dec-p8-58-001) · **PF-P8-58** · **GEPLANT**
+
+**Für die Einzelprüfung jeder Kundenwebsite gilt zum Start ein Intervall von 30 Minuten.** Die früher erörterten 5 und 15 Minuten sind als Startwert verworfen. Auch eine Stunde ist kein Startwert. Die Intervalle bleiben im Master Admin konfigurierbar. Der Umfang der Außenüberwachung aus [P8.49](#p849--unabhängige-außenüberwachung) wird damit auf die gemeinsamen Ziele zum Start konkretisiert.
+
+| Ziel | Starttakt oder Auslöser | Zuständigkeit |
+| --- | --- | --- |
+| MAGICKS-Plattform, Backend-Erreichbarkeit, Referenzwebsite auf dem gemeinsamen Kunden-Webserver | Jeweils jede Minute extern | Unabhängiger Dienst nach [P8.49](#p849--unabhängige-außenüberwachung), bevorzugter Kandidat HetrixTools |
+| Einzelne Kundenwebsite | Alle 30 Minuten, zeitlich verteilt | Lokal über Prometheus und Blackbox Exporter. Leichte Erreichbarkeitsprüfung, Antwortzeit im selben Durchlauf. |
+| CPU, Arbeitsspeicher und Plattenbelegung | Laufend | Lokale Betriebsüberwachung nach [P8.24](#p824--überwachung-und-alarmierung) |
+| Auffälliger Einzelbefund | Kurzfristig gezielter und häufiger prüfen. Nach Behebung zum Normalintervall zurückkehren. | Backend mit passenden Prüfwerkzeugen |
+| Umfangreiche Browser- und Qualitätsprüfungen | Ereignisbezogen und bei Bedarf manuell aus dem Master Admin | Vorhandene Warteschlange und isolierte Prüfung gemäß [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) und [P7A.9.22](P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers) |
+
+Der gemeinsame externe Prüfpunkt kann einen zentralen Ausfall erkennen. Er deckt keine individuelle Domainstörung zuverlässig ab. Die lokale Einzelprüfung zeigt die Erreichbarkeit aus ihrer eigenen Perspektive. Bei einer Störung kurz nach einer erfolgreichen Prüfung kann der nächste reguläre Prüfzeitpunkt fast 30 Minuten entfernt sein. Kurze Störungen können dazwischen vollständig unbemerkt bleiben. Fehlende Nachweise und die offene Frage zum Beginn der Kundenmeldefrist aus [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sichtbar lassen. Die 15-Minuten-Ziele der Sicherung nach [P8.29](#p829--datenverlust-und-sicherungsziele) bleiben unberührt.
+
+### Welche Prüfung löst ein Ereignis aus?
+
+| Anlass | Gezielter Prüfumfang |
+| --- | --- |
+| Ersterstellung oder umfassender Eingriff | Vollständige Qualitätssicherung einschließlich unabhängiger Gegenprüfung nach [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) |
+| Text oder Bild geändert | Betroffene Inhalte, Darstellung, Medien und gegebenenfalls Ladeverhalten prüfen. Indirekte Auswirkungen einbeziehen. |
+| Formular oder Empfänger geändert | Formularfunktion, Zuordnung und Empfänger prüfen. Nur Testdaten, keine echte Kundenanfrage und kein unbeabsichtigter Versand. |
+| Gemeinsamer Formulardienst aktualisiert | Zentral prüfen, betroffene Integrationen anhand ihrer Versionen identifizieren und gezielt nachprüfen. Keine pauschale Wiederholung identischer Prüfungen für alle Websites. |
+| Domain oder Zertifikat geändert | Betroffene Domain, DNS, HTTPS und Erreichbarkeit nach [P8.23](#p823--automatisches-https-und-zertifikatsverwaltung) prüfen. Die laufende Zertifikatsüberwachung bleibt bestehen. |
+| Veröffentlichung oder Rückkehr zu einer früheren Fassung | Tatsächlich ausgelieferte Version, Kundendomain, HTTPS und wesentliche Funktionen sofort nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) prüfen. |
+| Fehler im Betrieb oder Kundenbeschwerde | Gezielte Diagnose, etwa bei wiederholten Bildfehlern, Serverfehlern, auffälligen Antwortzeiten, Zustellproblemen oder gescheiterter Zertifikatserneuerung. Vorhandene technische Signale ohne Auswertung von Kundeninhalten verwenden. |
+| Kein Anlass | Leichte Überwachung fortführen. Keine stündlichen Durchläufe aller Unterseiten, täglichen Einzeltests sämtlicher Formulare, Links und Bilder oder wöchentlichen Browser-Vollprüfungen. |
+
+**Schlanker Betrieb.** Die Steuerung gehört in das bestehende MAGICKS-Backend. Es entscheidet, welche Aufträge zulässig und noch erforderlich sind. Prometheus übernimmt die regelmäßigen Messungen. Für zusätzliche Aufträge bleibt es bei einem Zustellweg gemäß [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf). pg-boss ist bei geeigneter Node.js- und PostgreSQL-Umgebung bevorzugt. Die konkrete Technik bleibt zu prüfen. Grafana und der Master Admin stellen Ergebnisse bereit.
+
+Playwright für Browserabläufe, Lighthouse für relevante Leistungsmessungen und Lychee für Links nur bei passendem Bedarf einsetzen. Die unabhängige Pflichtprüfung und die Freigaberegeln bleiben bestehen. Für die routinemäßige Überwachung ist keine KI vorgesehen. Keine zweite Warteschlange, separate Monitoring-Datenbank, zusätzliche KI-Rolle oder eigener Prüfserver zum Start. Gleichwertige Routineprüfungen nicht doppelt ausführen.
+
+Als **Planwert** zunächst höchstens eine ressourcenintensive Hintergrundprüfung gleichzeitig. Live-Websites haben Vorrang. Nachrangige Aufgaben bei Last verschieben, Pflichtprüfungen vor Freigabe nicht überspringen. Den gemeinsamen Ressourcenbedarf mit dem Entwicklungsslot, Prüfzeiten, Warteschlangen, Fehler und Auswirkungen auf Live-Seiten vor dem Produktivbetrieb messen. Ein Ausbau erfordert den Nachweis und die Owner-Freigabe nach [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau).
+
+**Rechenbeispiel für einen Tag.** 500 Websites mit je einer Einzelprüfung alle 30 Minuten ergeben 500 × 48 = 24.000 planmäßige Einzelprüfungen. Alle 5 Minuten wären es 144.000. Die Reduktion beträgt rund 83,3 % bei der Zahl dieser Prüfungen. Externe Prüforte, Wiederholungen und Ereignisse sind darin nicht enthalten. Daraus folgt keine gleich hohe Kostensenkung oder Kapazitätszusage.
 
 ---
 
@@ -659,7 +931,7 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.21 | [DEC-P8-21-001](../decisions/REGISTER.md#dec-p8-21-001) | **PF-P8-21** | **GEPLANT** | [P8.18](#p818--reguläre-verlängerung-oder-drohender-domainverlust), [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.20](#p820--bedarfsgerechte-guthabenüberwachung), [P11/P11B im Masterplan](../MASTERPLAN.md#phasenfolge-planung-nicht-freigegeben) | Bei fehlgeschlagener Abbuchung kann eine enthaltene Domain nach den Kulanzregeln geschützt werden. Eine Zusatzdomain ohne erfolgreiche Vorauszahlung löst keinen regulären Verlängerungskauf aus. Frist vor Eskalation beachten. |
 | P8.22 | [DEC-P8-22-001](../decisions/REGISTER.md#dec-p8-22-001) | **PF-P8-22** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit), [P8.13](#p813--bestehende-domain-ohne-transfer-verbinden) | Eine DNS-Änderung könnte Mail stören. Auswirkungen anzeigen, Berechtigung und erneute Identitätsbestätigung prüfen. Vorherigen Stand und kontrollierte Rücknahme nachvollziehbar halten. |
 | P8.23 | [DEC-P8-23-001](../decisions/REGISTER.md#dec-p8-23-001) | **PF-P8-23** | **GEPLANT** | [P3.12](P3-Kundenreise.md#p312--veröffentlichung-und-übergabe), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) | Eine Kundendomain liefert Inhalte, HTTPS ist aber ungültig. Keine erfolgreiche Erstveröffentlichung und kein Mietbeginn. Erneuerungsfehler werden sichtbar. Erst der verifizierte Erfolg startet die Miete einmalig. |
-| P8.24 | [DEC-P8-24-001](../decisions/REGISTER.md#dec-p8-24-001) | **PF-P8-24** | **GEPLANT** | [P0B.1](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien), [MASTERPLAN P10](../MASTERPLAN.md#p10--master-admin--kundenportal-planung) | Viele Fehler mit derselben Ursache bündeln. Beim Komplettausfall des einzigen VPS ist die unabhängige Außenalarmierung noch offen. Keine aktivierte Grafana Cloud und keine zugesicherte Meldung aus dem ausgefallenen System. |
+| P8.24 | [DEC-P8-24-001](../decisions/REGISTER.md#dec-p8-24-001) | **PF-P8-24** | **GEPLANT** | [P0B.1](../foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien), [MASTERPLAN P10](../MASTERPLAN.md#p10--master-admin--kundenportal-planung) | Viele Fehler mit derselben Ursache bündeln. Beim Komplettausfall des einzigen VPS die geplante Außenalarmierung nach P8.49 und P8.50 unabhängig vom lokalen System prüfen. Keine aktivierte Grafana Cloud und keine zugesicherte Meldung aus dem ausgefallenen System. |
 | P8.25 | [DEC-P8-25-001](../decisions/REGISTER.md#dec-p8-25-001) | **PF-P8-25** | **GEPLANT** | [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) | Ein einzelnes Projekt aus einem Sicherungsstand wiederherstellen. Keine anderen Mandanten verändern. Aktuelle operative Daten und getroffene Schutzentscheidungen bewahren bzw. vor Freigabe abgleichen. |
 | P8.26 | [DEC-P8-26-001](../decisions/REGISTER.md#dec-p8-26-001) | **PF-P8-26** | **GEPLANT** | [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau), [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung) | Der Originalserver und das Portal fehlen. Zugriff auf getrenntes Backup und notwendige Schlüssel ist über die Notfallvorsorge geplant. Beschaffung, tatsächlicher Zugriff und Wiederherstellung sind noch nicht nachgewiesen. |
 | P8.27 | [DEC-P8-27-001](../decisions/REGISTER.md#dec-p8-27-001) | **PF-P8-27** | **GEPLANT** | [P1.7](P1-Produkt.md#p17--wiederherstellung), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende) | Die aktive Historie von ONE ist abgelaufen. Ein älterer technischer Sicherungsstand erzeugt keine zusätzliche Kundenhistorie. Monatliche Wiederherstellungsproben und die 90 Tage nach Vertragsende getrennt prüfen. |
@@ -679,3 +951,18 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.41 | [DEC-P8-41-001](../decisions/REGISTER.md#dec-p8-41-001) | **PF-P8-41** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.38](#p838--mehrstufiger-schutz-vor-formularmissbrauch), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Deaktiviertes Formular weist Anhänge zurück. Bei aktivierter Funktion eine freigegebene, eine ungeprüfte und eine abgelehnte Datei vergleichen. Nur die freigegebene Datei ist für Berechtigte abrufbar. Bildkontingent bleibt unverändert. |
 | P8.42 | [DEC-P8-42-001](../decisions/REGISTER.md#dec-p8-42-001) | **PF-P8-42** | **GEPLANT** | [P8.38](#p838--mehrstufiger-schutz-vor-formularmissbrauch), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P2.2](P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen) | Alle drei Paketgrenzen genau erreichen und jeweils eine Grenze einzeln überschreiten. ONE lehnt zwei Dateien mit zusammen 11 MB sowie vier Dateien mit zusammen 8 MB aus unterschiedlichen Gründen ab. Keinen Aufpreis für die enthaltene Funktion ausweisen. |
 | P8.43 | [DEC-P8-43-001](../decisions/REGISTER.md#dec-p8-43-001) | **PF-P8-43** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Eingang Freitag 17 Uhr, Übergabe Montag 9 Uhr. Text sofort löschen, Datei bis zum folgenden Montag 9 Uhr abrufbar halten. Vorzeitige Löschung sperrt den Link sofort. Bei endgültigem Fehlschlag ohne Übergabe spätestens am ersten Montag um 17 Uhr löschen. Beispiel ohne Zeitumstellung. |
+| P8.44 | [DEC-P8-44-001](../decisions/REGISTER.md#dec-p8-44-001) | **PF-P8-44** | **GEPLANT** | [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) | Eine weitergeleitete Anfrage mit zulässiger Ersatzadresse öffnen. Ein Fremdprojekt erhält keinen Zugriff. Der Code geht nur an den tatsächlich verwendeten Empfänger. Wiederverwendung des Codes, Zugriff nach Löschung und Verlängerung der Frist ausschließen. Berechtigten Direktabruf prüfen. |
+| P8.45 | [DEC-P8-45-001](../decisions/REGISTER.md#dec-p8-45-001) | **PF-P8-45** | **GEPLANT** | [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.46](#p846--fehler-bei-einzelnen-anhängen), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | An einem auf Bilder begrenzten Formular ein Bild, ein PDF und ein Archiv vergleichen. Word und Excel bleiben ohne zusätzliche Freigabe gesperrt. Die lokale Auswahl kann die globale Sperre nicht aufheben. |
+| P8.46 | [DEC-P8-46-001](../decisions/REGISTER.md#dec-p8-46-001) | **PF-P8-46** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.45](#p845--zulässige-dateiformate-je-formular), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) | Vier von fünf Dateien im BUSINESS-Formular sind gültig und die Gesamtgröße liegt im Limit. Bei der fünften Datei einen Fehler melden. Text und vier Dateien bleiben erhalten. Ersatz prüfen oder erst nach Bestätigung ohne die fünfte Datei senden. |
+| P8.47 | [DEC-P8-47-001](../decisions/REGISTER.md#dec-p8-47-001) | **PF-P8-47** | **GEPLANT** | [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P8.46](#p846--fehler-bei-einzelnen-anhängen), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Bewusst entfernte Datei sofort löschen. Nach 59 Minuten Inaktivität ist eine weitere Datei noch vorhanden. Nach 60 Minuten ohne Aktivität wird sie bereinigt. Eine zuvor angenommene Anfrage bleibt von diesem Lauf unberührt. Keine reguläre Sicherung der ungesendeten Dateien. |
+| P8.48 | [DEC-P8-48-001](../decisions/REGISTER.md#dec-p8-48-001) | **PF-P8-48** | **GEPLANT** | [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.46](#p846--fehler-bei-einzelnen-anhängen), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) | Viele für sich zulässige Anfragen erzeugen eine Warnung. Bei kritischem Speicherstand pausieren neue Anhänge. Eine Textanfrage kann bei erfolgreicher Speicherung weiter eingehen. Keine automatische Zusatzbelastung und keine vorzeitige Löschung bereits angenommener Dateien. |
+| P8.49 | [DEC-P8-49-001](../decisions/REGISTER.md#dec-p8-49-001) | **PF-P8-49** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.24](#p824--überwachung-und-alarmierung), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) | Der gemeinsame VPS samt Master Admin fällt aus. Externe Prüfpunkte erkennen den Ausfall und alarmieren ohne Rückruf an das ausgefallene Backend. Separat eine einzelne fehlerhafte Kundendomain bei intakter Referenz betrachten. |
+| P8.50 | [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001) | **PF-P8-50** | **GEPLANT** | [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.24](#p824--überwachung-und-alarmierung), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) | Viele Websites melden denselben Serverausfall während einer Ruhezeit. Einen gemeinsamen kritischen Owner-Alarm ohne MAGICKS-VPS vorsehen. Fehlende Bestätigung löst eine Wiederholung aus, Wiederherstellung eine Entwarnung. SMS und Anruf bleiben deaktiviert. |
+| P8.51 | [DEC-P8-51-001](../decisions/REGISTER.md#dec-p8-51-001) | **PF-P8-51** | **GEPLANT** | [P8.34](#p834--kundeninformation-bei-störungen), [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.54](#p854--flexible-wartungsplanung), [P8.57](#p857--betriebszustände-und-teilstörungen), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) | Bei vorgegebenem Testbezug die Stufen bei Minute 5, 15, 60 und 180 prüfen. Zwei Signale derselben Ursache lösen keine Doppelmail aus. Bei Behebung zwischen den Stufen Folgemeldungen stoppen. Separat den Fall 10:01 Uhr bis 10:30 Uhr ohne unterstellten Fristbeschluss abbilden. |
+| P8.52 | [DEC-P8-52-001](../decisions/REGISTER.md#dec-p8-52-001) | **PF-P8-52** | **GEPLANT** | [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.34](#p834--kundeninformation-bei-störungen), [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Ein Ausfall tritt vor der ersten Mail ein. Die externe Zustellung erreicht ausschließlich betroffene Kunden mit aktueller Adresse. Beim Wiederanlauf trifft dasselbe Signal erneut ein. Versandstände abgleichen, eine bereits versendete Meldung nicht wiederholen und genau einmal entwarnen. |
+| P8.53 | [DEC-P8-53-001](../decisions/REGISTER.md#dec-p8-53-001) | **PF-P8-53** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.54](#p854--flexible-wartungsplanung), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.57](#p857--betriebszustände-und-teilstörungen), [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer) | Bei ausgefallenem Portal die unabhängige Statusseite prüfen. Öffentliche Angaben erlauben keinen Rückschluss auf einzelne Kunden. Ein angemeldeter Kunde sieht nur eigene freigegebene Projekte. Im Master Admin lässt sich eine Wartungsankündigung verwalten. |
+| P8.54 | [DEC-P8-54-001](../decisions/REGISTER.md#dec-p8-54-001) | **PF-P8-54** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.57](#p857--betriebszustände-und-teilstörungen) | Eine angekündigte Wartung betrifft nur einen Dienst. Ein anderer Dienst fällt aus und muss unabhängig alarmieren. Überschreitet die Wartung ihr Ende, startet der Störungsprozess. Die Historie zeigt geplante und tatsächliche Dauer separat. |
+| P8.55 | [DEC-P8-55-001](../decisions/REGISTER.md#dec-p8-55-001) | **PF-P8-55** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.54](#p854--flexible-wartungsplanung), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.57](#p857--betriebszustände-und-teilstörungen) | Die gemessene Verfügbarkeit liegt unter 99,9 %. Master Admin erkennt die Abweichung und das Portal zeigt den Messwert. Daraus allein werden weder eine vertragliche Zusage noch eine automatische Gutschrift erzeugt. |
+| P8.56 | [DEC-P8-56-001](../decisions/REGISTER.md#dec-p8-56-001) | **PF-P8-56** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten), [P8.54](#p854--flexible-wartungsplanung), [P8.55](#p855--internes-verfügbarkeitsziel-für-kundenwebsites), [P8.57](#p857--betriebszustände-und-teilstörungen), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) | Zwei belegte Ausfallstunden bei ansonsten lückenlosem Betrieb ergeben über 30 Tage rund 99,72 % und über 365 Tage rund 99,98 %. Bei einer erst seit sieben Tagen veröffentlichten Website nur den verfügbaren Zeitraum anzeigen. Wartung und Messlücke separat prüfen. |
+| P8.57 | [DEC-P8-57-001](../decisions/REGISTER.md#dec-p8-57-001) | **PF-P8-57** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.34](#p834--kundeninformation-bei-störungen), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.54](#p854--flexible-wartungsplanung), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen), [P0B.8](../foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit) | Eine erreichbare Startseite mit ausgefallenem Kontaktformular ergibt eine Teilstörung und bei kritischem Fehler einen Alarm. Langsamkeit, vollständiger Ausfall, angekündigte Wartung, fehlende Messung und fehlerfreier Betrieb werden getrennt dargestellt. |
+| P8.58 | [DEC-P8-58-001](../decisions/REGISTER.md#dec-p8-58-001) | **PF-P8-58** | **GEPLANT** | [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.23](#p823--automatisches-https-und-zertifikatsverwaltung), [P8.24](#p824--überwachung-und-alarmierung), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.57](#p857--betriebszustände-und-teilstörungen), [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf), [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) | Bei 500 Websites sind es 24.000 planmäßige Einzelprüfungen pro Tag, die drei externen Ziele separat je Minute. Ein Formularfehler löst gezielte Prüfung ohne echte Mail aus. Nach Behebung wieder 30 Minuten. Unter Last nachrangige Prüfung verschieben, unabhängige Freigabeprüfung erhalten. |
