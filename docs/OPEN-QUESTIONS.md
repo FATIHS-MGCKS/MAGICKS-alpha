@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.67** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_67_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.82** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_82_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.67** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-67-001](decisions/REGISTER.md#dec-p8-67-001), **PF-P8-01**–**67** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
+**P8.1–P8.82** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-82-001](decisions/REGISTER.md#dec-p8-82-001), **PF-P8-01**–**82** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Noch offene Nachweise (Auswahl)
 
-Die folgenden Nachweise betreffen die Planung bis P8.67. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
+Die folgenden Nachweise betreffen die Planung bis P8.82. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
 
 | Thema | Verbleibende Klärung |
 | --- | --- |
@@ -71,6 +71,13 @@ Die folgenden Nachweise betreffen die Planung bis P8.67. Sie erteilen keine Besc
 | Monitoring-Daten | Für [P8.65](concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) Speichervolumen, Erhalt von Datenlücken und Löschung prüfen. Gemischte Fehler- und Sicherheitsprotokolle, zulässige Dauer und Ausnahmen in P12 klären. |
 | Reparatursicherheit | Für [P8.66](concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) konkrete zulässige Maßnahmen, sichere Wiederholung und Sperre eines zweiten automatischen Versuchs bei Parallelität oder Wiederanlauf nachweisen. Ergebnisabgleich und sofortige Eskalation beim Fehlschlag prüfen. |
 | Künftiger KI-Betriebsassistent | Für [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) im [eigenen Workstream](MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) Aktionskatalog, Datenzugriffe, Bestätigungen, Protokollierung und Kosten klären. Der unabhängige Notfallalarm bleibt bereits vor Produktion nachzuweisen. |
+| Neustarts und Überwachung | Für [P8.68](concept/P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen) und [P8.69](concept/P8-Hosting-und-Domains.md#p869--überwachung-der-überwachung) Zeitfenster bei parallelen Meldungen und nach Wiederanlauf prüfen. Unterstützung, Preis und Alarm nach drei ausgebliebenen Lebenszeichen beim externen Dienst nachweisen. Abgleich versäumter Prüfläufe separat prüfen. |
+| Last und Schutz einzelner Projekte | Für [P8.70](concept/P8-Hosting-und-Domains.md#p870--dynamisches-ressourcenmanagement) und [P8.71](concept/P8-Hosting-und-Domains.md#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) CPU, RAM, Antwortzeiten und Grenzen unter gemeinsamer Last von Live-Seiten, Erstellung, Prüfungen und Medienersatz messen. Sichere Pause, gezielte Begrenzung und automatische Rücknahme nachweisen. |
+| Ladezeit und Bildqualität | Für [P8.72](concept/P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) und [P8.73](concept/P8-Hosting-und-Domains.md#p873--automatische-bildoptimierung) Geräte, Bildformate, sichtbare Qualität, Speicherersparnis und Cache-Wechsel einschließlich Rückkehr und Sperre prüfen. |
+| Produktionsspeicher und CDN | [P8.75](concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Zeitpunkt für externen Objektspeicher fest. Vor Freigabe Migration, Integrität, unabhängige Wiederherstellung nach [P8.26](concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) und [P8.29](concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele), S3-Funktionen, R2 und Cloudflare CDN Free gemäß [P8.76](concept/P8-Hosting-und-Domains.md#p876--auslieferung-von-bildern-und-medien) prüfen. Effektive Kosten, Grenzen, Nutzung je Website, Region, EU-Anforderungen, HTTPS, DNS sowie Erhalt des Agentur- und Mailbetriebs nachweisen. |
+| Private und öffentliche Medien | Für [P8.77](concept/P8-Hosting-und-Domains.md#p877--mandantentrennung-im-objektspeicher) die technische Mandantentrennung, Rechte, Verwaltungsaufwand und Anbietergrenzen prüfen. Für [P8.78](concept/P8-Hosting-und-Domains.md#p878--intelligenter-medien-notbetrieb) und [P8.79](concept/P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) den von der ausgefallenen Medienroute unabhängigen Ersatzweg, Speicherbudget, Rückkehr, Prüfsummen, Tagesabgleich und wirksamen Entzug auch bei Rollback nachweisen. |
+| Uploads im Portal | Für [P8.80](concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) Verschlüsselung, Schlüsselverwaltung, Kapazität, Grenzwerte, Übertragung großer Dateien, Wiederaufnahme und Projekttrennung prüfen. Ausfall von Objektspeicher und Sicherung einzeln und gemeinsam betrachten. Vollständig empfangene wartende Dateien vor der 24-Stunden-Bereinigung schützen. |
+| Verwendungen und Löschpflichten | Für [P8.74](concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) und [P8.82](concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) erneute Nutzung, gleichzeitige Bearbeitung, Auswahl und Lückenwarnung prüfen. In P12 den Umgang mit zwingender Löschung, Sperren, Sicherungen und wiederherstellbaren Ständen klären. Die 30 Tage für Bildvarianten sind von den Uploadfristen getrennt. |
 
 ## Bekannte Konfliktprüfung
 

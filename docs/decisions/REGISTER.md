@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.67 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.67** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.82 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.82** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -2971,12 +2971,12 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P8-1-001 |
 | **Status** | **BESCHLOSSEN** (Konzept) |
-| **Entscheidung** | Für MAGICKS ist zunächst ein eigener Hostinger-VPS mit PostgreSQL für Plattform, Kundenwebsites und isolierte KI-Erstellung vorgesehen. KVM 4 mit 4 vCPU, 16 GB RAM und 200 GB Speicher ist die geplante Größe. Externe verschlüsselte Sicherungen gehören ab Produktionsbeginn dazu. Die Einführung präzisiert [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele). |
+| **Entscheidung** | Für MAGICKS ist zunächst ein eigener Hostinger-VPS mit PostgreSQL für Plattform, Kundenwebsites und isolierte KI-Erstellung vorgesehen. KVM 4 mit 4 vCPU, 16 GB RAM und 200 GB Speicher ist die geplante Größe. Externe verschlüsselte Sicherungen gehören ab Produktionsbeginn dazu. Gemäß [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) ist externer Objektspeicher für Medien ebenfalls ab Produktionsstart erforderlich. Die Einführung präzisiert [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele). |
 | **Datum** | 2026-12-30 (Zusammenführung P8.1) |
 | **Geltungsbereich** | Eigener Hostinger-VPS und bedarfsabhängiger Ausbau |
 | **Grund** | Ein einzelner neuer Server hält die Fixkosten bei unbekannter Nachfrage überschaubar. |
 | **Konsequenz** | Bei Engpässen oder unzureichender Isolation Entwicklung und Tests früher vom Live-Betrieb trennen. Der Owner entscheidet über den Ausbau anhand der Nachweise aus P7A.9.22 und P7A.11.4. Prüffall **PF-P8-01** ist **GEPLANT**. |
-| **Relevante Alternativen** | Cloudflare kann zunächst vor Hostinger stehen und später einzelne Websites übernehmen. Separate Systeme, Objektspeicher und Redundanz bleiben Ausbauschritte. Supabase bleibt optional. |
+| **Relevante Alternativen** | Cloudflare for SaaS für Kundendomains, weitere VPS, einzelne Hostingwechsel und Redundanz bleiben spätere Optionen. Supabase bleibt optional. Die bisherige spätere Einordnung des Objektspeichers ist durch [DEC-P8-75-001](#dec-p8-75-001) **ERSETZT**. |
 | **Abgrenzungen** | Der vorhandene KVM 4 gehört ausschließlich SYNQDRIVE. Bezug auf [DEC-P0-001](#dec-p0-001), [DEC-P7A-9-22-001](#dec-p7a-9-22-001), [DEC-P7A-11-004](#dec-p7a-11-004). |
 | **Offene Details** | OQ-01 umfasst Standort, Eignung, Kosten, Last, Isolation und Sicherheitstopologie. |
 | **Quelle** | [P8.1](../concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
@@ -3426,7 +3426,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Geltungsbereich** | Getrennter Backup-Speicher und Restic |
 | **Grund** | Externe Kopien sollen auch nach einem vollständigen Verlust des Produktivservers erreichbar bleiben. |
 | **Konsequenz** | Geänderte Bestandteile übertragen, Integrität und selektive Wiederherstellung prüfen, Zugriff und Löschung schützen sowie Speicher, Kosten und Fehler überwachen. Prüffall **PF-P8-26** ist **GEPLANT**. |
-| **Relevante Alternativen** | Ein späterer S3-kompatibler Betriebsspeicher wird getrennt bewertet. |
+| **Relevante Alternativen** | Die spätere Einführung des S3-kompatiblen Betriebsspeichers ist durch [DEC-P8-75-001](#dec-p8-75-001) **ERSETZT**. Der ab Produktionsstart erforderliche Medienspeicher ist getrennt von der externen Sicherung zu betreiben. |
 | **Abgrenzungen** | 1 TB für 3,20 € netto monatlich bzw. 38,40 € jährlich ist ein Planwert vom 30.12.2026 für die Box allein. Snapshots sind keine unabhängige Kopie. Die externe Sicherung wird unmittelbar vor Produktion eingerichtet und geprüft. Siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) und [P8.31](../concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko). |
 | **Offene Details** | Preis, Standort, Verfügbarkeit, Löschschutz, Bedingungen und Kapazität sind vor Beschaffung zu prüfen. |
 | **Quelle** | [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
@@ -3481,7 +3481,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Bei rein täglicher Sicherung könnten zwischen zwei Läufen die Uploads vieler Kunden verloren gehen. Eine Datei ist nur mit korrekter Zuordnung wieder nutzbar. |
 | **Konsequenz** | Vor endgültiger Bestätigung extern sichern und Integrität sowie Zuordnung prüfen. Datenbankänderungen laufend archivieren. Zahlungen und Domainvorgänge mit dem Anbieter abgleichen. Prüffall **PF-P8-29** ist **GEPLANT**. |
 | **Relevante Alternativen** | Einheitliche Stundenintervalle und durchgängige maximale Absicherung aller Daten wurden zugunsten einer Staffelung verworfen. |
-| **Abgrenzungen** | P8.25–P8.28 bleiben der Rahmen. Interne Tests zunächst ohne externes Ziel. Vor dem ersten echten Kunden sind externe Sicherung und Wiederherstellung zu prüfen. |
+| **Abgrenzungen** | P8.25–P8.28 bleiben der Rahmen. Interne Tests zunächst ohne externes Ziel. Zum Produktionsstart zusätzlich externer Objektspeicher gemäß [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung). Vor dem ersten echten Kunden externe Sicherung und Wiederherstellung prüfen. Für die endgültige Speicherbestätigung gilt [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers). |
 | **Offene Details** | Konsistenz von Dateien und Metadaten, Last, Wiederherstellbarkeit, erreichbare Zielwerte und Messverfahren. |
 | **Quelle** | [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
@@ -4168,6 +4168,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Ersetzt die Kanalwahl von [DEC-P8-50-001](#dec-p8-50-001). Kundenfristen, A4-Freigabepflicht und Reparaturgrenze bleiben bestehen. Keine zusätzliche produktive KI-Rolle zum Start. |
 | **Offene Details** | SMS-Anbieter, Kosten, Stufenzuordnung, Eskalationsintervalle und unabhängige Zustellung prüfen. Später Aktionskatalog, Freigaben, Datenzugriffe und Bedienung festlegen. |
 | **Quelle** | [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-68-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-68-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Je Dienst ist im gleitenden Zeitfenster von zunächst **60 Minuten** höchstens ein automatischer Neustart zulässig. Zusätzlich gilt für jede Störung insgesamt höchstens ein automatischer Reparaturversuch. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.68) |
+| **Geltungsbereich** | Schutz vor wiederholten automatischen Reparaturen |
+| **Grund** | Eine rasche Folge einzeln abgeschlossener Störungen kann sonst zu einer Neustartschleife führen. |
+| **Konsequenz** | Dienst, Zeitpunkt, Vorfall, Freigabe und Ergebnis gemeinsam prüfen und protokollieren. Bei erneutem Ausfall im Fenster sofort eskalieren. Prüffall **PF-P8-68** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine reine Zählung pro Störung lässt schnelle Wiederholungen durch. Eine globale Sperre würde unabhängige Dienste erfassen. |
+| **Abgrenzungen** | Ergänzt DEC-P8-66-001. Manuelle Freigaben erneuern das automatische Budget nicht. |
+| **Offene Details** | Gleichzeitige Signale, Dienstidentität, Wiederanlauf und Änderungen am Zeitfenster prüfen. |
+| **Quelle** | [P8.68](../concept/P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-69-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-69-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die interne Überwachung sendet einem unabhängigen externen Dienst zunächst alle **60 Sekunden** ein Lebenszeichen. Nach **drei ausgebliebenen Lebenszeichen in Folge** soll der Dienst den Owner direkt alarmieren. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.69) |
+| **Geltungsbereich** | Überwachung der Überwachung |
+| **Grund** | Ein erreichbarer Webserver kann ausgefallene Prüfaufträge verdecken. Ein laufender Prozess allein belegt deren Ausführung nicht. |
+| **Konsequenz** | Externe Überwachung der Lebenszeichen und internen Abgleich der Prüfläufe getrennt nachweisen. Prüffall **PF-P8-69** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ausschließliche Erreichbarkeitsprüfung oder eigener zusätzlicher Kontrollserver. |
+| **Abgrenzungen** | Die drei externen Prüfziele aus P8.58 bleiben erhalten. Messlücken allein lösen keine Kundenmeldung über einen Ausfall aus. |
+| **Offene Details** | Anbietereignung, unabhängiger Versand, Kosten, Schwellen und Verhalten bei verzögerten Prüfungen. |
+| **Quelle** | [P8.69](../concept/P8-Hosting-und-Domains.md#p869--überwachung-der-überwachung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-70-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-70-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Das Backend bewertet CPU-Auslastung, freien Arbeitsspeicher und tatsächliche Antwortzeiten gemeinsam. Live-Websites haben Vorrang. Sicherheit und Überwachung bleiben aktiv. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.70) |
+| **Geltungsbereich** | Dynamisches Ressourcenmanagement |
+| **Grund** | Erstellung und Tests können auf einem VPS die Antwortzeit vieler Kundenwebsites beeinflussen. |
+| **Konsequenz** | Arbeit nach vier Laststufen steuern, bei kritischer Last alarmieren und nach Stabilisierung schrittweise fortsetzen. Prüffall **PF-P8-70** ist **GEPLANT**. |
+| **Relevante Alternativen** | Starre Auftragszahl ohne Lastmessung oder automatische Servererweiterung. |
+| **Abgrenzungen** | Ein freier Slot allein ist keine Freigabe. Schutz, Überwachung und Pflichtprüfungen bleiben wirksam. |
+| **Offene Details** | Schwellen, Messfenster, sichere Pausen, Erholung und reale Antwortzeiten unter Last. |
+| **Quelle** | [P8.70](../concept/P8-Hosting-und-Domains.md#p870--dynamisches-ressourcenmanagement) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-71-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-71-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Einzelne Websites dürfen freie Kapazität gemeinsam nutzen. Gefährdet eine Lastspitze andere Projekte, begrenzt das System gezielt die aufwendigsten Anfragen der verursachenden Website. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.71) |
+| **Geltungsbereich** | Schutz vor Überlastung durch einzelne Kundenwebsites |
+| **Grund** | Eine stark besuchte Website darf freie Kapazität nutzen, ohne die übrigen Projekte zu verdrängen. |
+| **Konsequenz** | Statische Antworten wiederverwenden, Last verursachergerecht begrenzen und Eingriffe zurücknehmen. Prüffall **PF-P8-71** ist **GEPLANT**. |
+| **Relevante Alternativen** | Feste Aufteilung der gesamten VPS-Kapazität oder pauschale Drosselung aller Kunden. |
+| **Abgrenzungen** | Weder automatischer Traffic-Aufpreis noch automatische Hosting-Umstellung. |
+| **Offene Details** | Messbarkeit je Website, faire Schwellen, Dauer und Rücknahme unter realistischer Last. |
+| **Quelle** | [P8.71](../concept/P8-Hosting-und-Domains.md#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-72-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-72-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bilder, Schriften und technische Dateien erhalten versionsabhängige Adressen und dürfen lange zwischengespeichert werden. HTML wird beim erneuten Abruf auf Aktualität geprüft. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.72) |
+| **Geltungsbereich** | Versionsbasiertes Caching und Ladegeschwindigkeit |
+| **Grund** | Besucher sollen nach Änderungen das aktuelle Ergebnis sehen und unveränderte Dateien weiterverwenden können. |
+| **Konsequenz** | Dateiversionen, HTML-Prüfung, gezielte Bereinigung und Rollback aufeinander abstimmen. Prüffall **PF-P8-72** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle Dateien kurz speichern oder bei jeder Veröffentlichung alles neu laden. |
+| **Abgrenzungen** | Öffentliche Caches sind nur für freigegebene Inhalte zulässig. Aktuelle Sperren gehen vor. |
+| **Offene Details** | Cache-Dauer, Aktualisierung im Browser und CDN sowie messbare Wirkung einer Leerung. |
+| **Quelle** | [P8.72](../concept/P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-73-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-73-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Das geschützte Original bleibt erhalten. Vor Veröffentlichung erzeugt MAGICKS automatisch nur die benötigten Bildgrößen und geeignete moderne Formate wie WebP oder AVIF. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.73) |
+| **Geltungsbereich** | Automatische Bildoptimierung |
+| **Grund** | Ein großes Original belastet kleine Bildschirme und Mobilverbindungen unnötig. |
+| **Konsequenz** | Nur benötigte Varianten aufbereiten und ihre Qualität, Auslieferungsgröße und Speichernutzung prüfen. Prüffall **PF-P8-73** ist **GEPLANT**. |
+| **Relevante Alternativen** | Unveränderte Originale an alle Geräte senden oder vorsorglich alle Kombinationen erzeugen. |
+| **Abgrenzungen** | Technische Aufbereitung ist von der kreativen Bildproduktion getrennt. |
+| **Offene Details** | Größen je Layout, Formatunterstützung, Qualitätsgrenzen und Ressourcenverbrauch. |
+| **Quelle** | [P8.73](../concept/P8-Hosting-und-Domains.md#p873--automatische-bildoptimierung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-74-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-74-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur ungenutzte Bildvarianten ohne geschützte Verwendung kommen für die automatische Bereinigung infrage. Die im Master Admin konfigurierbare Sicherheitsfrist startet mit Wegfall der letzten solchen Verwendung und beträgt zunächst **30 Tage**. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.74) |
+| **Geltungsbereich** | Automatische Speicherbereinigung |
+| **Grund** | Eine aktuell unsichtbare Variante kann für einen Entwurf oder die Wiederherstellung weiterhin erforderlich sein. |
+| **Konsequenz** | Geschützte Verwendungen vor Fristbeginn und Löschung prüfen. Erneute Verwendung hebt die Vormerkung auf. Prüffall **PF-P8-74** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortiges Löschen bei Entfernung aus der Live-Seite oder unbegrenzte Aufbewahrung aller Varianten. |
+| **Abgrenzungen** | Keine pauschale Löschung von Originalen. Öffentliche Sperren und zwingende Löschung folgen eigenen Regeln. |
+| **Offene Details** | Gleichzeitige Verwendung und Bereinigung, Sicherungen, Sperren und Ausnahmen in P12. |
+| **Quelle** | [P8.74](../concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-75-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-75-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | MAGICKS nutzt eine gemeinsame, austauschbare Speicheranbindung. Entwicklung und interne Tests beginnen lokal auf **einem eigenen Hostinger-VPS**. **Zum Produktionsstart ist externer S3-kompatibler Objektspeicher für die Betriebsmedien erforderlich.** |
+| **Datum** | 2026-12-31 (Zusammenführung P8.75) |
+| **Geltungsbereich** | Austauschbare Speicheranbindung |
+| **Grund** | Die Entwicklung soll mit einem Server beginnen. Produktionsmedien sollen den lokalen Speicher dauerhaft entlasten und den Anbieter wechseln können. |
+| **Konsequenz** | Die frühere Einordnung des Objektspeichers als späteren Ausbau in DEC-P8-1-001, DEC-P8-26-001 und DEC-P8-29-001 ist **ERSETZT**. Migration und Rückfall prüfen. Prüffall **PF-P8-75** ist **GEPLANT**. |
+| **Relevante Alternativen** | Dauerhaft ausschließlich lokale Produktionsmedien oder anbieterspezifische Verweise im Projekt. |
+| **Abgrenzungen** | Die externe verschlüsselte Sicherung bleibt eigenständig erforderlich. Eine Beschaffung ist nicht freigegeben. |
+| **Offene Details** | Anbieterfreigabe, betroffene Bestände, Integritätsnachweis, Kosten und sichere Umschaltung. |
+| **Quelle** | [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-76-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-76-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Produktionsstart ist **Cloudflare R2** als Objektspeicher bevorzugt. Für freigegebene öffentliche Medien ist **Cloudflare CDN Free** unter der eigenen Adresse **media.magicks.de** vorgesehen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.76) |
+| **Geltungsbereich** | Auslieferung von Bildern und Medien |
+| **Grund** | Ein gemeinsamer Medienzugang kann den VPS entlasten und stabile Links beim Anbieterwechsel ermöglichen. |
+| **Konsequenz** | Öffentliche Medien zentral steuern, private Daten ausschließen und tatsächliche Kosten je Projekt auswerten. Prüffall **PF-P8-76** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle Medien über den VPS ausliefern oder sofort alle Kundendomains über Cloudflare for SaaS führen. |
+| **Abgrenzungen** | Anbieterpräferenz ohne Kauf, DNS-Änderung oder Preisgarantie. Unabhängige Sicherung bleibt erforderlich. |
+| **Offene Details** | Tarife, Datenwege, EU-Region, DNS, Zertifikate, Messbarkeit und Ausfallverhalten. |
+| **Quelle** | [P8.76](../concept/P8-Hosting-und-Domains.md#p876--auslieferung-von-bildern-und-medien) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-77-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-77-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Freigegebene Ausgaben liegen im gemeinsamen öffentlichen Bereich mit eindeutiger Projekt- und Versionszuordnung. Jedes Projekt hat einen getrennten privaten Bereich für Originale, Logoquellen und Entwürfe. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.77) |
+| **Geltungsbereich** | Mandantentrennung im Objektspeicher |
+| **Grund** | Eine öffentliche Bildausgabe darf weder das Original noch Daten aus einem anderen Projekt offenlegen. |
+| **Konsequenz** | Veröffentlichung, private Verwaltung, Zuordnung und Bereinigung für jedes Projekt getrennt prüfen. Prüffall **PF-P8-77** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein einziger öffentlich erreichbarer Bestand oder vollständig getrennte öffentliche Auslieferung je Website. |
+| **Abgrenzungen** | Die technische Anzahl physischer Buckets bleibt offen. Verbindlich ist die durchgesetzte Projekttrennung. |
+| **Offene Details** | Zugriffsnachweise, automatische Einrichtung und Bereinigung, Anbieterlimits und Kosten. |
+| **Quelle** | [P8.77](../concept/P8-Hosting-und-Domains.md#p877--mandantentrennung-im-objektspeicher) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-78-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-78-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Ausfall des CDN oder des Objektspeichers soll MAGICKS automatisch auf begrenzte lokale Notfallkopien wichtiger freigegebener Medien zurückgreifen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.78) |
+| **Geltungsbereich** | Intelligenter Medien-Notbetrieb |
+| **Grund** | Bei einem Medienausfall sollen die Kernelemente erreichbarer Websites weiter angezeigt werden können. |
+| **Konsequenz** | Begrenzte Kopien, unabhängigen Abruf, Platzhalter und automatische Rückkehr unter Last prüfen. Prüffall **PF-P8-78** ist **GEPLANT**. |
+| **Relevante Alternativen** | Vollständiger lokaler Medienbestand oder ein zusätzlicher externer Ersatzanbieter. |
+| **Abgrenzungen** | Der Notbetrieb umfasst nur freigegebene Varianten und setzt einen erreichbaren VPS voraus. |
+| **Offene Details** | Medienauswahl, Speicherbudget, Erkennung, Last, unabhängige Namensauflösung und Rückkehrkriterien. |
+| **Quelle** | [P8.78](../concept/P8-Hosting-und-Domains.md#p878--intelligenter-medien-notbetrieb) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-79-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-79-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Änderungen lösen die Synchronisierung der Medien aus. Nur neue oder geänderte Dateien übertragen. Vor Veröffentlichung müssen die benötigten Notfallkopien der neuen Fassung vorbereitet und per Prüfsumme kontrolliert sein. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.79) |
+| **Geltungsbereich** | Ereignisbasierte Synchronisierung |
+| **Grund** | Eine veraltete Notfallkopie kann ein falsches oder bereits gesperrtes Motiv anzeigen. |
+| **Konsequenz** | Änderungen vor Umschaltung prüfen, Entzug auf allen kontrollierten Wegen durchsetzen und täglich abgleichen. Prüffall **PF-P8-79** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur periodisch kopieren oder bei jeder Änderung alle Medien neu übertragen. |
+| **Abgrenzungen** | Geschützte Aufbewahrung berechtigt nicht zur erneuten Veröffentlichung. Fremde Kopien bleiben außerhalb der Kontrolle. |
+| **Offene Details** | Gleichzeitige Änderungen, veraltete Aufträge, Cache-Löschung, Wiederanlauf und Fehlerbehandlung. |
+| **Quelle** | [P8.79](../concept/P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-80-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-80-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Ausfall des Objektspeichers darf das Kundenportal vollständig empfangene Dateien vorübergehend verschlüsselt auf dem VPS halten. Es zeigt **„Dateien empfangen – endgültige Speicherung ausstehend“**. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.80) |
+| **Geltungsbereich** | Kontrollierte Zwischenspeicherung bei Ausfall des Objektspeichers |
+| **Grund** | Ein Ausfall des Betriebsspeichers soll die Annahme im Rahmen der freien Kapazität erlauben. Die lokale Kopie allein ist verlustgefährdet. |
+| **Konsequenz** | Nachübertragung, unabhängige Sicherung und bestätigte Zuordnung pro Datei verfolgen. Temporäre Kopien erst nach Abschluss löschen. Prüffall **PF-P8-80** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortiger vollständiger Annahmestopp oder endgültige Bestätigung allein nach lokalem Empfang. |
+| **Abgrenzungen** | Die internen Ziele aus P8.29 für bestätigte Uploads bleiben erhalten. Besucheranhänge folgen separaten Regeln. |
+| **Offene Details** | Kapazitätsgrenzen, Schlüsselverwaltung, Schutz wartender Dateien, Nachübertragung und gleichzeitiger Ausfall beider Ziele. |
+| **Quelle** | [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-81-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-81-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei unterbrochenen Uploads im Kundenportal bleiben erfolgreich übertragene Dateien erhalten. Sobald die Verbindung zurückkehrt, setzt MAGICKS die Übertragung nach Möglichkeit automatisch an der fehlenden Stelle fort. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.81) |
+| **Geltungsbereich** | Intelligente Wiederaufnahme von Uploads |
+| **Grund** | Verbindungsabbrüche sollen bei großen Dateien und Serien keinen vollständigen Neustart erfordern. |
+| **Konsequenz** | Fortschritt, bestätigte Teile und offene Übertragungen je Projekt sichern und unvollständige Reste fristgerecht bereinigen. Prüffall **PF-P8-81** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nach jedem Abbruch die gesamte Serie erneut übertragen. |
+| **Abgrenzungen** | Das Zeitfenster betrifft ausschließlich unvollständige Portalübertragungen. Keine projektübergreifende Duplikaterkennung. |
+| **Offene Details** | Größe der Teile, Browsergrenzen, Fortsetzung nach Wiederanmeldung und Überschneidung mit der Bereinigung. |
+| **Quelle** | [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-82-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-82-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Jede Datei erhält eine eindeutige Kennung. MAGICKS führt ihre Verwendungen je Projekt, Seite, Entwurf und Version. Vor Löschen oder Ersetzen sieht der Kunde die betroffenen Seiten und wählt eine einzelne oder alle betroffenen Verwendungen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.82) |
+| **Geltungsbereich** | Intelligente Verwendungsverwaltung |
+| **Grund** | Ein Bild kann auf mehreren Seiten eingebunden sein. Eine Einzeländerung soll andere Seiten und die Versionshistorie erhalten. |
+| **Konsequenz** | Auswahl, Lückenwarnung, Vorschau, Veröffentlichung, Zugriffsentzug und spätere Bereinigung getrennt nachvollziehen. Prüffall **PF-P8-82** ist **GEPLANT**. |
+| **Relevante Alternativen** | Datei ohne Anzeige ihrer Verwendungen global überschreiben oder sofort physisch entfernen. |
+| **Abgrenzungen** | MIA unterstützt die Auswahl innerhalb bestehender Rechte. Die Freigabe und zwingende Löschregeln bleiben wirksam. |
+| **Offene Details** | Gleichzeitige Änderungen, Hinweise bei Lücken und Umgang mit zwingender Löschung in Historie und Backups. |
+| **Quelle** | [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 

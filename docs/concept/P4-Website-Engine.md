@@ -134,6 +134,8 @@ Ein automatisch ausgelöstes Rollback nach [P8.3](P8-Hosting-und-Domains.md#p83-
 
 Jede **erfolgreiche Veröffentlichung** erzeugt eine nachvollziehbare **Version**: Website-Code, Inhalte, Medienreferenzen, Designprofil und technische Konfiguration mit Änderungsbeschreibung, Auslöser, Zeitpunkt, Freigabestatus und Vorschau. Medien wiederverwenden. Technische Sicherungen **getrennt** führen ([P8.25](P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)). Ältere Stände nach Frist bereinigen; weiter benötigte Dateien erhalten. **Live-Umschaltung, Rollback** und erster Mietbeginn: [P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand).
 
+Für die Ausgabe gelten [P8.72](P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) und [P8.73](P8-Hosting-und-Domains.md#p873--automatische-bildoptimierung). Datei und Verwendung nach [P8.82](P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) getrennt führen. Geschützte Fassungen erhalten ihre Medienbezüge nach [P8.74](P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung). Vor dem Wechsel die benötigten Notfallkopien nach [P8.79](P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) prüfen. Auch nach einer Wiederherstellung bleiben Sperren und Löschungen gegenüber der öffentlichen Auslieferung wirksam.
+
 **Im aktiven Abo:** ONE **7**, BUSINESS **30**, PRO **90** Tage (wie P2.2 Versionshistorie). Kunde wählt über Portal oder MIA, sieht Vorschau und Auswirkungen, **bestätigt**.
 
 **BESCHLOSSEN — Wiederherstellung:**

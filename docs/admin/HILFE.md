@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.67** dokumentiert · **2026-12-31** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.82** dokumentiert · **2026-12-31** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-67-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-82-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -603,9 +603,46 @@ Die geplante Aufbewahrung aus [P8.65](../concept/P8-Hosting-und-Domains.md#p865-
 
 Prüfe bei der Störung, welche Maßnahme freigegeben war, was ausgeführt wurde und mit welchem Ergebnis. Zum Start ist höchstens ein automatischer Versuch je Störung vorgesehen. Auch die automatische Rückkehr zur vorherigen Version zählt. Nach einem Fehlschlag wirst du sofort informiert. Du kannst einzelne automatische Maßnahmen deaktivieren. Eine erneute Aktivierung innerhalb der zulässigen Grenzen gibt für diesen Vorfall keinen weiteren automatischen Versuch frei. Siehe [P8.66](../concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung).
 
+Wenn derselbe Dienst zehn Minuten nach einem automatischen Neustart wieder ausfällt, erhältst du sofort eine Meldung. Auch nach einer Entwarnung bleibt ein weiterer automatischer Neustart bis zum Ende des eingestellten Fensters gesperrt. Der Startwert beträgt 60 Minuten. Für einen unabhängig betroffenen Dienst gilt ein eigenes Zeitfenster. Siehe [P8.68](../concept/P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen).
+
 ### Welche Aufgaben soll der interne Assistent später übernehmen?
 
 Der geplante Betriebsassistent aus [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) ist für dich als Owner gedacht. MIA bleibt für Kunden zuständig. Pro freigegebener Aktion sollst du zwischen **Beraten**, **Unterstützen** nach deiner Bestätigung und **Autonom** innerhalb fester Vorgaben wählen können. Erfordert eine Aktion ausdrücklich menschliche Freigabe, bleibt diese Pflicht bestehen. Die Assistentenfunktion gehört zur späteren Planung. Der direkte Notfallalarm arbeitet unabhängig davon.
+
+### Wie erkenne ich, dass die Überwachung selbst ausgefallen ist?
+
+Alle 60 Sekunden ist ein Lebenszeichen an einen unabhängigen Dienst vorgesehen. Bleiben drei hintereinander aus, soll dich der Dienst direkt alarmieren. Kommen die Signale an, können einzelne Prüfungen trotzdem fehlen. Kontrolliere die überfälligen Prüfungen im Master Admin. Eine graue Anzeige kennzeichnet eine Messlücke. Siehe [P8.69](../concept/P8-Hosting-und-Domains.md#p869--überwachung-der-überwachung).
+
+### Was passiert bei hoher Last?
+
+Prüfe CPU, Arbeitsspeicher und Antwortzeiten zusammen. Zuerst werden weniger dringende Arbeiten verschoben, dann warten neue Erstellungen. Bei kritischer Last pausiert das System aufwendige Arbeiten sicher und alarmiert dich. Verursacht eine einzelne Website die Überlastung, werden gezielt ihre aufwendigsten Anfragen begrenzt. Nach Erholung entfällt der Eingriff automatisch. Es entsteht keine automatische Zusatzrechnung. Siehe [P8.70](../concept/P8-Hosting-und-Domains.md#p870--dynamisches-ressourcenmanagement) und [P8.71](../concept/P8-Hosting-und-Domains.md#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites).
+
+### Wo liegen die Bilder?
+
+Für interne Tests reicht der lokale Speicher eines eigenen VPS. Zum Produktionsstart ist ein externer Objektspeicher vorgesehen. Bevorzugt wird Cloudflare R2. Über media.magicks.de und Cloudflare CDN Free sollen Besucher nur freigegebene Fassungen erhalten. Originale, Logoquellen und Entwürfe bleiben im privaten Projektbereich. Die verschlüsselte externe Sicherung bleibt zusätzlich erforderlich. Siehe [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) und [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) bis [P8.77](../concept/P8-Hosting-und-Domains.md#p877--mandantentrennung-im-objektspeicher).
+
+### Ein Bild ist veraltet oder fehlt. Was prüfe ich?
+
+Vergleiche die freigegebene Fassung, die Dateiversion, die optimierte Variante und den letzten Abgleich. Bei Bedarf den betroffenen Cache gezielt leeren. Fällt die Medienauslieferung aus, sollen wichtige Bilder über den VPS verfügbar bleiben. Sonst erscheint ein Platzhalter. Nach der Erholung wechselt die Auslieferung zurück. Zusätzliche Kontrollen sind täglich vorgesehen. Gesperrte Bilder bleiben auch bei einer Wiederherstellung gesperrt. Siehe [P8.72](../concept/P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), [P8.73](../concept/P8-Hosting-und-Domains.md#p873--automatische-bildoptimierung), [P8.78](../concept/P8-Hosting-und-Domains.md#p878--intelligenter-medien-notbetrieb) und [P8.79](../concept/P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung).
+
+### Muss der Kunde alle 50 Dateien erneut hochladen?
+
+Waren 38 vollständig übertragen, bleiben noch 12 übrig. MAGICKS setzt möglichst automatisch bei den fehlenden Teilen fort. Prüfe den Fortschritt je Datei und den Gesamtstand. „Dateien empfangen – endgültige Speicherung ausstehend“ bedeutet, dass die Dateien angekommen sind. Erst nach geprüfter Speicherung und unabhängiger Sicherung samt Projektzuordnung ist die endgültige Bestätigung möglich. Siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele), [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads).
+
+### Welche Dateien bereinigt MAGICKS automatisch?
+
+| Situation | Vorgesehene Regel |
+| --- | --- |
+| Unvollständige Übertragung im Kundenportal | Nach 24 Stunden Inaktivität die unvollständigen Reste bereinigen. Für ungesendete Besucherformulare gelten separat 60 Minuten nach [P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads). |
+| Die ganze Datei wartet auf Speicherung oder Sicherung | Geschützt halten. Nach geprüftem Abschluss die vorübergehende Kopie entfernen. |
+| Eine Bildvariante wird nicht mehr verwendet | Erst nach Wegfall aller geschützten Verwendungen 30 Tage warten und vor dem Löschen erneut prüfen. Eine erneute Verwendung hebt die Vormerkung auf. |
+| Bewusst gespeichertes Original | Auch ohne Einbindung in eine Seite in der Mediathek erhalten. |
+
+Die Zeitangaben sind konfigurierbare Startwerte. Für geschützte Versionen, Sperren und zwingende Löschung gelten eigene Regeln. Siehe [P8.74](../concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung), [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads).
+
+### Wie ersetze ich nur eines von drei identischen Bildern?
+
+Die betroffenen Seiten anzeigen lassen und nur die gewünschte Verwendung auswählen. Die Vorschau zeigt, ob die übrigen Seiten unverändert bleiben. Bei einer Entfernung auf allen Seiten auf Lücken achten. MIA kann bei der Auswahl helfen. Die bestehende Freigabe bleibt erforderlich. Siehe [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung).
 
 ---
 
