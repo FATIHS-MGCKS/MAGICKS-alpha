@@ -3,6 +3,8 @@
 **Status:** Konzept **abgeschlossen** (P2.1–P2.12)
 **Version Planungstext:** 1.0 · 21.12.2026
 
+**Ergänzung vom 31.12.2026** · Inklusivspeicher, Medienpakete und Monatsabrechnung nach [P8.85](P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) bis [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen). P13 prüft die Wirtschaftlichkeit.
+
 **Leseschlüssel:** *Startwert* = vereinbarte, änderbare Einstellung · *Vorschlag* = noch zu prüfen · *Offen* = ausstehend · Beträge **netto EUR**, sofern nicht anders angegeben.
 
 **Hinweis P4.10 / P7A.9.11 / P7A.9.12:** Spalte „SEO“ in P2.2 durch [P4.10](P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) präzisiert. **Keyword-/Wettbewerbsrecherche bei Ersterstellung** in **ONE, BUSINESS, PRO** enthalten ([DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001)) — Teilbudget innerhalb P2.3, **kein** Kundenaufpreis. **Grund-Besucherstatistik** paketgestaffelt ([DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001)). Laufendes **MAGICKS Insights** separat ([P3.13](P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote), [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream)).
@@ -34,7 +36,8 @@
 | Alle Anhänge einer Anfrage zusammen | 10 MB | 25 MB | 50 MB |
 | Sicherheitsprüfung und geschützte Downloadlinks | inklusive | inklusive | inklusive |
 | Aufpreis für die enthaltene Anhangsfunktion | 0 € | 0 € | 0 € |
-| Bilder insgesamt | 20 | 100 | 500 |
+| Unterschiedliche veröffentlichte Bilder | 20 | 100 | 500 |
+| Inklusivspeicher für Medien | 1 GB | 5 GB | 25 GB |
 | Katalogeinträge | – | 50 | 500 |
 | Katalogkategorien | – | 5 | 30 |
 | mobile.de (vorbehaltlich Freigabe) | – | Zusatzleistung | inklusive |
@@ -43,6 +46,8 @@
 | Versionshistorie im aktiven Abo | 7 Tage | 30 Tage | 90 Tage |
 
 \* *Interpretation: siehe [DEC-P4-10-001](../decisions/REGISTER.md#dec-p4-10-001)*
+
+**Beschlossene Startwerte je Website und Vertrag.** Nach [P8.89](P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) bleiben die Bildgrenzen 20, 100 und 500 bestehen. Die jeweiligen Speichergrenzen sind im Master Admin konfigurierbar. Nach [P8.85](P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) und [P8.92](P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) zählen gespeicherte Originale einschließlich Papierkorb jeweils einmal zum Speicher. Für die Bildplätze zählen die unterschiedlichen veröffentlichten Bilder der Website. Technische Kopien, Varianten und ausschließlich historische Bilder bleiben bei beiden Kundengrenzen außen vor. Besucheranhänge folgen separaten Regeln.
 
 **Formulare auf Kundenwebsites.** Die Weiterleitung an verifizierte Empfänger, der optionale Ersatzweg und der Spam-Schutz sind in allen drei Mietpaketen enthalten. Bestätigungsmail an Besucher und Anhänge sind je Formular optional, standardmäßig ausgeschaltet und ohne Aufpreis. Bei Anhängen gelten Dateianzahl und Gesamtgröße gleichzeitig. Die konfigurierbaren Grenzen gelten je Anfrage und sind unabhängig vom Bilderkontingent. Der Preisvorschlag für ein weiteres Formular in [P2.5](#p25--zusatzleistungen) bleibt davon unberührt. Zustellung, Schutz und Fristen nach [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen).
 
@@ -99,6 +104,20 @@ Warnschwellen/Modelle: **P6**, **P7**.
 Das monatlich kündbare Website-Modell bleibt bestehen. Vor kostenpflichtiger Beauftragung gelten die erforderliche Bestätigung und die wirksame Vertragsversion. Für Restlaufzeit und Verlängerung gelten [P8.17](P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) und [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). Der frühere Vorschlag von 1,90 € monatlich pro weiterer Domain ist überholt.
 
 Für eine aufpreispflichtige Hauptdomain gilt nach Prüfung der Inklusivregeln der positive Mehrbetrag über dem Paketbudget zuzüglich **30 % auf diesen Mehrbetrag** als Startwert. Der Aufpreis von 39,00 € im Beispiel aus [P8.10](P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) gehört zur Hauptdomain. Die weitere reguläre Standarddomain hat einen eigenen Jahrespreis von 39,90 €.
+
+**Medienpakete für ONE, BUSINESS und PRO** · Beschlossene konfigurierbare Planwerte nach [P8.87](P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen) und [P8.88](P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete). Alle Beträge gelten zusätzlich je Website und Monat. P13 prüft die Wirtschaftlichkeit.
+
+| Zusätzlicher Speicher | Zusätzliche Bildplätze für die Website | Monatspreis netto |
+| ---: | ---: | ---: |
+| 5 GB | 100 | 6,90 € |
+| 10 GB | 200 | 9,90 € |
+| 25 GB | 500 | 19,90 € |
+| 50 GB | 1.000 | 29,90 € |
+| 100 GB | 2.000 | 49,90 € |
+
+Pakete lassen sich kombinieren. Beide Bestandteile sind im Master Admin unabhängig einstellbar. Zusätzliche KI-Bildgenerierungen sind nicht enthalten. Die günstigste passende Kombination gemäß [P8.96](P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete) einschließlich der wirksamen Rabatte und Vertragsbedingungen vor Bestätigung anzeigen. Keine automatische Buchung.
+
+Im Monatsmodell Erweiterungen nach erfolgreicher Buchung sofort freischalten. Den anteiligen Aufpreis für die Restperiode nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) über die reguläre Rechnung erfassen. Der Stichtag bleibt unverändert. Verkleinerungen und Kündigungen von Medienpaketen wirken zum Periodenende. Für Überschreitungen nach der Umstellung gelten [P8.90](P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente). Jahreszahlung und Pause bleiben für P11 bis P11C offen.
 
 **Vorschlag — einzeln konfigurierbar, rabattierbar, tarifabhängig:**
 
@@ -255,6 +274,8 @@ Die Deckungsrechnung aus [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-webs
 Die Paketgrenzen für Anhänge aus [P8.42](P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) sind über das Pricebook erweiterbar. Für Erweiterungen sind keine Preise beschlossen. Im Master Admin die Kosten für Versand, Prüfung, Speicherung und Übertragung getrennt von geschätzten Einsparungen nach [P8.38](P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) ausweisen.
 
 Die Grenzen je Anfrage und der Gesamtverbrauch je Paket sind getrennt. Für [P8.48](P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen) bleiben die Werte bis zu Kosten- und Lastmessungen offen. Individuelle Erhöhungen im Master Admin ermöglichen. Das Erreichen einer Grenze löst keinen kostenpflichtigen Zukauf aus.
+
+Medienkontingente nach [P8.88](P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete) und [P8.89](P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) getrennt von den Grenzen für Formularanhänge pflegen. Die Buchung eines Medienpakets verändert keine Formularlimits. Individuelle Sonderkontingente und kostenlose Erhöhungen je Website ermöglichen. Preis und Leistungsumfang an die wirksame Vertragsversion binden.
 
 ### Vertragsversionierung und Bestandskundenschutz
 

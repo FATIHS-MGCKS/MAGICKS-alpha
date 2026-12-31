@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.82** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_82_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.97** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_97_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.82** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-82-001](decisions/REGISTER.md#dec-p8-82-001), **PF-P8-01**–**82** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
+**P8.1–P8.97** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-97-001](decisions/REGISTER.md#dec-p8-97-001), **PF-P8-01**–**97** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Noch offene Nachweise (Auswahl)
 
-Die folgenden Nachweise betreffen die Planung bis P8.82. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
+Die folgenden Nachweise betreffen die Planung bis P8.97. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
 
 | Thema | Verbleibende Klärung |
 | --- | --- |
@@ -78,6 +78,12 @@ Die folgenden Nachweise betreffen die Planung bis P8.82. Sie erteilen keine Besc
 | Private und öffentliche Medien | Für [P8.77](concept/P8-Hosting-und-Domains.md#p877--mandantentrennung-im-objektspeicher) die technische Mandantentrennung, Rechte, Verwaltungsaufwand und Anbietergrenzen prüfen. Für [P8.78](concept/P8-Hosting-und-Domains.md#p878--intelligenter-medien-notbetrieb) und [P8.79](concept/P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) den von der ausgefallenen Medienroute unabhängigen Ersatzweg, Speicherbudget, Rückkehr, Prüfsummen, Tagesabgleich und wirksamen Entzug auch bei Rollback nachweisen. |
 | Uploads im Portal | Für [P8.80](concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) Verschlüsselung, Schlüsselverwaltung, Kapazität, Grenzwerte, Übertragung großer Dateien, Wiederaufnahme und Projekttrennung prüfen. Ausfall von Objektspeicher und Sicherung einzeln und gemeinsam betrachten. Vollständig empfangene wartende Dateien vor der 24-Stunden-Bereinigung schützen. |
 | Verwendungen und Löschpflichten | Für [P8.74](concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) und [P8.82](concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) erneute Nutzung, gleichzeitige Bearbeitung, Auswahl und Lückenwarnung prüfen. In P12 den Umgang mit zwingender Löschung, Sperren, Sicherungen und wiederherstellbaren Ständen klären. Die 30 Tage für Bildvarianten sind von den Uploadfristen getrennt. |
+| Parallele Medienänderungen und Papierkorb | Für [P8.83](concept/P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) und [P8.84](concept/P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien) die Auswahl bei zwischenzeitlich geänderten Verwendungen, die private Rückholung und die Bereinigung bei gleichzeitigem Zugriff prüfen. In P12 verpflichtende Löschungen, Sperren und geschützte Fassungen einschließlich Sicherungen klären. |
+| Kontingente und Warnungen | Für [P8.85](concept/P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers), [P8.86](concept/P8-Hosting-und-Domains.md#p886--speicherwarnungen-und-speichergrenzen), [P8.89](concept/P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) und [P8.92](concept/P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) prüfen, ob Originale, Papierkorb, Reservierungen, technische Kopien und ausschließlich historische Stände korrekt zugeordnet sind. Speichermaß, Schwellenwechsel, wiederholte Warnungen und Bildtausch bei vollem Kontingent prüfen. |
+| Wirtschaftlichkeit der Medienpakete | [P8.87](concept/P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen) bis [P8.89](concept/P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) legen konfigurierbare Werte fest. In P13 die Preise, die tatsächlichen Kosten einschließlich Sicherung und Verarbeitung und die Belegung pro Website prüfen. |
+| Verkleinerung und Überschreitung | Für [P8.90](concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente) den tatsächlichen Stichtag, getrennte Überschreitungen, Rückkehr zur normalen Nutzung, Erinnerungen, individuelle Kulanz und Mehrkosten prüfen. P11C und P12 klären dauerhaft ungelöste Fälle. |
+| Reservierung und Wiederverwendung | Für [P8.93](concept/P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) bis [P8.95](concept/P8-Hosting-und-Domains.md#p895--erkennung-doppelter-dateien) gleichzeitige Anfragen, Nachweis der Übereinstimmung, Rechte, Wiederanlauf und Teilabbrüche prüfen. Die Frist aus [P8.81](concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) darf vollständig empfangene wartende Dateien nach [P8.80](concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) nicht erfassen. |
+| Paketwahl und Abrechnung | Für [P8.96](concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete) und [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) gültige Rabatte, verfügbare Kombinationen, Wechselketten und wiederholte Bestätigungen prüfen. P11 bis P11C konkretisieren Zeitbasis, Rundung, Rechnungsdarstellung, Jahreszahlung und Pause. OQ-20 bleibt offen. |
 
 ## Bekannte Konfliktprüfung
 

@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.82 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.82** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.97 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.97** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -4438,6 +4438,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | MIA unterstützt die Auswahl innerhalb bestehender Rechte. Die Freigabe und zwingende Löschregeln bleiben wirksam. |
 | **Offene Details** | Gleichzeitige Änderungen, Hinweise bei Lücken und Umgang mit zwingender Löschung in Historie und Backups. |
 | **Quelle** | [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-83-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-83-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor einer Medienänderung prüft das Backend den aktuellen Stand der Datei und ihrer Verwendungen. Bei einer Überschneidung hält es nur den betroffenen Vorgang an und fragt den Kunden. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.83) |
+| **Geltungsbereich** | Schutz bei gleichzeitigen Medienänderungen |
+| **Grund** | Die Auswahl „alle“ kann nach einer parallelen Bearbeitung andere Seiten betreffen als in der Vorschau. |
+| **Konsequenz** | Den Unterschied sichtbar machen, unabhängige Arbeiten fortsetzen und nur die betroffene Auswahl neu bestätigen lassen. Prüffall **PF-P8-83** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle inzwischen hinzugekommenen Stellen automatisch ändern oder den gesamten Auftrag abbrechen. |
+| **Abgrenzungen** | Konkretisiert P5.16 und P8.82. MIA besitzt keine eigene Konfliktfreigabe. |
+| **Offene Details** | Gleichzeitige Änderungen zwischen Vorschau, Bestätigung und Veröffentlichung sowie wiederholte Aufträge prüfen. |
+| **Quelle** | [P8.83](../concept/P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-84-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-84-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Beim regulären Löschen aus der Mediathek kommt eine Datei zunächst in den Papierkorb des Projekts. Der Kunde kann sie anfangs **30 Tage** selbst wiederherstellen. Der Master Admin kann die Frist ändern. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.84) |
+| **Geltungsbereich** | Papierkorb und Wiederherstellung gelöschter Medien |
+| **Grund** | Der Kunde soll ein versehentlich gelöschtes Original ohne Support selbst zurückholen können. |
+| **Konsequenz** | Restzeit, manuelle Leerung, automatische Bereinigung und private Wiederherstellung über den Dateistatus abbilden. Prüffall **PF-P8-84** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortiges endgültiges Löschen oder Rückholung ausschließlich durch den Support. |
+| **Abgrenzungen** | Die Frist für Bildvarianten nach P8.74 und die Versionshistorie bleiben eigenständig. Sperren bleiben wirksam. |
+| **Offene Details** | P12 klärt verpflichtende Löschungen und Ausnahmen. Gleichzeitige Wiederherstellung und Bereinigung prüfen. |
+| **Quelle** | [P8.84](../concept/P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-85-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-85-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für das Speicherkontingent einer Website zählt jede gespeicherte Originaldatei einmal. Das gilt auch für ungenutzte Originale in der Mediathek, Entwürfe und Dateien im Papierkorb. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.85) |
+| **Geltungsbereich** | Berechnung des Kundenspeichers |
+| **Grund** | Die technische Optimierung und Datensicherung sollen das nutzbare Kontingent des Kunden nicht verkleinern. |
+| **Konsequenz** | Die Größe des Originals getrennt vom tatsächlichen Gesamtverbrauch und den Betriebskosten führen. Prüffall **PF-P8-85** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle technischen Kopien anrechnen oder ausschließlich live verwendete Dateien berücksichtigen. |
+| **Abgrenzungen** | Anzahl der veröffentlichten Bilder nach P8.92 und Formularanhänge nach P8.48 separat behandeln. |
+| **Offene Details** | Einheit der Speicheranzeige, korrekte Zuordnung bei Wiederverwendung und Abgleich mit den Anbieterwerten prüfen. |
+| **Quelle** | [P8.85](../concept/P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-86-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-86-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Das Portal prüft den verfügbaren Speicher vor jedem Upload. Speicherwarnungen und die Grenze für weitere Uploads sind im Master Admin konfigurierbar. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.86) |
+| **Geltungsbereich** | Speicherwarnungen und Speichergrenzen |
+| **Grund** | Frühe Hinweise ermöglichen es, vor einem fehlgeschlagenen Upload selbst Platz zu schaffen. |
+| **Konsequenz** | Portalhinweis, E-Mail, Begrenzung neuer Uploads und automatische Freigabe getrennt steuern. Prüffall **PF-P8-86** ist **GEPLANT**. |
+| **Relevante Alternativen** | Erst beim letzten Upload warnen oder automatisch ein kostenpflichtiges Paket buchen. |
+| **Abgrenzungen** | Die Sperre für zusätzliche Dateien berührt weder bestehende Live-Inhalte noch die eigenständigen Regeln der Kontaktformulare. |
+| **Offene Details** | Wiederholte Schwellenübertritte, Versandbündelung und Darstellung zeitweilig reservierter Mengen prüfen. |
+| **Quelle** | [P8.86](../concept/P8-Hosting-und-Domains.md#p886--speicherwarnungen-und-speichergrenzen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-87-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-87-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für ONE, BUSINESS und PRO sind freiwillige, kombinierbare Medienpakete je Website als monatlich kündbare Zusatzprodukte im bestehenden Pricebook vorgesehen. Die Abrechnung erfolgt über die reguläre MAGICKS-Rechnung. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.87) |
+| **Geltungsbereich** | Kostenpflichtige Speichererweiterungen |
+| **Grund** | Kunden sollen ihre Mediathek erweitern können, ohne allein deshalb den Website-Tarif zu wechseln. |
+| **Konsequenz** | Netto-Planwerte für 5, 10, 25, 50 und 100 GB monatlich bei 6,90 €, 9,90 €, 19,90 €, 29,90 € und 49,90 € führen. Nach Buchung freischalten. Prüffall **PF-P8-87** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ausschließlich Wechsel des Grundtarifs oder automatische kostenpflichtige Erweiterung. |
+| **Abgrenzungen** | Planwerte bis zur wirtschaftlichen Prüfung in P13. Wirksame Vertragsversion und ausdrückliche Zustimmung voraussetzen. |
+| **Offene Details** | P13 prüft die Wirtschaftlichkeit. P11 bis P11C konkretisieren Buchungszustände und Rechnung. |
+| **Quelle** | [P8.87](../concept/P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-88-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-88-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Jedes Medienpaket erweitert Speicher und Bilderkontingent gemeinsam. Den zusätzlichen 5, 10, 25, 50 und 100 GB entsprechen zunächst 100, 200, 500, 1.000 und 2.000 weitere veröffentlichte Bilder. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.88) |
+| **Geltungsbereich** | Kombinierte Medienpakete |
+| **Grund** | Ein reiner Speicherzukauf kann bei ausgeschöpftem Bilderkontingent das Veröffentlichen weiterer Bilder verhindern. |
+| **Konsequenz** | Beide Paketbestandteile gemeinsam freischalten, getrennt messen und bei einem Wechsel neu ermitteln. Prüffall **PF-P8-88** ist **GEPLANT**. |
+| **Relevante Alternativen** | Getrennte Zukäufe für Speicher und Bilder oder vollständiger Wegfall des Bilderlimits. |
+| **Abgrenzungen** | Keine zusätzlichen KI-Bildgenerierungen, Katalogeinträge, Formularanhänge oder sonstigen Tarifleistungen. |
+| **Offene Details** | Kombinationen und Sonderkontingente je wirksamer Vertragsversion prüfen. |
+| **Quelle** | [P8.88](../concept/P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-89-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-89-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Je Website und Vertrag gelten als konfigurierbare Startwerte für den Inklusivspeicher **ONE 1 GB**, **BUSINESS 5 GB** und **PRO 25 GB**. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.89) |
+| **Geltungsbereich** | Inklusivspeicher der Website-Tarife |
+| **Grund** | Eine bedarfsgerechte Belegung hält ungenutzte vertragliche Kapazität vom tatsächlichen Speicherbedarf getrennt. |
+| **Konsequenz** | Die bestehenden Bildgrenzen 20, 100 und 500 erhalten. Individuelle Kontingente und kostenlose Erhöhungen im Master Admin unterstützen. Prüffall **PF-P8-89** ist **GEPLANT**. |
+| **Relevante Alternativen** | Gesamten vertraglichen Speicher physisch vorab reservieren oder ein gemeinsames Kontingent für alle Websites eines Kontos führen. |
+| **Abgrenzungen** | Besucheranhänge separat begrenzen. Speicher gilt je Website und Vertrag. |
+| **Offene Details** | P13 prüft Kosten und Auslastung. Einheit und Darstellung der Werte vor Betrieb abstimmen. |
+| **Quelle** | [P8.89](../concept/P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-90-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-90-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die Kündigung eines Medienpakets, seine Verkleinerung oder ein Wechsel in einen kleineren Website-Tarif darf an einer Überschreitung der künftigen Grenzen nicht scheitern. Bei Überschreitung gilt ab der wirksamen Umstellung eine konfigurierbare Übergangsfrist von zunächst **30 Tagen**. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.90) |
+| **Geltungsbereich** | Kündigung und Verkleinerung von Medienpaketen |
+| **Grund** | Eine Verkleinerung muss planbar sein, ohne die bestehende Website zu gefährden oder Dateien automatisch zu verlieren. |
+| **Konsequenz** | Vorwarnung und Wirksamkeit trennen. Bei Umstellung beide Grenzen prüfen und Frist, Hilfe sowie Eskalation vorsehen. Prüffall **PF-P8-90** ist **GEPLANT**. |
+| **Relevante Alternativen** | Kündigung bis zum Aufräumen blockieren oder überschüssige Inhalte automatisch löschen. |
+| **Abgrenzungen** | Die Übergangsfrist beginnt mit der wirksamen Umstellung. Sie ist unabhängig von Papierkorb, Variantenbereinigung und Vertragsende. |
+| **Offene Details** | P11C klärt Vertragsdetails einschließlich Sonderfällen. Ablauf und Überschneidungen bei mehreren Änderungen prüfen. |
+| **Quelle** | [P8.90](../concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-91-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-91-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei einer weiterhin bestehenden Überschreitung nach der Übergangsfrist bleibt die Website online. MAGICKS erinnert den Kunden automatisch, zeigt den Fall dem Master Admin und schränkt nur die betroffenen Funktionen ein. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.91) |
+| **Geltungsbereich** | Dauerhafte Überschreitung der Medienkontingente |
+| **Grund** | Ein ungelöstes Kontingentproblem soll bestehende Inhalte und die Erreichbarkeit des Unternehmens nicht beeinträchtigen. |
+| **Konsequenz** | Erinnerung, betroffene Grenze, tatsächliche Mehrkosten, Kulanz und automatische Aufhebung nachvollziehbar darstellen. Prüffall **PF-P8-91** ist **GEPLANT**. |
+| **Relevante Alternativen** | Die gesamte Website sperren oder ohne Zustimmung nachberechnen. |
+| **Abgrenzungen** | Die Regel setzt einen fortbestehenden Website-Vertrag voraus. Andere Sperren und Freigabegrenzen gelten weiter. |
+| **Offene Details** | Erinnerungszeitpunkte, Umgang mit dauerhaft ungelösten Fällen und vertragliche Maßnahmen in P11C und P12. |
+| **Quelle** | [P8.91](../concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-92-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-92-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für das Bilderkontingent zählt jedes unterschiedliche veröffentlichte Bild je Website einmal. Maßgeblich ist vor jeder Veröffentlichung die geplante vollständige Zielfassung. Das Speicherkontingent wird separat geprüft. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.92) |
+| **Geltungsbereich** | Zählung des Bilderkontingents |
+| **Grund** | Beim Austausch müssen altes und neues Bild vorübergehend nebeneinander gespeichert werden können. |
+| **Konsequenz** | Dateien projektbezogen einmal zählen, den geplanten Live-Stand vor Freigabe prüfen und vorherige Fassung schützen. Prüffall **PF-P8-92** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jede Einbindung zählen oder Entwürfe und Versionshistorie vom veröffentlichten Bilderkontingent abziehen. |
+| **Abgrenzungen** | Bei vollem Bilderkontingent bleibt ein Austausch mit ausreichendem Speicher möglich. P8.90 und P8.91 regeln bestehende Überschreitungen. |
+| **Offene Details** | Grenzfälle bei gleichzeitigen Änderungen, Wiederherstellung und noch mehrfach verwendetem Altbild prüfen. |
+| **Quelle** | [P8.92](../concept/P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-93-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-93-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor jeder Übertragung reserviert das Backend den zusätzlich benötigten Speicher im Kontingent der Website. Es führt Prüfung und Reservierung gemeinsam in der bestehenden PostgreSQL-Datenbank aus. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.93) |
+| **Geltungsbereich** | Speicherreservierung bei parallelen Uploads |
+| **Grund** | Mehrere gleichzeitige Uploads können einzeln in den verbleibenden Speicher passen und zusammen die Grenze überschreiten. |
+| **Konsequenz** | Belegt, reserviert und verfügbar getrennt anzeigen. Freigabe und Umbuchung auch bei Abbruch und Wiederanlauf eindeutig ausführen. Prüffall **PF-P8-93** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur einmal im Browser prüfen oder für jede Reservierung einen weiteren Dienst einführen. |
+| **Abgrenzungen** | P8.80 und P8.81 unterscheiden wartende vollständige Dateien von unvollständigen Übertragungen. Keine physische Vorbelegung. |
+| **Offene Details** | Gleichzeitigkeit, Teilabbrüche, Wiederanlauf, Abweichungen zwischen angekündigter und tatsächlicher Größe und Bereinigung nachweisen. |
+| **Quelle** | [P8.93](../concept/P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-94-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-94-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Reicht der verfügbare Speicher für eine Dateiserie nicht aus, zeigt das Portal vor der Übertragung den Bedarf, die verbleibende Kapazität und die Differenz. Der Kunde entscheidet über die Auswahl. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.94) |
+| **Geltungsbereich** | Sammeluploads bei unzureichendem Speicherplatz |
+| **Grund** | Eine vollständige Ablehnung oder eine unbemerkte Teilauswahl verursacht unnötige Wiederholungen und fehlende Inhalte. |
+| **Konsequenz** | Alternativen vor dem Upload zeigen, Auswahl erhalten und nach einer Entscheidung neu prüfen. Prüffall **PF-P8-94** ist **GEPLANT**. |
+| **Relevante Alternativen** | Die gesamte Serie ablehnen oder ungefragt nur die zuerst passenden Dateien übertragen. |
+| **Abgrenzungen** | Ein Auswahlvorschlag ist keine Einwilligung in eine Teilübertragung oder einen Kauf. |
+| **Offene Details** | Erhalt der Auswahl je Browser, Änderung der Reservierungen und genaue Anzeige der fehlenden Menge prüfen. |
+| **Quelle** | [P8.94](../concept/P8-Hosting-und-Domains.md#p894--sammeluploads-bei-unzureichendem-speicherplatz) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-95-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-95-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor einer Speicherempfehlung prüft MAGICKS anhand des Inhalts und geeigneter Prüfsummen, welche Dateien im berechtigten Projekt oder innerhalb der aktuellen Auswahl exakt identisch sind. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.95) |
+| **Geltungsbereich** | Erkennung doppelter Dateien |
+| **Grund** | Identische Inhalte mit verschiedenen Namen sollen keinen vermeidbaren Upload oder unnötigen Paketkauf verursachen. |
+| **Konsequenz** | Bestand und aktuelle Auswahl vor dem Angebot abgleichen. Nur berechtigte, bestätigte Wiederverwendungen vom zusätzlichen Bedarf abziehen. Prüffall **PF-P8-95** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ausschließlich Dateinamen vergleichen oder optisch ähnliche Bilder automatisch zusammenlegen. |
+| **Abgrenzungen** | Keine projektübergreifende Erkennung, keine Freigabe durch eine Prüfsumme und keine automatische Zusammenführung ähnlicher Motive. |
+| **Offene Details** | Verlässliche serverseitige Prüfung, Berechtigungswechsel, Aufwand und tatsächliche Einsparungen nachweisen. |
+| **Quelle** | [P8.95](../concept/P8-Hosting-und-Domains.md#p895--erkennung-doppelter-dateien) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-96-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-96-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Das Backend ermittelt regelbasiert die günstigste tatsächlich passende Kombination von Medienpaketen. Dafür berücksichtigt es Speicherbedarf und Bilderkontingent gemeinsam sowie bestehende Pakete, wirksame Rabatte und Vertragsbedingungen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.96) |
+| **Geltungsbereich** | Empfehlung der günstigsten passenden Medienpakete |
+| **Grund** | Zwei passende Einzelpakete können teurer sein als ein gemeinsames größeres Paket mit denselben Leistungen. |
+| **Konsequenz** | Kombinationen und Wechsel anhand beider Kontingente vergleichen. Günstigste passende Option und Mehrpreis verständlich zeigen. Prüffall **PF-P8-96** ist **GEPLANT**. |
+| **Relevante Alternativen** | Immer das nächste Einzelpaket anhängen oder nur das Speichervolumen vergleichen. |
+| **Abgrenzungen** | Präzisiert die Auswahl des kleinsten passenden Angebots nach Wirtschaftlichkeit. MIA berät ohne Buchungsbefugnis. |
+| **Offene Details** | Mehrere gleich günstige Angebote, tarifabhängige Rabatte, Wirksamkeitszeitpunkte und Sonderkonditionen in P11 bis P11C prüfen. |
+| **Quelle** | [P8.96](../concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-97-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-97-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Im Monatsmodell schaltet MAGICKS eine Erweiterung nach erfolgreicher Buchung sofort frei. Für den Rest der laufenden Abrechnungsperiode fällt nur der anteilige Mehrpreis an. Der bisherige Abrechnungsstichtag bleibt bestehen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.97) |
+| **Geltungsbereich** | Anteilige Abrechnung von Medienpaketen |
+| **Grund** | Der Kunde kann sofort zusätzlichen Speicher verwenden und bezahlt für die laufende Periode nur die verbleibende Leistung. |
+| **Konsequenz** | Den anteiligen Aufpreis vor dem Kauf zeigen, den Stichtag erhalten und bei weiteren Wechseln jede Zeitspanne nur einmal abrechnen. Prüffall **PF-P8-97** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofort den vollen Monat berechnen oder die Restperiode kostenlos anbieten. |
+| **Abgrenzungen** | Das beschlossene Modell betrifft laufende Monatsperioden. Keine Vorentscheidung zu Jahresvorauszahlung, Pause oder Erstattung. |
+| **Offene Details** | P11 bis P11C behandeln Zeitbasis, Rundung, Wechselketten, Rechnungspositionen, Rabatte, Jahreszahlung und Pause. |
+| **Quelle** | [P8.97](../concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 
