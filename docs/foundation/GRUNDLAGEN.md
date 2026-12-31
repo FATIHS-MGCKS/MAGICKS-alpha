@@ -241,6 +241,9 @@ Plattformbetrieb, Vertragsbeziehung und Kundenwebsite **getrennt**. Vorgesehene 
 | Pausierte Projekte | Pausendauer |
 | Projektstand nach Vertragsende | 90 Tage |
 | Aktive Versionshistorie | 7 / 30 / 90 Tage (ONE/BUSINESS/PRO) |
+| Ungenutzte Bildvarianten | Zunächst 30 Tage ab Wegfall der letzten geschützten Verwendung. Vor dem Löschen erneut prüfen. Bewusst gespeicherte Originale bleiben erhalten. Siehe [P8.74](../concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) und [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung). |
+| Unvollständige Übertragungen im Kundenportal | Zunächst 24 Stunden Inaktivität gemäß [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads). Vollständig empfangene Dateien mit ausstehender Speicherung oder Sicherung bleiben geschützt. |
+| Verschlüsselter Puffer bei Ausfall des Objektspeichers | Nach Übertragung und geprüftem Abschluss gemäß [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) und [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) die temporäre Kopie löschen. |
 | Nachrichtentext im Kundenkontaktformular | Nur zustellungsbedingt. Ab Eingang höchstens 72 Stunden als Startwert. Bei bestätigter Übergabe für das Unternehmen sofort automatisch löschen ([P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes)). |
 | Ungesendete Dateien im Besucherformular | Entfernen oder ausdrücklicher Abbruch sofort. Automatische Löschung nach 60 Minuten Inaktivität als Startwert. Keine reguläre Sicherung und keine Mediathek ([P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads)). |
 | Anhänge angenommener Besucheranfragen | Startwert sieben Tage ab bestätigter Übergabe für das Unternehmen zuzüglich der vorherigen Wartezeit. Früher löschbar. Bei endgültigem Fehlschlag ohne Übergabe spätestens 72 Stunden nach Eingang löschen ([P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge)). |
@@ -316,9 +319,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 31.12.2026** · `MAGICKS_P8_67_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 31.12.2026** · `MAGICKS_P8_82_CHECKPOINT` · **Zur Owner-Prüfung**
 
-Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.67](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.59–P8.67 ergänzen PR #18 und konkretisieren die Alarmierung und den Fristbeginn. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von weiteren P8-Punkten, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.82](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.68–P8.82 ergänzen PR #19 um Betriebsgrenzen, Medien und Uploads. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von weiteren P8-Punkten, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

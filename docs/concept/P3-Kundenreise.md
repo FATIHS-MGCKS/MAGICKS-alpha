@@ -147,6 +147,8 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 
 **Ergänzung P4.11:** unabhängige QA vor Kundenpräsentation — Entwickler dürfen nicht allein final freigeben.
 
+Bei Medienänderungen zeigt das Portal die betroffenen Verwendungen und eine Vorschau nach [P8.82](P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung). Dateien mit ausstehender Speicherung oder Sicherung nach [P8.80](P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) dürfen nicht veröffentlicht werden. Vor dem Wechsel die benötigten Notfallkopien nach [P8.79](P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) prüfen.
+
 ## P3.13 · Betreuung, Insights und Zusatzangebote
 
 **BESCHLOSSEN** (ersetzt früheren Vorschlag kostenloser Monatsbericht + drei Betreuungsmodi — [DEC-P3-13-001](../decisions/REGISTER.md#dec-p3-13-001)):

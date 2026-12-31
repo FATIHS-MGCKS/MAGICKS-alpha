@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.67 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.82 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 67 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS-VPS, Domain-Gateway (INWX und Openprovider), Veröffentlichung und Versionen, Preis- und Vertragslogik für Domains, Monitoring, Backups, Wiederanlauf, Notbetrieb, Kontaktformulare, Wartung und Verfügbarkeit. P8.59–P8.67 ergänzen PR #18 um Erkennung, Entwarnung, Aufbewahrung, Selbstheilung und den künftigen Betriebsassistenten. [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) berücksichtigen die geänderten Startkanäle und den beschlossenen Fristbeginn. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 82 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.68–P8.82 ergänzen PR #19 um Grenzen der Selbstheilung, Laststeuerung, Bildauslieferung, Speicher und Dateiverwaltung. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-67-001](../decisions/REGISTER.md#dec-p8-67-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-82-001](../decisions/REGISTER.md#dec-p8-82-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -15,9 +15,9 @@ Die 67 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) · **PF-P8-01** · **GEPLANT**
 
-Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-VPS**. Richtgröße KVM 4 mit vier virtuellen CPUs, 16 GB RAM und 200 GB Speicher als Planwert. Der vorhandene gleichnamige SYNQDRIVE-Server bleibt ausgeschlossen, siehe DEC-P0-001. Plattform, Backend, eigene PostgreSQL-Datenbank, Kundenwebsites und isolierte KI-Erstellung sollen anfangs auf diesem einen neuen System laufen. Supabase bleibt eine spätere Option. Cloudflare ist keine Startvoraussetzung. Für interne Tests wird die Sicherung auf dem eigenen VPS simuliert. Unmittelbar vor Produktion die unabhängige externe Sicherung einrichten und den Wiederanlauf prüfen. Siehe [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.29](#p829--datenverlust-und-sicherungsziele).
+Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-VPS**. Richtgröße KVM 4 mit vier virtuellen CPUs, 16 GB RAM und 200 GB Speicher als Planwert. Der vorhandene gleichnamige SYNQDRIVE-Server bleibt ausgeschlossen, siehe DEC-P0-001. Plattform, Backend, eigene PostgreSQL-Datenbank, Kundenwebsites und isolierte KI-Erstellung sollen anfangs auf diesem einen neuen System laufen. Supabase bleibt eine spätere Option. Entwicklung und interne Tests beginnen mit lokalem Medienspeicher ohne Cloudflare. Zum Produktionsstart ist externer S3-kompatibler Objektspeicher für Medien nach [P8.75](#p875--austauschbare-speicheranbindung) erforderlich. R2 ist bevorzugt und Cloudflare CDN Free für öffentliche Medien nach [P8.76](#p876--auslieferung-von-bildern-und-medien) vorgesehen. Für interne Tests wird die Sicherung auf dem eigenen VPS simuliert. Unmittelbar vor Produktion die unabhängige externe Sicherung einrichten und den Wiederanlauf prüfen. Siehe [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.29](#p829--datenverlust-und-sicherungsziele).
 
-Der Ausbau richtet sich nach dem nachgewiesenen Bedarf. Zunächst kann Cloudflare Free für eigene Dienste geprüft werden. Cloudflare for SaaS kann später Kundendomains vor den weiterhin bei Hostinger liegenden Ursprung schalten. Der eigentliche Hostingwechsel ist eine gesonderte spätere Entscheidung. Weitere Ausbaustufen sind ein separater Entwicklungs- und Test-VPS, S3-kompatibler Objektspeicher, schrittweise Auslagerung einzelner Kundenwebsites zu Cloudflare, ein eigener PostgreSQL-VPS und schließlich Redundanz. Workers for Platforms bleibt eine spätere Option für besondere Funktionen. Keine feste Migrationspflicht. Hardware, Kosten, Standort, Last und Sicherheitsnachweise vor dem Betrieb prüfen.
+Der Ausbau richtet sich nach dem nachgewiesenen Bedarf. Cloudflare for SaaS kann später Kundendomains vor den weiterhin bei Hostinger liegenden Ursprung schalten. Der eigentliche Hostingwechsel ist eine gesonderte spätere Entscheidung. Weitere Ausbaustufen sind ein separater Entwicklungs- und Test-VPS, schrittweise Auslagerung einzelner Kundenwebsites zu Cloudflare, ein eigener PostgreSQL-VPS und schließlich Redundanz. Workers for Platforms bleibt eine spätere Option für besondere Funktionen. Keine feste Migrationspflicht. Hardware, Kosten, Standort, Last und Sicherheitsnachweise vor dem Betrieb prüfen.
 
 Die Nachweise aus P7A.9.22 und P7A.11.4 bleiben erforderlich. Bei unzureichender Isolation oder Lastproblemen haben Schutz der Live-Websites und nötigenfalls frühere Trennung von Erstellung und Tests Vorrang. Vor Erweiterungen Messwerte, Engpass, Optimierungsmöglichkeiten, erwartete Wirkung und zusätzliche Kosten im Master Admin zeigen. Erweiterung nur nach Owner-Freigabe.
 
@@ -31,6 +31,8 @@ Ein gemeinsamer Webserver bedient mehrere Kundenwebsites. Jede Website erhält e
 
 Ein temporärer Entwicklungsauftrag gleichzeitig als Startwert, weitere Aufträge in die vorhandene Warteschlange. Docker und gVisor bleiben Planwerte gemäß P7A.9.22. Kein dauerhafter Server pro Kunde. Begrenzte Ressourcen und Netzwege. Generierter Code erhält keinen Zugang zu Kunden- oder Produktivdatenbanken, auch nicht zur Datenbank des eigenen Projekts, zu Schlüsseln, fremden Projekten oder Serververwaltung. Frische, getrennte QA-Umgebung, geschützte Vorschau auf separatem Web-Ursprung, keine echten Außenwirkungen. Backend steuert die Freigabe und entfernt temporäre Umgebungen nach Sicherung der notwendigen Nachweise.
 
+Für die gemeinsame Laststeuerung gelten [P8.70](#p870--dynamisches-ressourcenmanagement) und [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites). Die Projektgrenzen erstrecken sich nach [P8.77](#p877--mandantentrennung-im-objektspeicher) auf private und veröffentlichte Medien.
+
 ---
 
 ## P8.3 · Versionsbasierte Veröffentlichung und Rückkehr zum letzten sicheren Stand
@@ -40,6 +42,8 @@ Ein temporärer Entwicklungsauftrag gleichzeitig als Startwert, weitere Aufträg
 Jede Änderung als getrennte Fassung vorbereiten. Die bisherige Website bleibt während Erstellung und Prüfung online. Nur die konkret geprüfte Fassung nach unabhängiger QA und erforderlicher Freigabe umschalten. Regulär bestätigt der Kunde. Eine automatische Veröffentlichung ist nur bei ausdrücklicher Wahl und bestandener Pflichtprüfung zulässig. Vorherigen Stand sichern. Danach Erreichbarkeit, richtige Kundendomain, HTTPS und wesentliche Funktionen prüfen. Bei kritischem Fehler automatisch zur letzten funktionierenden Version zurückkehren, erneut prüfen und den Vorfall im Master Admin dokumentieren. Fehlt bei der Erstveröffentlichung ein solcher Stand, Vorgang stoppen, korrigieren und erneut prüfen.
 
 Die erste erfolgreiche Veröffentlichung auf der vereinbarten Kundendomain startet genau einmal die erste Website-Mietperiode. Bestellung, Zahlungsmittelprüfung, Vorschau, Fehler, Rückkehr und spätere Updates lösen keinen weiteren Mietbeginn aus. Eine erfolgreiche Veröffentlichung erzeugt die nachvollziehbare Version gemäß P4.12. Im aktiven Abo gelten ONE 7, BUSINESS 30, PRO 90 Tage Versionshistorie. Die vollständige Wiederherstellung innerhalb dieser Frist bleibt inklusive und erzeugt eine rücknehmbare Fassung. Aktuelle operative Daten und Sicherheitsupdates erhalten. Die technische Aufbewahrung und die 90 Tage nach Vertragsende haben eigene Zwecke und Fristen gemäß [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle).
+
+Vor dem Umschalten die passenden Dateiversionen und Notfallkopien nach [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) und [P8.79](#p879--ereignisbasierte-synchronisierung) prüfen. Eine Sperre bleibt auch bei Rückkehr zum letzten sicheren Stand wirksam. Die Verwendung von Medien in der Versionshistorie ist nach [P8.74](#p874--automatische-speicherbereinigung) und [P8.82](#p882--intelligente-verwendungsverwaltung) zu berücksichtigen.
 
 ---
 
@@ -292,7 +296,7 @@ Der Master Admin unterstützt zentral bei den von MAGICKS betreuten Domains, sie
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-23-001](../decisions/REGISTER.md#dec-p8-23-001) · **PF-P8-23** · **GEPLANT**
 
-Alle Website-Pakete umfassen HTTPS. Bevorzugte Planung mit Let's Encrypt und etablierter Zertifikatsverwaltung auf dem MAGICKS-VPS. Hauptdomains, Zusatzdomains, Subdomains und HTTPS-Weiterleitungen einbeziehen. Automatisierte Ausstellung, HTTP-Weiterleitung auf HTTPS und rechtzeitige Erneuerung. Keine gesonderte Zertifikatsgebühr. Spätere Cloudflare-Anbindung berücksichtigen.
+Alle Website-Pakete umfassen HTTPS. Bevorzugte Planung mit Let's Encrypt und etablierter Zertifikatsverwaltung auf dem MAGICKS-VPS. Hauptdomains, Zusatzdomains, Subdomains und HTTPS-Weiterleitungen einbeziehen. Automatisierte Ausstellung, HTTP-Weiterleitung auf HTTPS und rechtzeitige Erneuerung. Keine gesonderte Zertifikatsgebühr. HTTPS für die Mediendomain gemäß [P8.76](#p876--auslieferung-von-bildern-und-medien) gesondert prüfen. Eine spätere Cloudflare-Anbindung von Kundendomains berücksichtigen.
 
 Status im Master Admin als **aktiv**, **ausstehend**, **Warnung** oder **kritisch** mit Ursache, Verlauf, kontrollierter Wiederholung und persönlicher Alarmierung bei kritischen Problemen. Ohne bestandene HTTPS-Prüfung auf der vereinbarten Kundendomain keine erfolgreiche Erstveröffentlichung und kein Website-Mietbeginn. Nach dem Umschalten live prüfen, Fehler entsprechend P8.3 behandeln. Ein technischer Neuversuch erzeugt keine zweite Mietperiode.
 
@@ -332,7 +336,7 @@ Master Admin → **Backups & Wiederherstellung** mit letzter erfolgreicher Siche
 
 Für den Produktivbetrieb vorgesehen sind ein dedizierter MAGICKS-VPS bei Hostinger, die verfügbaren Hostinger-Sicherungen als zusätzliche Ebene sowie **Hetzner Storage Box BX11** mit geplantem Standort Deutschland und **Restic** für externe verschlüsselte Sicherungen. Übertragung geänderter Datenbestandteile, Integritätsprüfung und selektive Wiederherstellung einplanen. Zugriff auf Wiederherstellung und Löschung absichern. Snapshots eines Speichers sind keine zusätzliche unabhängige Kopie. Weder ein Kauf noch die Eignung einer konkreten Konfiguration ist bereits nachgewiesen.
 
-**PLANWERT zum 30.12.2026** für die zusätzliche Box mit 1 TB sind 3,20 € netto monatlich bzw. 38,40 € netto jährlich. Keine Gesamtkosten des Betriebs. Preis, Verfügbarkeit, Bedingungen, Löschschutz und ausreichende Kapazität vor Beschaffung prüfen. Speicherentwicklung messen. Bei Bedarf Ausbau nach P7A.11.4. Prometheus und Grafana für Backup-Status und Fehler vorsehen. Der eventuelle spätere S3-kompatible Objektspeicher für den Betrieb ist eine gesonderte Entscheidung.
+**PLANWERT zum 30.12.2026** für die zusätzliche Box mit 1 TB sind 3,20 € netto monatlich bzw. 38,40 € netto jährlich. Keine Gesamtkosten des Betriebs. Preis, Verfügbarkeit, Bedingungen, Löschschutz und ausreichende Kapazität vor Beschaffung prüfen. Speicherentwicklung messen. Bei Bedarf Ausbau nach P7A.11.4. Prometheus und Grafana für Backup-Status und Fehler vorsehen. Der ab Produktionsstart erforderliche S3-kompatible Objektspeicher aus [P8.75](#p875--austauschbare-speicheranbindung) dient dem Betrieb. Auch die dort liegenden Projektmedien samt Zuordnung gehören in die unabhängige Sicherung.
 
 ---
 
@@ -414,7 +418,7 @@ Die Aktualität der Daten regelt [P8.29](#p829--datenverlust-und-sicherungsziele
 
 **Zusammenspiel mit [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle).** Regelmäßige Sicherungen bleiben erhalten. Bei wichtigen Dateien kommt die sofortige Sicherung hinzu. Für PostgreSQL ist ergänzend eine fortlaufende externe Archivierung des Änderungsprotokolls (WAL) mit passender Basissicherung vorgesehen. Maßgeblich ist der tatsächlich wiederherstellbare Stand. Ein erfolgreich gestarteter Sicherungsauftrag allein belegt das Ziel nicht.
 
-**Einführung.** Entwicklung und interne Tests laufen zunächst auf einem eigenen MAGICKS-VPS mit simulierten Sicherungsabläufen. In dieser Zeit fehlt die externe Kopie. Unmittelbar vor Produktionsbeginn ist die getrennte Sicherung aus [P8.26](#p826--getrennter-backup-speicher-und-restic) einzurichten und praktisch auf Wiederherstellbarkeit zu prüfen. Vor dem ersten echten Kunden sind Last, Datenkonsistenz und Wiederanlauf nachzuweisen. Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. Zusätzlicher Objektspeicher bleibt eine spätere Option.
+**Einführung.** Entwicklung und interne Tests laufen zunächst auf einem eigenen MAGICKS-VPS mit simulierten Sicherungsabläufen. In dieser Zeit fehlt die externe Kopie. Unmittelbar vor Produktionsbeginn ist die getrennte Sicherung aus [P8.26](#p826--getrennter-backup-speicher-und-restic) einzurichten und praktisch auf Wiederherstellbarkeit zu prüfen. Vor dem ersten echten Kunden sind Last, Datenkonsistenz und Wiederanlauf nachzuweisen. Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. Zusätzlich ist dann der externe Objektspeicher aus [P8.75](#p875--austauschbare-speicheranbindung) für Betriebsmedien erforderlich. Vor endgültiger Speicherbestätigung nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) den Bestand im Objektspeicher sowie die davon unabhängige Wiederherstellbarkeit einschließlich Metadaten prüfen.
 
 Die Zielwerte gelten für den Verlust des VPS bei verfügbarer, intakter externer Sicherung. Sie sind interne Planungsziele. Für ausstehende Bestätigungen oder den gleichzeitigen Verlust beider Systeme besteht keine Nullverlustzusage. In **Backups & Wiederherstellung** sieht der Master Admin ungesicherte Dateien, Rückstand in Minuten, Fehler, letzte erfolgreiche Integritätsprüfung sowie änderbare Intervalle und Warnungen. Für Formulardaten gelten zusätzlich die zweckgebundenen Löschregeln aus [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](#p843--abruf-und-löschung-der-anhänge). Temporäre Anhänge von Websitebesuchern sind keine bestätigten Projektdateien der Vertragskunden. Ihr Sicherungsverfahren bleibt zu klären.
 
@@ -429,6 +433,8 @@ Wenn nur das externe Sicherungsziel ausfällt, bleiben die vorhandenen Websites 
 MAGICKS wiederholt fehlgeschlagene Übertragungen kontrolliert. Nach Rückkehr der Verbindung werden offene Sicherungen automatisch nachgeholt und geprüft. Ein bereits extern vorhandener, eindeutig bestätigter Stand wird nicht erneut als neuer Vorgang verarbeitet. Ein Neustart darf den Überblick über unerledigte Aufgaben nicht beseitigen. Die Freigabe des Normalbetriebs richtet sich nach [P8.33](#p833--rückkehr-in-den-normalbetrieb).
 
 **Technische Planung für die spätere Prüfung.** Eine dauerhafte Warteschlange, wachsende Abstände zwischen Versuchen, begrenzte parallele Übertragungen und eine schrittweise Abarbeitung sollen den Live-Betrieb schützen. In der Speicherplanung sind Reserven für das System, die Datenbank und noch nicht extern gesicherte Datenbankänderungen zu berücksichtigen. Konkrete Werte und die geeignete Umsetzung sind offen.
+
+Ist auch oder allein der Objektspeicher betroffen, den Empfang nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) behandeln. Bei beiden Fehlern gelten die jeweiligen Schutzregeln gemeinsam.
 
 ---
 
@@ -553,7 +559,7 @@ Der technische Verlauf enthält Statusinformationen ohne Nachrichtentext. Die Wi
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-38-001](../decisions/REGISTER.md#dec-p8-38-001) · **PF-P8-38** · **GEPLANT**
 
-Alle Pakete erhalten einen unsichtbaren Basisschutz mit einem versteckten Prüffeld (Honeypot), Begrenzung der Anfragen pro Zeitraum und Erkennung wiederholter identischer Nachrichten. Nur bei Auffälligkeiten ist eine zusätzliche Sicherheitsprüfung vorgesehen. Cloudflare Turnstile bleibt ein optionaler Prüfkandidat. Daraus folgt keine Cloudflare-Pflicht für den Start.
+Alle Pakete erhalten einen unsichtbaren Basisschutz mit einem versteckten Prüffeld (Honeypot), Begrenzung der Anfragen pro Zeitraum und Erkennung wiederholter identischer Nachrichten. Nur bei Auffälligkeiten ist eine zusätzliche Sicherheitsprüfung vorgesehen. Cloudflare Turnstile bleibt ein optionaler Prüfkandidat. Die Medienplanung nach [P8.76](#p876--auslieferung-von-bildern-und-medien) ist davon unabhängig.
 
 Die Prüfung erfolgt ohne automatische KI-Auswertung des Nachrichteninhalts. Wie Wiederholungen ohne zusätzliches Nachrichtenarchiv erkannt werden, wird in P9 und P12 geklärt. Eine blockierte Einsendung löst keine Bestätigungsmail aus. Die Bedienbarkeit der zusätzlichen Prüfung ist bei der späteren Qualitätssicherung zu berücksichtigen.
 
@@ -695,6 +701,8 @@ Dateien aus einem noch nicht abgesendeten Besucherformular liegen nur vorüberge
 
 Im Master Admin sind die Inaktivitätsfrist, der Speicherverbrauch und die automatischen Bereinigungen sichtbar. Das vorläufige Hochladen ist kein bestätigter Projektstand nach [P8.29](#p829--datenverlust-und-sicherungsziele). Die technische Trennung von regulären Sicherungen, der Aktivitätsnachweis und die gleichzeitige Annahme und Bereinigung sind in P9 und P12 zu prüfen.
 
+Bei Vertragskunden im Kundenportal gelten stattdessen [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](#p881--intelligente-wiederaufnahme-von-uploads). Die getrennten Fristen der Medienverwaltung stehen in [P8.74](#p874--automatische-speicherbereinigung).
+
 ---
 
 ## P8.48 · Gesamtverbrauch und Speichergrenzen
@@ -723,6 +731,8 @@ In der Entwicklung bleibt die lokale Überwachung aus [P8.24](#p824--überwachun
 Für den Start konkretisiert [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) den Umfang. Extern werden die MAGICKS-Plattform, die Erreichbarkeit des Backends und eine Referenzwebsite auf dem gemeinsamen Kunden-Webserver geprüft. Für die Kundendomains sind einzelne lokale Prüfungen vorgesehen. Die externe Referenz prüft den gemeinsamen Auslieferungsweg. Sie belegt keine externe Erreichbarkeit jeder einzelnen Kundendomain.
 
 Im Master Admin unter **Systemstatus & Monitoring** die verfügbaren Ergebnisse über die Anbieterschnittstelle zusammenführen. Erreichbarkeit, Verfügbarkeit, Ausfalldauer, Verlauf, betroffene Projekte und Alarmregeln anzeigen. Bei einem Ausfall des Master Admin müssen die externen Alarme unabhängig weiterlaufen. Vor Produktionsstart Ausfall, Entwarnung und Abgleich nach Rückkehr praktisch prüfen.
+
+Zusätzlich nach [P8.69](#p869--überwachung-der-überwachung) die Lebenszeichen der internen Überwachung extern kontrollieren und intern die fälligen Website-Prüfungen abgleichen.
 
 ---
 
@@ -909,6 +919,8 @@ Als **Planwert** zunächst höchstens eine ressourcenintensive Hintergrundprüfu
 
 **Rechenbeispiel für einen Tag.** 500 Websites mit je einer Einzelprüfung alle 30 Minuten ergeben 500 × 48 = 24.000 planmäßige Einzelprüfungen. Alle 5 Minuten wären es 144.000. Die Reduktion beträgt rund 83,3 % bei der Zahl dieser Prüfungen. Externe Prüforte, Wiederholungen und Ereignisse sind darin nicht enthalten. Daraus folgt keine gleich hohe Kostensenkung oder Kapazitätszusage.
 
+Bei Lastspitzen greifen [P8.70](#p870--dynamisches-ressourcenmanagement) und [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites). Ausgebliebene planmäßige Prüfungen bleiben gemäß [P8.69](#p869--überwachung-der-überwachung) sichtbar.
+
 ---
 
 ## P8.59 · Fehlalarme und Ausfallbestätigung
@@ -1042,6 +1054,8 @@ Ergebnis umgehend prüfen. Für die Entwarnung gilt [P8.60](#p860--wiederherstel
 
 Ausgeschlossen sind automatischer VPS-Neustart, Datenbankwiederherstellung, DNS-Änderungen, zusätzliche Infrastrukturbuchungen und KI-Codeänderungen im Rahmen der Selbstheilung. Der Wiederanlauf nach [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) bleibt getrennt. Weder diese Regeln noch der spätere Assistent verändern die unabhängige Freigabeprüfung.
 
+Vor einem automatischen Dienstneustart auch das störungsübergreifende Zeitfenster nach [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen) prüfen.
+
 ---
 
 ## P8.67 · Intelligente Alarmierung und zukünftiger KI-Betriebsassistent
@@ -1065,6 +1079,208 @@ Bei bestätigtem Ausfall den Owner sofort nach [P8.50](#p850--persönliche-alarm
 **Architektur jetzt berücksichtigen.** Verwaltungsfunktionen über kontrollierte interne Schnittstellen zugänglich planen. Rechte und Freigabegrenzen zentral im Backend durchsetzen. Sämtliche Entscheidungen und Aktionen einschließlich abgelehnter Versuche, Bestätigungen und Ergebnisse nachvollziehbar protokollieren. Für KI-Aufrufe das interne AI Gateway nach [P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway) mit OpenRouter gemäß [P7A.9.19](P7A-Evaluierung.md#p7a919--ki-aufrufe-und-kontrollierte-ersatzwege) vorsehen. Mandantengrenzen, Budgets, Freigaben und der KI-Not-Aus nach [P6.15](P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf) bleiben wirksam. Kein zusätzlicher Reparaturversuch und kein eigener Kundenversand durch den Assistenten.
 
 **Beispiel für die Grenze.** Nach einem freigegebenen Dienstneustart sind mehrere Websites wieder erreichbar. Der Assistent darf nach bestätigter Entwarnung den Verlauf erklären und Speichermangel als begründete Vermutung kennzeichnen. Er darf daraus keine Befugnis ableiten, die parallele Erstellung zu drosseln oder denselben Dienst erneut automatisch zu starten.
+
+---
+
+## P8.68 · Schutz vor wiederholten automatischen Reparaturen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-68-001](../decisions/REGISTER.md#dec-p8-68-001) · **PF-P8-68** · **GEPLANT**
+
+Je Dienst ist im gleitenden Zeitfenster von zunächst **60 Minuten** höchstens ein automatischer Neustart zulässig. Zusätzlich gilt für jede Störung insgesamt höchstens ein automatischer Reparaturversuch.
+
+Das Backend prüft vor der Ausführung beide Grenzen aus diesem Abschnitt und [P8.66](#p866--kontrollierte-selbstheilung) gemeinsam, auch bei parallelen Meldungen und nach Wiederanlauf. Das Zeitfenster beginnt mit dem automatischen Neustart. Es ist im Master Admin konfigurierbar. Fällt derselbe Dienst innerhalb des Fensters erneut aus, sofort an den Owner eskalieren. Den Neustart sperren. Ein anderer, unabhängig betroffener Dienst behält sein eigenes Fenster.
+
+Die Entwarnung nach [P8.60](#p860--wiederherstellung-und-automatische-entwarnung) hebt die Dienstsperre nicht auf. Umgekehrt entsteht mit Ablauf der 60 Minuten kein neuer Versuch für eine laufende Störung. Auch ein automatisches Rollback nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) oder eine sichere Aufgabenwiederholung verbraucht den Versuch. Bei unklarem Ausgang zuerst abgleichen. Eine manuelle Maßnahme erfordert die passenden Rechte und Freigaben und setzt die Zählung nicht zurück. Weder der Assistent aus [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) noch ein Wechsel des Auslösers darf die Grenzen umgehen. Ein automatischer Neustart des gesamten VPS bleibt ausgeschlossen.
+
+---
+
+## P8.69 · Überwachung der Überwachung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-69-001](../decisions/REGISTER.md#dec-p8-69-001) · **PF-P8-69** · **GEPLANT**
+
+Die interne Überwachung sendet einem unabhängigen externen Dienst zunächst alle **60 Sekunden** ein Lebenszeichen. Nach **drei ausgebliebenen Lebenszeichen in Folge** soll der Dienst den Owner direkt alarmieren.
+
+Ein eigener Abgleich im Backend prüft, ob die geplanten Website-Prüfungen nach [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) tatsächlich ausgeführt wurden. Für jede fällige Prüfung den erwarteten mit dem tatsächlichen Lauf vergleichen. Rückstände im Master Admin anzeigen, auch wenn weiterhin Lebenszeichen ankommen. Bei einer Störung nur die freigegebenen Maßnahmen aus [P8.66](#p866--kontrollierte-selbstheilung) und [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen) zulassen. Fehlende Messwerte sind grau beziehungsweise unbekannt nach [P8.57](#p857--betriebszustände-und-teilstörungen). Für die Bestätigung eines Website-Ausfalls gilt [P8.59](#p859--fehlalarme-und-ausfallbestätigung).
+
+Im Master Admin Takt, Fehlerschwelle und Prüfregeln konfigurieren. Der unabhängige Alarmweg nach [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) muss auch ohne VPS, KI und Master Admin funktionieren. Die Kanalregeln für E-Mail und SMS gelten weiter. Bevorzugt den ohnehin geplanten externen Dienst nutzen. Unterstützung, Grenzen und Kosten bei HetrixTools oder alternativ UptimeRobot vor Produktion prüfen. Kein eigener weiterer Server und keine zusätzliche KI.
+
+---
+
+## P8.70 · Dynamisches Ressourcenmanagement
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-70-001](../decisions/REGISTER.md#dec-p8-70-001) · **PF-P8-70** · **GEPLANT**
+
+Das Backend bewertet CPU-Auslastung, freien Arbeitsspeicher und tatsächliche Antwortzeiten gemeinsam. Live-Websites haben Vorrang. Sicherheit und Überwachung bleiben aktiv.
+
+| Lastzustand | Reaktion auf dem gemeinsamen VPS |
+| --- | --- |
+| Normal | Aufträge im genehmigten Umfang regulär abarbeiten. |
+| Erhöht | Weniger dringende Hintergrundarbeiten verschieben. |
+| Hoch | Neue Website-Erstellungen in der vorhandenen Warteschlange belassen. |
+| Kritisch | Ressourcenintensive Arbeit an sicheren Punkten pausieren und den Owner alarmieren. |
+
+Sobald sich die Messwerte stabilisieren, Arbeit schrittweise wieder aufnehmen und dabei die Wirkung auf die Live-Websites beobachten. Keine doppelte Verarbeitung. Die Startwerte aus [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten) und [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) gelten weiter. Ein Entwicklungsauftrag und höchstens eine intensive Hintergrundprüfung dürfen nur bei ausreichenden gemeinsamen Ressourcen gleichzeitig laufen. Die unabhängige QA bleibt Pflicht.
+
+Die Schwellen im Master Admin konfigurierbar machen und anhand von Lasttests bestimmen. Die Steuerung läuft regelbasiert über [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf). Ein zusätzlicher KI-Dienst ist dafür entbehrlich. Über Erweiterungen entscheidet der Owner nach [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau).
+
+---
+
+## P8.71 · Schutz vor Überlastung durch einzelne Kundenwebsites
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-71-001](../decisions/REGISTER.md#dec-p8-71-001) · **PF-P8-71** · **GEPLANT**
+
+Einzelne Websites dürfen freie Kapazität gemeinsam nutzen. Gefährdet eine Lastspitze andere Projekte, begrenzt das System gezielt die aufwendigsten Anfragen der verursachenden Website.
+
+Nutzung und Antwortzeiten je Website beobachten. Wiederholte Abrufe statischer Inhalte über [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) abfangen. Bei tatsächlicher Überlastung die betroffenen Anfragen gezielt drosseln. Die übrigen Projekte sollen erreichbar bleiben. Nach Normalisierung die zeitweilige Beschränkung automatisch aufheben. Die gemeinsame Laststeuerung aus [P8.70](#p870--dynamisches-ressourcenmanagement) gilt parallel.
+
+Im Master Admin Verbrauch, Ursache, Eingriff und Dauer je Website zeigen. Grenzen zentral und je Website konfigurieren. Eine Verkehrsspitze erzeugt keine automatische Zusatzrechnung. Die Medienauslieferung aus [P8.76](#p876--auslieferung-von-bildern-und-medien) entlastet den VPS. Cloudflare for SaaS für Kundendomains bleibt eine spätere Option.
+
+---
+
+## P8.72 · Versionsbasiertes Caching und Ladegeschwindigkeit
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-72-001](../decisions/REGISTER.md#dec-p8-72-001) · **PF-P8-72** · **GEPLANT**
+
+Bilder, Schriften und technische Dateien erhalten versionsabhängige Adressen und dürfen lange zwischengespeichert werden. HTML wird beim erneuten Abruf auf Aktualität geprüft.
+
+Bei einer Änderung erhält nur die geänderte Datei eine neue Versionskennung. Unveränderte Dateien bleiben wiederverwendbar. Bei Veröffentlichung, Wechsel oder Rückkehr nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) die passende HTML-Fassung mit den zugehörigen Dateiversionen ausliefern und betroffene Cache-Einträge gezielt entfernen. Eine frühere Fassung muss die aktuellen Sperren aus [P8.79](#p879--ereignisbasierte-synchronisierung) erfüllen.
+
+Nur öffentliche, freigegebene Inhalte dürfen in öffentliche Caches gelangen. Geschützte Vorschauen, private Dateien, Anmeldedaten und Geheimnisse bleiben ausgeschlossen. Für öffentliche Medien gilt [P8.76](#p876--auslieferung-von-bildern-und-medien). Im Master Admin eine gezielte manuelle Leerung vorsehen. Eine Löschung im kontrollierten Cache kann die Entfernung bereits heruntergeladener Kopien bei Dritten nicht garantieren.
+
+---
+
+## P8.73 · Automatische Bildoptimierung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-73-001](../decisions/REGISTER.md#dec-p8-73-001) · **PF-P8-73** · **GEPLANT**
+
+Das geschützte Original bleibt erhalten. Vor Veröffentlichung erzeugt MAGICKS automatisch nur die benötigten Bildgrößen und geeignete moderne Formate wie WebP oder AVIF.
+
+Die Ausgabe auf Smartphone, Tablet und Desktop ausrichten. Bildqualität und Dateigröße abwägen, sichtbare Verluste minimieren und passende bereits erzeugte Varianten wiederverwenden. Sichtbare Hauptmotive rechtzeitig laden. Bilder außerhalb des sichtbaren Bereichs erst bei Bedarf nachladen.
+
+Die Aufbereitung folgt [P7A.9.7](P7A-Evaluierung.md#p7a97--bildproduktion-und-aufbereitung) und benötigt keine kostenpflichtige KI. Sharp bleibt ein Prüfkandidat. Im Master Admin belegten Speicher und Einsparung gegenüber dem Original getrennt ausweisen. Die Ausgabegröße allein ergibt keine Aussage über den Gesamtverbrauch einschließlich Original und Varianten. Für die spätere Bereinigung gilt [P8.74](#p874--automatische-speicherbereinigung).
+
+---
+
+## P8.74 · Automatische Speicherbereinigung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-74-001](../decisions/REGISTER.md#dec-p8-74-001) · **PF-P8-74** · **GEPLANT**
+
+Nur ungenutzte Bildvarianten ohne geschützte Verwendung kommen für die automatische Bereinigung infrage. Die im Master Admin konfigurierbare Sicherheitsfrist startet mit Wegfall der letzten solchen Verwendung und beträgt zunächst **30 Tage**.
+
+Das System prüft über [P8.82](#p882--intelligente-verwendungsverwaltung) alle aktiven Fassungen, gespeicherten Entwürfe und wiederherstellbaren Versionen. Bei [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) gelten im aktiven Abo ONE 7, BUSINESS 30 und PRO 90 Tage. Auch ein geschützter Projektstand oder eine Löschsperre muss berücksichtigt werden. Bewusst in der Kundenmediathek aufbewahrte Originale bleiben auch ohne aktuelle Einbindung erhalten.
+
+Unmittelbar vor dem Löschen erneut prüfen. Eine erneute Verwendung beendet die laufende Frist. Erst nach erneutem Wegfall aller geschützten Bezüge beginnt eine neue Frist. Die Regel gilt lokal und im Objektspeicher aus [P8.75](#p875--austauschbare-speicheranbindung). Im Master Admin Verwendungen, Belegung und freigegebenen Speicher zeigen.
+
+Der öffentliche Entzug nach [P8.79](#p879--ereignisbasierte-synchronisierung) wirkt unabhängig von der physischen Aufbewahrung. Die 90 Tage für den Projektstand nach Vertragsende, die Sicherungsfristen nach [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), Besucheranhänge nach [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads) und unterbrochene Übertragungen nach [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) haben eigene Regeln. Vorgeschriebene Löschung, Datenschutz und Aufbewahrungssperren sind gesondert nach [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und in P12 zu behandeln.
+
+---
+
+## P8.75 · Austauschbare Speicheranbindung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-75-001](../decisions/REGISTER.md#dec-p8-75-001) · **PF-P8-75** · **GEPLANT**
+
+MAGICKS nutzt eine gemeinsame, austauschbare Speicheranbindung. Entwicklung und interne Tests beginnen lokal auf **einem eigenen Hostinger-VPS**. **Zum Produktionsstart ist externer S3-kompatibler Objektspeicher für die Betriebsmedien erforderlich.**
+
+**Kursänderung gegenüber der früheren Ausbaufolge.** Die bisherige Einordnung des Objektspeichers als spätere Option in [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.26](#p826--getrennter-backup-speicher-und-restic) und [P8.29](#p829--datenverlust-und-sicherungsziele) ist damit **ERSETZT**. Der Owner beschafft den Betriebsspeicher zum Übergang in die Produktion. Die unabhängige verschlüsselte externe Sicherung mit dem geplanten Restic-Verfahren nach [P8.26](#p826--getrennter-backup-speicher-und-restic) bleibt separat erforderlich. Ein zweiter VPS ist dafür nicht eingeplant.
+
+Projekt und Dateikennung bleiben unabhängig vom Anbieter. Die vorgesehenen Bestände automatisiert übertragen und vor Umschaltung Vollständigkeit, Prüfsummen, Rechte und Zuordnung prüfen. Fehlende oder beschädigte Dateien nacharbeiten. Die bisherige Quelle bis zum erfolgreichen Abgleich schützen. Testdaten erhalten dadurch keine Produktionsfreigabe. Die Anwendungen verwenden dieselben internen Funktionen für Speicherung, Abruf und Bereinigung nach [P8.74](#p874--automatische-speicherbereinigung).
+
+Lokale Verarbeitung, begrenzte Zwischenspeicherung und Notbetrieb nach [P8.78](#p878--intelligenter-medien-notbetrieb) und [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) bleiben möglich. Der Master Admin zeigt Belegung und Kosten je Projekt sowie insgesamt. Eignung, Kosten und erfolgreiche Migration vor Betrieb prüfen. Keine automatische Erweiterung oder Buchung.
+
+---
+
+## P8.76 · Auslieferung von Bildern und Medien
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-76-001](../decisions/REGISTER.md#dec-p8-76-001) · **PF-P8-76** · **GEPLANT**
+
+Zum Produktionsstart ist **Cloudflare R2** als Objektspeicher bevorzugt. Für freigegebene öffentliche Medien ist **Cloudflare CDN Free** unter der eigenen Adresse **media.magicks.de** vorgesehen.
+
+Bilder und andere freigegebene Dateien möglichst direkt aus dem Objektspeicher über das CDN ausliefern. So muss der VPS nicht jeden Abruf verarbeiten. Stabile eigene Domain, versionierte Adressen nach [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), optimierte Bilder nach [P8.73](#p873--automatische-bildoptimierung) und zentral gesteuerte Cache-Regeln vorsehen. Der austauschbare Zugang aus [P8.75](#p875--austauschbare-speicheranbindung) bleibt bestehen. Für private Medien gilt [P8.77](#p877--mandantentrennung-im-objektspeicher).
+
+Die Planung umfasst die öffentliche Medienauslieferung. Cloudflare for SaaS für sämtliche Kundendomains und ein Wechsel des Website-Hostings bleiben spätere Optionen. Den bestehenden Agenturauftritt, DNS und Mailbetrieb von magicks.de schützen. Keine Änderung durch diese Dokumentation.
+
+Vor Freigabe den gewählten Tarif, Nutzungsbedingungen, Datenregion und EU-Anforderungen, HTTPS, DNS-Zuständigkeit, Kosten für Speicherung, Anfragen und Übertragung sowie die Messbarkeit pro Website prüfen. Verbrauch und Kosten im Master Admin nachvollziehbar darstellen. „Free“ bezeichnet den geplanten CDN-Tarif. Eine kostenlose Gesamtlösung oder garantierte Eignung ist damit nicht zugesagt.
+
+---
+
+## P8.77 · Mandantentrennung im Objektspeicher
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-77-001](../decisions/REGISTER.md#dec-p8-77-001) · **PF-P8-77** · **GEPLANT**
+
+Freigegebene Ausgaben liegen im gemeinsamen öffentlichen Bereich mit eindeutiger Projekt- und Versionszuordnung. Jedes Projekt hat einen getrennten privaten Bereich für Originale, Logoquellen und Entwürfe.
+
+Die öffentliche Fassung eines Logos wird gesondert freigegeben. Ihre Quelle bleibt privat. Auch ein bekannter Dateiname oder eine fremde Projektkennung darf keinen Zugriff auf geschützte Inhalte ermöglichen. Für die privaten Bereiche gibt es keinen öffentlichen CDN-Zugriff. Das Backend prüft Mandant, Projekt, Rolle und erlaubte Aktion bei jedem geschützten Zugriff gemäß [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer) und [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten).
+
+Bereiche, Zuordnungen und Bereinigung automatisch mit dem Projekt verwalten. Nutzung und Kosten pro Projekt erfassen. Bei Löschung und Wiederherstellung fremde Projekte unangetastet lassen. Konkrete Umsetzung der Trennung, Anzahl der Speicherbereiche, Anbietergrenzen und Verwaltungsaufwand vor Freigabe prüfen.
+
+---
+
+## P8.78 · Intelligenter Medien-Notbetrieb
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-78-001](../decisions/REGISTER.md#dec-p8-78-001) · **PF-P8-78** · **GEPLANT**
+
+Bei Ausfall des CDN oder des Objektspeichers soll MAGICKS automatisch auf begrenzte lokale Notfallkopien wichtiger freigegebener Medien zurückgreifen.
+
+Für Logos, zentrale Titelbilder und wesentliche Gestaltungselemente die passenden Ausgaben der freigegebenen Fassung auf dem VPS bereithalten. Fehlt eine passende Datei, einen geeigneten Platzhalter anzeigen. Private Originale und ausstehende Uploads aus [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) sind für diesen Weg ausgeschlossen. Qualität und Stand der Kopien richten sich nach [P8.79](#p879--ereignisbasierte-synchronisierung).
+
+Störungen der Medienauslieferung automatisch erkennen. Den Ersatzweg so planen, dass er bei erreichbarer Website ohne den ausgefallenen Medienhost, dessen DNS-Auflösung oder eine dort ausgeführte Weiterleitung funktioniert. Die tatsächliche Unabhängigkeit vor Produktion nachweisen. Nach bestätigter Erholung automatisch auf die reguläre Auslieferung zurückkehren.
+
+Im Master Admin das Speicherbudget konfigurieren und die Belegung sowie den Betriebszustand anzeigen. [P8.70](#p870--dynamisches-ressourcenmanagement) und [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) schützen den VPS auch bei zusätzlicher Last. Kein weiterer Anbieter für diesen Zweck. Der Ersatzweg setzt einen erreichbaren VPS voraus und übernimmt keine Sicherungsfunktion nach [P8.26](#p826--getrennter-backup-speicher-und-restic).
+
+---
+
+## P8.79 · Ereignisbasierte Synchronisierung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-79-001](../decisions/REGISTER.md#dec-p8-79-001) · **PF-P8-79** · **GEPLANT**
+
+Änderungen lösen die Synchronisierung der Medien aus. Nur neue oder geänderte Dateien übertragen. Vor Veröffentlichung müssen die benötigten Notfallkopien der neuen Fassung vorbereitet und per Prüfsumme kontrolliert sein.
+
+1. Geänderte Fassungen getrennt vorbereiten. Unveränderte gültige Dateien weiterverwenden. Vor dem Umschalten die Dateizuordnung und Prüfsummen für die neue Fassung abgleichen.
+2. Bis zur Freigabe bleiben die bisherige Website und ihre gültigen Notfallkopien zusammen aktiv. Ein unvollständiger Abgleich verhindert die Umschaltung. Die Freigabe nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) und die unabhängige Wiederherstellbarkeit nach [P8.29](#p829--datenverlust-und-sicherungsziele) bleiben erforderlich.
+3. Entfällt die öffentliche Freigabe, den Zugriff auf die betroffene Ausgabe am Ursprung, im CDN und auf dem Ersatzweg entziehen. Alte Cache-Einträge gezielt entfernen. Weiterhin gültige Verwendungen nach [P8.82](#p882--intelligente-verwendungsverwaltung) schützen. Bei Sperre oder Löschung darf auch ein Rollback oder ein verspäteter Auftrag das Medium nicht wieder öffentlich machen. Bei Bedarf die betroffene Wiederveröffentlichung anhalten.
+
+Ein automatischer Abgleich prüft zusätzlich zunächst **täglich** auf fehlende, abweichende oder unzulässige Kopien. Intervall und Fehler im Master Admin sichtbar machen, das Intervall dort konfigurierbar halten. Für die Steuerung [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) nutzen. Kein zusätzlicher Server und keine zusätzliche KI. Öffentliche Sperren greifen unabhängig von den Aufbewahrungsregeln nach [P8.74](#p874--automatische-speicherbereinigung).
+
+---
+
+## P8.80 · Kontrollierte Zwischenspeicherung bei Ausfall des Objektspeichers
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-80-001](../decisions/REGISTER.md#dec-p8-80-001) · **PF-P8-80** · **GEPLANT**
+
+Bei Ausfall des Objektspeichers darf das Kundenportal vollständig empfangene Dateien vorübergehend verschlüsselt auf dem VPS halten. Es zeigt **„Dateien empfangen – endgültige Speicherung ausstehend“**.
+
+Vor und während der Annahme die verfügbare Kapazität einschließlich Systemreserven prüfen. Der Master Admin kann Grenzen je Kunde und insgesamt einstellen und sieht Rückstände und Fehler. Bei ausgeschöpfter Grenze weitere betroffene Uploads stoppen, bei kritischer Gesamtbelegung alle neuen Uploads stoppen. Bereits empfangene Daten schützen. Solange nur die lokale Kopie vorliegt, kann ein Verlust des VPS auch diese Daten treffen.
+
+Nach Rückkehr des Objektspeichers offene Dateien automatisch übertragen. Bei unklarem Ausgang vorher den Zielstand abgleichen. Duplikate im jeweiligen Projekt vermeiden. Für die endgültige Bestätigung müssen **beide** Voraussetzungen erfüllt sein.
+
+1. Die Datei liegt vollständig und mit geprüfter Integrität und Projektzuordnung im vorgesehenen Objektspeicher.
+2. Die Datei und die für die Wiederherstellung benötigten Metadaten sind zusätzlich unabhängig extern gesichert. Integrität, Vollständigkeit und Zuordnung sind nach [P8.26](#p826--getrennter-backup-speicher-und-restic) und [P8.29](#p829--datenverlust-und-sicherungsziele) geprüft.
+
+Erst danach den Abschluss bestätigen und die temporäre Kopie löschen. Solange ein Nachweis fehlt, die Datei als ausstehend führen und die Veröffentlichung damit zurückstellen. Bei Ausfall des Sicherungsziels bleiben [P8.30](#p830--ausfall-des-externen-sicherungsziels) bis [P8.33](#p833--rückkehr-in-den-normalbetrieb) wirksam, auch wenn der Objektspeicher erreichbar ist. Die Bereinigung unvollständiger Übertragungen aus [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) darf vollständig empfangene, wartende Dateien nicht erfassen.
+
+---
+
+## P8.81 · Intelligente Wiederaufnahme von Uploads
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-81-001](../decisions/REGISTER.md#dec-p8-81-001) · **PF-P8-81** · **GEPLANT**
+
+Bei unterbrochenen Uploads im Kundenportal bleiben erfolgreich übertragene Dateien erhalten. Sobald die Verbindung zurückkehrt, setzt MAGICKS die Übertragung nach Möglichkeit automatisch an der fehlenden Stelle fort.
+
+Große Dateien in Teilen übertragen. Bereits empfangene Teile und Dateien anhand von Kennungen und Prüfsummen abgleichen. Nur fehlende oder fehlgeschlagene Teile erneut übertragen. Wiederverwendung und Duplikatprüfung sind auf das berechtigte Projekt begrenzt. Bei erforderlicher erneuter Dateiauswahl den Kunden gezielt zur betroffenen Datei führen. Fortschritt je Datei und für den gesamten Auftrag zeigen. Den Stand der endgültigen Sicherung nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) getrennt ausweisen.
+
+Bei 38 erfolgreich übertragenen von 50 Dateien bleiben 12 zu vervollständigen. Die ersten 38 müssen nicht erneut hochgeladen werden. Unvollständige Übertragungen nach zunächst **24 Stunden Inaktivität** automatisch bereinigen. Den Wert im Master Admin konfigurierbar machen und unmittelbar vor Bereinigung den aktuellen Zustand prüfen. Vollständig empfangene Dateien mit ausstehender Speicherung oder Sicherung bleiben geschützt. Für ungesendete Besucherformulare gilt weiterhin [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads) mit zunächst 60 Minuten Inaktivität.
+
+---
+
+## P8.82 · Intelligente Verwendungsverwaltung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-82-001](../decisions/REGISTER.md#dec-p8-82-001) · **PF-P8-82** · **GEPLANT**
+
+Jede Datei erhält eine eindeutige Kennung. MAGICKS führt ihre Verwendungen je Projekt, Seite, Entwurf und Version. Vor Löschen oder Ersetzen sieht der Kunde die betroffenen Seiten und wählt eine einzelne oder alle betroffenen Verwendungen.
+
+Das Portal zeigt die konkrete Wirkung der Auswahl und warnt vor entstehenden Lücken. Bei einer Einzeländerung bleiben die übrigen Verwendungen derselben Datei erhalten. Bei einer Änderung an allen gewählten Stellen dürfen geschützte historische Fassungen nicht nachträglich überschrieben werden. MIA darf beim Auffinden und Auswählen unterstützen. Die Entscheidung und die bestehenden Berechtigungen bleiben beim befugten Nutzer.
+
+Die Änderung in der Vorschau zeigen und gemäß [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) und [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) prüfen und freigeben. Bis zur Veröffentlichung bleibt die bisherige freigegebene Fassung wirksam, soweit keine Sperre greift. Verwendungen entfernen, öffentliche Freigabe entziehen und physisch löschen sind getrennte Schritte. [P8.74](#p874--automatische-speicherbereinigung) schützt weiter benötigte Dateien. [P8.79](#p879--ereignisbasierte-synchronisierung) verhindert die erneute Auslieferung gesperrter oder gelöschter Medien. Für dringende verpflichtende Löschungen gilt ein gesonderter, in P12 zu konkretisierender Ablauf.
 
 ---
 
@@ -1141,3 +1357,18 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.65 | [DEC-P8-65-001](../decisions/REGISTER.md#dec-p8-65-001) | **PF-P8-65** | **GEPLANT** | [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.63](#p863--wiederkehrende-kurzstörungen), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Nach Ablauf von sieben Tagen bleiben die vorgesehenen Zusammenfassungen mit Messlücken erhalten. Nach 14 Tagen nur abgelaufene Monitoring-Fehlerprotokolle bereinigen. Allgemeine und sicherheitsbezogene Protokolle behalten ihre eigenen Fristen. Tageswerte nach 365 Tagen und Monatswerte sowie Störungshistorie nach drei Jahren gesondert prüfen. |
 | P8.66 | [DEC-P8-66-001](../decisions/REGISTER.md#dec-p8-66-001) | **PF-P8-66** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.60](#p860--wiederherstellung-und-automatische-entwarnung), [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent), [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf), [P6.12](P6-KI-Rollen.md#p612--fehler-und-wiederaufnahme) | Zwei gleichzeitige Signale zur selben Störung erlauben zusammen höchstens einen Versuch. Nach erfolglosem Neustart sofort eskalieren. Nach automatischem Rollback keine zweite Reparatur. Bei fehlender Vorgängerversion stoppen. Eine unklare kostenpflichtige Aufgabe nie blind wiederholen. |
 | P8.67 | [DEC-P8-67-001](../decisions/REGISTER.md#dec-p8-67-001) | **PF-P8-67** | **GEPLANT** | [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.66](#p866--kontrollierte-selbstheilung), [P0B.7](../foundation/GRUNDLAGEN.md#p0b7--ki-governance), [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P6.15](P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf), [P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway), [Masterplan](../MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Bei ausgeschalteter KI und ausgefallenem VPS erreicht der unabhängige Direktalarm den Owner. Im späteren Assistentenfall bleibt Beraten ohne Ausführung, Unterstützen wartet auf menschliche Bestätigung und Autonom bleibt auf A3 begrenzt. A4 und ein bereits verbrauchter automatischer Reparaturversuch sperren eine autonome Ausführung. Ablehnung protokollieren. |
+| P8.68 | [DEC-P8-68-001](../decisions/REGISTER.md#dec-p8-68-001) | **PF-P8-68** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.60](#p860--wiederherstellung-und-automatische-entwarnung), [P8.66](#p866--kontrollierte-selbstheilung), [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) | Um 10:00 Uhr startet Dienst A automatisch neu. Nach zwei erfolgreichen Prüfungen fällt A um 10:10 Uhr erneut aus. Sofort eskalieren, kein zweiter Neustart. Für Dienst B mit unabhängiger Störung separat prüfen. Auch nach 60 Minuten bleibt der Versuch der ersten Störung verbraucht. |
+| P8.69 | [DEC-P8-69-001](../decisions/REGISTER.md#dec-p8-69-001) | **PF-P8-69** | **GEPLANT** | [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.57](#p857--betriebszustände-und-teilstörungen), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen), [P8.66](#p866--kontrollierte-selbstheilung), [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent), [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen) | Bei laufendem Lebenszeichen bleibt ein fälliger Website-Test aus. Im Master Admin erscheint die Lücke. Anschließend VPS und KI als ausgefallen annehmen. Nach dem dritten fehlenden Signal alarmiert der externe Dienst den Owner. Kein unbelegter Kundenausfall. |
+| P8.70 | [DEC-P8-70-001](../decisions/REGISTER.md#dec-p8-70-001) | **PF-P8-70** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen), [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites), [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) | Bei knappen RAM-Reserven und steigenden Antwortzeiten neue Erstellungen warten lassen. Bei kritischer Last sicher pausieren und warnen. Nach Stabilisierung schrittweise fortfahren. Kein Überspringen der QA, kein Doppellauf, keine Bestellung. |
+| P8.71 | [DEC-P8-71-001](../decisions/REGISTER.md#dec-p8-71-001) | **PF-P8-71** | **GEPLANT** | [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.70](#p870--dynamisches-ressourcenmanagement), [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), [P8.76](#p876--auslieferung-von-bildern-und-medien) | Projekt A hat eine Verkehrsspitze. Solange Reserven reichen, greift keine Drosselung aufgrund dieser Spitze. Bei Überlast gezielt teure Anfragen von A begrenzen. B bleibt erreichbar. Nach Erholung entfällt der Eingriff ohne Zusatzrechnung. |
+| P8.72 | [DEC-P8-72-001](../decisions/REGISTER.md#dec-p8-72-001) | **PF-P8-72** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.76](#p876--auslieferung-von-bildern-und-medien), [P8.79](#p879--ereignisbasierte-synchronisierung) | Nur das Titelbild ändern. Beim nächsten Aufruf verweist das geprüfte HTML auf die neue Bildversion. Die Schrift bleibt wiederverwendbar. Eine Rückkehr darf kein gesperrtes Bild freigeben. Private Vorschauen bleiben aus dem öffentlichen Cache. |
+| P8.73 | [DEC-P8-73-001](../decisions/REGISTER.md#dec-p8-73-001) | **PF-P8-73** | **GEPLANT** | [P7A.9.7](P7A-Evaluierung.md#p7a97--bildproduktion-und-aufbereitung), [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), [P8.74](#p874--automatische-speicherbereinigung), [P8.77](#p877--mandantentrennung-im-objektspeicher) | Ein Foto auf zwei Seiten in gleicher Größe verwenden. Die passende Variante nur einmal erzeugen, am Smartphone die kleine Fassung nutzen und ein Bild unterhalb des sichtbaren Bereichs später laden. Das Original bleibt privat. |
+| P8.74 | [DEC-P8-74-001](../decisions/REGISTER.md#dec-p8-74-001) | **PF-P8-74** | **GEPLANT** | [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P8.75](#p875--austauschbare-speicheranbindung), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads), [P8.82](#p882--intelligente-verwendungsverwaltung) | Ein Bild entfällt live, bleibt aber in einem geschützten PRO-Stand und einem Entwurf. Die 30 Tage beginnen erst nach Wegfall beider Bezüge. Neue Nutzung am 29. Tag verhindert die Löschung. Ein aufbewahrtes Original bleibt erhalten. |
+| P8.75 | [DEC-P8-75-001](../decisions/REGISTER.md#dec-p8-75-001) | **PF-P8-75** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.74](#p874--automatische-speicherbereinigung), [P8.76](#p876--auslieferung-von-bildern-und-medien), [P8.77](#p877--mandantentrennung-im-objektspeicher) | Mit lokalen Testdaten beginnen. Beim geplanten Umzug fehlt eine Datei, eine zweite hat eine falsche Prüfsumme. Die bisherige Quelle bleibt nutzbar. Erst nach vollständigem Abgleich umschalten. Unabhängige Wiederherstellung gesondert nachweisen. |
+| P8.76 | [DEC-P8-76-001](../decisions/REGISTER.md#dec-p8-76-001) | **PF-P8-76** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.23](#p823--automatisches-https-und-zertifikatsverwaltung), [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), [P8.73](#p873--automatische-bildoptimierung), [P8.75](#p875--austauschbare-speicheranbindung), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.78](#p878--intelligenter-medien-notbetrieb) | Ein freigegebenes Titelbild über media.magicks.de abrufen. Den regulären Datenweg ohne VPS sowie die Zuordnung zum Projekt prüfen. Private Originale bleiben unzugänglich. Kundendomains und Agenturauftritt bleiben unverändert. |
+| P8.77 | [DEC-P8-77-001](../decisions/REGISTER.md#dec-p8-77-001) | **PF-P8-77** | **GEPLANT** | [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer), [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.74](#p874--automatische-speicherbereinigung), [P8.75](#p875--austauschbare-speicheranbindung), [P8.76](#p876--auslieferung-von-bildern-und-medien) | Zwei Projekte speichern logo.png. Öffentlich erreichbar ist nur die jeweils freigegebene Variante. Ein Nutzer von A darf das Original von B weder lesen noch ersetzen oder löschen. Die Bereinigung in A verändert B nicht. |
+| P8.78 | [DEC-P8-78-001](../decisions/REGISTER.md#dec-p8-78-001) | **PF-P8-78** | **GEPLANT** | [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.70](#p870--dynamisches-ressourcenmanagement), [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites), [P8.76](#p876--auslieferung-von-bildern-und-medien), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.79](#p879--ereignisbasierte-synchronisierung) | Den Medienhost samt DNS und Weiterleitung als unerreichbar annehmen. Auf der erreichbaren Website erscheinen das lokale freigegebene Logo und für ein fehlendes Bild ein Platzhalter. Bei bestätigter Rückkehr wieder regulär ausliefern. |
+| P8.79 | [DEC-P8-79-001](../decisions/REGISTER.md#dec-p8-79-001) | **PF-P8-79** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.72](#p872--versionsbasiertes-caching-und-ladegeschwindigkeit), [P8.74](#p874--automatische-speicherbereinigung), [P8.78](#p878--intelligenter-medien-notbetrieb), [P8.82](#p882--intelligente-verwendungsverwaltung), [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) | Eine falsche Prüfsumme verhindert den Versionswechsel. Nach Korrektur nur das neue Bild übertragen. Eine spätere Sperre gilt auch bei Rollback, verzögertem Auftrag und lokalem Notbetrieb. Eine zusätzliche Abweichung erscheint beim Tagesabgleich. |
+| P8.80 | [DEC-P8-80-001](../decisions/REGISTER.md#dec-p8-80-001) | **PF-P8-80** | **GEPLANT** | [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.32](#p832--funktionen-im-kritischen-notbetrieb), [P8.33](#p833--rückkehr-in-den-normalbetrieb), [P8.75](#p875--austauschbare-speicheranbindung), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) | R2 fällt aus. Empfang anzeigen und verschlüsselt puffern. Nach Rückkehr ist R2 vollständig, aber die externe Sicherung der Zuordnung fehlt noch. Auch nach 24 Stunden keine Bestätigung, Freigabe oder Bereinigung. Nach geprüftem Abschluss genau einmal bestätigen und den Puffer entfernen. |
+| P8.81 | [DEC-P8-81-001](../decisions/REGISTER.md#dec-p8-81-001) | **PF-P8-81** | **GEPLANT** | [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) | Die Verbindung bricht nach 38 von 50 Dateien ab. Nur die fehlenden Teile der übrigen 12 fortsetzen. Eine aktive Fortsetzung verhindert die Bereinigung. Nach 24 Stunden Inaktivität unvollständige Reste entfernen. Das andere Projekt und vollständig wartende Dateien bleiben unberührt. |
+| P8.82 | [DEC-P8-82-001](../decisions/REGISTER.md#dec-p8-82-001) | **PF-P8-82** | **GEPLANT** | [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.74](#p874--automatische-speicherbereinigung), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.79](#p879--ereignisbasierte-synchronisierung) | Ein Bild erscheint auf drei Seiten. Nur eine Verwendung ersetzen. Die Vorschau zeigt zwei unveränderte Seiten. Bei Entfernung aller Verwendungen vor Lücken warnen. Nach Sperre darf auch eine Wiederherstellung das alte Bild nicht freigeben. |
