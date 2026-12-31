@@ -147,6 +147,8 @@ Interessenten, Vertragskunden, Website-Inhalte und Besucherdaten **getrennt** be
 
 **BESCHLOSSEN — Kontaktformulare:** Weiterleitung **inklusive** an den Kunden; nur zustellungsbedingte Zwischenspeicherung; **kein** dauerhaftes Nachrichtenarchiv im Grundangebot; **keine** automatische KI-Auswertung. Sensible Anfragen gesondert prüfen. Optionales Portalpostfach später vom Geschäfts-Mailprodukt **P8B** unterscheiden. Rechtstexte: **P12B**.
 
+Die Regeln für Formulare auf Kundenwebsites stehen in [P8.35](../concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). Die Zwischenspeicherung dient der Zustellung und bei aktivierten Anhängen dem befristeten Abruf. Technische Statusangaben enthalten keinen Nachrichtentext. Die optionale Unterstützung durch MIA betrifft ausschließlich die Erstellung der Bestätigungsvorlage. Den Versand von Plattformmails in P9 und das Kundenpostfach in P8B gesondert behandeln.
+
 ---
 
 ## P0B.4 · Zugriffsschutz
@@ -235,7 +237,8 @@ Plattformbetrieb, Vertragsbeziehung und Kundenwebsite **getrennt**. Vorgesehene 
 | Pausierte Projekte | Pausendauer |
 | Projektstand nach Vertragsende | 90 Tage |
 | Aktive Versionshistorie | 7 / 30 / 90 Tage (ONE/BUSINESS/PRO) |
-| Formulardaten | nur zustellungsbedingt |
+| Nachrichtentext im Kundenkontaktformular | Nur zustellungsbedingt. Ab Eingang höchstens 72 Stunden als Startwert. Bei bestätigter Übergabe für das Unternehmen sofort automatisch löschen ([P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes)). |
+| Temporäre Anhänge von Websitebesuchern | Startwert sieben Tage ab bestätigter Übergabe für das Unternehmen zuzüglich der vorherigen Wartezeit. Früher löschbar. Bei endgültigem Fehlschlag ohne Übergabe spätestens 72 Stunden nach Eingang löschen ([P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge)). |
 | Technische Fehlerprotokolle | 30 Tage |
 | Sicherheitsprotokolle | 90 Tage |
 | Rechnungen | nach anwendbarer Frist |
@@ -305,9 +308,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 30.12.2026** · `MAGICKS_P8_28_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 31.12.2026** · `MAGICKS_P8_43_CHECKPOINT` · **Zur Owner-Prüfung**
 
-Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (Vorgänger PR #15) und [P8.1–P8.28](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus; [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von P8.29, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.43](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.29–P8.43 ergänzen den Stand aus PR #16. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus; [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von P8.44, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 

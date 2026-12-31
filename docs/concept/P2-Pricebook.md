@@ -30,6 +30,10 @@
 | Inhaltsseiten | 1 | 5 | 15 |
 | Sprachen | 1 | 2 | 5 |
 | Kontaktformulare | 1 | 3 | 10 |
+| Anhänge je Besucheranfrage | 3 | 5 | 10 |
+| Alle Anhänge einer Anfrage zusammen | 10 MB | 25 MB | 50 MB |
+| Sicherheitsprüfung und geschützte Downloadlinks | inklusive | inklusive | inklusive |
+| Aufpreis für die enthaltene Anhangsfunktion | 0 € | 0 € | 0 € |
 | Bilder insgesamt | 20 | 100 | 500 |
 | Katalogeinträge | – | 50 | 500 |
 | Katalogkategorien | – | 5 | 30 |
@@ -39,6 +43,8 @@
 | Versionshistorie im aktiven Abo | 7 Tage | 30 Tage | 90 Tage |
 
 \* *Interpretation: siehe [DEC-P4-10-001](../decisions/REGISTER.md#dec-p4-10-001)*
+
+**Formulare auf Kundenwebsites.** Die Weiterleitung an verifizierte Empfänger, der optionale Ersatzweg und der Spam-Schutz sind in allen drei Mietpaketen enthalten. Bestätigungsmail an Besucher und Anhänge sind je Formular optional, standardmäßig ausgeschaltet und ohne Aufpreis. Bei Anhängen gelten Dateianzahl und Gesamtgröße gleichzeitig. Die konfigurierbaren Grenzen gelten je Anfrage und sind unabhängig vom Bilderkontingent. Der Preisvorschlag für ein weiteres Formular in [P2.5](#p25--zusatzleistungen) bleibt davon unberührt. Zustellung, Schutz und Fristen nach [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge).
 
 **BESCHLOSSEN:** Impressum und Datenschutz **zusätzlich** zu Inhaltsseitenlimit. Galerien, WhatsApp, Karten, Social-Links, externe Terminbuchung für alle Pakete. Keine MAGICKS-Werbung auf Kundenwebsites.
 
@@ -245,6 +251,8 @@ Die Deckungsrechnung aus [P8.11](P8-Hosting-und-Domains.md#p811--monatliche-webs
 ## P2.11 · Master Admin und Pricebook
 
 **BESCHLOSSEN:** Der Master Admin verwaltet Produkte, Pakete, Preise, **Leistungsberechtigungen**, Add-ons, Rabatte, Verträge, Abrechnung, KI-Budgets, Wachstumsziele, Empfehlungen, Rentabilität und **Änderungshistorie**. Kommerzielle Grenzen müssen **ohne Codeänderung** bearbeitbar sein. Die Einstellungen umfassen das Jahresbudget nach [P8.8](P8-Hosting-und-Domains.md#p88--inklusivdomain-und-dynamische-preisgrenzen), die Standardliste nach [P8.9](P8-Hosting-und-Domains.md#p89--feste-standardendungen-zum-start), den Aufschlag nach [P8.10](P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) und die [Startpreise in P2.5](#p25--zusatzleistungen). Die Anbietersteuerung erfolgt im **Domain-Gateway** nach [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten--domain-gateway).
+
+Die Paketgrenzen für Anhänge aus [P8.42](P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) sind über das Pricebook erweiterbar. Für Erweiterungen sind keine Preise beschlossen. Im Master Admin die Kosten für Versand, Prüfung, Speicherung und Übertragung getrennt von geschätzten Einsparungen nach [P8.38](P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) ausweisen.
 
 ### Vertragsversionierung und Bestandskundenschutz
 

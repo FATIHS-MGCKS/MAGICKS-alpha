@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.28 dokumentiert · Entscheidungs-Snapshot **2026-12-30** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.43 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 28 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS-VPS, Domain-Gateway (INWX und Openprovider), Veröffentlichung und Versionen, Preis- und Vertragslogik für Domains, Monitoring, Backups und Wiederanlauf. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 43 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS-VPS, Domain-Gateway (INWX und Openprovider), Veröffentlichung und Versionen, Preis- und Vertragslogik für Domains, Monitoring, Backups, Wiederanlauf, Notbetrieb und Kontaktformulare. P8.29–P8.43 ergänzen PR #16. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](../decisions/REGISTER.md#dec-p8-28-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-43-001](../decisions/REGISTER.md#dec-p8-43-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -15,7 +15,7 @@ Die 28 bestätigten Planungspunkte beschreiben Hosting auf einem eigenen MAGICKS
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) · **PF-P8-01** · **GEPLANT**
 
-Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-VPS**. Richtgröße KVM 4 mit vier virtuellen CPUs, 16 GB RAM und 200 GB Speicher als Planwert. Der vorhandene gleichnamige SYNQDRIVE-Server bleibt ausgeschlossen, siehe DEC-P0-001. Plattform, Backend, eigene PostgreSQL-Datenbank, Kundenwebsites und isolierte KI-Erstellung sollen anfangs auf diesem einen neuen System laufen. Supabase bleibt eine spätere Option. Cloudflare ist keine Startvoraussetzung. Unabhängige externe Sicherungen ab Beginn nach P8.25–28 einplanen.
+Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-VPS**. Richtgröße KVM 4 mit vier virtuellen CPUs, 16 GB RAM und 200 GB Speicher als Planwert. Der vorhandene gleichnamige SYNQDRIVE-Server bleibt ausgeschlossen, siehe DEC-P0-001. Plattform, Backend, eigene PostgreSQL-Datenbank, Kundenwebsites und isolierte KI-Erstellung sollen anfangs auf diesem einen neuen System laufen. Supabase bleibt eine spätere Option. Cloudflare ist keine Startvoraussetzung. Für interne Tests wird die Sicherung auf dem eigenen VPS simuliert. Unmittelbar vor Produktion die unabhängige externe Sicherung einrichten und den Wiederanlauf prüfen. Siehe [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.29](#p829--datenverlust-und-sicherungsziele).
 
 Der Ausbau richtet sich nach dem nachgewiesenen Bedarf. Zunächst kann Cloudflare Free für eigene Dienste geprüft werden. Cloudflare for SaaS kann später Kundendomains vor den weiterhin bei Hostinger liegenden Ursprung schalten. Der eigentliche Hostingwechsel ist eine gesonderte spätere Entscheidung. Weitere Ausbaustufen sind ein separater Entwicklungs- und Test-VPS, S3-kompatibler Objektspeicher, schrittweise Auslagerung einzelner Kundenwebsites zu Cloudflare, ein eigener PostgreSQL-VPS und schließlich Redundanz. Workers for Platforms bleibt eine spätere Option für besondere Funktionen. Keine feste Migrationspflicht. Hardware, Kosten, Standort, Last und Sicherheitsnachweise vor dem Betrieb prüfen.
 
@@ -320,7 +320,7 @@ Im Master Admin die Seite **Systemstatus & Monitoring** vorsehen. Gesamtzustand,
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-25-001](../decisions/REGISTER.md#dec-p8-25-001) · **PF-P8-25** · **GEPLANT**
 
-Für Datenbanken, Websites, Medien, Kundendateien und Systemkonfigurationen sind automatisierte, verschlüsselte Sicherungen außerhalb des produktiven VPS vorgesehen. Hinzu kommt eine regelmäßige Gesamtsicherung. Für die Datenbank gilt der **stündliche Startwert** aus [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle). Ein zweiter täglicher Datenbanksicherungslauf ist dafür nicht vorgeschrieben. Einzelprojekte müssen gezielt wiederherstellbar sein, ohne andere Mandanten oder aktuelle operative Zustände unkontrolliert zurückzusetzen.
+Für Datenbanken, Websites, Medien, Kundendateien und Systemkonfigurationen sind automatisierte, verschlüsselte Sicherungen außerhalb des produktiven VPS vorgesehen. Hinzu kommt eine regelmäßige Gesamtsicherung. Für die Datenbank gilt der **stündliche Startwert** aus [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle). Hinzu kommt die fortlaufende externe Archivierung nach [P8.29](#p829--datenverlust-und-sicherungsziele). Ein zweiter täglicher Datenbanksicherungslauf ist dafür nicht vorgeschrieben. Einzelprojekte müssen gezielt wiederherstellbar sein, ohne andere Mandanten oder aktuelle operative Zustände unkontrolliert zurückzusetzen.
 
 Master Admin → **Backups & Wiederherstellung** mit letzter erfolgreicher Sicherung, Umfang, Speicherverbrauch, Kosten, Verlauf, Fehlern, manuell auslösbarer Sicherung und kontrollierter Wiederherstellung. Zielprojekt, Stand, Folgen, Rechte, Freigabe und Ergebnis nachvollziehbar machen. Verfügbarkeit der Notfallanleitung, des Backup-Zugangs und der nötigen Schlüssel unabhängig vom ausgefallenen Server einplanen. Keine Schlüssel in Doku, Agentenkontext oder Logs.
 
@@ -330,7 +330,7 @@ Master Admin → **Backups & Wiederherstellung** mit letzter erfolgreicher Siche
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-26-001](../decisions/REGISTER.md#dec-p8-26-001) · **PF-P8-26** · **GEPLANT**
 
-Vorgesehen sind ein dedizierter MAGICKS-VPS bei Hostinger, die verfügbaren Hostinger-Sicherungen als zusätzliche Ebene sowie **Hetzner Storage Box BX11** mit geplantem Standort Deutschland und **Restic** für externe verschlüsselte Sicherungen. Übertragung geänderter Datenbestandteile, Integritätsprüfung und selektive Wiederherstellung einplanen. Zugriff auf Wiederherstellung und Löschung absichern. Snapshots eines Speichers sind keine zusätzliche unabhängige Kopie. Weder ein Kauf noch die Eignung einer konkreten Konfiguration ist bereits nachgewiesen.
+Für den Produktivbetrieb vorgesehen sind ein dedizierter MAGICKS-VPS bei Hostinger, die verfügbaren Hostinger-Sicherungen als zusätzliche Ebene sowie **Hetzner Storage Box BX11** mit geplantem Standort Deutschland und **Restic** für externe verschlüsselte Sicherungen. Übertragung geänderter Datenbestandteile, Integritätsprüfung und selektive Wiederherstellung einplanen. Zugriff auf Wiederherstellung und Löschung absichern. Snapshots eines Speichers sind keine zusätzliche unabhängige Kopie. Weder ein Kauf noch die Eignung einer konkreten Konfiguration ist bereits nachgewiesen.
 
 **PLANWERT zum 30.12.2026** für die zusätzliche Box mit 1 TB sind 3,20 € netto monatlich bzw. 38,40 € netto jährlich. Keine Gesamtkosten des Betriebs. Preis, Verfügbarkeit, Bedingungen, Löschschutz und ausreichende Kapazität vor Beschaffung prüfen. Speicherentwicklung messen. Bei Bedarf Ausbau nach P7A.11.4. Prometheus und Grafana für Backup-Status und Fehler vorsehen. Der eventuelle spätere S3-kompatible Objektspeicher für den Betrieb ist eine gesonderte Entscheidung.
 
@@ -344,9 +344,9 @@ Alle folgenden Werte sind bestätigte **Startwerte**. Intervalle, Aufbewahrung u
 
 | Sicherungsgegenstand | Startintervall |
 | --- | --- |
-| Datenbank | stündlich |
-| Kundenwebsites | nach erfolgreicher Veröffentlichung oder Änderung |
-| Bilder und Kundendateien | täglich |
+| Datenbank | stündlich, ergänzt um fortlaufende externe Archivierung nach [P8.29](#p829--datenverlust-und-sicherungsziele) |
+| Kundenwebsites | nach erfolgreicher Veröffentlichung oder Änderung, vor der Freigabe den extern gesicherten Stand nach [P8.29](#p829--datenverlust-und-sicherungsziele) prüfen |
+| Bilder und Kundendateien | täglich, zusätzlich sofort für die bestätigten Projektstände nach [P8.29](#p829--datenverlust-und-sicherungsziele) |
 | Systemkonfigurationen | täglich und vor kritischen Änderungen |
 | Gesamtsystem | wöchentlich |
 
@@ -357,7 +357,7 @@ Alle folgenden Werte sind bestätigte **Startwerte**. Intervalle, Aufbewahrung u
 | Wöchentliche Stände | 4 Wochen |
 | Monatliche Stände | 3 Monate |
 
-Automatische Integritätsprüfungen, Warnungen bei fehlgeschlagenen Sicherungen, Schutz vor versehentlicher und unbefugter Löschung, Speicherüberwachung und monatliche Wiederherstellungstests anhand ausgewählter Projekte vorsehen. Prüfen, wie sich neu veröffentlichte Seiten einschließlich ihrer Medien konsistent wiederherstellen lassen. Die Zuordnung ereignisbezogener Stände zu Aufbewahrungsreihen, konkrete Sicherungstechnik, Last, Löschverfahren und maximal möglicher Datenverlust sind noch zu prüfen. Aus einem Intervall folgt keine garantierte Datenverlustgrenze.
+Automatische Integritätsprüfungen, Warnungen bei fehlgeschlagenen Sicherungen, Schutz vor versehentlicher und unbefugter Löschung, Speicherüberwachung und monatliche Wiederherstellungstests anhand ausgewählter Projekte vorsehen. Prüfen, wie sich neu veröffentlichte Seiten einschließlich ihrer Medien konsistent wiederherstellen lassen. Die Zuordnung ereignisbezogener Stände zu Aufbewahrungsreihen, konkrete Sicherungstechnik, Last, Löschverfahren und Einhaltung der Datenverlustziele aus [P8.29](#p829--datenverlust-und-sicherungsziele) sind noch zu prüfen. Aus einem Intervall folgt keine garantierte Datenverlustgrenze.
 
 **Drei voneinander unabhängige Fristen**
 
@@ -391,6 +391,242 @@ Zum Start kein dauerhaft bezahlter Ersatzserver. Ein Ausfall wird nach dem gepla
 | Vollständiges System | 8 Stunden |
 
 Die drei Zeiten sind gestaffelte Zielwerte für denselben Ausfall. Keine Addition zu 14 Stunden. Keine garantierte Verfügbarkeit, keine zugesicherte Vertragsfrist und keine bereits nachgewiesene Wiederherstellungszeit. Startzeitpunkt der Messung, Erkennungszeit bei Ausfall der lokalen Überwachung, Reihenfolge technischer Abhängigkeiten, Bereitstellungszeiten und praktische Nachweise bleiben zu klären. P8.27 und spätere Wiederanlaufproben müssen die Annahmen überprüfen. Bedarfsgerechte Redundanz bleibt spätere Option nach Owner-Freigabe.
+
+Die Aktualität der Daten regelt [P8.29](#p829--datenverlust-und-sicherungsziele). Fällt ausschließlich der externe Speicher aus, gelten [P8.30](#p830--ausfall-des-externen-sicherungsziels) bis [P8.34](#p834--kundeninformation-bei-störungen). Die automatische Rückkehr nach einer solchen Störung ersetzt die Freigabe beim vollständigen Wiederanlauf nicht.
+
+---
+
+## P8.29 · Datenverlust und Sicherungsziele
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-29-001](../decisions/REGISTER.md#dec-p8-29-001) · **PF-P8-29** · **GEPLANT**
+
+**Leitfrage.** Welcher Stand muss nach dem Verlust des produktiven MAGICKS-VPS wiederherstellbar sein? Das Ziel für den maximalen Datenverlust (RPO) beschreibt die Aktualität der wiederherstellbaren Daten. Die 2, 4 und 8 Stunden aus [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) betreffen die Dauer des Wiederanlaufs (RTO). Beide Größen werden getrennt geprüft.
+
+| Daten | Angestrebter Verlust beim Ausfall des VPS | Geplanter Nachweis |
+| --- | --- | --- |
+| Bestätigte Uploads der Vertragskunden, gespeicherte Designentwürfe, generierte Bilder und Logos | 0 Minuten für bestätigte Fassungen | Datei und zugehörige Projektinformationen sind extern gesichert und zuverlässig zuordenbar. |
+| Veröffentlichte Websites einschließlich Medien | 0 Minuten für die bestätigte Live-Fassung | Geprüfte Version samt Code, Medien, Konfiguration und Projektzuordnung extern wiederherstellen und mit der Freigabe abgleichen. |
+| Kundenkonten, Bestellungen, Kundenanfragen und Änderungen | 15 Minuten | Den letzten extern wiederherstellbaren Stand und seine Vollständigkeit prüfen. Die strengere Regel für bestätigte Dateien und veröffentlichte Fassungen bleibt bestehen. |
+| Zahlungen und Domainvorgänge | Vollständiger Abgleich mit dem zuständigen Anbieter | Unklare Vorgänge einzeln klären. Keine erneute Belastung, Registrierung oder Verlängerung auf Verdacht. |
+| Besucherstatistiken und unkritische technische Protokolle | 24 Stunden | Fehlende Zeiträume sichtbar machen. Die Aufbewahrungsfristen nach [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) bleiben davon unabhängig. |
+
+**Beispiel mit 30 Bildern.** Nach der Annahme folgt die verschlüsselte externe Sicherung der Dateien samt den für die Wiederherstellung erforderlichen Informationen zu Kunde, Projekt und Version. Erst wenn die Vollständigkeit, Integrität und Zuordnung geprüft sind, erhält der Kunde die endgültige Speicherbestätigung. Bei 29 von 30 gesicherten Bildern bleibt die betroffene Datei als „Sicherung ausstehend“ sichtbar. Eine ältere Datenbanksicherung allein darf die Zuordnung eines bereits bestätigten Bildes nicht zunichtemachen. Der externe Stand einer freizugebenden Website muss sich einschließlich ihrer Medien wiederherstellen lassen. Die Live-Prüfung und der einmalige Mietbeginn aus [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) bleiben maßgeblich.
+
+**Zusammenspiel mit [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle).** Regelmäßige Sicherungen bleiben erhalten. Bei wichtigen Dateien kommt die sofortige Sicherung hinzu. Für PostgreSQL ist ergänzend eine fortlaufende externe Archivierung des Änderungsprotokolls (WAL) mit passender Basissicherung vorgesehen. Maßgeblich ist der tatsächlich wiederherstellbare Stand. Ein erfolgreich gestarteter Sicherungsauftrag allein belegt das Ziel nicht.
+
+**Einführung.** Entwicklung und interne Tests laufen zunächst auf einem eigenen MAGICKS-VPS mit simulierten Sicherungsabläufen. In dieser Zeit fehlt die externe Kopie. Unmittelbar vor Produktionsbeginn ist die getrennte Sicherung aus [P8.26](#p826--getrennter-backup-speicher-und-restic) einzurichten und praktisch auf Wiederherstellbarkeit zu prüfen. Vor dem ersten echten Kunden sind Last, Datenkonsistenz und Wiederanlauf nachzuweisen. Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. Zusätzlicher Objektspeicher bleibt eine spätere Option.
+
+Die Zielwerte gelten für den Verlust des VPS bei verfügbarer, intakter externer Sicherung. Sie sind interne Planungsziele. Für ausstehende Bestätigungen oder den gleichzeitigen Verlust beider Systeme besteht keine Nullverlustzusage. In **Backups & Wiederherstellung** sieht der Master Admin ungesicherte Dateien, Rückstand in Minuten, Fehler, letzte erfolgreiche Integritätsprüfung sowie änderbare Intervalle und Warnungen. Für Formulardaten gelten zusätzlich die zweckgebundenen Löschregeln aus [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](#p843--abruf-und-löschung-der-anhänge). Temporäre Anhänge von Websitebesuchern sind keine bestätigten Projektdateien der Vertragskunden. Ihr Sicherungsverfahren bleibt zu klären.
+
+---
+
+## P8.30 · Ausfall des externen Sicherungsziels
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-30-001](../decisions/REGISTER.md#dec-p8-30-001) · **PF-P8-30** · **GEPLANT**
+
+Wenn nur das externe Sicherungsziel ausfällt, bleiben die vorhandenen Websites auf dem erreichbaren VPS online. Uploads und Änderungen können zunächst lokal angenommen werden. Die Anzeige nennt den tatsächlichen Stand, etwa „Datei eingegangen. Sicherung ausstehend.“ Eine endgültige Bestätigung oder Veröffentlichung mit ungesicherten Bestandteilen bleibt aus. Bei kritischer Speicherbelegung stoppt die Annahme weiterer Uploads. Der Master Admin erhält unmittelbar eine Warnung.
+
+MAGICKS wiederholt fehlgeschlagene Übertragungen kontrolliert. Nach Rückkehr der Verbindung werden offene Sicherungen automatisch nachgeholt und geprüft. Ein bereits extern vorhandener, eindeutig bestätigter Stand wird nicht erneut als neuer Vorgang verarbeitet. Ein Neustart darf den Überblick über unerledigte Aufgaben nicht beseitigen. Die Freigabe des Normalbetriebs richtet sich nach [P8.33](#p833--rückkehr-in-den-normalbetrieb).
+
+**Technische Planung für die spätere Prüfung.** Eine dauerhafte Warteschlange, wachsende Abstände zwischen Versuchen, begrenzte parallele Übertragungen und eine schrittweise Abarbeitung sollen den Live-Betrieb schützen. In der Speicherplanung sind Reserven für das System, die Datenbank und noch nicht extern gesicherte Datenbankänderungen zu berücksichtigen. Konkrete Werte und die geeignete Umsetzung sind offen.
+
+---
+
+## P8.31 · Längerer Ausfall und verbleibendes Risiko
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-31-001](../decisions/REGISTER.md#dec-p8-31-001) · **PF-P8-31** · **GEPLANT**
+
+Zum Produktionsstart bleibt es bei einem externen Backup-Anbieter. Bei Ausfall beginnt der eingeschränkte Betrieb aus [P8.30](#p830--ausfall-des-externen-sicherungsziels) automatisch. Der Owner wird persönlich alarmiert. Überschreitet der Rückstand der betroffenen Daten das 15-Minuten-Ziel, zeigt der Master Admin eine kritische Warnung und schränkt risikoreiche Vorgänge nach [P8.32](#p832--funktionen-im-kritischen-notbetrieb) gezielt ein. Die Schwellenwerte sind im Master Admin konfigurierbar.
+
+**Beispiel für die Messung im Betrieb.** War die Sicherung bei der Störung bereits zehn Minuten im Rückstand, bleiben bis zur Zielgrenze nur fünf Minuten. Der Zeitpunkt der Fehlermeldung setzt die Messung nicht zurück. Ein Ausfall über sechs Stunden bedeutet eine Gefährdung der seither nur lokal vorhandenen Änderungen. Tatsächlicher Verlust hängt davon ab, ob auch die lokale Kopie ausfällt. Die Einschränkung schützt weitere Vorgänge, schließt eine bereits entstandene Lücke aber nicht.
+
+Ein zweiter unabhängiger Anbieter wird in der Architektur berücksichtigt. Über seine spätere Aktivierung entscheidet der Owner nach Kundenzahl, Wirtschaftlichkeit oder höherem Schutzbedarf. Es erfolgt keine automatische Beschaffung oder Umschaltung. Das verbleibende Risiko bei gleichzeitigem Verlust des VPS und des einzigen Sicherungsziels ist für den Start bewusst akzeptiert. Die offene Alarmierungslücke bei Totalausfall aus [P8.24](#p824--überwachung-und-alarmierung) bleibt bestehen.
+
+---
+
+## P8.32 · Funktionen im kritischen Notbetrieb
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-32-001](../decisions/REGISTER.md#dec-p8-32-001) · **PF-P8-32** · **GEPLANT**
+
+Die Regeln betreffen den kritischen Sicherungsrückstand bei weiterhin erreichbarem VPS. Andere Sperren, insbesondere der KI-Not-Aus, gelten unabhängig davon.
+
+| Funktion | Verhalten im kritischen Notbetrieb |
+| --- | --- |
+| Bereits veröffentlichte Websites | Die letzte funktionsfähige Fassung bleibt erreichbar. |
+| Kundenportal und Anmeldung | Weiterbetrieb im Rahmen der verfügbaren Funktionen |
+| Beratung durch MIA und Domainabfragen | Weiterbetrieb ohne verbindlichen Kauf oder Registrierung |
+| Bilder hochladen | Lokal zwischenspeichern, ausstehenden Schutz anzeigen und bei kritischem Speicherstand stoppen |
+| Website-Änderungen | Entwürfe speichern und ihren vorläufigen Status zeigen |
+| Neue KI-Website-Erstellung | In die Warteschlange aufnehmen |
+| Neue verbindliche Bestellungen | Vorübergehend pausieren |
+| Neue Domainregistrierungen | Vorübergehend pausieren |
+| Veröffentlichungen mit ungesicherten Daten | Bis zur bestätigten Sicherung zurückstellen |
+| Kritische Domainverlängerungen | Nach [P8.18](#p818--reguläre-verlängerung-oder-drohender-domainverlust) und [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) fristbezogen gesondert behandeln und bei Verlustgefahr eskalieren |
+| Eingehende Zahlungen | Später mit dem Anbieterstatus abgleichen und nicht doppelt abbuchen |
+
+Der Master Admin zeigt Systemstatus, Notbetrieb, Ursache, betroffene Funktionen und offene Aufträge. Nach erfolgreicher Sicherungsprüfung werden ausstehende Vorgänge kontrolliert abgearbeitet. Eine zuvor pausierte Bestellung wird durch den Wiederanlauf nicht automatisch zu einem bestätigten Kauf. Für Besucheranfragen gilt zusätzlich [P8.35](#p835--kontaktanfragen-bei-zustellstörungen).
+
+---
+
+## P8.33 · Rückkehr in den Normalbetrieb
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-33-001](../decisions/REGISTER.md#dec-p8-33-001) · **PF-P8-33** · **GEPLANT**
+
+Nach Rückkehr des Sicherungsziels prüft MAGICKS automatisch die folgenden fünf Punkte.
+
+1. Der externe Speicher ist erreichbar und für Sicherungen nutzbar.
+2. Die ausstehenden Daten sind vollständig nachgesichert.
+3. Die Integrität der gesicherten Stände und ihre Zuordnung sind bestätigt.
+4. Der Datenbankzustand ist konsistent und der Sicherungsrückstand geklärt.
+5. Offene Aufträge sind abgeglichen, mögliche Doppelverarbeitungen geklärt und die Speicherreserven ausreichend.
+
+Sind alle Prüfungen erfolgreich, gibt MAGICKS den Normalbetrieb automatisch frei und benachrichtigt den Owner. Bei Unstimmigkeiten bleiben nur betroffene Funktionen gesperrt. Der Owner erhält den Befund zur manuellen Prüfung und Freigabe. Ein erreichbarer Speicher allein genügt nicht. Beim **vollständigen Serverausfall** gilt das gesonderte Verfahren mit Freigabe nach [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf).
+
+---
+
+## P8.34 · Kundeninformation bei Störungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-34-001](../decisions/REGISTER.md#dec-p8-34-001) · **PF-P8-34** · **GEPLANT**
+
+Die Auswirkung auf den jeweiligen Kunden bestimmt den Kommunikationsweg. Eine gemeinsame technische Ursache soll pro betroffenem Kunden nachvollziehbar sein, ohne wiederholte identische Meldungen zu erzeugen.
+
+| Auswirkung | Geplante Information |
+| --- | --- |
+| Interner Sicherungsfehler ohne Kundenauswirkung | Interne Bearbeitung ohne allgemeine Kundenmeldung |
+| Sicherung eines Uploads verzögert | Direkter Hinweis am Upload |
+| Erstellung der Website verzögert | Hinweis im Kundenportal |
+| Funktion vorübergehend gesperrt | Hinweis an der betroffenen Funktion |
+| Längerer Ausfall einer Kundenwebsite | Automatische E-Mail an betroffene Kunden |
+| Zuvor gemeldete Störung behoben | Entwarnung für die zuvor informierten Kunden |
+| Datenverlust bestätigt | Persönliche Eskalation und gesonderte Kommunikation |
+
+Im Master Admin sind konfigurierbare Benachrichtigungsschwellen, mehrsprachige Vorlagen, betroffene Kunden, Versandhistorie, manuelle Sondermitteilungen und Schutz vor mehrfachen Benachrichtigungen vorgesehen. Die genaue Schwelle für einen längeren Ausfall bleibt offen. Verbindliche Informationspflichten sind unabhängig von der technischen Einstellung in P12 zu klären. Die Fähigkeit, bei einem Totalausfall von außen zu alarmieren, ist nach [P8.24](#p824--überwachung-und-alarmierung) noch nachzuweisen.
+
+---
+
+## P8.35 · Kontaktanfragen bei Zustellstörungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-35-001](../decisions/REGISTER.md#dec-p8-35-001) · **PF-P8-35** · **GEPLANT**
+
+Die Weiterleitung ist in allen drei Mietpaketen enthalten. Jede Anfrage erhält eine eindeutige Vorgangsnummer. Die Plattform nimmt sie erst nach erfolgreicher Speicherung als eingegangen an. Schlägt die Speicherung fehl, zeigt das Formular einen verständlichen Fehler und verfügbare alternative Kontaktwege. Der Besucher darf daraus keinen erfolgreichen Eingang ableiten.
+
+Bis zur bestätigten Übergabe an den Maildienst liegen die zur Zustellung benötigten Daten geschützt und projektbezogen vor. Bei eindeutig vorübergehendem Fehlschlag erfolgen kontrollierte Wiederholungen. Bei unklarem Ausgang prüft MAGICKS vor jedem weiteren Versuch den bisherigen Status. Ein manueller Neuversand ist nur kontrolliert, ohne Doppelverarbeitung und mit noch zulässig vorhandener Nachricht möglich. Nach der Übergabe oder bei Fristablauf gilt [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes).
+
+Der Master Admin sieht übergebene, ausstehende und fehlgeschlagene Vorgänge, betroffene Websites und die Möglichkeit zum kontrollierten Neuversand. Standardmäßig bleiben die Inhalte ausgeblendet. [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) gilt weiter. Es gibt im Grundangebot kein dauerhaftes Nachrichtenarchiv und keine automatische KI-Auswertung. Eine Übergabe an den Maildienst belegt weder den Empfang im Postfach noch das Lesen der Nachricht.
+
+---
+
+## P8.36 · Verifizierte Empfänger und Ersatzadresse
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-36-001](../decisions/REGISTER.md#dec-p8-36-001) · **PF-P8-36** · **GEPLANT**
+
+Vor Veröffentlichung ist die Hauptadresse des jeweiligen Kontaktformulars zu verifizieren. Der Kunde kann zusätzlich eine verifizierte Ersatzadresse hinterlegen und für den Ausweichversand ausdrücklich freigeben. Sie ist freiwillig. Die Zustellungsüberwachung und der optionale Ersatzweg sind in ONE, BUSINESS und PRO ohne Aufpreis enthalten. Eine manuelle Testmail steht dem Kunden zur Verfügung.
+
+| Rückmeldung | Reaktion |
+| --- | --- |
+| Vorübergehender Fehler | Kontrolliert innerhalb der verbleibenden Frist wiederholen |
+| Bestätigter Fehlschlag der Hauptzustellung | Nur bei noch vorhandener Nachricht und ausdrücklich freigegebener, verifizierter Ersatzadresse automatisch ausweichen |
+| Ausgang unklar | Zuerst Status klären. Keine parallele Zustellung oder blinde Wiederholung |
+| Spätere Rückmeldung nach Inhaltslöschung | Technischen Fehler melden. Eine bereits gelöschte Nachricht lässt sich nicht mehr weiterleiten. |
+
+Bei Zustellproblemen wird der Kunde über das Portal und die separate Vertragskontaktadresse informiert. Bei dauerhaftem Fehler erfolgt die Benachrichtigung sofort. Anhaltende Probleme lösen eine Warnung im Master Admin aus. Die Vertragskontaktadresse dient der Benachrichtigung und wird dadurch nicht zum freigegebenen Empfänger von Besucheranfragen. Bei sensiblen Anfragen gelten die zusätzlichen Prüfvorbehalte aus [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb).
+
+---
+
+## P8.37 · Zustellfrist und Löschung des Nachrichtentextes
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-37-001](../decisions/REGISTER.md#dec-p8-37-001) · **PF-P8-37** · **GEPLANT**
+
+**Konfigurierbarer Startwert für alle drei Mietpakete** sind maximal **72 Stunden** ab Eingang für die zustellungsbedingte Zwischenspeicherung. Innerhalb des Fensters sind kontrollierte Wiederholungen und gegebenenfalls der Ersatzweg aus [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse) vorgesehen. Ein weiterer Versuch setzt die Frist nicht zurück. Bei dauerhaftem Fehler erhält der Kunde sofort eine Meldung. Bei weiterhin offenem Vorgang folgt vor Ablauf eine erneute Warnung.
+
+| Ereignis | Nachrichtentext | Etwaige Anhänge |
+| --- | --- | --- |
+| Bestätigte Übergabe der Anfrage an den Maildienst für das Unternehmen | Sofort automatisch löschen | Eigene Abruffrist nach [P8.43](#p843--abruf-und-löschung-der-anhänge) beginnt |
+| Endgültig fehlgeschlagene Übergabe ohne Erfolg | Nur solange zur Zustellung erforderlich, spätestens nach 72 Stunden automatisch löschen | Spätestens 72 Stunden nach Eingang löschen |
+| Unklarer Ausgang beim Fristende | Keine unbegrenzte Verlängerung. Nachrichtentext spätestens bei Fristende löschen und den Status ohne erneuten Blindversand klären | Keine neue Abruffrist ohne nachgewiesene Übergabe. Sonderfall verspäteter Rückmeldungen offen für P9 und P12 |
+
+Der technische Verlauf enthält Statusinformationen ohne Nachrichtentext. Die Wiederherstellung aus einer Sicherung darf gelöschte Inhalte und abgelaufene Zugriffe nicht wieder zugänglich machen. Die Eingangsbestätigung an den Besucher aus [P8.39](#p839--eingangsbestätigung-für-besucher) löst die Löschung der für das Unternehmen bestimmten Nachricht nicht aus. [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und die Prüfung in P12 gelten weiterhin. Die technische Umsetzung von Löschung, Ausnahmen und Wiederherstellung aus Sicherungen bleibt zu prüfen.
+
+---
+
+## P8.38 · Mehrstufiger Schutz vor Formularmissbrauch
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-38-001](../decisions/REGISTER.md#dec-p8-38-001) · **PF-P8-38** · **GEPLANT**
+
+Alle Pakete erhalten einen unsichtbaren Basisschutz mit einem versteckten Prüffeld (Honeypot), Begrenzung der Anfragen pro Zeitraum und Erkennung wiederholter identischer Nachrichten. Nur bei Auffälligkeiten ist eine zusätzliche Sicherheitsprüfung vorgesehen. Cloudflare Turnstile bleibt ein optionaler Prüfkandidat. Daraus folgt keine Cloudflare-Pflicht für den Start.
+
+Die Prüfung erfolgt ohne automatische KI-Auswertung des Nachrichteninhalts. Wie Wiederholungen ohne zusätzliches Nachrichtenarchiv erkannt werden, wird in P9 und P12 geklärt. Eine blockierte Einsendung löst keine Bestätigungsmail aus. Die Bedienbarkeit der zusätzlichen Prüfung ist bei der späteren Qualitätssicherung zu berücksichtigen.
+
+Der Master Admin konfiguriert die Schutzstufen und sieht die Zahl eingegangener Anfragen, blockierter Spamversuche, auffällige Websites und geschätzte vermiedene Versandkosten. Die Schätzung wird separat ausgewiesen und nicht als tatsächlich erzielter Ertrag verbucht.
+
+---
+
+## P8.39 · Eingangsbestätigung für Besucher
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-39-001](../decisions/REGISTER.md#dec-p8-39-001) · **PF-P8-39** · **GEPLANT**
+
+Nach erfolgreicher Annahme sieht der Besucher eine Bestätigung auf der Website. Eine zusätzliche E-Mail ist in allen Paketen enthalten und **standardmäßig deaktiviert**. Das Unternehmen kann sie je Kontaktformular im Kundenportal einschalten und den Text anpassen. Logo, Markenfarben und die verwendete Website-Sprache bestimmen die Darstellung. MIA darf auf Wunsch beim Erstellen einer Vorlage helfen. Dafür benötigt sie keinen Inhalt einer eingegangenen Anfrage.
+
+Die Bestätigungsmail setzt erfolgreiche Annahme und bestandene Spamprüfung voraus. Sie enthält keine sensiblen Nachrichteninhalte. Eine geeignete Formulierung ist „Vielen Dank. Ihre Anfrage ist eingegangen.“ Die Meldung verspricht keine Zustellung im Empfängerpostfach. Die Weiterleitung an das Unternehmen und die optionale Bestätigung an den Besucher sind getrennte Vorgänge. Der Master Admin überwacht Versandlimits und Kosten. Die konkreten Grenzen bleiben offen.
+
+---
+
+## P8.40 · Versanddomain und Antwortadressen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-40-001](../decisions/REGISTER.md#dec-p8-40-001) · **PF-P8-40** · **GEPLANT**
+
+Als Standard ist eine zentrale MAGICKS-Versanddomain vorgesehen. Der Anzeigename nennt das Unternehmen. Eine eigene Kundendomain ist nach erfolgreicher Verifizierung optional. Bei technisch unterstützten, von MAGICKS verwalteten Domains soll die Einrichtung automatisch erfolgen. Der Master Admin sieht Konfiguration und Status. Die Funktion steht unabhängig von einem gebuchten MAGICKS-Mail-Paket zur Verfügung.
+
+| Nachricht | Empfänger | Antwort über Reply-To |
+| --- | --- | --- |
+| Weitergeleitete Anfrage | Verifiziertes Unternehmen beziehungsweise dessen freigegebene Ersatzadresse | Die Antwort der Firma geht direkt an die angegebene Besucheradresse. |
+| Optionale Eingangsbestätigung | Besucher | Die Antwort des Besuchers geht an das Unternehmen. |
+
+Absenderdomain und Antwortadresse erfüllen unterschiedliche Aufgaben. Eine im Formular eingegebene Adresse berechtigt nicht zum Versand unter der Domain des Besuchers. Konkrete Versanddomain, Anbieter, technische Prüfungen und Fehlerbehandlung bleiben offen. Die Resend-Vormerkung für Plattformmails in P9 und das Kundenpostfachprodukt P8B bleiben eigenständige Planungen.
+
+---
+
+## P8.41 · Optionale Anhänge im Kontaktformular
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-41-001](../decisions/REGISTER.md#dec-p8-41-001) · **PF-P8-41** · **GEPLANT**
+
+Jedes Kontaktformular startet **ohne aktivierte Anhänge**. Der Kunde kann die Funktion je Formular einschalten und zugelassene Typen, Anzahl und Größe innerhalb der Paketgrenzen einstellen. Hochgeladene Dateien werden vor Bereitstellung sicherheitstechnisch geprüft. Nur freigegebene Dateien erhalten geschützte, zeitlich begrenzte Downloadlinks. Ungeprüfte oder abgelehnte Dateien dürfen nicht per Link verfügbar werden.
+
+Eine Werkstatt kann so etwa Schadensbilder empfangen. Für sensible Dokumente ist vorher eine gesonderte Prüfung erforderlich. Die technische Uploadfunktion ist keine pauschale Freigabe für solche Inhalte. Anhänge werden nicht automatisch durch KI ausgewertet. Das reguläre Bilderkontingent und die Kundenmediathek bleiben getrennt. Im Master Admin werden Speicherverbrauch und Kosten sichtbar. Die automatische Löschung folgt [P8.43](#p843--abruf-und-löschung-der-anhänge).
+
+---
+
+## P8.42 · Inklusivumfang und Grenzen pro Anfrage
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-42-001](../decisions/REGISTER.md#dec-p8-42-001) · **PF-P8-42** · **GEPLANT**
+
+Die folgenden konfigurierbaren Startwerte gelten pro einzelner Besucheranfrage. Beide Grenzen sind gleichzeitig einzuhalten. Der Gesamtwert gilt für alle Anhänge der Anfrage zusammen. Die Zahl der Kontaktformulare stammt aus [P2.2](P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen).
+
+| Leistung | ONE | BUSINESS | PRO |
+| --- | ---: | ---: | ---: |
+| Enthaltene Kontaktformulare je Website | 1 | 3 | 10 |
+| Anhänge je Anfrage | 3 | 5 | 10 |
+| Gesamtgröße je Anfrage | 10 MB | 25 MB | 50 MB |
+| Sicherheitsprüfung und geschützte Downloadlinks | inklusive | inklusive | inklusive |
+| Zusatzpreis für die enthaltene Funktion | 0 € | 0 € | 0 € |
+
+Bei ONE überschreiten zwei Dateien mit zusammen 11 MB das Gesamtlimit. Vier Dateien mit zusammen 8 MB überschreiten die Anzahl. Die Ablehnung soll die jeweils betroffene Grenze verständlich benennen. Eine temporäre Datei aus einem Besucherformular verbraucht keinen Bildplatz der Website.
+
+Die Grenzen sind über das Pricebook erweiterbar. Zusätzliche Preise oder unbegrenzte Nutzung wurden nicht beschlossen. Schutz vor übermäßigem Gesamtverbrauch, tatsächliche Speicher- und Übertragungskosten sowie automatische Bereinigung sind einzuplanen. Technische und wirtschaftliche Prüfung vor Marktstart, einschließlich der genauen Größenberechnung und der Grenzen für die Gesamtnutzung. Das Entgelt für ein weiteres Formular ist ein eigener, bisher lediglich vorgeschlagener Posten in P2.5.
+
+---
+
+## P8.43 · Abruf und Löschung der Anhänge
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-43-001](../decisions/REGISTER.md#dec-p8-43-001) · **PF-P8-43** · **GEPLANT**
+
+**Konfigurierbarer Startwert für ONE, BUSINESS und PRO** sind **sieben Tage ab bestätigter Übergabe der Anfrage an den Maildienst** für die Haupt- oder zulässige Ersatzadresse des Unternehmens. Weder der ursprüngliche Upload noch eine Bestätigungsmail an den Besucher oder der erste Download starten diese Abruffrist. Die E-Mail an das Unternehmen zeigt den Ablaufzeitpunkt direkt an. Die Verknüpfung des angezeigten Zeitpunkts mit der tatsächlichen Übergabe muss technisch nachgewiesen werden.
+
+Während der Frist bleibt nur der geschützte Abruf der betreffenden Dateien möglich. Der berechtigte Kunde kann eine Datei sofort löschen. Nach vorzeitiger Löschung oder Ablauf darf der Link keinen Zugriff mehr gewähren. Die Anhänge werden automatisch nach Ablauf entfernt. Bei endgültig fehlgeschlagener Übergabe ohne erfolgreiche Weiterleitung gilt für die Anhänge spätestens die 72-Stunden-Grenze ab Eingang nach [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes). Die Löschung des Nachrichtentextes ist unabhängig vom weiteren Dateiabruf.
+
+**Beispiel mit verzögerter Übergabe.** Eine Anfrage geht am Freitag um 17 Uhr ein. Am Montag um 9 Uhr, nach 64 Stunden in einer Woche ohne Zeitumstellung, bestätigt der Maildienst die Übergabe. Der Nachrichtentext wird dann gelöscht. Die Datei bleibt bis zum folgenden Montag um 9 Uhr abrufbar, sofern der Kunde sie nicht früher löscht. Ohne erfolgreiche Übergabe bei endgültigem Fehlschlag endet die Aufbewahrung spätestens am ersten Montag um 17 Uhr.
+
+Die Angabe von sieben Tagen bezeichnet die Abrufzeit nach der Übergabe. Die vorherige Wartezeit kann die gesamte technische Speicherdauer verlängern. Die Downloadfunktion begründet kein dauerhaftes Nachrichtenarchiv. Löschkonzept, Umgang mit verspäteten Statusmeldungen, Sicherungskopien, Zugriffsschutz und datenschutzrechtliche Bewertung sind in P9 und P12 zu klären.
 
 ---
 
@@ -428,3 +664,18 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.26 | [DEC-P8-26-001](../decisions/REGISTER.md#dec-p8-26-001) | **PF-P8-26** | **GEPLANT** | [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau), [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung) | Der Originalserver und das Portal fehlen. Zugriff auf getrenntes Backup und notwendige Schlüssel ist über die Notfallvorsorge geplant. Beschaffung, tatsächlicher Zugriff und Wiederherstellung sind noch nicht nachgewiesen. |
 | P8.27 | [DEC-P8-27-001](../decisions/REGISTER.md#dec-p8-27-001) | **PF-P8-27** | **GEPLANT** | [P1.7](P1-Produkt.md#p17--wiederherstellung), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende) | Die aktive Historie von ONE ist abgelaufen. Ein älterer technischer Sicherungsstand erzeugt keine zusätzliche Kundenhistorie. Monatliche Wiederherstellungsproben und die 90 Tage nach Vertragsende getrennt prüfen. |
 | P8.28 | [DEC-P8-28-001](../decisions/REGISTER.md#dec-p8-28-001) | **PF-P8-28** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.24](#p824--überwachung-und-alarmierung), [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) | Komplettausfall ohne Zugriff auf den Master Admin. Wiederaufbau aus externem Stand, Abgleich offener Zahlungen und Domainaufträge, Web-, DNS- und HTTPS-Prüfung sowie Freigabe nachvollziehen. Ziele 2/4/8 Stunden einzeln auswerten, noch kein Ergebnis behaupten. |
+| P8.29 | [DEC-P8-29-001](../decisions/REGISTER.md#dec-p8-29-001) | **PF-P8-29** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) | Nur 29 von 30 Bildern sind extern gesichert. Für Bild 30 fehlt die Bestätigung. Verlust des VPS mit älterem Datenbankstand simulieren und die korrekte Zuordnung jedes bestätigten Bildes sowie die Wiederherstellung der Live-Fassung prüfen. |
+| P8.30 | [DEC-P8-30-001](../decisions/REGISTER.md#dec-p8-30-001) | **PF-P8-30** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.33](#p833--rückkehr-in-den-normalbetrieb) | Bei unerreichbarem Speicher bleiben Live-Seiten online. Ein neuer Upload ist vorläufig und blockiert die betroffene Veröffentlichung. Nach Neustart und Wiederkehr des Speichers fehlen weder Aufträge noch entstehen Duplikate. |
+| P8.31 | [DEC-P8-31-001](../decisions/REGISTER.md#dec-p8-31-001) | **PF-P8-31** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.30](#p830--ausfall-des-externen-sicherungsziels) | Zehn Minuten Rückstand bestehen bereits vor der Störung. Sechs Minuten später beträgt der Rückstand 16 Minuten. Prüfen, dass die kritische Warnung erfolgt und kein zusätzlicher Anbieter automatisch gebucht wird. |
+| P8.32 | [DEC-P8-32-001](../decisions/REGISTER.md#dec-p8-32-001) | **PF-P8-32** | **GEPLANT** | [P8.18](#p818--reguläre-verlängerung-oder-drohender-domainverlust), [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko) | Bei kritischem Rückstand kann MIA eine Domain prüfen, aber nicht bestellen. Eine fällige Verlängerung wird separat eskaliert. Eingehende Zahlung nach Abgleich genau einmal zuordnen. Systemstatus und offene Aufträge sind im Master Admin sichtbar. |
+| P8.33 | [DEC-P8-33-001](../decisions/REGISTER.md#dec-p8-33-001) | **PF-P8-33** | **GEPLANT** | [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.32](#p832--funktionen-im-kritischen-notbetrieb) | Der Speicher ist wieder erreichbar, ein Domainauftrag bleibt ungeklärt. Nur betroffene Funktionen bleiben gesperrt. In einem zweiten Fall mit vollständigen Nachweisen erfolgt die automatische Rückkehr mit Nachricht an den Owner. |
+| P8.34 | [DEC-P8-34-001](../decisions/REGISTER.md#dec-p8-34-001) | **PF-P8-34** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.32](#p832--funktionen-im-kritischen-notbetrieb), [P8.33](#p833--rückkehr-in-den-normalbetrieb) | Ein interner Fehler ohne Auswirkung erzeugt keine allgemeine Mail. Eine Verzögerung erscheint beim Upload. Zwei Warnungen zur gleichen längeren Störung ergeben je betroffenem Kunden eine passende Meldung und später eine Entwarnung. |
+| P8.35 | [DEC-P8-35-001](../decisions/REGISTER.md#dec-p8-35-001) | **PF-P8-35** | **GEPLANT** | [P8.32](#p832--funktionen-im-kritischen-notbetrieb), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Speicherung schlägt fehl. Der Besucher sieht einen Fehler und verfügbare Alternativen. Bei späterer unklarer Mailantwort erfolgt kein Blindversand. Ein eindeutiger Fehler erlaubt die kontrollierte Wiederholung derselben Anfrage. |
+| P8.36 | [DEC-P8-36-001](../decisions/REGISTER.md#dec-p8-36-001) | **PF-P8-36** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.40](#p840--versanddomain-und-antwortadressen), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Bei bestätigtem Fehlschlag und vorhandener Anfrage einmal an die freigegebene Ersatzadresse ausweichen. Ohne Freigabe nur benachrichtigen. Eine verspätete Fehlermeldung nach Löschung stellt keinen gelöschten Text wieder her. |
+| P8.37 | [DEC-P8-37-001](../decisions/REGISTER.md#dec-p8-37-001) | **PF-P8-37** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.39](#p839--eingangsbestätigung-für-besucher), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Eine Bestätigung an den Besucher löscht den Text nicht. Ein erfolgloser Versuch in Stunde 71 verschiebt das Fristende nicht. Warnungen, fristgerechte Löschung und die sofortige Textlöschung bei erfolgreicher Übergabe getrennt prüfen. |
+| P8.38 | [DEC-P8-38-001](../decisions/REGISTER.md#dec-p8-38-001) | **PF-P8-38** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.39](#p839--eingangsbestätigung-für-besucher), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Normale Einsendung ohne Zusatzprüfung ermöglichen. Wiederholungen und auffällige Häufungen erkennen. Bei Blockade keine Mail auslösen. Schätzung der vermiedenen Kosten getrennt von tatsächlichen Einnahmen ausweisen. |
+| P8.39 | [DEC-P8-39-001](../decisions/REGISTER.md#dec-p8-39-001) | **PF-P8-39** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.38](#p838--mehrstufiger-schutz-vor-formularmissbrauch), [P8.40](#p840--versanddomain-und-antwortadressen), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Zwei Formulare mit unterschiedlichen Einstellungen prüfen. Nur die aktive Variante verschickt nach erfolgreicher Annahme eine passend gestaltete Mail in der Website-Sprache. Ein Speicherfehler erzeugt keine positive Bestätigung. |
+| P8.40 | [DEC-P8-40-001](../decisions/REGISTER.md#dec-p8-40-001) | **PF-P8-40** | **GEPLANT** | [P8.22](#p822--dns-verwaltung-im-kundenportal), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.39](#p839--eingangsbestätigung-für-besucher), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Ohne Mail-Paket zentral senden. Die Antwort der Firma geht zum Besucher und dessen Antwort auf die Bestätigung zur Firma. Eine ungeprüfte Kundendomain darf nicht als Absender verwendet werden. |
+| P8.41 | [DEC-P8-41-001](../decisions/REGISTER.md#dec-p8-41-001) | **PF-P8-41** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.38](#p838--mehrstufiger-schutz-vor-formularmissbrauch), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Deaktiviertes Formular weist Anhänge zurück. Bei aktivierter Funktion eine freigegebene, eine ungeprüfte und eine abgelehnte Datei vergleichen. Nur die freigegebene Datei ist für Berechtigte abrufbar. Bildkontingent bleibt unverändert. |
+| P8.42 | [DEC-P8-42-001](../decisions/REGISTER.md#dec-p8-42-001) | **PF-P8-42** | **GEPLANT** | [P8.38](#p838--mehrstufiger-schutz-vor-formularmissbrauch), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P2.2](P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen) | Alle drei Paketgrenzen genau erreichen und jeweils eine Grenze einzeln überschreiten. ONE lehnt zwei Dateien mit zusammen 11 MB sowie vier Dateien mit zusammen 8 MB aus unterschiedlichen Gründen ab. Keinen Aufpreis für die enthaltene Funktion ausweisen. |
+| P8.43 | [DEC-P8-43-001](../decisions/REGISTER.md#dec-p8-43-001) | **PF-P8-43** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.41](#p841--optionale-anhänge-im-kontaktformular), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Eingang Freitag 17 Uhr, Übergabe Montag 9 Uhr. Text sofort löschen, Datei bis zum folgenden Montag 9 Uhr abrufbar halten. Vorzeitige Löschung sperrt den Link sofort. Bei endgültigem Fehlschlag ohne Übergabe spätestens am ersten Montag um 17 Uhr löschen. Beispiel ohne Zeitumstellung. |

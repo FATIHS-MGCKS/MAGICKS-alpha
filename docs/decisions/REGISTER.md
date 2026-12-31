@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.28 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.28** beschlossen (Konzept, **2026-12-30**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.43 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.43** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -2971,7 +2971,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P8-1-001 |
 | **Status** | **BESCHLOSSEN** (Konzept) |
-| **Entscheidung** | Für MAGICKS ist zunächst ein eigener Hostinger-VPS mit PostgreSQL für Plattform, Kundenwebsites und isolierte KI-Erstellung vorgesehen. KVM 4 mit 4 vCPU, 16 GB RAM und 200 GB Speicher ist die geplante Größe. Externe verschlüsselte Sicherungen gehören von Anfang an dazu. |
+| **Entscheidung** | Für MAGICKS ist zunächst ein eigener Hostinger-VPS mit PostgreSQL für Plattform, Kundenwebsites und isolierte KI-Erstellung vorgesehen. KVM 4 mit 4 vCPU, 16 GB RAM und 200 GB Speicher ist die geplante Größe. Externe verschlüsselte Sicherungen gehören ab Produktionsbeginn dazu. Die Einführung präzisiert [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele). |
 | **Datum** | 2026-12-30 (Zusammenführung P8.1) |
 | **Geltungsbereich** | Eigener Hostinger-VPS und bedarfsabhängiger Ausbau |
 | **Grund** | Ein einzelner neuer Server hält die Fixkosten bei unbekannter Nachfrage überschaubar. |
@@ -3409,7 +3409,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Der Verlust eines Servers darf die einzige Sicherung nicht mit zerstören. Eine Projektrücknahme darf andere Mandanten nicht zurücksetzen. |
 | **Konsequenz** | Im Master Admin Sicherungsstand, Umfang, Speicher, Kosten, Fehler und Verlauf anzeigen. Manuelle Sicherungen und kontrollierte Wiederherstellungen mit Ziel, Rechten und Freigabe vorsehen. Prüffall **PF-P8-25** ist **GEPLANT**. |
 | **Relevante Alternativen** | Je nach Ausfall sind selektive Wiederherstellung und vollständiger Wiederaufbau vorgesehen. |
-| **Abgrenzungen** | Für Datenbanken gilt der stündliche Startwert aus P8.27. Aktuelle operative Daten bleiben geschützt. |
+| **Abgrenzungen** | Den stündlichen Startwert aus P8.27 ergänzt die fortlaufende externe Archivierung nach [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele). Aktuelle operative Daten bleiben geschützt. |
 | **Offene Details** | Unabhängiger Notfallzugang, Schlüsselwiederherstellung und konsistente Projektstände sind nachzuweisen. |
 | **Quelle** | [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
@@ -3427,7 +3427,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Externe Kopien sollen auch nach einem vollständigen Verlust des Produktivservers erreichbar bleiben. |
 | **Konsequenz** | Geänderte Bestandteile übertragen, Integrität und selektive Wiederherstellung prüfen, Zugriff und Löschung schützen sowie Speicher, Kosten und Fehler überwachen. Prüffall **PF-P8-26** ist **GEPLANT**. |
 | **Relevante Alternativen** | Ein späterer S3-kompatibler Betriebsspeicher wird getrennt bewertet. |
-| **Abgrenzungen** | 1 TB für 3,20 € netto monatlich bzw. 38,40 € jährlich ist ein Planwert vom 30.12.2026 für die Box allein. Snapshots sind keine unabhängige Kopie. |
+| **Abgrenzungen** | 1 TB für 3,20 € netto monatlich bzw. 38,40 € jährlich ist ein Planwert vom 30.12.2026 für die Box allein. Snapshots sind keine unabhängige Kopie. Die externe Sicherung wird unmittelbar vor Produktion eingerichtet und geprüft. Siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) und [P8.31](../concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko). |
 | **Offene Details** | Preis, Standort, Verfügbarkeit, Löschschutz, Bedingungen und Kapazität sind vor Beschaffung zu prüfen. |
 | **Quelle** | [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
@@ -3446,7 +3446,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Stundenstände 24 Stunden, Tagesstände 14 Tage, Wochenstände 4 Wochen und Monatsstände 3 Monate halten. Im Master Admin konfigurierbar machen. Integrität automatisch prüfen und monatlich ausgewählte Projekte probeweise wiederherstellen. Prüffall **PF-P8-27** ist **GEPLANT**. |
 | **Relevante Alternativen** | Der stündliche Startwert präzisiert die frühere tägliche Datenbanksicherung. |
 | **Abgrenzungen** | Die aktive Historie von 7, 30 oder 90 Tagen, das 90-Tage-Fenster nach Vertragsende und technische Sicherungen sind unabhängig. Drei Monate sind nicht pauschal 90 Tage. |
-| **Offene Details** | Zuordnung ereignisbezogener Stände, Löschung nach OQ-14, Last und tolerierbarer Datenverlust sind offen. |
+| **Offene Details** | Zuordnung ereignisbezogener Stände, Löschung nach OQ-14, Last und praktische Einhaltung der Ziele aus [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) bleiben offen. Die laufende Archivierung und sofortige Dateisicherung ergänzen die Intervalle. |
 | **Quelle** | [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3464,8 +3464,278 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Ersatz-VPS freigeben, Infrastruktur wieder aufbauen und externen Stand prüfen. Externe Aufträge vor Wiederaufnahme abgleichen. Nach DNS-, HTTPS-, Funktions- und Integritätsprüfung stufenweise wieder in Betrieb gehen. Prüffall **PF-P8-28** ist **GEPLANT**. |
 | **Relevante Alternativen** | Spätere Redundanz bleibt nach Bedarf und Owner-Freigabe möglich. |
 | **Abgrenzungen** | Die drei Zeiten werden nicht addiert. Nachweise stehen aus. Die Zielwerte sind keine vertraglichen Zusagen. |
-| **Offene Details** | Messbeginn, Erkennungszeit, Abhängigkeiten, Bereitstellung, tolerierbarer Datenverlust und praktische Wiederanlaufproben bleiben offen. |
+| **Offene Details** | Messbeginn, Erkennungszeit, Abhängigkeiten, Bereitstellung und praktische Wiederanlaufproben bleiben offen. Zum Datenverlust siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele), zur isolierten Speicherstörung [P8.30](../concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels) bis [P8.33](../concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb). |
 | **Quelle** | [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-29-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-29-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für bestätigte Kunden-Uploads, gespeicherte Entwürfe, generierte Bilder und Logos sowie veröffentlichte Websites samt Medien gilt beim Verlust des VPS das interne Ziel von 0 Minuten. Für Konten, Bestellungen, Anfragen und Änderungen sind es 15 Minuten, für Besucherstatistik und unkritische technische Protokolle 24 Stunden. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.29) |
+| **Geltungsbereich** | Datenverlust und Sicherungsziele |
+| **Grund** | Bei rein täglicher Sicherung könnten zwischen zwei Läufen die Uploads vieler Kunden verloren gehen. Eine Datei ist nur mit korrekter Zuordnung wieder nutzbar. |
+| **Konsequenz** | Vor endgültiger Bestätigung extern sichern und Integrität sowie Zuordnung prüfen. Datenbankänderungen laufend archivieren. Zahlungen und Domainvorgänge mit dem Anbieter abgleichen. Prüffall **PF-P8-29** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einheitliche Stundenintervalle und durchgängige maximale Absicherung aller Daten wurden zugunsten einer Staffelung verworfen. |
+| **Abgrenzungen** | P8.25–P8.28 bleiben der Rahmen. Interne Tests zunächst ohne externes Ziel. Vor dem ersten echten Kunden sind externe Sicherung und Wiederherstellung zu prüfen. |
+| **Offene Details** | Konsistenz von Dateien und Metadaten, Last, Wiederherstellbarkeit, erreichbare Zielwerte und Messverfahren. |
+| **Quelle** | [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-30-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-30-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Ausfall des externen Sicherungsziels laufen die Websites auf dem gesunden VPS weiter. Neue Dateien bleiben zunächst lokal mit dem Status „Sicherung ausstehend“. Veröffentlichungen mit ungesicherten Bestandteilen warten. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.30) |
+| **Geltungsbereich** | Ausfall des externen Sicherungsziels |
+| **Grund** | Ein Ausfall des Speichers betrifft die Datensicherung, während der Webserver weiterhin erreichbar sein kann. |
+| **Konsequenz** | Den Master Admin sofort warnen, weitere Uploads vor kritischer Speichererschöpfung anhalten, Übertragungen kontrolliert wiederholen und nach Rückkehr die Vollständigkeit prüfen. Prüffall **PF-P8-30** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein pauschaler Stillstand aller Websites ist für diesen Störfall nicht vorgesehen. |
+| **Abgrenzungen** | Nur extern bestätigte Stände fallen unter das Nullverlustziel. Ein vollständiger VPS-Verlust unterliegt P8.28. |
+| **Offene Details** | Warteschlange über Neustarts, Ressourcengrenzen, freie Reserven und Geschwindigkeit der Nachsicherung nachweisen. |
+| **Quelle** | [P8.30](../concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-31-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-31-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. MAGICKS geht bei Störung automatisch in den Notbetrieb und alarmiert den Owner. Bei Überschreitung des 15-Minuten-Ziels folgen eine kritische Warnung und gezielte Einschränkungen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.31) |
+| **Geltungsbereich** | Längerer Ausfall und verbleibendes Risiko |
+| **Grund** | Die Startkosten sollen tragbar bleiben. Ein langer Rückstand erhöht das Risiko bei zusätzlichem Verlust des VPS. |
+| **Konsequenz** | Schwellenwerte im Master Admin steuern und einen zweiten unabhängigen Anbieter als Ausbauoption vorsehen. Der Owner entscheidet über seine Aktivierung. Prüffall **PF-P8-31** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein durchgehend aktiver zweiter Anbieter und ein Betrieb ohne weitere Einschränkungen wurden zurückgestellt. |
+| **Abgrenzungen** | Das Restrisiko eines Doppelausfalls wird bewusst akzeptiert. Kein garantierter Schutz bei Ausfall beider Systeme. |
+| **Offene Details** | Ausbaubedarf anhand der Kundenzahl, Wirtschaftlichkeit und des Schutzbedarfs prüfen. Die externe Alarmierung bleibt offen. |
+| **Quelle** | [P8.31](../concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-32-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-32-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Im kritischen Notbetrieb bleiben Live-Seiten, Portal, Anmeldung, MIA-Beratung und Domainabfragen grundsätzlich verfügbar. Neue Bestellungen, Domainregistrierungen und Veröffentlichungen mit ungesicherten Daten pausieren. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.32) |
+| **Geltungsbereich** | Funktionen im kritischen Notbetrieb |
+| **Grund** | Geschäftskritische Verpflichtungen benötigen andere Schutzmaßnahmen als eine Auskunft oder ein Entwurf. |
+| **Konsequenz** | Uploads begrenzt lokal annehmen, Entwürfe erhalten und neue KI-Erstellungen einreihen. Fällige Domainverlängerungen gesondert sichern. Eingehende Zahlungen später abgleichen. Prüffall **PF-P8-32** ist **GEPLANT**. |
+| **Relevante Alternativen** | Die pauschale Sperre der gesamten Plattform entfällt zugunsten der funktionsbezogenen Behandlung. |
+| **Abgrenzungen** | Andere Sperren gelten weiter. Ein Auftrag in der Warteschlange ersetzt keine Bestellung oder Freigabe. |
+| **Offene Details** | P9 und P10 konkretisieren Warteschlange, Funktionsstatus, Rechte und Nachbearbeitung. |
+| **Quelle** | [P8.32](../concept/P8-Hosting-und-Domains.md#p832--funktionen-im-kritischen-notbetrieb) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-33-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-33-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nach einer isolierten Backup-Störung erfolgt die Rückkehr zum Normalbetrieb automatisch, sobald Speicher, Nachsicherung, Integrität, Datenbank, offene Aufträge und Reserven geprüft sind. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.33) |
+| **Geltungsbereich** | Rückkehr in den Normalbetrieb |
+| **Grund** | Eine nächtliche Erholung soll ohne unnötige Wartezeit möglich sein. Ein erreichbarer Speicher belegt noch keine vollständige Wiederherstellung. |
+| **Konsequenz** | Bei Erfolg den Owner informieren. Bei Unstimmigkeiten nur betroffene Funktionen sperren und zur manuellen Prüfung und Freigabe vorlegen. Prüffall **PF-P8-33** ist **GEPLANT**. |
+| **Relevante Alternativen** | Vollautomatik ohne vollständige Prüfung und generelle manuelle Freigabe wurden verworfen. |
+| **Abgrenzungen** | Die gesonderte Freigabe beim vollständigen Wiederanlauf nach P8.28 bleibt bestehen. |
+| **Offene Details** | Prüfnachweise, Zuordnung betroffener Funktionen und Freigabeverlauf in P9 und P10 ausarbeiten. |
+| **Quelle** | [P8.33](../concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-34-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-34-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die tatsächliche Auswirkung steuert die Kundeninformation. Hinweise erscheinen direkt am Upload, an der betroffenen Funktion oder im Portal. Bei längerem Website-Ausfall ist eine automatische E-Mail vorgesehen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.34) |
+| **Geltungsbereich** | Kundeninformation bei Störungen |
+| **Grund** | Kunden brauchen eine konkrete Information zu ihrer Leistung. Mehrfachmeldungen zu derselben internen Ursache erschweren die Einordnung. |
+| **Konsequenz** | Betroffene Kunden und Versandhistorie anzeigen, Schwellen und mehrsprachige Vorlagen pflegen, Sondermitteilungen ermöglichen und nach einer gemeldeten Störung Entwarnung geben. Prüffall **PF-P8-34** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine Nachricht bei jedem internen Fehler und ausschließlich interne Kommunikation wurden verworfen. |
+| **Abgrenzungen** | Bestätigter Datenverlust wird persönlich eskaliert und gesondert kommuniziert. Verbindliche Informationspflichten bleiben unabhängig von Einstellungen. |
+| **Offene Details** | Zeitgrenzen, Alarmierung bei VPS-Ausfall und Prüfung der Kommunikationspflichten in P12. |
+| **Quelle** | [P8.34](../concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-35-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-35-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Kontaktanfragen erhalten eine Vorgangsnummer und werden bis zur bestätigten Übergabe an den Maildienst oder zum Fristende geschützt zwischengespeichert. Eindeutige Fehler erlauben kontrollierte Wiederholungen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.35) |
+| **Geltungsbereich** | Kontaktanfragen bei Zustellstörungen |
+| **Grund** | Eine verlorene Anfrage kann einem Unternehmen einen Auftrag kosten. Eine doppelte Zustellung kann zu doppelter Bearbeitung führen. |
+| **Konsequenz** | Bei fehlgeschlagener Speicherung keinen Eingang bestätigen. Alternative Kontaktwege zeigen. Im Master Admin Vorgänge, betroffene Websites und kontrollierten Neuversand anbieten. Prüffall **PF-P8-35** ist **GEPLANT**. |
+| **Relevante Alternativen** | Bloßer Direktversand und eine Warteschlange ohne kontrollierte Statusführung wurden verworfen. |
+| **Abgrenzungen** | Technischer Status ohne standardmäßigen Zugriff auf Inhalte. Kein dauerhaftes Archiv, keine automatische KI-Auswertung. Übergabe an einen Maildienst belegt keinen Postfacheingang. |
+| **Offene Details** | Statusabgleich, Berechtigungen, Zustellweg, Nachweis und Verhalten beim Sicherungsausfall in P9 und P12 klären. |
+| **Quelle** | [P8.35](../concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-36-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-36-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor Veröffentlichung wird die Hauptadresse verifiziert. Eine freiwillige, verifizierte und ausdrücklich freigegebene Ersatzadresse steht in allen drei Mietpaketen ohne Aufpreis zur Verfügung. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.36) |
+| **Geltungsbereich** | Verifizierte Empfänger und Ersatzadresse |
+| **Grund** | Ein volles oder entfallenes Postfach kann die Zustellung verhindern. Eine beliebige Kontaktadresse ist kein autorisierter Ersatzempfänger. |
+| **Konsequenz** | Rückmeldungen auswerten, erlaubten Ersatzweg nur bei bestätigtem Fehlschlag und vorhandener Nachricht nutzen. Portal, Vertragskontakt, Testmail und Warnungen im Master Admin vorsehen. Prüffall **PF-P8-36** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alleinige Warnung oder unbedingte Weiterleitung an eine zweite Adresse wurden verworfen. |
+| **Abgrenzungen** | Die separate Vertragsadresse dient der Benachrichtigung. Nach Inhaltslöschung ist kein Neuversand möglich. |
+| **Offene Details** | Verifizierung, Rückmeldung des Maildienstes, Umgang mit verspäteten Fehlern und sensiblen Anfragen prüfen. |
+| **Quelle** | [P8.36](../concept/P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-37-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-37-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für alle drei Mietpakete beträgt der änderbare Startwert der Zustellfrist höchstens 72 Stunden ab Eingang. Sobald die Übergabe an den Maildienst für das Unternehmen bestätigt ist, wird der Nachrichtentext sofort automatisch gelöscht. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.37) |
+| **Geltungsbereich** | Zustellfrist und Löschung des Nachrichtentextes |
+| **Grund** | Vorübergehende Störungen sollen überbrückt werden, ohne ein Nachrichtenarchiv aufzubauen. |
+| **Konsequenz** | Ein neuer Versuch verlängert die Frist nicht. Dauerhafte Fehler sofort melden und bei weiter offenem Vorgang vor Ablauf erneut warnen. Nach endgültigem Fehlschlag spätestens bei Fristende löschen. Prüffall **PF-P8-37** ist **GEPLANT**. |
+| **Relevante Alternativen** | Verwerfen nach dem ersten Fehler oder unbefristete Aufbewahrung. |
+| **Abgrenzungen** | Der technische Verlauf enthält keinen Nachrichtentext. Die Besucherbestätigung ist keine Übergabe an das Unternehmen. Für Dateien gilt zusätzlich P8.43. |
+| **Offene Details** | Umgang mit unklarem Status, verspäteten Rückmeldungen, Löschung aus Sicherungen und Nachweisen in P9 und P12 klären. |
+| **Quelle** | [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-38-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-38-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Alle Pakete erhalten einen unsichtbaren Basisschutz durch Honeypot, Begrenzung der Anfragen und Erkennung wiederholter identischer Nachrichten. Zusätzliche Prüfungen sind bei Auffälligkeiten vorgesehen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.38) |
+| **Geltungsbereich** | Mehrstufiger Schutz vor Formularmissbrauch |
+| **Grund** | Die Formulare sollen einfach bedienbar bleiben und Missbrauch sowie unnötige Versandkosten begrenzen. |
+| **Konsequenz** | Im Master Admin sind Schutzstufen, Anfragen, blockierte Versuche, auffällige Websites und geschätzte vermiedene Versandkosten sichtbar. Prüffall **PF-P8-38** ist **GEPLANT**. |
+| **Relevante Alternativen** | Dauerhafte Zusatzprüfung bei jeder Einsendung oder alleiniger Schutz durch ein Prüffeld. |
+| **Abgrenzungen** | Turnstile ist eine Option. Keine automatische KI-Auswertung. Ersparnisse bleiben Schätzungen. |
+| **Offene Details** | Datensparsame Erkennung, Grenzen, Fehlalarme und barrierearme Zusatzprüfung nachweisen. |
+| **Quelle** | [P8.38](../concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-39-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-39-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die Website bestätigt den erfolgreichen Eingang. Die zusätzliche Bestätigungsmail an den Besucher ist in allen Paketen enthalten, je Formular einschaltbar und anfangs ausgeschaltet. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.39) |
+| **Geltungsbereich** | Eingangsbestätigung für Besucher |
+| **Grund** | Das Unternehmen kann die Ansprache an seine Marke und die Sprache der Website anpassen. |
+| **Konsequenz** | Erst nach erfolgreicher Annahme und Spamprüfung versenden. Der Kunde kann den Text bearbeiten und MIA auf Wunsch für eine Vorlage nutzen. Versandgrenzen und Kosten im Master Admin beobachten. Prüffall **PF-P8-39** ist **GEPLANT**. |
+| **Relevante Alternativen** | Automatische E-Mail bei jeder Einsendung oder ausschließlich Bestätigung im Browser. |
+| **Abgrenzungen** | Keine sensiblen Inhalte in der Bestätigung und keine Übergabe eingegangener Anfragen an MIA. Der Eingang ist keine Zustellgarantie. |
+| **Offene Details** | Versandgrenzen, Missbrauchsschutz, Sprachauswahl und Vorlagenprüfung konkretisieren. |
+| **Quelle** | [P8.39](../concept/P8-Hosting-und-Domains.md#p839--eingangsbestätigung-für-besucher) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-40-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-40-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Standardmäßig wird eine zentrale MAGICKS-Versanddomain mit dem Unternehmen als Anzeigename verwendet. Verifizierte Kundendomains sind optional. Die Antwortadresse folgt der Nachrichtenrichtung. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.40) |
+| **Geltungsbereich** | Versanddomain und Antwortadressen |
+| **Grund** | Besucher und Unternehmen sollen einander direkt antworten können. |
+| **Konsequenz** | Bei unterstützten, von MAGICKS verwalteten Domains die Einrichtung automatisieren. Konfiguration und Status im Master Admin zeigen. Prüffall **PF-P8-40** ist **GEPLANT**. |
+| **Relevante Alternativen** | Obligatorische Kundendomain oder Versand unter der eingegebenen Besucheradresse. |
+| **Abgrenzungen** | Kein MAGICKS-Mail-Paket erforderlich. Die Vormerkung für Plattformmails in P9 legt den Formularversand nicht fest. |
+| **Offene Details** | Konkrete Domain, Versanddienst, Verifizierung und Verhalten bei ungültigen Antwortadressen klären. |
+| **Quelle** | [P8.40](../concept/P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-41-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-41-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Anhänge sind je Formular zunächst ausgeschaltet. Der Kunde kann sie aktivieren und Typen, Anzahl und Größe innerhalb der Paketgrenzen einstellen. Nur geprüfte und freigegebene Dateien erhalten geschützte Downloadlinks. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.41) |
+| **Geltungsbereich** | Optionale Anhänge im Kontaktformular |
+| **Grund** | Besucher können beispielsweise Schadensbilder übermitteln, ohne ungeprüfte Dateien direkt in Postfächern zu verteilen. |
+| **Konsequenz** | Speicherbedarf und Kosten im Master Admin anzeigen. Automatische Löschung gemäß P8.43 einplanen. Prüffall **PF-P8-41** ist **GEPLANT**. |
+| **Relevante Alternativen** | Direkte Mailanhänge oder dauerhafte Aufnahme in die Kundenmediathek. |
+| **Abgrenzungen** | Keine automatische KI-Auswertung und keine Anrechnung auf das Bilderkontingent. Sensible Dokumente erfordern gesonderte Prüfung. |
+| **Offene Details** | Prüfverfahren, Fehlerfälle, Zugriffsschutz, zulässige Typen und sensible Inhalte in P9 und P12 klären. |
+| **Quelle** | [P8.41](../concept/P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-42-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-42-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Konfigurierbare Startwerte pro Anfrage sind bei ONE 3 Dateien mit zusammen 10 MB, bei BUSINESS 5 mit 25 MB und bei PRO 10 mit 50 MB. Sicherheitsprüfung und geschützte Links sind jeweils ohne Aufpreis enthalten. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.42) |
+| **Geltungsbereich** | Inklusivumfang und Grenzen pro Anfrage |
+| **Grund** | Anzahl und Gesamtgröße begrenzen den Aufwand auch bei vielen kleinen oder wenigen großen Dateien. |
+| **Konsequenz** | Beide Grenzen zusammen prüfen, bei Überschreitung den Grund anzeigen und spätere Erweiterungen über das Pricebook ermöglichen. Prüffall **PF-P8-42** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einheitliche Grenze für alle Pakete oder Größenlimit nur je Einzeldatei. |
+| **Abgrenzungen** | Die Zahl enthaltener Formulare bleibt 1, 3 und 10. Der Vorschlag für weitere Formulare ist unabhängig von Dateianhängen. |
+| **Offene Details** | Größenberechnung, Gesamtverbrauch, Speicher, Übertragung, Bereinigung und Wirtschaftlichkeit vor dem Marktstart prüfen. |
+| **Quelle** | [P8.42](../concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-43-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-43-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | In allen Paketen beträgt die konfigurierbare Abruffrist anfangs sieben Tage ab bestätigter Übergabe an den Maildienst für das Unternehmen. Bei endgültigem Fehlschlag ohne Übergabe werden die Anhänge spätestens 72 Stunden nach Eingang gelöscht. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.43) |
+| **Geltungsbereich** | Abruf und Löschung der Anhänge |
+| **Grund** | Ein später Versand soll die verfügbare Abrufzeit für das Unternehmen nicht verkürzen. |
+| **Konsequenz** | Das Ablaufdatum mit Uhrzeit in der Mail anzeigen. Vorzeitige Löschung durch den berechtigten Kunden erlauben. Bei Ablauf automatisch löschen und nach jeder Löschung den Zugriff unterbinden. Prüffall **PF-P8-43** ist **GEPLANT**. |
+| **Relevante Alternativen** | Frist ab Upload oder erst ab dem ersten Download. |
+| **Abgrenzungen** | Der Nachrichtentext wird nach bestätigter Übergabe sofort gelöscht. Die Wartezeit kann zur Abruffrist hinzukommen. Es entsteht kein Archiv. |
+| **Offene Details** | Nachweis des Ablaufzeitpunkts bei verzögerter Übergabe, unklare Rückmeldungen, Löschkonzept, Sicherungen und Zugriffsschutz in P9 und P12 klären. |
+| **Quelle** | [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 

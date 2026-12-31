@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.28** dokumentiert · **2026-12-30** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.43** dokumentiert · **2026-12-31** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -20,7 +20,7 @@
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung **P7B.1–P7B.27** dokumentiert ([P7B-Testlabor](concept/P7B-Testlabor.md)); **Ausführung** kostenpflichtiger Vergleiche **ausstehend** |
-| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.28** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)); Betrieb/Beschaffung **ausstehend** |
+| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.43** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)); Betrieb/Beschaffung **ausstehend** |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
 | **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
@@ -32,8 +32,8 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.28**)
-**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, **P8.29/P8B/P9** oder MAGICKS Insights ohne gesonderte Owner-Freigabe.
+**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.43**)
+**Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, **P8.44/P8B/P9** oder MAGICKS Insights ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
 
@@ -51,7 +51,7 @@
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
-| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.28 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, PF-P8-01–28 |
+| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.43 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb und Kontaktformulare, PF-P8-01–43 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -115,9 +115,9 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 
-**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](decisions/REGISTER.md#dec-p8-28-001) · **PF-P8-01**–**28** **GEPLANT**
+**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-43-001](decisions/REGISTER.md#dec-p8-43-001) · **PF-P8-01**–**43** **GEPLANT**
 
-**Status:** **P8.1–P8.28** als Konzept dokumentiert (**2026-12-30**), **zur Owner-Prüfung**. Vorgänger: PR **#15** (P7B.27). **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
+**Status:** **P8.1–P8.43** als Konzept dokumentiert (**2026-12-31**), **zur Owner-Prüfung**. Der Zwischenstand ergänzt PR **#16** (P8.1–P8.28). Die Gesamtphase P8 bleibt offen. **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
 
 **Startrichtung (Konzept):** Eigener **Hostinger-VPS** für MAGICKS (SYNQDRIVE-KVM ausgeschlossen, [DEC-P0-001](decisions/REGISTER.md#dec-p0-001)); gemeinsamer Webserver mit **strikt getrennten Kundenprojekten** und isolierter KI-Erstellung ([P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), Nachweise [P7A.9.22](concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers)). **Versionsbasierte Veröffentlichung**, Rückkehr zum letzten sicheren Stand, **einmaliger Mietbeginn** bei erster erfolgreicher Live-Schaltung ([P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), P3.12, P4.12).
 
@@ -128,6 +128,14 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 **Betrieb:** Lokale **Prometheus/Grafana**-Überwachung auf dem VPS; **Grafana Cloud Free zurückgestellt** ([P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung)) — Risiko **Alarmierungslücke** bei Ausfall der lokalen Überwachung dokumentiert. **Restic** mit separat geplanter Hetzner Storage Box BX11 ([P8.26](concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic)), konfigurierbare Intervalle und drei unabhängige Aufbewahrungsfristen ([P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)–[P8.27](concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle)). Wiederanlauf-Ziele **2/4/8 h** als **interne Planwerte**, nicht garantiert ([P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf)).
 
 **Ausbaureihenfolge (Planwerte):** Zunächst ein VPS; bedarfsabhängig u. a. Cloudflare Free für eigene Dienste, später Cloudflare for SaaS vor Hostinger-Ursprung, separater Dev/Test-VPS, Objektspeicher, schrittweise Auslagerung einzelner Websites, eigener PostgreSQL-VPS, Redundanz ([P8.1](concept/P8-Hosting-und-Domains.md#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P7A.11.4](concept/P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau)).
+
+**Schutz vor Datenverlust und Notbetrieb** ([P8.29](concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) bis [P8.34](concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen))
+
+Interne Tests starten auf einem eigenen MAGICKS-VPS mit simulierten Sicherungen. Unmittelbar vor Produktion sind ein externes Sicherungsziel und der praktische Wiederherstellungsnachweis vorgesehen. Die internen Ziele beim Verlust des VPS betragen 0 Minuten für bestätigte Projektdateien und Live-Stände samt Zuordnung, 15 Minuten für Konten, Bestellungen, Anfragen und Änderungen sowie 24 Stunden für Statistiken und unkritische Protokolle. Zahlungen und Domainvorgänge mit dem Anbieter abgleichen. Der tatsächliche Sicherungsrückstand steuert Warnungen und Einschränkungen. Den Owner alarmieren und Kunden entsprechend der Auswirkung informieren. Die automatische Rückkehr nach fünf erfolgreichen Prüfungen betrifft nur eine Störung der externen Sicherung. Beim vollständigen Serverausfall gilt [P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf).
+
+**Kontaktformulare auf Kundenwebsites** ([P8.35](concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge))
+
+ONE, BUSINESS und PRO enthalten Weiterleitung, optionale verifizierte Ersatzadresse und Spam-Schutz. Bestätigungsmail an den Besucher und Anhänge sind je Formular zunächst ausgeschaltet. Die Grenzen der Anhänge stehen in [P2.2](concept/P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen). Erfolgreiche Übergabe an den Maildienst für das Unternehmen löst sofort die Löschung des Nachrichtentextes und den Beginn der siebentägigen Abruffrist für Anhänge aus. Bei endgültigem Fehlschlag ohne Übergabe gilt die Grenze von 72 Stunden ab Eingang. Beide Fristen sind konfigurierbare Startwerte. P12 prüft Datenverarbeitung, sensible Inhalte, Löschung und Wiederherstellung. Es gibt kein dauerhaftes Nachrichtenarchiv im Grundangebot.
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
@@ -144,6 +152,8 @@ Preise gebündelt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-ma
 **Status:** Planung — **kein** Implementierungsauftrag aus diesem Stand.
 
 Für P9 bleiben die Mandantentrennung in PostgreSQL, Rechte für Hintergrundaufträge sowie der Zustandsabgleich vor der Wiederaufnahme relevant. Grundlage sind [P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.19](concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) und [P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). Offene Betriebsnachweise sind [hier verzeichnet](OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl).
+
+P9 konkretisiert die Zuordnung bestätigter Dateien zu Projekten und Versionen, die fortlaufende Datenbanksicherung und die kontrollierte Wiederaufnahme nach [P8.29](concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) bis [P8.33](concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb). Für [P8.35](concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) sind Zustellstatus, eindeutige Vorgangsnummern, Verifizierung, Versandweg, Löschung und zeitlich begrenzter Zugriff zu planen. Besucheranfragen, MAGICKS-Plattformmails und Kundenpostfächer bleiben getrennt.
 
 ### Planungsnotiz · Transaktionsmails der MAGICKS-Plattform (Vormerkung)
 
@@ -172,6 +182,12 @@ Unter **Master Admin → AI Center → Test Studio** die Bereiche **Empfohlene T
 
 **Aus P8 (beschlossen, Konzept):** Geplant u. a. **Masterdaten → Domain-Gateway** ([P8.7](concept/P8-Hosting-und-Domains.md#p87--masterdaten--domain-gateway)), **Systemstatus & Monitoring** ([P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung)), **Backups & Wiederherstellung** ([P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung)–[P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf)), **Wirtschaftlichkeit und Kosten** inkl. Domain-Guthaben ([P8.20](concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung), [P7A.11.1](concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse)); Kundenportal **DNS** und Domainstatus ([P8.22](concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal)).
 
+**Ergänzung für P10 aus P8.29–P8.43**
+
+- Im Master Admin zeigen **Backups & Wiederherstellung** und **Systemstatus & Monitoring** Rückstand, Integrität, offene Aufträge, Einschränkungen und die in [P8.33](concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb) vorgesehenen Prüfungen. Für [P8.34](concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen) kommen betroffene Kunden, Warnschwellen, mehrsprachige Vorlagen, Versandhistorie und manuelle Sondermitteilungen hinzu.
+- Formularbetrieb im Master Admin mit Zustellstatus je Website, kontrolliertem Neuversand, Spam-Schutz, Statistik, Versandkonfiguration, Verbrauch und Kosten steuern. Inhalte bleiben standardmäßig verborgen. Siehe [P8.35](concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.42](concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage).
+- Im Kundenportal die Empfänger prüfen, die optionale Ersatzadresse ausdrücklich freigeben, Testmail auslösen und pro Formular Bestätigungsmail sowie Anhänge konfigurieren. Den vorzeitigen Löschweg gemäß [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) berücksichtigen.
+
 Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
 
 ## P13 · Wirtschaftlichkeit (Planung)
@@ -179,6 +195,8 @@ Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach 
 **Status:** Planung — **keine** pauschale Hochrechnung aus diesem Stand.
 
 Die erste Monatsrate und das Risiko einer Frühkündigung werden je Auftrag gemäß [P8.11](concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) betrachtet. Für [P8.20](concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung) sind Guthabenaufladung und tatsächlicher Domainverbrauch getrennt zu führen. Die zusätzlichen Speicherkosten nach [P8.26](concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) sind Planwerte.
+
+Für [P8.38](concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) bis [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) Versand, Prüfung, Speicherung und Übertragung auf Basis der tatsächlichen Nutzung ermitteln. Die enthaltenen Leistungen erzeugen keinen eigenen Aufpreis. Die geschätzten vermiedenen Versandkosten separat ausweisen. Ein späterer zweiter Backup-Anbieter nach [P8.31](concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko) erfordert eine eigene Entscheidung.
 
 Bei den [drei fiktiven Praxistests](concept/P7A-Evaluierung.md#p7a1413--drei-freiwillige-praxistests) sind tatsächliche Testkosten von simulierten Bestellungen zu trennen. Rollen- und Schrittsummen sind Sichten auf dieselben Ausgaben. Die Testprojekte erzeugen weder Umsatz noch gewonnene Kunden.
 
@@ -241,11 +259,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P8_28_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8_43_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-30 |
-| Vorgänger | PR **#15** / `MAGICKS_P7B_27_CHECKPOINT` — Merge verifiziert `3b43976` |
+| Entscheidungs-Snapshot | 2026-12-31 |
+| Vorgänger | PR **#16** / `MAGICKS_P8_28_CHECKPOINT` — Merge verifiziert `7dc4a80` |
 
-**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`).
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

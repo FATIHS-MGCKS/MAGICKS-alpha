@@ -136,7 +136,7 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 
 **BESCHLOSSEN — Ablauf:**
 
-1. Vollständige Website auf mehreren Bildschirmgrößen prüfen. Links, Formularzustellung, Texte, Medien, Ladezeit, Barrierefreiheit, SEO und vereinbarte Inhalte kontrollieren. Die Prüfung rechtlicher Seiten auf **Vorhandensein** ist keine rechtliche Freigabe.
+1. Vollständige Website auf mehreren Bildschirmgrößen prüfen. Links, Formularzustellung, Texte, Medien, Ladezeit, Barrierefreiheit, SEO und vereinbarte Inhalte kontrollieren. Für jedes Kontaktformular die verifizierte Hauptadresse nach [P8.36](P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse) voraussetzen. Bei aktivierten Anhängen die Regeln aus [P8.41](P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) berücksichtigen. Die Prüfung rechtlicher Seiten auf **Vorhandensein** ist keine rechtliche Freigabe.
 2. Fehler innerhalb des Budgets korrigieren und erneut testen. Bei ungelösten kritischen Fehlern stoppen und eskalieren.
 3. Freigabemodus prüfen, **vorherigen Stand sichern**, auf der vereinbarten Domain veröffentlichen.
 4. **Nach Veröffentlichung:** Live-Erreichbarkeit, **HTTPS** und wesentliche Funktionen prüfen. Bei **kritischen Fehlern:** vorherigen **funktionsfähigen Stand wiederherstellen**, sofern vorhanden, **oder** Veröffentlichung stoppen und Fehler beheben.
