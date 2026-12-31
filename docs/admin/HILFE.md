@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.28** dokumentiert · **2026-12-30** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.43** dokumentiert · **2026-12-31** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-28-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-43-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -503,6 +503,40 @@ Unter **Systemstatus & Monitoring** sieht der Master Admin betroffene Projekte, 
 | Technische Störung | Unter **Backups & Wiederherstellung** Zielprojekt, Stand, Folgen und Freigabe prüfen. Die getrennten Restic-Sicherungen haben eigene Fristen. Sie erweitern die Kundenhistorie nicht. Siehe [P8.25](../concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.27](../concept/P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle). |
 
 Bei Totalausfall muss der Wiederanlauf auch ohne Master Admin funktionieren. Die Ziele für Kundenwebsites, Plattform und Gesamtsystem liegen bei 2, 4 und 8 Stunden für denselben Ausfall. Das sind interne Planwerte ohne Garantie gemäß [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf).
+
+### Was bedeutet „Sicherung ausstehend“?
+
+Ein Kunde lädt 30 Bilder hoch. Für 29 liegen externe Kopien mit bestätigter Zuordnung zum Projekt vor. Das letzte Bild liegt vorerst auf dem VPS. Es bleibt als ausstehend markiert. Die bisherige Website bleibt online. Die neue Fassung mit diesem Bild wartet auf die Sicherung. Unter **Backups & Wiederherstellung** sind betroffene Dateien, Rückstand, letzte Integritätsprüfung und Fehler vorgesehen. Die endgültige Bestätigung setzt auch die Projektzuordnung voraus. Siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) und [P8.30](../concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels).
+
+### Wann greift der Notbetrieb?
+
+Zehn Minuten Rückstand vor der Störung und sechs Minuten danach ergeben 16 Minuten. Damit ist das interne Ziel von 15 Minuten für Konten, Bestellungen, Anfragen und Änderungen überschritten. Der Owner erhält eine kritische Warnung. In **Systemstatus & Monitoring** sind Ursache, betroffene Funktionen und offene Aufträge sichtbar. Die Domainabfrage bleibt möglich, eine neue Registrierung wartet. Droht der Verlust einer bestehenden Domain, gelten weiterhin [P8.18](../concept/P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) und [P8.19](../concept/P8-Hosting-und-Domains.md#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall).
+
+Nach einer Störung des externen Speichers prüft MAGICKS Erreichbarkeit, Nachsicherung, Integrität, Datenbank sowie offene Aufträge und Reserven. Bei Erfolg erfolgt die Rückkehr automatisch. Bei Unstimmigkeiten bleiben die betroffenen Funktionen gesperrt, bis der Owner sie geprüft und freigegeben hat. Ein kompletter Serverausfall folgt [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). Siehe [P8.31](../concept/P8-Hosting-und-Domains.md#p831--längerer-ausfall-und-verbleibendes-risiko) bis [P8.33](../concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb).
+
+**Kundeninformation.** Bei verzögerten Uploads erscheint ein Hinweis am Upload. Bei längerem Ausfall einer Website erhalten die betroffenen Kunden eine E-Mail. Nach Behebung folgt die Entwarnung. Der Master Admin sieht Empfänger und Versandhistorie, pflegt mehrsprachige Vorlagen und Schwellen und kann Sondermitteilungen senden. Bestätigter Datenverlust wird persönlich eskaliert. Siehe [P8.34](../concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen).
+
+### Was passiert, wenn eine Kontaktanfrage nicht ankommt?
+
+1. Anhand der Vorgangsnummer Website, Status und bisherige Versuche prüfen. Die Inhalte bleiben standardmäßig ausgeblendet. Bei unklarem Versandstatus zuerst den Ausgang klären.
+2. Bei vorübergehenden Fehlern innerhalb der Frist kontrolliert wiederholen. Bei bestätigtem Fehlschlag ist eine automatische Weiterleitung an eine verifizierte, ausdrücklich freigegebene Ersatzadresse möglich, solange der Inhalt noch vorhanden ist. Die Vertragskontaktadresse dient der Benachrichtigung.
+3. Bei dauerhaftem Fehler den Kunden sofort über Portal und Vertragskontakt informieren. Vor Fristende bei offenem Vorgang erneut warnen. Nach Löschung ist ein Neuversand ausgeschlossen. Siehe [P8.35](../concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes).
+
+Der Kunde kann im Portal die Hauptadresse verifizieren, eine Ersatzadresse freigeben und eine Testmail auslösen. Die optionale Eingangsbestätigung an Besucher ist je Formular zunächst aus. Die Weiterleitung geht an das Unternehmen. Dessen Antwort geht an den Besucher. Eine Antwort des Besuchers auf die Bestätigung geht an das Unternehmen. Dafür ist kein MAGICKS-Mail-Postfach erforderlich. Der Master Admin sieht Versandkonfiguration, Auffälligkeiten, blockierte Versuche und tatsächliche Kosten. Geschätzte vermiedene Kosten werden getrennt angezeigt. Siehe [P8.38](../concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) bis [P8.40](../concept/P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen).
+
+### Wie lange sind Anhänge verfügbar?
+
+Anhänge sind je Formular zunächst ausgeschaltet. Wenn der Kunde sie einschaltet, gelten Anzahl und Gesamtgröße gleichzeitig. Die geschützten Links setzen eine bestandene Sicherheitsprüfung voraus.
+
+| Paket | Dateien je Anfrage | Gesamtgröße je Anfrage |
+| --- | ---: | ---: |
+| ONE | 3 | 10 MB |
+| BUSINESS | 5 | 25 MB |
+| PRO | 10 | 50 MB |
+
+Eine Anfrage trifft am Freitag um 17 Uhr ein. Am Montag um 9 Uhr bestätigt der Maildienst die Übergabe für das Unternehmen. Jetzt wird der Text gelöscht. Der Link bleibt bis zum folgenden Montag um 9 Uhr gültig. Die E-Mail nennt den Ablaufzeitpunkt. Löscht der Kunde den Anhang früher, endet der Zugriff sofort. Bei endgültigem Fehlschlag ohne Übergabe werden Text und Anhänge spätestens am ersten Montag um 17 Uhr gelöscht. Das Beispiel nimmt eine Woche ohne Zeitumstellung und die Startwerte aus [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) an.
+
+Anzahl und Gesamtgröße sind konfigurierbar. Sicherheitsprüfung und geschützte Links sind in allen drei Mietpaketen enthalten. Im Master Admin sind Verbrauch und Kosten sichtbar. Die Dateien belegen keinen Bildplatz der Website. Es entsteht kein Nachrichtenarchiv. Siehe [P8.41](../concept/P8-Hosting-und-Domains.md#p841--optionale-anhänge-im-kontaktformular) und [P8.42](../concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage).
 
 ---
 

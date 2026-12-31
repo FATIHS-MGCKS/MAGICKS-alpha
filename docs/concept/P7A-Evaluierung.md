@@ -455,7 +455,7 @@ Das **MAGICKS AI Gateway** prüft je Auftrag Datenbedarf sowie die freigegebene 
 | Logo, Markenfarben, Produkt-/Standortbilder | Originale als Referenz, wenn externe Nutzung freigegeben und gestalterisch erforderlich; Originaldateien direkt einbinden, wenn Markentreue es verbessert |
 | Namen mit Personenbezug, persönliche Kontaktdaten, Kennzeichen, erkennbare Menschen, interne Unterlagen | Erforderlichkeit und zulässigen Weg prüfen; bei Bedarf lokal, zuschneiden, maskieren oder Platzhalter; personenbezogene Angaben auch bei öffentlicher Sichtbarkeit schützen |
 | Passwörter, Zugangs-/API-Schlüssel, Zahlungs-/Bankdaten | Von Modellanfragen **ausschließen**; Gesundheits-/Patientendaten zum Start für externe KI **gesperrt** |
-| Nachrichten aus Kundenkontaktformularen | Nur zustellungsbedingte Zwischenspeicherung gemäß P0B.3; **keine** automatische KI-Auswertung; Daten anderer Mandanten ausgeschlossen |
+| Nachrichten aus Kundenkontaktformularen | Nur zustellungsbedingte Zwischenspeicherung und befristeter Anhangsabruf gemäß P0B.3, [P8.37](P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). **Keine** automatische KI-Auswertung von Text oder Anhang. MIA kann nach [P8.39](P8-Hosting-und-Domains.md#p839--eingangsbestätigung-für-besucher) bei der Vorlage ohne Anfrageinhalt helfen. Daten anderer Mandanten ausgeschlossen. |
 
 **Platzhalter gezielt:** Modell darf z. B. das freigegebene Firmenlogo für Fahrzeugbeklebung erhalten, wenn die Referenz nötig ist. Anklickbare Telefonnummer kann danach aus dem geprüften Projektprofil eingesetzt werden. Vor Kundenansicht: korrekte Werte, fehlende Inhalte, verbliebene Platzhalter prüfen.
 
@@ -476,6 +476,8 @@ Das **MAGICKS AI Gateway** prüft je Auftrag Datenbedarf sowie die freigegebene 
 | **Kundenseiten** | Saubere Ausgabe, korrekte Inhalte/Links, funktionierende Abläufe, Auftragserfüllung, unabhängige QA gemäß [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4B.8](P4B-Skills.md#p4b8--qualitätssicherung-und-designkritik) und P7A.9 |
 
 **Beispiel Kontaktformular:** Wiederverwendbare Technik übernimmt Eingabeprüfung, Spam-Schutz, sichere Projektzuordnung und Übergabe an den vorgesehenen Versandweg. Seite erhält vereinbarte Felder, Empfänger, Sprache und Rückmeldungen; Typografie, Farben, Texte, Anordnung, Animation und Interaktion **markenindividuell**. Empfänger und Projektgrenzen bleiben unter Backend-Kontrolle.
+
+Die wiederverwendbare Technik berücksichtigt [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). Empfängerfreigaben, Vorlagen und Anhangsgrenzen je Projekt und Formular prüfen. Das Aussehen bleibt projektspezifisch.
 
 - Weitere Kandidaten je Auftrag: Einwilligungen, Statistik, technische SEO, Bildverarbeitung, Sprachwechsel, Karten, Kataloge — optional nur bei Bedarf/Freigabe; **keine** neuen Paketleistungen.
 - [P4.1](P4-Website-Engine.md#p41--individuelle-erstellung-mit-vorgefertigten-funktionen) und [P4.3](P4-Website-Engine.md#p43--wirtschaftlichkeit-und-standardisierung) inkl. [P4.3.1](P4-Website-Engine.md#p431--komponenten-bibliothek-zurückgestellt) beibehalten: **keine** Pflicht-Komponentenbibliothek, **keine** Wiederverwendungsquote, **keine** Einheitslayouts. KI konzentriert sich auf individuelle Teile; geprüfte Logik nicht je Kunde neu erzeugen.

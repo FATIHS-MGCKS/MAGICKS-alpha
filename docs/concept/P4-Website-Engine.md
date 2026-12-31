@@ -115,6 +115,7 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 | Rollen | Technische Selbstprüfung + **unabhängige** Gegenprüfung mit eigenem Briefing |
 | Freigabe | Entwicklerrolle darf **nie** allein final freigeben |
 | Prüffelder | Funktion, Responsive, Gestaltung, Abgleich freigegebenem Entwurf, Inhalte, SEO/GEO, Sicherheit, Performance, Barrierefreiheit |
+| Kontaktformulare | Projektzuordnung und verifizierte Empfänger, Spam-Schutz, getrennte Besucherbestätigung und Antwortadressen mit Testdaten prüfen. Bei aktivierten Anhängen auch Freigabe, beide Paketgrenzen, Ablauf und Sperrung der Links prüfen. Siehe [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge). |
 | Reihenfolge | Automatisierte Tests **vor** gezielten KI-Prüfungen |
 | Bewertung | PASS → Kundenpräsentation; MINOR korrigieren; MAJOR nacharbeiten; CRITICAL sperren |
 | Nach Korrektur | erneut prüfen; bei Budgetende/relevanten Fehlern eskalieren |

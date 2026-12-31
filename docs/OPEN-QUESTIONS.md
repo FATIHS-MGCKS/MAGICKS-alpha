@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.28** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-30** (`MAGICKS_P8_28_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.43** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_43_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.28** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-28-001](decisions/REGISTER.md#dec-p8-28-001), **PF-P8-01**–**28** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung; **kein** automatischer Start von P8.29, P8B, P9 oder Implementierung.
+**P8.1–P8.43** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-43-001](decisions/REGISTER.md#dec-p8-43-001), **PF-P8-01**–**43** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung; **kein** automatischer Start von P8.44, P8B, P9 oder Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Noch offene Nachweise (Auswahl)
 
-Die folgenden Nachweise betreffen die Planung bis P8.28. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
+Die folgenden Nachweise betreffen die Planung bis P8.43. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
 
 | Thema | Verbleibende Klärung |
 | --- | --- |
@@ -55,7 +55,12 @@ Die folgenden Nachweise betreffen die Planung bis P8.28. Sie erteilen keine Besc
 | Preise und Verträge | Für [P8.10](concept/P8-Hosting-und-Domains.md#p810--sonderendungen-premiumangebote-und-aufschlag) und [P8.15](concept/P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website)–[P8.21](concept/P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) sind Sonderpreise, Vorauszahlung, Pause, Zahlungsfehler, Eskalation, Kulanz, Erstattungen und die Abwicklung bei abweichenden Domain- und Website-Laufzeiten in P11 bis P11C und P12 zu klären. OQ-20 und OQ-23 bleiben für ihre eigenen Themen offen. |
 | Schutz und Rechte | Monatliche Kündbarkeit bleibt das Startmodell. Eine kurze Mindestlaufzeit ist nur eine Option. P12 prüft Zweck, Zulässigkeit und Löschung einer möglichen Kopiererkennung nach 30, 60 und 90 Tagen gemäß [P8.12](concept/P8-Hosting-und-Domains.md#p812--schutz-vor-unerlaubter-übernahme-der-mietwebsite). |
 | Überwachung | Unabhängige Erkennung und Alarmierung bei vollständigem VPS-Ausfall gemäß [P8.24](concept/P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung). Grafana Cloud Free ist zurückgestellt. |
-| Sicherungen und Wiederanlauf | Unabhängiger Zugriff, Kapazität, gezielte Wiederherstellung, Löschung und Umgang mit zurückgespielten Daten nach OQ-14 und OQ-17 sowie [P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). Messbeginn, erreichbare Wiederanlaufzeiten und tolerierbarer Datenverlust sind nachzuweisen. |
+| Sicherungen und Wiederanlauf | Unabhängiger Zugriff, Kapazität, gezielte Wiederherstellung, Löschung und Umgang mit zurückgespielten Daten nach OQ-14 und OQ-17 sowie [P8.25](concept/P8-Hosting-und-Domains.md#p825--umfang-der-sicherungen-und-wiederherstellung) bis [P8.28](concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf). Messbeginn, erreichbare Wiederanlaufzeiten und die praktische Einhaltung der in P8.29 festgelegten Datenverlustziele sind nachzuweisen. |
+| Schutz vor Datenverlust | Vor dem ersten echten Kunden die externe Sicherung und Wiederherstellung nach [P8.29](concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) unter Last prüfen. Dazu gehören die fortlaufende Datenbankarchivierung, eine ältere Datenbank mit neueren Medien, Projektzuordnung und Konsistenz des veröffentlichten Stands. Die interne Simulation reicht für den Nachweis nicht aus. |
+| Notbetrieb und Benachrichtigung | Für [P8.30](concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels) bis [P8.34](concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen) den tatsächlichen Rückstand, freien Speicher, Neustart bei offenen Aufgaben, kontrollierte Nachsicherung, fünf Rückkehrprüfungen, Freigaben bei Unstimmigkeiten, Nachrichten bei Ausfällen und Vermeidung doppelter Meldungen prüfen. Den zweiten Anbieter erst nach gesonderter Entscheidung aktivieren. |
+| Formularzustellung | Für [P8.35](concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.40](concept/P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen) Anbieter und Versanddomain, Empfängerprüfung, Antwortadressen und Statusabgleich klären. Wie wird ein nach 72 Stunden unklarer Ausgang behandelt? Wie wird ein später Fehler nach bestätigter Übergabe gemeldet, wenn die Nachricht bereits gelöscht ist? Ohne Inhalt kein Neuversand. Die Zustellfrist wird nicht automatisch verlängert. |
+| Schutz und Wirtschaftlichkeit | Für [P8.38](concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) bis [P8.42](concept/P8-Hosting-und-Domains.md#p842--inklusivumfang-und-grenzen-pro-anfrage) datensparsame Erkennung von Wiederholungen, Bedienbarkeit, Schutz vor übermäßigem Gesamtverbrauch, Größenberechnung, technische Prüfungen, tatsächliche Kosten und Versandgrenzen nachweisen. Turnstile bleibt optional. |
+| Anhänge und Löschung | P9 und P12 klären Zugriffsschutz, sensible Dateien und Sicherungsverfahren bei Besucheranhängen. Gemäß [P8.37](concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) den Ablaufzeitpunkt in der Mail trotz verzögerter Übergabe zuverlässig angeben und die gesamte Speicherdauer einschließlich Wartezeit berücksichtigen. Keine Reaktivierung gelöschter Inhalte oder abgelaufener Links durch eine Rücksicherung. OQ-14 bleibt offen. |
 
 ## Bekannte Konfliktprüfung
 
