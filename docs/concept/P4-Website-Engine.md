@@ -126,6 +126,8 @@ Professionelle SEO-/GEO-**Grundausstattung in allen Paketen** zum Start: Titel, 
 
 Im laufenden Betrieb richten sich Prüfungen nach [P8.57](P8-Hosting-und-Domains.md#p857--betriebszustände-und-teilstörungen) und [P8.58](P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen). Bei einer Änderung deren Wirkung einschließlich betroffener Nutzerwege prüfen. Gemeinsame Technik zentral und abweichende Konfigurationen gezielt testen. Keine echten Anfragen, unbeabsichtigten Zahlungen oder Mails aus Tests. Die leichte Prüfung alle 30 Minuten misst Erreichbarkeit und Antwortzeit. Sie ersetzt weder die unabhängige QA noch die sofortige Live-Prüfung nach [P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand).
 
+Ein automatisch ausgelöstes Rollback nach [P8.3](P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) zählt bei derselben Störung als Reparaturversuch gemäß [P8.66](P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung). Die Entwarnung nach [P8.60](P8-Hosting-und-Domains.md#p860--wiederherstellung-und-automatische-entwarnung) setzt zwei erfolgreiche Prüfungen der betroffenen Funktionen voraus. Freigabe und Live-Prüfung bleiben unverändert.
+
 ## P4.12 · Versionsverwaltung und Wiederherstellung
 
 **BESCHLOSSEN** ([DEC-P4-12-001](../decisions/REGISTER.md#dec-p4-12-001)):

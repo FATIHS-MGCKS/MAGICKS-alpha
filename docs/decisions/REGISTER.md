@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.58 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.58** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.67 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.67** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -3572,7 +3572,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Betroffene Kunden und Versandhistorie anzeigen, Schwellen und mehrsprachige Vorlagen pflegen, Sondermitteilungen ermöglichen und nach einer gemeldeten Störung Entwarnung geben. Prüffall **PF-P8-34** ist **GEPLANT**. |
 | **Relevante Alternativen** | Eine Nachricht bei jedem internen Fehler und ausschließlich interne Kommunikation wurden verworfen. |
 | **Abgrenzungen** | Bestätigter Datenverlust wird persönlich eskaliert und gesondert kommuniziert. Verbindliche Informationspflichten bleiben unabhängig von Einstellungen. |
-| **Offene Details** | [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) legt die Meldestufen fest. Fristbeginn, Nachweis des unabhängigen Kundenversands nach [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) und Prüfung der Kommunikationspflichten in P12 bleiben offen. |
+| **Offene Details** | [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) legt Meldestufen und Fristbeginn fest. Nachweis des unabhängigen Kundenversands nach [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) und Prüfung der Kommunikationspflichten in P12 bleiben offen. |
 | **Quelle** | [P8.34](../concept/P8-Hosting-und-Domains.md#p834--kundeninformation-bei-störungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3853,14 +3853,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P8-50-001 |
 | **Status** | **BESCHLOSSEN** (Konzept) |
-| **Entscheidung** | Owner-Meldungen nach Dringlichkeit staffeln. Bei vollständigem VPS-Ausfall soll der externe Dienst den Owner direkt per E-Mail und Telegram erreichen. SMS und Anrufe bleiben anfangs aus. |
+| **Entscheidung** | Owner nach Dringlichkeit alarmieren. E-Mail und SMS sind die geplanten Startkanäle. Bei VPS-Ausfall den Owner direkt über den externen Dienst erreichen, auch bei Ausfall der KI. |
 | **Datum** | 2026-12-31 (Zusammenführung P8.50) |
 | **Geltungsbereich** | Persönliche Alarmierung des Owners |
 | **Grund** | Ein gemeinsamer Ausfall erfordert eine verlässliche Meldung, auch ohne Zugriff auf MAGICKS. |
 | **Konsequenz** | Regeln extern hinterlegen, im Master Admin soweit unterstützt verwalten, Ursachen bündeln, bei ausbleibender Bestätigung kritische Alarme wiederholen und nach Behebung entwarnen. Prüffall **PF-P8-50** ist **GEPLANT**. |
 | **Relevante Alternativen** | Nur E-Mail oder gleichzeitige Meldung jedes Ereignisses auf allen Kanälen. |
-| **Abgrenzungen** | Die externe Owner-Alarmierung ist vom Kundenversand getrennt. Ruhezeiten dürfen kritische Ereignisse nicht unterdrücken. Kostenpflichtige Kanäle bleiben optional. |
-| **Offene Details** | Bestätigung, Wiederholung, unabhängiges Postfach, Schnittstellenumfang, Ruhezeiten und Kosten vor Einrichtung prüfen. |
+| **Abgrenzungen** | [DEC-P8-67-001](#dec-p8-67-001) ersetzt die bisherige Startwahl in diesem Eintrag. Telegram ist zurückgestellt, Anrufe sind zum Start nicht vorgesehen. Kritische Alarme bleiben auch in Ruhezeiten aktiv. Der Kundenversand bleibt eigenständig. |
+| **Offene Details** | SMS-Zuordnung nach Dringlichkeit, Anbieter, Kosten, Quittierung und genaue Erinnerungsintervalle klären. Unabhängiges Postfach, Schnittstellenumfang und Synchronisation vor Einsatz prüfen. |
 | **Quelle** | [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3871,14 +3871,14 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | --- | --- |
 | **ID** | DEC-P8-51-001 |
 | **Status** | **BESCHLOSSEN** (Konzept) |
-| **Entscheidung** | Nach bestätigtem Ausfall intern sofort alarmieren. Für Kunden sind Portalhinweis nach 5 Minuten, E-Mail nach 15 Minuten, Aktualisierung nach 60 Minuten und anschließend alle 2 Stunden als konfigurierbare Stufen vorgesehen. Nach Behebung entwarnen. |
+| **Entscheidung** | Nach bestätigtem Ausfall intern sofort alarmieren. Kundenfristen ab zuverlässig belegtem Ausfallbeginn zählen, sonst ab Bestätigung. Für Kunden sind Portalhinweis nach 5 Minuten, E-Mail nach 15 Minuten, Aktualisierung nach 60 Minuten und anschließend alle 2 Stunden als konfigurierbare Stufen vorgesehen. Nach Behebung entwarnen. |
 | **Datum** | 2026-12-31 (Zusammenführung P8.51) |
 | **Geltungsbereich** | Zeitplan für Kundenmeldungen bei Website-Ausfällen |
 | **Grund** | Betroffene Kunden brauchen einen nachvollziehbaren Verlauf ohne Mehrfachmeldungen aus derselben Ursache. |
-| **Konsequenz** | Mehrsprachige Vorlagen, Schwellen, betroffene Kunden und Historie im Master Admin führen. Nach Wiederherstellung nur zuvor Informierte benachrichtigen und weitere Erinnerungen beenden. Prüffall **PF-P8-51** ist **GEPLANT**. |
+| **Konsequenz** | Bei Bestätigung fällige Stufen bündeln. Ist die E-Mail-Schwelle erreicht, sofort einmal mailen. Mehrsprachige Vorlagen, Schwellen, betroffene Kunden und Historie im Master Admin führen. Nach Wiederherstellung nur zuvor Informierte benachrichtigen und weitere Erinnerungen beenden. Prüffall **PF-P8-51** ist **GEPLANT**. |
 | **Relevante Alternativen** | Eine Kundenmail bereits nach fünf Minuten oder erstmals nach einer Stunde. |
 | **Abgrenzungen** | Präzisiert DEC-P8-34-001. Die sofortige interne Alarmierung ist bestätigt. Die 15 Minuten sind eine Meldeschwelle, kein Prüfintervall. |
-| **Offene Details** | Fristbeginn für Kundenmeldungen ausdrücklich durch den Owner klären. Der Bezug auf die Bestätigung ist ein Vorschlag. Verspätete Erkennung, verstrichene Stufen und P12 prüfen. |
+| **Offene Details** | Zuverlässigkeit der Zeitnachweise, später eintreffende Belege, Versandabgleich und Informationspflichten in P12 prüfen. Der Fristbeginn ist entschieden. |
 | **Quelle** | [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -4004,8 +4004,170 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Zeitlich verteilen, vorhandene Messung und Warteschlange verwenden, zunächst höchstens eine ressourcenintensive Hintergrundprüfung gleichzeitig einplanen. Technische Betriebssignale für gezielte Nachprüfungen nutzen. Prüffall **PF-P8-58** ist **GEPLANT**. |
 | **Relevante Alternativen** | Fünf oder fünfzehn Minuten je Kundenwebsite, stündliche Einzelprüfung sowie pauschale tägliche und wöchentliche Volltests waren Alternativen. Der finale Startwert ist 30 Minuten. |
 | **Abgrenzungen** | Präzisiert DEC-P8-49-001. Keine routinemäßige KI, kein zweiter Prüfserver oder zusätzlicher Zustellweg. Pflicht-QA und Live-Prüfung bei Veröffentlichung bleiben. Die Melde- und Sicherungsfristen sind eigenständig. |
-| **Offene Details** | Last und Isolation, Prüfperspektiven, Messlücken, verkürzter Nachprüftakt und Fristbeginn gemäß P8.51 nachweisen oder entscheiden. Kein Kapazitätsversprechen. |
+| **Offene Details** | Last, Isolation, Prüfperspektiven, Messlücken und die praktische Umsetzung von P8.51 und P8.59 bis P8.64 nachweisen. Kein Kapazitätsversprechen. |
 | **Quelle** | [P8.58](../concept/P8-Hosting-und-Domains.md#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-59-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-59-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ersten Fehler als Verdacht führen. Nach 30 Sekunden lokal erneut prüfen, bei erneutem Fehler die betroffene Domain von außen gegenprüfen. Bei Unklarheit nach 90 Sekunden weiterprüfen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.59) |
+| **Geltungsbereich** | Fehlalarme und Ausfallbestätigung |
+| **Grund** | Ein einzelner Messfehler soll keinen Ausfall vortäuschen. |
+| **Konsequenz** | Zeiten im Master Admin konfigurierbar machen. Gemeinsame Ursachen bündeln, bestätigte Ausfälle sofort intern melden und P8.51 anwenden. Prüffall **PF-P8-59** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortige Kundenmeldung beim ersten Signal oder Warten bis zum nächsten Regeltakt. |
+| **Abgrenzungen** | Bei Widerspruch intern warnen. P8.62 deckt fehlende externe Einzelprüfungen ab. P8.3 und die unabhängige Außenalarmierung bleiben wirksam. |
+| **Offene Details** | Kriterien und technische Nachweise für belastbare Befunde je Funktion und externen Prüfweg. |
+| **Quelle** | [P8.59](../concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbestätigung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-60-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-60-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Beim ersten Erfolg „Wiederherstellung läuft“ anzeigen. Erst nach einer zweiten erfolgreichen Prüfung der betroffenen Funktionen automatisch schließen. Der Abstand beträgt anfangs 60 Sekunden. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.60) |
+| **Geltungsbereich** | Wiederherstellung und automatische Entwarnung |
+| **Grund** | Eine vorübergehend erfolgreiche Antwort könnte eine Entwarnung mitten in der Störung auslösen. |
+| **Konsequenz** | Offene Folgemeldungen stoppen, zuvor Informierte einmal entwarnen, den normalen Prüftakt wiederherstellen und die Historie führen. Prüffall **PF-P8-60** ist **GEPLANT**. |
+| **Relevante Alternativen** | Entwarnung nach einer einzelnen Antwort oder erst bei der nächsten regulären Einzelprüfung. |
+| **Abgrenzungen** | Bei erneutem Fehler dieselbe Störung samt Fristen und Versuchszähler fortführen. Eine Messlücke ist kein Erfolg. |
+| **Offene Details** | Abgleich der Nachweise je Funktion und der Zustellung bei einem Wechsel zum oder vom unabhängigen Versand. |
+| **Quelle** | [P8.60](../concept/P8-Hosting-und-Domains.md#p860--wiederherstellung-und-automatische-entwarnung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-61-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-61-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei bestätigtem Ausfall 15 Minuten lang minütlich prüfen, danach alle 5 Minuten. Die Wiederherstellung nach 60 Sekunden gegenprüfen, anschließend regulär alle 30 Minuten prüfen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.61) |
+| **Geltungsbereich** | Prüfintervalle während eines bestätigten Ausfalls |
+| **Grund** | Die Wiederherstellung soll zeitnah auffallen, ohne bei langen Ausfällen dauerhaft hohe Last zu verursachen. |
+| **Konsequenz** | Betroffene Funktionen gezielt prüfen und Intervalle im Master Admin einstellbar halten. Gemeinsame Ursachen zentral prüfen, Websites anschließend gestaffelt kontrollieren. Prüffall **PF-P8-61** ist **GEPLANT**. |
+| **Relevante Alternativen** | Unverändert alle 30 Minuten oder dauerhaft im Minutentakt prüfen. |
+| **Abgrenzungen** | Konfigurierbare Werte für die betroffene Einzelprüfung. Zentrale Außenüberwachung, Kundenfristen und persönliche Erinnerungen bleiben eigenständig. |
+| **Offene Details** | Lastverhalten, Bündelung und zeitliche Verteilung unter realistischen Betriebsbedingungen. |
+| **Quelle** | [P8.61](../concept/P8-Hosting-und-Domains.md#p861--prüfintervalle-während-eines-bestätigten-ausfalls) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-62-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-62-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei nicht verfügbarer externer Einzelprüfung mehrere interne Befunde auswerten. Nur bei eindeutigem Ausfall den regulären Störungsprozess starten. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.62) |
+| **Geltungsbereich** | Interne Ersatzprüfung bei fehlender externer Gegenprüfung |
+| **Grund** | Eine externe Schnittstelle kann ausfallen oder keine Einzelprüfung erlauben. |
+| **Konsequenz** | Lokale Erreichbarkeit, Webserver, Domain, Zertifikat, technische Fehler und weitere Websites prüfen. Fehlende externe Prüfung kennzeichnen, Widersprüche intern melden. Prüffall **PF-P8-62** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein weiterer Anbieter oder ein zusätzlicher eigener Prüfserver. |
+| **Abgrenzungen** | Keine Gleichsetzung von interner und externer Perspektive. Bei VPS-Ausfall bleibt der externe Direktalarm erforderlich. |
+| **Offene Details** | Fähigkeiten und Kosten des Anbieters, Belegqualität interner Prüfungen und gleichzeitiger Ausfall beider Wege. |
+| **Quelle** | [P8.62](../concept/P8-Hosting-und-Domains.md#p862--interne-ersatzprüfung-bei-fehlender-externer-gegenprüfung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-63-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-63-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ab drei bestätigten Ausfällen innerhalb von 60 Minuten eine wiederkehrende Störung anzeigen. Anzahl und Zeitraum sind konfigurierbar. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.63) |
+| **Geltungsbereich** | Wiederkehrende Kurzstörungen |
+| **Grund** | Kurze einzelne Ausfälle können auf Instabilität hinweisen, obwohl die Website aktuell erreichbar ist. |
+| **Konsequenz** | Vorfälle verknüpfen, zusätzlich intern warnen, Zeit und Dauer der einzelnen Ausfälle erhalten und doppelte Meldungen verhindern. Prüffall **PF-P8-63** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur den aktuellen Zustand zeigen oder den gesamten Beobachtungszeitraum als Ausfall betrachten. |
+| **Abgrenzungen** | Die Meldefristen aus P8.51 bleiben bestehen. Keine neue Störung aus einer Nachprüfung desselben Ausfalls ableiten. |
+| **Offene Details** | Zuordnung überlappender Ursachen und Rücknahme der Instabilitätswarnung. |
+| **Quelle** | [P8.63](../concept/P8-Hosting-und-Domains.md#p863--wiederkehrende-kurzstörungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-64-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-64-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vorhandene technische Signale und Beschwerden zwischen den Einzelprüfungen auswerten und bei Auffälligkeiten gezielt P8.59 auslösen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.64) |
+| **Geltungsbereich** | Ereignisbasierte Fehlererkennung zwischen Prüfungen |
+| **Grund** | Der normale Prüftakt kann kurze Störungen verpassen. |
+| **Konsequenz** | HTTP-Fehler, Antwortzeiten, Formularzustellungen und Zertifikate berücksichtigen. Schwellen im Master Admin konfigurierbar machen. Prüffall **PF-P8-64** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jeden einzelnen Seitenaufruf gesondert prüfen oder laufend vollständige Browserprüfungen durchführen. |
+| **Abgrenzungen** | Keine KI, zusätzlichen Server oder personenbezogenen Besucherdaten für diese Erkennung. Fehlende Signale schließen eine Störung nicht aus. |
+| **Offene Details** | Geeignete Schwellen, technische Signalqualität, Schutz vor Mehrfachauslösung und verbleibende Messlücken. |
+| **Quelle** | [P8.64](../concept/P8-Hosting-und-Domains.md#p864--ereignisbasierte-fehlererkennung-zwischen-prüfungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-65-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-65-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Planwerte für Einzelmessungen 7 Tage, stündliche Zusammenfassungen 30 Tage, tägliche 365 Tage und monatliche 3 Jahre. Störungshistorie und Ausfallzeiten 3 Jahre, technische Monitoring-Fehlerprotokolle 14 Tage. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.65) |
+| **Geltungsbereich** | Speicherdauer der Monitoring-Daten |
+| **Grund** | Die langfristige Stabilität soll mit begrenztem Speicherbedarf auswertbar bleiben. |
+| **Konsequenz** | Automatisch verdichten und bereinigen. Fristen im Master Admin konfigurierbar machen, Speicherverbrauch und Messlücken ausweisen. Prüffall **PF-P8-65** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle Rohwerte langfristig aufbewahren oder die Historie zusammen mit den Einzelwerten verlieren. |
+| **Abgrenzungen** | Allgemeine technische Fehlerprotokolle 30 Tage, Sicherheitsprotokolle 90 Tage nach P0B.11. Aufbewahrung der Testdaten bleibt eigenständig. |
+| **Offene Details** | Speicherbedarf unter Last und Erhalt von Messlücken nachweisen. Gemischte Protokolle und Löschpflichten in P12 prüfen. |
+| **Quelle** | [P8.65](../concept/P8-Hosting-und-Domains.md#p865--speicherdauer-der-monitoring-daten) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-66-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-66-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Höchstens ein automatischer Reparaturversuch je Störung als Startwert. Nur vorab freigegebene, einzeln deaktivierbare Maßnahmen nach festen Regeln. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.66) |
+| **Geltungsbereich** | Kontrollierte Selbstheilung |
+| **Grund** | Begrenzte Eingriffe können den Betrieb wiederherstellen. Wiederholungsschleifen können die Folgen vergrößern. |
+| **Konsequenz** | Dienstneustart, sichere Wiederholung einer ungefährlichen Aufgabe oder Rückkehr gemäß P8.3. Vollständig protokollieren, sofort prüfen und bei Fehlschlag unmittelbar eskalieren. Prüffall **PF-P8-66** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ausschließlich manuelles Eingreifen oder mehrere automatische Reparaturen hintereinander. |
+| **Abgrenzungen** | Keine KI-Codeänderung, kein VPS-Neustart, keine Datenbankwiederherstellung, DNS-Änderung oder Infrastrukturbuchung. Kein weiterer automatischer Versuch durch den Assistenten. |
+| **Offene Details** | Freigabeliste und Zuordnung zum selben Vorfall präzisieren. Sichere Wiederholbarkeit und Schutz vor paralleler Auslösung nachweisen. |
+| **Quelle** | [P8.66](../concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-67-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-67-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Start E-Mail und SMS für den Owner, Telegram zurückgestellt. Den internen persönlichen KI-Betriebsassistenten getrennt von MIA als eigenen künftigen Planungsworkstream vorsehen. |
+| **Datum** | 2026-12-31 (Zusammenführung P8.67) |
+| **Geltungsbereich** | Intelligente Alarmierung und zukünftiger KI-Betriebsassistent |
+| **Grund** | Der Owner soll zuverlässig erreichbar bleiben und betriebliche Aufgaben später kontrolliert delegieren können. |
+| **Konsequenz** | Unabhängigen Notfallweg erhalten. Kontrollierte Schnittstellen, zentrale Rechte, vollständiges Protokoll und das interne AI Gateway mit OpenRouter einplanen. Je Aktion Beraten, Unterstützen oder Autonom innerhalb A0–A4 vorsehen. Prüffall **PF-P8-67** ist **GEPLANT**. |
+| **Relevante Alternativen** | Frühere Kanalwahl mit Telegram oder ausschließlich über einen Chatbot zugestellte Alarme. |
+| **Abgrenzungen** | Ersetzt die Kanalwahl von [DEC-P8-50-001](#dec-p8-50-001). Kundenfristen, A4-Freigabepflicht und Reparaturgrenze bleiben bestehen. Keine zusätzliche produktive KI-Rolle zum Start. |
+| **Offene Details** | SMS-Anbieter, Kosten, Stufenzuordnung, Eskalationsintervalle und unabhängige Zustellung prüfen. Später Aktionskatalog, Freigaben, Datenzugriffe und Bedienung festlegen. |
+| **Quelle** | [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 
