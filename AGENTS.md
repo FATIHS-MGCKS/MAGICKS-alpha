@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7B.1–P7B.27** und **P8.1–P8.124** fachlich abgeschlossen, Entscheidungs-Snapshot 2027-01-01)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P8_124_CHECKPOINT` · Vorgänger PR **#22** / `MAGICKS_P8_112_CHECKPOINT`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7B.1–P7B.27** und **P8.1–P8.124** fachlich abgeschlossen, **P8B.1–P8B.15** als Zwischenstand, Entscheidungs-Snapshot 2027-01-01)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P8B_15_CHECKPOINT` · Vorgänger PR **#23** / `MAGICKS_P8_124_CHECKPOINT`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -21,9 +21,10 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (inkl. Audit 01–04)
 8. [docs/concept/P7B-Testlabor.md](docs/concept/P7B-Testlabor.md) — **Primäre Fachquelle** P7B-Planung **P7B.1–P7B.27**; **Ausführung** kostenpflichtiger Tests **ausstehend**
 9. [docs/concept/P8-Hosting-und-Domains.md](docs/concept/P8-Hosting-und-Domains.md) — **Primäre Fachquelle** Hosting, Domains, Veröffentlichung, Betrieb, Kontaktformulare, Medien, Zugänge und private Chats **P8.1–P8.124** · Beschaffung/Deploy **ausstehend**
-10. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
-11. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
-12. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
+10. [docs/concept/P8B-MAGICKS-Mail.md](docs/concept/P8B-MAGICKS-Mail.md) — **Primäre Fachquelle** für MAGICKS Mail, **P8B.1–P8B.15** · Phase offen
+11. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
+12. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+13. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
 
 Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** genannt werden — sie sind **nicht** als separate Pflichtlektüre außerhalb dieses Repos vorausgesetzt.
 
@@ -41,7 +42,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt:** Owner-Prüfung des fachlichen Abschlusses **P8.1–P8.124**. Die Kundenrollen aus P0B.6 sind durch [P8.101](docs/concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) ersetzt. Bei jeder Funktion prüfen, welche Arbeit MAGICKS den Kunden abnehmen kann. Für die Trennung von privaten Gesprächen und gemeinsamen Aufgaben gelten [P8.107](docs/concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) bis [P8.112](docs/concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern). Die vier Fragen aus [P8.123](docs/concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) für alle Phasen anwenden. **P7A** fachlich **abgeschlossen** (2026-12-29). Kein automatischer Start weiterer Planung, P7B-Ausführung, Beschaffung oder Implementierung. MAGICKS Insights und der interne [KI-Betriebsassistent](docs/MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) bleiben eigene Planungsaufgaben. [Authentifizierung und Kontosicherheit](docs/MASTERPLAN.md#authentifizierung-und-kontosicherheit) ist ein eigener Workstream. P8B erst nach Prüfung, Merge und gesonderter Owner-Freigabe beginnen.
+**Nächster Gesprächspunkt:** Owner-Prüfung des Zwischenstands [P8B.1–P8B.15](docs/concept/P8B-MAGICKS-Mail.md). P8 wurde mit PR #23 fachlich abgeschlossen. Die Kundenrollen aus P0B.6 sind durch [P8.101](docs/concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) ersetzt. Bei jeder Funktion prüfen, welche Arbeit MAGICKS den Kunden abnehmen kann. Für die Trennung von privaten Gesprächen und gemeinsamen Aufgaben gelten [P8.107](docs/concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) bis [P8.112](docs/concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern). Die vier Fragen aus [P8.123](docs/concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) für alle Phasen anwenden. **P7A** fachlich **abgeschlossen** (2026-12-29). Kein automatischer Start weiterer Planung, P7B-Ausführung, Beschaffung oder Implementierung. MAGICKS Insights und der interne [KI-Betriebsassistent](docs/MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) bleiben eigene Planungsaufgaben. [Authentifizierung und Kontosicherheit](docs/MASTERPLAN.md#authentifizierung-und-kontosicherheit) ist ein eigener Workstream. P8B bleibt in Planung. [P8B.13](docs/concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) schließt den Mailumzug zum Start aus. [P8B.14](docs/concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) stellt Webmail zurück. Den Einrichtungslink aus [P8B.15](docs/concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) von einer Website-Einladung unterscheiden.
 
 **Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
 
@@ -152,6 +153,7 @@ Ein Dokumentations-PR enthält **nur** vereinbarte Markdown-Änderungen.
 - REGISTER bei jeder Kursänderung mitpflegen
 - Abdeckung dokumentierter Konzeptphasen wahren: P0B.1–16, P1.1–10, P2.1–12, P3.1–13 (inkl. ERSETZT), P4.1–13, P4B.1–15, P5.1–20, P6.1–20 inkl. P6.19.1, **P7.1–20**, **P7A** ([P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md), **P7A.9.1–9.22** beschlossen)
 - **35** ARCH-IDs in [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#p0b1--35-bestätigte-architekturprinzipien); **9** Plattformsprachen P0B.2; **15** Skill-Fachgebiete P4B.2; **15** P7-Leitprinzipien
+- Abdeckung P7B.1–27 und P8.1–124 wahren. Für P8B.1–15 je einen Beschluss, einen Registereintrag und einen geplanten Prüffall sowie Preisbeispiele und offene Anbieternachweise abgleichen.
 - Trennung prüfen: **P0B.8** ≠ P8B Mail; **P0B.12** ≠ P12B Recht; **P0B.4** Zugriff ≠ P4B Skills
 - Commit nur Dokumentationsdateien; Titelschema: `docs: …`
 

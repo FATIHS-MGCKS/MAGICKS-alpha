@@ -97,9 +97,9 @@ Leitversprechen (Arbeitsformulierung):
 
 ## P1.10 · Langfristige Entwicklung
 
-**BESCHLOSSEN:** Langfristig autonome, modulare Digitalagentur; Dienste einzeln oder gebündelt über gemeinsames Konto. Zum Marktstart Umfang auf **Website-Dienstleistungen** begrenzt.
+**BESCHLOSSEN:** Langfristig autonome, modulare Digitalagentur; Dienste einzeln oder gebündelt über gemeinsames Konto. Zum Marktstart steht die Website im Mittelpunkt. [P8B.11](P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) ergänzt MAGICKS Mail als separat bezahltes Zusatzprodukt für Website-Kunden. Gemäß [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) kann der Mailvertrag nach Website-Ende weiterlaufen.
 
-**SPÄTER (denkbar):** Branding, Geschäftsmail, SEO-Betreuung, Profile, Social, Werbung, Telefonassistenten, Shops, Privatkunden — Reihenfolge offen.
+**SPÄTER (denkbar):** Branding, eigenständiger Vertrieb von MAGICKS Mail an reine Mail-Neukunden, SEO-Betreuung, Profile, Social, Werbung, Telefonassistenten, Shops, Privatkunden — Reihenfolge offen.
 
 ## Übergabe an P2 (offene Punkte aus P1)
 

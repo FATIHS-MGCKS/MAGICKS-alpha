@@ -158,6 +158,8 @@ Die Regeln für Formulare auf Kundenwebsites stehen in [P8.35](../concept/P8-Hos
 
 Erneute Identitätsbestätigung bei kritischen Aktionen (u. a. Domaintransfer, DNS, Hauptadresse, Zahlungen, Adminrechte, Export sensibler Daten, Ablöse, Kontolöschung, API-Zugänge, Abschalten von Schutzfunktionen).
 
+Die vollständige Kündigung eines Postfachs nach [P8B.9](../concept/P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) erfordert den Hauptbenutzer und eine erneute starke Bestätigung. Der geschützte Einrichtungslink nach [P8B.15](../concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) gilt einmal für 24 Stunden, ist widerrufbar und neu erstellbar. Der Empfänger legt sein Passwort selbst fest. Ein Postfach verleiht keine Rechte an einer Website.
+
 Der eigene Workstream [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) konkretisiert Verfahren und Wiederherstellung. Ein E-Mail-Code allein reicht für kritische Aktionen nicht aus. Weder MIA noch der spätere Grok-Bot dürfen diese Prüfung umgehen.
 
 Administrative Einsicht begrenzen; erweiterter Zugriff nur begründet, zeitlich begrenzt, erneut bestätigt, protokolliert. Notfallzugriff gesondert. **Kein** regulärer Zugriff auf persönliche Mailinhalte.
@@ -332,9 +334,9 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 01.01.2027** · `MAGICKS_P8_124_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 01.01.2027** · `MAGICKS_P8B_15_CHECKPOINT` · **Zur Owner-Prüfung**
 
-P7A ist seit dem 29.12.2026 fachlich abgeschlossen. P7B.1–P7B.27 (PR #15) ist dokumentiert. P8.1–P8.124 ist fachlich abgeschlossen und liegt zur Owner-Prüfung vor. [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ergänzen PR #22. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. OQ-24 (Content Specialist) bleibt offen. Kein automatischer Start von P8B, P9, Implementierung oder kostenpflichtigen Tests.
+P7A ist seit dem 29.12.2026 fachlich abgeschlossen. P7B.1–P7B.27 (PR #15) ist dokumentiert. P8.1–P8.124 ist mit PR #23 fachlich abgeschlossen. [P8B.1–P8B.15](../concept/P8B-MAGICKS-Mail.md) liegen als Zwischenstand zur Owner-Prüfung vor. [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ergänzen PR #22. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. OQ-24 (Content Specialist) bleibt offen. P8B bleibt offen. Kein automatischer Start von P9, Implementierung oder kostenpflichtigen Tests.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
@@ -343,6 +345,8 @@ Geplante **Beispielfälle** (keine Implementierung behaupten):
 | ONE, Hauptbenutzer plus eine weitere Person | 1,99 € netto monatlich zusätzlich nach Zustimmung und Aktivierung, gleiches Website-Kontingent |
 | BUSINESS, Hauptbenutzer plus zwei Personen | Drei Plätze enthalten |
 | Drei Postfächer derselben Domain | 19,97 € netto monatlich; nach Wegfall des ersten 14,98 € bei zwei verbleibenden |
+| Standardpostfach plus zwei weitere mit 50 und 100 GB | 30,95 € netto je Monat insgesamt. Keine doppelte Speicherstufe und kein zusätzlicher Portalplatz |
+| Einrichtungslink widerrufen oder bereits eingelöst | Keine weitere Freischaltung über denselben Link. Der Hauptbenutzer sieht den Status und kein Passwort |
 | Zwei Domains mit je einem Postfach | Zusammen 19,98 € netto monatlich |
 | Website pausiert, Mail aktiv | Website-Konditionen der Pause; Mail separat aktiv |
 | Wiederherstellung innerhalb Frist | Neue rücknehmbare Version; keine doppelte Berechnung; aktuelle operative Daten bleiben |

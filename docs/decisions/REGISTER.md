@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.124 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8B.15 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.15** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -3211,7 +3211,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Grund** | Ein Wechsel kann sich auf Mail, DNS, bestehendes Hosting und Verlängerungskosten auswirken. |
 | **Konsequenz** | Berechtigung und bisherigen Zustand prüfen, Status bis zum Abschluss verfolgen und danach Domain, DNS, HTTPS und Mail prüfen. Enthaltene Verlängerung berücksichtigen und Mehrkosten vorab bestätigen lassen. Prüffall **PF-P8-14** ist **GEPLANT**. |
 | **Relevante Alternativen** | Die Verbindung ohne Transfer bleibt möglich. |
-| **Abgrenzungen** | Der Kunde bleibt Inhaber. Ein Postfachumzug oder die Kündigung eines alten Hostingvertrags erfordert einen gesonderten Auftrag. Codes gehören nicht in Chat oder Protokoll. |
+| **Abgrenzungen** | Der Kunde bleibt Inhaber. Ein Domaintransfer beauftragt weder den Umzug eines Postfachs noch die Kündigung eines alten Hostingvertrags. Diese Kündigung erfordert einen gesonderten Auftrag. [DEC-P8B-13-001](#dec-p8b-13-001) schließt den Mailumzug durch MAGICKS zum Marktstart aus. Codes gehören nicht in Chat oder Protokoll. |
 | **Offene Details** | Transfers je Endung, Sonderkosten und technische Übergabe bei bestehenden Diensten sind zu belegen. |
 | **Quelle** | [P8.14](../concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
@@ -5194,6 +5194,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Präzisiert P0B.4 und P8.101. Keine Übertragung von Vertrag, Domaininhaberschaft oder privatem Chat. |
 | **Offene Details** | Sicherheitsworkstream für Faktoren, Fristbeginn, Sperre nach Änderungen, Vertretungsnachweis und sichere Wiederherstellung. P9 und P10 prüfen Vollzug. |
 | **Quelle** | [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8B-1-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-1-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Marktstart verwaltet MAGICKS genau einen externen Postfachdienst über ein eigenes E-Mail-Gateway. Openprovider ist der bevorzugte Prüfkandidat, Qboxmail die erste Alternative. OVHcloud dient dem Preisvergleich. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.1) |
+| **Geltungsbereich** | Ein externer Anbieter für MAGICKS Mail |
+| **Grund** | Ein Dienst für alle neuen Postfächer begrenzt den Betriebsaufwand. Kunden sollen ihre geschäftliche Adresse unter der eigenen Domain einfach verwalten können. |
+| **Konsequenz** | Das monatlich kündbare Zusatzprodukt tritt unter der Marke MAGICKS auf. Das Kundenportal zeigt Bestellung, Freischaltung, tatsächlichen Zustand und Kosten. Domainregistrar und Postfachdienst dürfen verschieden sein. Beim Anbieter prüfen, was wirklich aktiv ist. Prüffall **PF-P8B-01** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigener Mailserver auf dem VPS, zwei parallele Integrationen oder automatische Umschaltung zwischen Anbietern. |
+| **Abgrenzungen** | Die Reihenfolge ist beschlossen. Auswahl und Beschaffung bleiben offen. Plattformmails mit Resend als Vorzugsrichtung und Kontaktformulare haben eigene Versandwege. Der Markenauftritt setzt kein eigenes Webmail voraus. |
+| **Offene Details** | Reseller-Rechte, Vertrags- und Einkaufskonditionen, API, Anbieterstatus, Betrieb mit fremdem Registrar, Zustellgrenzen, Support, Datenschutz und sichere Beendigung nachweisen. Auch Export und Wiederherstellung einzelner Postfächer prüfen. |
+| **Quelle** | [P8B.1](../concept/P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-2-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-2-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Jedes bezahlte Postfach erhält 25 GB. Die Erweiterung auf insgesamt 50 GB kostet 2,99 € zusätzlich, die auf 100 GB insgesamt 7,99 € zusätzlich je Postfach und Monat, jeweils netto. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.2) |
+| **Geltungsbereich** | Speicherstufen je Postfach |
+| **Grund** | Unterschiedliche Postfächer derselben Firma benötigen unterschiedlich viel Platz. |
+| **Konsequenz** | Das erste Postfach einer Unternehmensdomain kostet 9,99 €, jedes weitere derselben Domain 4,99 € monatlich netto. Der Hauptbenutzer bestätigt die Kosten im Portal oder im von MIA begleiteten Ablauf. Speicherstufen und Preise sind im Master Admin konfigurierbar. Bestehende Vertragsversionen bleiben gewahrt. Prüffall **PF-P8B-02** ist **GEPLANT**. |
+| **Relevante Alternativen** | Gemeinsamer Speicherpool, Aufpreis für alle Adressen oder automatische Hochstufung. |
+| **Abgrenzungen** | Die GB-Werte sind Gesamtgrößen. Für 100 GB wird ausschließlich der Aufpreis der höchsten Stufe angesetzt. Website-Medien, Bilderkontingente, Portalplätze und Postfächer bleiben getrennt. Aliasse nutzen das Zielpostfach. |
+| **Offene Details** | Quoten je Postfach, korrekte Anzeige beim Anbieter, Einkauf, Marge und Vertragsversionen vor dem Verkauf prüfen. |
+| **Quelle** | [P8B.2](../concept/P8B-MAGICKS-Mail.md#p8b2--speicherstufen-je-postfach) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-3-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-3-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei 80 % erscheinen ein Hinweis im Kundenportal und eine E-Mail. Bei 90 % empfiehlt MAGICKS Bereinigung oder Erweiterung. Bei 95 % warnt MAGICKS den Hauptbenutzer dringend. Bei 100 % folgen eine kritische Meldung und unmittelbare Handlungsempfehlungen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.3) |
+| **Geltungsbereich** | Warnungen bei knappem Postfachspeicher |
+| **Grund** | Ein volles Postfach kann die Erreichbarkeit eines Unternehmens beeinträchtigen. |
+| **Konsequenz** | Die Belegung bleibt im Portal einsehbar. Eine hinterlegte Kontaktadresse außerhalb des betroffenen Postfachs zusätzlich benachrichtigen, sofern vorhanden. MIA erklärt die Möglichkeiten anhand von Quoten und Preisen. Bei bereits gebuchten 100 GB individuelle Hilfe anbieten. Prüffall **PF-P8B-03** ist **GEPLANT**. |
+| **Relevante Alternativen** | Automatisches Zukaufen von Speicher oder automatisches Löschen von Nachrichten. |
+| **Abgrenzungen** | Keine automatische Buchung und keine Löschung zur Bereinigung. MIA braucht keine Nachrichteninhalte. Für Website-Medien gelten eigene Schwellen. |
+| **Offene Details** | Das tatsächliche Verhalten des Dienstes bei vollem Postfach für Eingang und Versand, die Aktualität der Belegung und die Zustellung von Warnungen prüfen. |
+| **Quelle** | [P8B.3](../concept/P8B-MAGICKS-Mail.md#p8b3--warnungen-bei-knappem-postfachspeicher) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-4-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-4-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Eine Verkleinerung kann jederzeit für das Periodenende vorgemerkt werden. Den bezahlten Umfang bis dahin erhalten, sieben Tage und einen Tag vorher erinnern und die tatsächliche Belegung vor der Umstellung erneut prüfen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.4) |
+| **Geltungsbereich** | Speichererweiterung verkleinern oder kündigen |
+| **Grund** | Neue Nachrichten können einen zunächst passenden Zieltarif vor dem Wechsel zu klein werden lassen. |
+| **Konsequenz** | Bei Überschreitung einmalig 30 Tage kostenlose Kulanz ab dem geplanten Wechsel vorsehen, sofern technisch möglich. Bei anhaltender Überschreitung persönlich klären. MAGICKS übernimmt nötige manuelle Schritte und trägt anbieterbedingte Verzögerungen. Die Kundschaft nutzt Portal oder MIA. Prüffall **PF-P8B-04** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortige Reduzierung trotz laufender Zahlung oder ungefragte kostenpflichtige Verlängerung. |
+| **Abgrenzungen** | Keine automatische Löschung, keine ungefragte Weiterberechnung des gekündigten Aufpreises. Postfach und Website bleiben bestehen. Die Kulanz ist vom Website-Medienmodell unabhängig. |
+| **Offene Details** | Manuelle Reduzierung, Zustellung und Kosten in der Kulanz sowie das Vorgehen bei fehlender technischer Kulanz oder ausbleibender Einigung klären. Der Kunde darf keine technisch ungesicherte Zusage erhalten. |
+| **Quelle** | [P8B.4](../concept/P8B-MAGICKS-Mail.md#p8b4--speichererweiterung-verkleinern-oder-kündigen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-5-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-5-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nach ausdrücklicher Kostenbestätigung des Hauptbenutzers die Freischaltung sofort anstoßen. Erst ab nachgewiesener Nutzbarkeit den Mehrpreis anteilig für den Rest der Periode berechnen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.5) |
+| **Geltungsbereich** | Freischaltung und Abrechnung einer Erweiterung |
+| **Grund** | Eine Bestellung kann bestätigt sein, obwohl der zusätzliche Platz noch fehlt. Wiederholungen dürfen keine zweite Belastung auslösen. |
+| **Konsequenz** | Die gemeinsame Abrechnungslogik der Medienpakete wiederverwenden. Vor einer automatischen Wiederholung den tatsächlichen Anbieterstand abgleichen. Doppelbuchungen abfangen. Im Portal beantragte und verfügbare Größe sowie Bearbeitungsstand zeigen. MIA informiert über Erfolg oder Fehlschlag. Prüffall **PF-P8B-05** ist **GEPLANT**. |
+| **Relevante Alternativen** | Berechnung ab Auftragseingang oder voller neuer Aufpreis zusätzlich zum alten Aufpreis. |
+| **Abgrenzungen** | Bei Fehlschlag keine Berechnung. Für den Wechsel von 50 auf 100 GB beträgt der monatliche Unterschied 7,99 € − 2,99 € = 5,00 €. Die gemeinsame Logik vermischt keine Kontingente. |
+| **Offene Details** | P11 bis P11C klären Rundung, Zeitgrenzen, Sonderperioden und Neuzuordnung. Statusabgleich, Wiederholungsgrenzen und Kosten bei verzögerter Bestätigung nachweisen. |
+| **Quelle** | [P8B.5](../concept/P8B-MAGICKS-Mail.md#p8b5--freischaltung-und-abrechnung-einer-erweiterung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-6-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-6-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ein Alias ist eine kostenlose zusätzliche Empfangsadresse eines bestehenden Postfachs. Ziel sind unbegrenzt viele kostenlose Aliasse, soweit die Anbieterbedingungen dies zulassen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.6) |
+| **Geltungsbereich** | Kostenlose Aliasse und eigene Postfächer |
+| **Grund** | Mehrere Adressen eines Betriebs können in denselben Eingang führen. Ein vertraulicher oder getrennter Eingang braucht ein eigenes Postfach. |
+| **Konsequenz** | Im Portal und über MIA verwalten. MIA fragt zuerst, ob ein gemeinsamer Eingang genügt. Bei verschiedenen Mitarbeitenden oder vertraulichen Inhalten ein separates Postfach empfehlen und vor der Buchung dessen Preis zeigen. Prüffall **PF-P8B-06** ist **GEPLANT**. |
+| **Relevante Alternativen** | Für jede Adresse ein volles Postfach verkaufen oder Zugangsdaten des Zielpostfachs an weitere Personen verteilen. |
+| **Abgrenzungen** | Der Alias hat weder eigenen Speicher noch eigene Anmeldung. Versand unter dem Alias ist ein Ziel unter Anbietervorbehalt. Einrichtung und Aliasse sind im Preis enthalten. |
+| **Offene Details** | Zulässige Aliaszahl, Empfang, Absenderwahl, Antworten und Anbietergrenzen prüfen. Erst dann unbegrenzte Anzahl oder Aliasversand zusagen. |
+| **Quelle** | [P8B.6](../concept/P8B-MAGICKS-Mail.md#p8b6--kostenlose-aliasse-und-eigene-postfächer) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-7-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-7-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer kann im Portal oder über MIA einen Alias derselben Domain unter Beibehaltung der Adresse in ein eigenes Postfach mit 25 GB und eigenem Zugang umwandeln. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.7) |
+| **Geltungsbereich** | Einen Alias in ein Postfach umwandeln |
+| **Grund** | Eine bisher gemeinsam genutzte Adresse kann später einen eigenen Empfänger benötigen. |
+| **Konsequenz** | Der Hauptbenutzer bestätigt vorher die zusätzlichen Kosten von 4,99 € netto pro Monat. Erst nach geprüfter Freischaltung abrechnen. Ab erfolgreichem Wechsel neue Nachrichten ausschließlich dem neuen Postfach zustellen. Bei Fehler den bisherigen Zustellweg erhalten oder wiederherstellen. Prüffall **PF-P8B-07** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle alten Nachrichten des gemeinsamen Eingangs automatisch kopieren. |
+| **Abgrenzungen** | Bisher empfangene Nachrichten bleiben im ursprünglichen Eingang. Berechtigte können einzelne Nachrichten selbst weiterleiten. Das Postfach erfordert keinen neuen kostenpflichtigen Portalplatz. |
+| **Offene Details** | Adresskonflikte, Zustellung im Wechselzeitraum, Rückkehr und Kostenschutz mit dem gewählten Anbieter erproben. |
+| **Quelle** | [P8B.7](../concept/P8B-MAGICKS-Mail.md#p8b7--einen-alias-in-ein-postfach-umwandeln) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-8-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-8-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur der Hauptbenutzer darf ein Postfach in einen kostenlosen Alias eines anderen bestehenden Postfachs derselben Domain umwandeln. Vor Bestätigung Ziel und Preisfolge anzeigen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.8) |
+| **Geltungsbereich** | Ein Postfach in einen Alias umwandeln |
+| **Grund** | Beim Ausscheiden einer Person kann die Adresse weiter erreichbar bleiben. |
+| **Konsequenz** | Den bisherigen Zugang samt Sitzungen auf Wunsch sofort sperren. Neue Nachrichten nach erfolgreichem Wechsel an das gewählte Ziel leiten. Das bisherige kostenpflichtige Postfach und seine Erweiterungen enden zum Periodenende. Vor endgültiger Löschung geschützten Export für Berechtigte anbieten und deutlich warnen. Prüffall **PF-P8B-08** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alte Nachrichten ungeprüft an die Person mit Zugang zum Zielpostfach weitergeben. |
+| **Abgrenzungen** | Keine automatische Übertragung oder Offenlegung alter Nachrichten. Beim letzten Postfach sämtliche abhängigen Aliasse anderweitig versorgen oder ausdrücklich aufgeben. Ohne geeignetes Ziel ist die Aliasumwandlung ausgeschlossen. |
+| **Offene Details** | Anbieter muss den sicheren Übergang unter derselben Adresse nachweisen. Technische Trennung von Sperre, Weiterleitung, Export, Vertragsende und Löschung sowie P12-Fristen klären. |
+| **Quelle** | [P8B.8](../concept/P8B-MAGICKS-Mail.md#p8b8--ein-postfach-in-einen-alias-umwandeln) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-9-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-9-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur der Hauptbenutzer darf nach erneuter starker Identitätsbestätigung zum Ende der bezahlten Abrechnungsperiode kündigen. Bis zum Wirksamwerden bleibt die Kündigung widerrufbar. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.9) |
+| **Geltungsbereich** | Ein Postfach vollständig kündigen |
+| **Grund** | Eine Adresse kann noch Kontaktanfragen, Rechnungen, Warnungen oder Nachrichten zur Kontowiederherstellung empfangen. |
+| **Konsequenz** | MIA erklärt je nach Bedarf Verkleinerung, Alias oder vollständige Kündigung. Vorher MAGICKS-Verwendungen prüfen, Aliasse neu zuordnen oder ausdrücklich aufgeben. Ein geschützter Export ist vorzusehen. Sieben Tage und 24 Stunden vor Ende erinnern. Alle zugehörigen Speichererweiterungen enden mit dem Postfach. Prüffall **PF-P8B-09** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den Auftrag beim Anbieter sofort löschen oder Zieladressen ohne Freigabe umschreiben. |
+| **Abgrenzungen** | Sofortige Zugangssperre bleibt unabhängig möglich. Website-Änderungen brauchen die üblichen Freigaben. Endgültige Löschung folgt P12. Bei Wegfall des ersten Postfachs rückt ein verbleibendes zum Grundpreis nach. |
+| **Offene Details** | Abhängigkeiten außerhalb von MAGICKS sind nicht vollständig erkennbar. Ersatzwege bei alleiniger Wiederherstellungsadresse, Fristen, Sperren, Widerruf, Export und automatische Verlängerung beim Anbieter klären. |
+| **Quelle** | [P8B.9](../concept/P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-10-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-10-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | MAGICKS Mail ist technisch und vertraglich eigenständig. Bei Website-Pause, Kündigung, Ablöse oder Hostingwechsel kann Mail weiterlaufen, sofern Domain und Mailrouting gesichert sind. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.10) |
+| **Geltungsbereich** | Mail nach Ende der Website weiterführen |
+| **Grund** | Die Erreichbarkeit eines Unternehmens kann über die Laufzeit seiner Website hinaus erforderlich sein. |
+| **Konsequenz** | Bei einer Inklusivdomain die ausdrücklich kostenpflichtig gewählte Weiterführung oder den Transfer mit gesichertem Mailrouting anbieten. Bestehende Laufzeiten beachten. Vor Transfer DNS prüfen. Bei geplanter Domainaufgabe Folgen für jede betroffene Adresse klären. Prüffall **PF-P8B-10** ist **GEPLANT**. |
+| **Relevante Alternativen** | Mailvertrag mit der Website beenden oder die bisher enthaltene Domain automatisch entgeltlich verlängern. |
+| **Abgrenzungen** | Für weiterlaufende Verträge bleibt ein kostenloser, eingeschränkter Portalzugang mit Mail, gegebenenfalls Domains, Rechnungen, Zahlungsmethoden, Verträgen, MIA und erneuter Website-Buchung. Website-Rechte und private Chats bleiben abgegrenzt. |
+| **Offene Details** | Zuständiger Hauptbenutzer und sichere Vertretung nach Website-Ende, mehrere Websites, getrennte Abrechnung, ungeklärte Domainversorgung und Zustellbarkeit beim Transfer nachweisen. |
+| **Quelle** | [P8B.10](../concept/P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-11-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-11-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Marktstart kann der Kunde MAGICKS Mail mit einer Website oder später zu einer bestehenden Website buchen. Reine Mail-Neukunden können zunächst keinen Vertrag abschließen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.11) |
+| **Geltungsbereich** | Vertriebsstart und spätere Einzelvermarktung |
+| **Grund** | Der gemeinsame Einstieg begrenzt den Aufwand für Kundenaufnahme, Domainprüfung, Missbrauchsprävention und Betreuung. |
+| **Konsequenz** | Bestehende Mailkunden dürfen nach Website-Ende weitere Postfächer und Speicher buchen. Eigenständige Registrierung, Domainregistrierung oder Verbindung, Mailverwaltung und MIA mit späterem Website-Angebot als Erweiterung vorsehen. Der Master Admin soll diesen Vertrieb zentral freischalten können. Prüffall **PF-P8B-11** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigenständiger Vertrieb an alle Neukunden ab dem ersten Tag. |
+| **Abgrenzungen** | ERSETZT die frühere pauschale Einordnung von Geschäftsmail als spätere Option in P1. Offen bleibt der Termin für den Einzelvertrieb. Die bestehende Mailnutzung hängt nicht von dessen Freischaltung ab. |
+| **Offene Details** | Vor einer eigenen Freigabe für Einzelvertrieb Erfahrungen, tatsächliche Kosten, Support, Wirtschaftlichkeit und Missbrauchsschutz bewerten. |
+| **Quelle** | [P8B.11](../concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) · [P1.10](../concept/P1-Produkt.md#p110--langfristige-entwicklung) |
+
+---
+
+## DEC-P8B-12-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-12-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor jeder Domainverbindung die vorhandenen Mailserver, DNS-Einträge und Abhängigkeiten prüfen und die bisherige Konfiguration sichern. Nach der Website-Umstellung die Mailkonfiguration erneut prüfen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.12) |
+| **Geltungsbereich** | Bestehende Maildienste beim Websitewechsel schützen |
+| **Grund** | Eine Website kann den Hoster wechseln, während die E-Mail-Adressen beim bisherigen Dienst bleiben. |
+| **Konsequenz** | MIA erklärt den Weiterbetrieb. Website und Mail getrennt behandeln. Bei unklarer Versorgung vor einem betroffenen Eingriff manuell klären. Beim autorisierten Domainwechsel nur die eigenen Änderungen kontrolliert zurücknehmen. Domainänderungen bleiben dem Hauptbenutzer vorbehalten. Prüffall **PF-P8B-12** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einrichtung der Website mit einem automatischen Tausch der Mailzustellung verbinden. |
+| **Abgrenzungen** | P8B.13 hat den zunächst erwogenen Anbieterwechsel für Mail zum Start zurückgestellt. Geschützte Domaintransfers bleiben möglich. Für eine spätere Mailmigration wären ein ausdrücklicher Auftrag des Hauptbenutzers, dessen erneute starke Bestätigung, eine gesondert freigegebene Umstellung und eine sichere Rückkehr erforderlich. |
+| **Offene Details** | Bestehende und automatisch gesetzte Mail-Einträge, externe DNS-Verwaltung und Verhalten bei unvollständiger Erkennung nachweisen. Eine spätere Empfehlung zur Kündigung des Altdienstes käme frühestens nach erfolgreicher Übernahme infrage. |
+| **Quelle** | [P8B.12](../concept/P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-13-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-13-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Neue Domains und bestehende Domains ohne Maildienst kommen für MAGICKS Mail infrage. Vorhandene Maildienste bleiben beim bisherigen Anbieter. MAGICKS bietet zum Marktstart keinen Anbieterwechsel für Kundenpostfächer und keinen Umzugsservice an. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.13) |
+| **Geltungsbereich** | Marktstart ohne Mailumzug |
+| **Grund** | Ein eigener Migrationsdienst würde zusätzliche Zugriffe, Fehlerfälle und Support für unterschiedliche Fremdsysteme erfordern. |
+| **Konsequenz** | MIA erklärt den Schutz des vorhandenen Dienstes. Keine Übernahme alter Nachrichten, keine Speicherung fremder Postfachzugangsdaten, keine Migrationssoftware oder Nachsynchronisation und kein Verkauf einer Migrationsleistung. Eine spätere Neubewertung bei ausreichender Nachfrage nur im Masterplan vormerken. Prüffall **PF-P8B-13** ist **GEPLANT**. |
+| **Relevante Alternativen** | Automatisierten oder kostenpflichtigen Mailumzug zum Start anbieten. |
+| **Abgrenzungen** | ERSETZT den ursprünglichen Vorschlag zum Umzugsservice und grenzt P8B.12 ein. Kein eigener Workstream. Ein autorisierter Domaintransfer, interne Aliaswechsel und ein geschützter Export bleiben eigenständige Vorgänge. |
+| **Offene Details** | Erkennung tatsächlich unversorgter Domains und Abgrenzung externer Mailabhängigkeiten vor Einrichtung prüfen. Eine spätere Neubewertung begründet keine Freigabe. |
+| **Quelle** | [P8B.13](../concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) · [DEC-P8-14-001](#dec-p8-14-001) |
+
+---
+
+## DEC-P8B-14-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-14-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Zum Start nutzen Kunden bestehende E-Mail-Apps auf dem Smartphone und E-Mail-Programme auf dem Computer. Webmail bleibt als mögliche spätere Erweiterung offen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.14) |
+| **Geltungsbereich** | Zugriff über Smartphone und Computer |
+| **Grund** | Die beiden Gerätewege reichen für den vereinbarten Startumfang aus. |
+| **Konsequenz** | Einrichtungsanleitungen und nötige Serverangaben gerätespezifisch bereitstellen. MIA begleitet die Einrichtung ohne Zugriff auf Passwörter oder Nachrichten. Für den Postfachzugriff ist kein kostenpflichtiger Portalbenutzer erforderlich. Prüffall **PF-P8B-14** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigener Mailclient, eingebettetes Webmail oder ein Webmail-Link als dritter Startweg. |
+| **Abgrenzungen** | ERSETZT den Vorschlag, Webmail zum Start einzurichten oder zu verlinken. Keine Arbeit an Browserzugang, eigener Webmail-Domain, Logo oder Einbettung. Eine vorhandene Anbieterfunktion begründet weder eine MAGICKS-Zusage noch einen Auftrag zur Abschaltung. |
+| **Offene Details** | Vor Anbieterentscheidung beide Gerätewege, unterstützte Programme, sichere Anmeldung und Einrichtung ohne verpflichtenden Webmail-Schritt prüfen. Die unterstützten Programme sind noch nicht zugesichert. |
+| **Quelle** | [P8B.14](../concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-15-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-15-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer legt das Postfach an und übermittelt einen geschützten Einrichtungslink an die vorgesehene Person. Der Link gilt 24 Stunden, ist einmal verwendbar und kann vom Hauptbenutzer jederzeit widerrufen und neu erstellt werden. |
+| **Datum** | 2027-01-01 (Zusammenführung P8B.15) |
+| **Geltungsbereich** | Geschützte Übergabe eines neuen Postfachs |
+| **Grund** | Ein Mitarbeiter soll sein eigenes Passwort festlegen und sein Postfach ohne kostenpflichtigen Website-Zugang einrichten können. |
+| **Konsequenz** | Die Person setzt das Passwort über die geschützte Einrichtung selbst und erhält anschließend die passende Geräteanleitung. Kein Passwort im Klartext per E-Mail oder Chat versenden. Der Hauptbenutzer erkennt im Portal, ob die Einrichtung erfolgt ist. MIA und Master Admin sehen das Passwort nicht. Prüffall **PF-P8B-15** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ein Passwort im Klartext per E-Mail oder Chat versenden oder für die Einrichtung einen Website-Benutzer verlangen. |
+| **Abgrenzungen** | Einrichtungsstatus, Geräteeinrichtung und tatsächlich nutzbares Postfach unterscheiden. Ein verwendeter, abgelaufener oder widerrufener Link gewährt keinen weiteren Zugang. Der Link ist keine Einladung für einen Website-Platz. |
+| **Offene Details** | Anbieterunterstützung, sichere Übergabe an den richtigen Empfänger, Beginn des Zeitfensters, gleichzeitige Einlösung, Widerruf, Neuausstellung und belastbaren Status mit dem Sicherheitsworkstream prüfen. |
+| **Quelle** | [P8B.15](../concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 

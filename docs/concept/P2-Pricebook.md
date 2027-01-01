@@ -338,7 +338,19 @@ Der reine Abruf eines geschützten Formularanhangs mit Einmalcode nach [P8.44](P
 | Erstes Postfach je Unternehmensdomain | 9,99 € monatlich |
 | Jedes weitere Postfach derselben Domain | 4,99 € monatlich |
 
-**OFFEN:** Anbieter, Speichergröße, Einkaufskosten und technische Umsetzung — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung).
+**BESCHLOSSEN** · [P8B.2](P8B-MAGICKS-Mail.md#p8b2--speicherstufen-je-postfach) · Startpreise netto je Postfach und Monat. Die Stufen bezeichnen die gesamte Postfachgröße. Der Aufpreis gilt für genau eine Stufe und das ausgewählte Postfach.
+
+| Speicher | Aufpreis | Erstes Postfach | Weiteres derselben Domain |
+| --- | ---: | ---: | ---: |
+| 25 GB | inklusive | 9,99 € | 4,99 € |
+| 50 GB | 2,99 € | 12,98 € | 7,98 € |
+| 100 GB | 7,99 € | 17,98 € | 12,98 € |
+
+Speicherstufen und Preise sind im Master Admin konfigurierbar. [P2.11](#p211--master-admin-und-pricebook) schützt laufende Verträge. Nach ausdrücklicher Kostenbestätigung des Hauptbenutzers nur den anteiligen Mehrpreis ab nachgewiesener Nutzbarkeit berechnen. Für 50 auf 100 GB sind das monatlich 5,00 € Unterschied. Die gemeinsame Logik nach [P8B.5](P8B-MAGICKS-Mail.md#p8b5--freischaltung-und-abrechnung-einer-erweiterung) berührt keine Website-Medienkontingente. [P8B.4](P8B-MAGICKS-Mail.md#p8b4--speichererweiterung-verkleinern-oder-kündigen) regelt die Reduzierung am Periodenende und die bedingte kostenlose Kulanz. P11–P11C klären Rundung und Sonderfälle.
+
+Die Erweiterungen enden bei Umwandlung oder Kündigung des Postfachs gemäß [P8B.8](P8B-MAGICKS-Mail.md#p8b8--ein-postfach-in-einen-alias-umwandeln) und [P8B.9](P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) zum Periodenende. [P8B.7](P8B-MAGICKS-Mail.md#p8b7--einen-alias-in-ein-postfach-umwandeln) regelt den umgekehrten Wechsel. Die Reihenfolge der Postfachpreise je Domain bleibt erhalten. Der eingeschränkte Portalzugang aus [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) ist bei fortgeführtem Mailvertrag kostenlos.
+
+**OFFEN** · Endgültige Auswahl unter den Kandidaten aus [P8B.1](P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail), Einkaufskosten und technische Umsetzung. [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) vor dem Verkauf prüfen.
 
 Aliasse und Einrichtung **inklusive**. Kontaktformular-Weiterleitung **inklusive** (Grundangebot Website). **Portalzugänge** und **Mailboxen** getrennt berechnen.
 

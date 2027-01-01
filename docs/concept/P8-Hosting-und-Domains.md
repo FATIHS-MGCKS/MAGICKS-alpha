@@ -1,6 +1,6 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.124 fachlich abgeschlossen · Entscheidungs-Snapshot **2027-01-01** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.124 fachlich abgeschlossen · Entscheidungs-Snapshot **2027-01-01** · **Mit PR #23 übernommen**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
 Die 124 bestätigten Planungspunkte schließen P8 fachlich ab. Auf dem Stand von PR #22 ergänzen [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) Ausbau und Kosten, den künftigen Betriebsassistenten, Domainwechsel, persönliche Alarme, Wiederanlauf, Formularzustellung und den sicheren Wechsel des Hauptbenutzers. Ab Produktion sind gemäß [P8.75](#p875--austauschbare-speicheranbindung) ein externer Objektspeicher und gemäß [P8.26](#p826--getrennter-backup-speicher-und-restic) eine unabhängige Sicherung erforderlich. Alle 124 Prüffälle sind **GEPLANT**. Der [Abschlussabgleich](../MASTERPLAN.md#abschlussabgleich-p8) ordnet offene Nachweise zu. Keine Betriebsfreigabe oder automatische Folgephase.
@@ -185,6 +185,8 @@ MIA erfasst den Transferwunsch. Vorab Domain, Rechte, Voraussetzungen, Kosten, b
 
 Der Kunde bleibt Domaininhaber. Kein automatischer Postfachumzug und keine eigenmächtige Kündigung seines alten Hostingvertrags. Bei unklarer Mailversorgung, unklarem Auftragsstatus oder Sonderfällen manuell klären. Status im Kundenportal und Master Admin zeigen. Kosten eines Standardtransfers im Paketbudget übernehmen, soweit die Gesamtkalkulation passt. Prüfen, ob der Transfer bereits eine Verlängerung enthält. Aufpreise erfordern vorab eine wirksame Preisregel und Bestätigung. Freigabe und Umgang mit Transfercodes regelt [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer).
 
+Gemäß [P8B.12](P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) und [P8B.13](P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) schützt MAGICKS beim Websitewechsel die vorhandene Mailkonfiguration. Zum Start bietet MAGICKS auch auf gesonderten Wunsch keinen Postfachumzug an. Ein freiwilliger Domaintransfer bleibt möglich.
+
 ---
 
 ## P8.15 · Kundenwahl bei Kündigung der Website
@@ -221,6 +223,8 @@ Die folgenden **Netto-Startwerte je Domain** sind bestätigt und im [Pricebook](
 Vorauszahlung für jede neue vereinbarte Registrierungs- oder Verlängerungsperiode. Den Jahresgesamtpreis und die eigene Laufzeit vor Bestätigung offen zeigen. Kündigung der Verlängerung zum Periodenende bleibt möglich, ebenso der vorzeitige Transfer. Erinnern, bevor eine kostenpflichtige Verlängerung ansteht. Rückerstattungen bei vorzeitigem Transfer, mögliche Gutschriften und Sonderfälle in P11/P11B/P11C und P12 klären. Die Klärung dieser Punkte steht aus.
 
 Eigenständige Verwaltung umfasst Domain- und DNS-Verwaltung im Portal, Weiterleitungen, Fristüberwachung, Benachrichtigungen, vereinbarte Verlängerung und Unterstützung bei Anbieterwechseln. Kombination mit separat beauftragtem MAGICKS Mail möglich. P2.12 und die Website-Hostingprodukte nach Ablöse in P2.9 bleiben getrennt.
+
+Die Vertragsfortführung nach [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) und der Erstverkauf nach [P8B.11](P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) sind getrennte Fälle. Eine eigenständige Domain allein berechtigt zum Start noch nicht zur Erstbuchung von MAGICKS Mail.
 
 Der frühere monatliche Vorschlag von 1,90 € für eine weitere Domain ist überholt. Die jährliche Vorauszahlung ändert weder die monatliche Kündbarkeit der Website noch die Preise anderer Leistungen. Bestehende Verträge wechseln nicht automatisch in einen neuen Tarif.
 
