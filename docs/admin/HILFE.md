@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.82** dokumentiert · **2026-12-31** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.97** dokumentiert · **2026-12-31** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-82-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-97-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -643,6 +643,38 @@ Die Zeitangaben sind konfigurierbare Startwerte. Für geschützte Versionen, Spe
 ### Wie ersetze ich nur eines von drei identischen Bildern?
 
 Die betroffenen Seiten anzeigen lassen und nur die gewünschte Verwendung auswählen. Die Vorschau zeigt, ob die übrigen Seiten unverändert bleiben. Bei einer Entfernung auf allen Seiten auf Lücken achten. MIA kann bei der Auswahl helfen. Die bestehende Freigabe bleibt erforderlich. Siehe [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung).
+
+### Eine weitere Seite verwendet inzwischen das Bild. Was passiert?
+
+Du hast alle drei angezeigten Verwendungen ausgewählt. Inzwischen ist eine vierte hinzugekommen. Prüfe die aktualisierte Auswahl, bevor du den Austausch bestätigst. Nur die betroffene Änderung wartet. MIA kann den Unterschied erklären. Siehe [P8.83](../concept/P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen).
+
+### Wie bekomme ich ein gelöschtes Bild zurück?
+
+Im Papierkorb der Mediathek siehst du die verbleibende Zeit. Der Startwert beträgt 30 Tage. Hole die Datei zurück und prüfe sie zunächst privat. Erst nach erneuter Freigabe darf das Bild wieder öffentlich erscheinen. Beim Leeren des Papierkorbs bleiben geschützte Fassungen und Sperren berücksichtigt. Die ebenfalls 30 Tage für ungenutzte Bildvarianten beginnen gesondert nach der letzten geschützten Verwendung. Siehe [P8.74](../concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) und [P8.84](../concept/P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien).
+
+### Warum habe ich noch Speicher, aber keine freien Bildplätze?
+
+Speicher und veröffentlichte Bilder haben getrennte Grenzen. Ein Original mit 10 MB in der Mediathek belegt auch bei drei Einbindungen nur 10 MB und einen Bildplatz. Im Papierkorb zählt es weiter zum Speicher. Ein ausschließlich historisches Bild zählt bei beiden Grenzen nicht. Bei BUSINESS lassen sich auch bei 100 veröffentlichten Bildern Motive ersetzen, wenn genügend Speicher frei ist und die neue Fassung höchstens 100 verschiedene Bilder enthält. Siehe [P8.85](../concept/P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers), [P8.89](../concept/P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) und [P8.92](../concept/P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents).
+
+### Warum wartet mein Upload?
+
+Vergleiche belegten, reservierten und verfügbaren Speicher. Bei 500 MB Rest und einer Reservierung von 400 MB bleiben vorerst 100 MB frei. Beim Abbruch wird der ungenutzte Anteil wieder verfügbar. Bereits vollständig übertragene Dateien, die noch auf ihre Sicherung warten, bleiben berücksichtigt. Siehe [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers), [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) und [P8.93](../concept/P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads).
+
+Bei 80 % Belegung ist ein Hinweis im Portal vorgesehen, bei 95 % zusätzlich eine E-Mail. Bei 100 % sind weitere Uploads mit zusätzlichem Speicherbedarf gesperrt. Du kannst große Dateien prüfen, den Papierkorb leeren oder offene Übertragungen abwarten. Bei einer Serie kannst du vorhandene Dateien wiederverwenden oder eine kleinere Auswahl bestätigen. MAGICKS verwirft keine Dateien stillschweigend. Siehe [P8.86](../concept/P8-Hosting-und-Domains.md#p886--speicherwarnungen-und-speichergrenzen), [P8.94](../concept/P8-Hosting-und-Domains.md#p894--sammeluploads-bei-unzureichendem-speicherplatz) und [P8.95](../concept/P8-Hosting-und-Domains.md#p895--erkennung-doppelter-dateien).
+
+### Welches Medienpaket passt?
+
+Prüfe den Bedarf an Speicher und an Bildplätzen gemeinsam. Die aktuellen Planwerte findest du im [Pricebook](../concept/P2-Pricebook.md#p25--zusatzleistungen). Für den Kunden gelten seine Vertragskonditionen. Ein zusätzliches Paket mit 5 GB und 100 Bildern kostet im Beispiel 6,90 € netto monatlich. Wenn bereits ein solches Paket gebucht ist, sind zwei kleine Pakete für zusammen 13,80 € teurer als eines mit 10 GB und 200 Bildern für 9,90 €. MIA darf den Wechsel erklären. Nur der berechtigte Kunde kann ihn verbindlich bestätigen. Siehe [P8.87](../concept/P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen), [P8.88](../concept/P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete) und [P8.96](../concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete).
+
+### Was zahle ich beim Wechsel mitten im Monat?
+
+Im Beispiel ohne Rabatt steigt der Monatspreis der Erweiterung von 6,90 € auf 9,90 €. Bei genau einer halben verbleibenden Abrechnungsperiode beträgt der Aufpreis 1,50 € netto. Du siehst ihn vor der Bestätigung. Nach erfolgreicher Buchung kannst du die Erweiterung sofort nutzen. Der Rechnungstermin bleibt gleich. Jahreszahlung und Pause werden gesondert geklärt. Siehe [P8.97](../concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen).
+
+### Was passiert nach einer Verkleinerung?
+
+Bei 12 GB Nutzung und künftig 5 GB fehlen 7 GB. Der Hinweis erscheint bereits bei der Kündigung des Zusatzpakets. Die zunächst 30 Tage Übergangsfrist beginnen erst mit der Umstellung. Website und Kontaktformulare bleiben bei laufendem Vertrag aktiv. Texte kannst du weiterhin ändern. Du kannst Dateien herunterladen, aufräumen oder ein passendes Paket buchen. Die Überschreitung löst weder eine Löschung noch eine Zusatzrechnung aus.
+
+Wenn die Grenze nach Ablauf der Frist weiterhin überschritten ist, erhält der Kunde eine Erinnerung. Der Master Admin zeigt die betroffene Website und die tatsächlichen Mehrkosten. Der Owner kann individuell Kulanz gewähren. Sobald wieder Platz frei ist, sind entsprechende Uploads automatisch möglich. Für Bildplätze gilt die jeweilige Grenze gesondert. Siehe [P8.90](../concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](../concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente).
 
 ---
 

@@ -149,6 +149,8 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 
 Bei Medienänderungen zeigt das Portal die betroffenen Verwendungen und eine Vorschau nach [P8.82](P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung). Dateien mit ausstehender Speicherung oder Sicherung nach [P8.80](P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) dürfen nicht veröffentlicht werden. Vor dem Wechsel die benötigten Notfallkopien nach [P8.79](P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) prüfen.
 
+Den gewählten Stand bei Medienkonflikten nach [P8.83](P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) erneut abgleichen. Vor jeder Veröffentlichung die unterschiedlichen Bilder der geplanten Zielfassung gemäß [P8.92](P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) zählen. Bei Überschreitung Lösungen anbieten. Ein Paketwechsel nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) verändert den ersten Mietbeginn nicht.
+
 ## P3.13 · Betreuung, Insights und Zusatzangebote
 
 **BESCHLOSSEN** (ersetzt früheren Vorschlag kostenloser Monatsbericht + drei Betreuungsmodi — [DEC-P3-13-001](../decisions/REGISTER.md#dec-p3-13-001)):

@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.82 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.97 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 82 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.68–P8.82 ergänzen PR #19 um Grenzen der Selbstheilung, Laststeuerung, Bildauslieferung, Speicher und Dateiverwaltung. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 97 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.83–P8.97 ergänzen PR #20 um die Verwaltung der Mediathek, Speicher und Bildplätze, freiwillige Medienpakete, Uploads und anteilige Abrechnung. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-82-001](../decisions/REGISTER.md#dec-p8-82-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -1173,6 +1173,8 @@ Unmittelbar vor dem Löschen erneut prüfen. Eine erneute Verwendung beendet die
 
 Der öffentliche Entzug nach [P8.79](#p879--ereignisbasierte-synchronisierung) wirkt unabhängig von der physischen Aufbewahrung. Die 90 Tage für den Projektstand nach Vertragsende, die Sicherungsfristen nach [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), Besucheranhänge nach [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads) und unterbrochene Übertragungen nach [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) haben eigene Regeln. Vorgeschriebene Löschung, Datenschutz und Aufbewahrungssperren sind gesondert nach [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und in P12 zu behandeln.
 
+Für ausdrücklich gelöschte Originale gilt der Papierkorb nach [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien). Die Zählung beim Kunden richtet sich nach [P8.85](#p885--berechnung-des-kundenspeichers) und [P8.92](#p892--zählung-des-bilderkontingents). Die Aufbewahrung eines geschützten historischen Standes bleibt davon unabhängig.
+
 ---
 
 ## P8.75 · Austauschbare Speicheranbindung
@@ -1270,6 +1272,8 @@ Große Dateien in Teilen übertragen. Bereits empfangene Teile und Dateien anhan
 
 Bei 38 erfolgreich übertragenen von 50 Dateien bleiben 12 zu vervollständigen. Die ersten 38 müssen nicht erneut hochgeladen werden. Unvollständige Übertragungen nach zunächst **24 Stunden Inaktivität** automatisch bereinigen. Den Wert im Master Admin konfigurierbar machen und unmittelbar vor Bereinigung den aktuellen Zustand prüfen. Vollständig empfangene Dateien mit ausstehender Speicherung oder Sicherung bleiben geschützt. Für ungesendete Besucherformulare gilt weiterhin [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads) mit zunächst 60 Minuten Inaktivität.
 
+Zum Umgang mit offenen Reservierungen gilt [P8.93](#p893--speicherreservierung-bei-parallelen-uploads). Bei der Auswahl mehrerer Dateien die Duplikatprüfung aus [P8.95](#p895--erkennung-doppelter-dateien) und die Kundenentscheidung aus [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz) berücksichtigen.
+
 ---
 
 ## P8.82 · Intelligente Verwendungsverwaltung
@@ -1281,6 +1285,251 @@ Jede Datei erhält eine eindeutige Kennung. MAGICKS führt ihre Verwendungen je 
 Das Portal zeigt die konkrete Wirkung der Auswahl und warnt vor entstehenden Lücken. Bei einer Einzeländerung bleiben die übrigen Verwendungen derselben Datei erhalten. Bei einer Änderung an allen gewählten Stellen dürfen geschützte historische Fassungen nicht nachträglich überschrieben werden. MIA darf beim Auffinden und Auswählen unterstützen. Die Entscheidung und die bestehenden Berechtigungen bleiben beim befugten Nutzer.
 
 Die Änderung in der Vorschau zeigen und gemäß [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) und [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) prüfen und freigeben. Bis zur Veröffentlichung bleibt die bisherige freigegebene Fassung wirksam, soweit keine Sperre greift. Verwendungen entfernen, öffentliche Freigabe entziehen und physisch löschen sind getrennte Schritte. [P8.74](#p874--automatische-speicherbereinigung) schützt weiter benötigte Dateien. [P8.79](#p879--ereignisbasierte-synchronisierung) verhindert die erneute Auslieferung gesperrter oder gelöschter Medien. Für dringende verpflichtende Löschungen gilt ein gesonderter, in P12 zu konkretisierender Ablauf.
+
+Vor Ausführung nach [P8.83](#p883--schutz-bei-gleichzeitigen-medienänderungen) erneut auf zwischenzeitliche Änderungen prüfen. Die reguläre Löschung aus der Mediathek führt in den Papierkorb nach [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien). Vor Veröffentlichung das Bilderkontingent der Zielfassung nach [P8.92](#p892--zählung-des-bilderkontingents) prüfen.
+
+---
+
+## P8.83 · Schutz bei gleichzeitigen Medienänderungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-83-001](../decisions/REGISTER.md#dec-p8-83-001) · **PF-P8-83** · **GEPLANT**
+
+Vor einer Medienänderung prüft das Backend den aktuellen Stand der Datei und ihrer Verwendungen. Bei einer Überschneidung hält es nur den betroffenen Vorgang an und fragt den Kunden.
+
+Die Auswahl aus [P8.82](#p882--intelligente-verwendungsverwaltung) bezieht sich auf die dem Kunden gezeigten Stellen. Haben sich diese zwischen Auswahl und Ausführung geändert, zeigt das Portal den Unterschied. Der berechtigte Nutzer kann die Auswahl bestätigen oder anpassen. Bis dahin bleiben die bereits erledigte Arbeit und unabhängige Änderungen erhalten. Vor der Veröffentlichung aktuelle Version, Verwendungen, Rechte und Freigabe erneut prüfen. [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge) gilt auch für Aufträge über MIA.
+
+MIA darf den Konflikt erklären und bei der Entscheidung helfen. Die technische Prüfung erfolgt regelbasiert ohne zusätzliche KI. Ein Auftrag darf weder eine fremde Änderung still überschreiben noch eine inzwischen verhängte Sperre aus [P8.79](#p879--ereignisbasierte-synchronisierung) aufheben.
+
+---
+
+## P8.84 · Papierkorb und Wiederherstellung gelöschter Medien
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-84-001](../decisions/REGISTER.md#dec-p8-84-001) · **PF-P8-84** · **GEPLANT**
+
+Beim regulären Löschen aus der Mediathek kommt eine Datei zunächst in den Papierkorb des Projekts. Der Kunde kann sie anfangs **30 Tage** selbst wiederherstellen. Der Master Admin kann die Frist ändern.
+
+Das Portal zeigt die verbleibenden Tage und ermöglicht das manuelle Leeren. Für den Papierkorb genügt ein geänderter Dateistatus im Objektspeicher. Eine weitere Dateikopie ist dafür entbehrlich. Die bloße Entfernung einer Einbindung nach [P8.82](#p882--intelligente-verwendungsverwaltung) löscht das Original nicht. Bei einer Wiederherstellung bleibt die Datei zunächst **privat**. Für eine erneute Veröffentlichung gelten [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.79](#p879--ereignisbasierte-synchronisierung) und die aktuellen Rechte.
+
+Bei Fristablauf automatisch bereinigen. Vor einer endgültigen Entfernung auch beim manuellen Leeren alle geschützten Bezüge, Entwürfe, Versionen und Sperren nach [P8.74](#p874--automatische-speicherbereinigung) prüfen. Benötigte Daten erhalten und gegen erneute öffentliche Auslieferung schützen. Für Medien, die ausschließlich in der Versionshistorie verbleiben, gilt [P8.92](#p892--zählung-des-bilderkontingents). Eine Überschreitung des Speicherkontingents löst keine Löschung aus.
+
+Die Papierkorbfrist beginnt mit dem Verschieben in den Papierkorb. Für ungenutzte Bildvarianten beginnt die eigenständige Frist nach [P8.74](#p874--automatische-speicherbereinigung) erst nach Wegfall der letzten geschützten Verwendung. Zwingende Löschungen und Aufbewahrungspflichten gesondert nach [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und in P12 behandeln.
+
+---
+
+## P8.85 · Berechnung des Kundenspeichers
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-85-001](../decisions/REGISTER.md#dec-p8-85-001) · **PF-P8-85** · **GEPLANT**
+
+Für das Speicherkontingent einer Website zählt jede gespeicherte Originaldatei einmal. Das gilt auch für ungenutzte Originale in der Mediathek, Entwürfe und Dateien im Papierkorb.
+
+Mehrere Verwendungen derselben Datei erhöhen die angerechnete Größe nicht. Bis zum endgültigen Entfernen aus dem Papierkorb zählt das Original weiter. Nach einer Wiederherstellung keine zweite Anrechnung auslösen. Wenn ausschließlich die Versionshistorie das Bild benötigt, gilt die Ausnahme in [P8.92](#p892--zählung-des-bilderkontingents).
+
+Automatisch erzeugte Bildvarianten, technische Zwischenspeicher, Notfallkopien und Backups bleiben außerhalb des Kundenkontingents. Der Master Admin erfasst den tatsächlichen Verbrauch und die tatsächlichen Kosten separat je Kunde und Website. Ein Kundenkontingent und der physisch belegte Speicher können deshalb deutlich voneinander abweichen. Die Reservierung aus [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) begrenzt die noch verfügbare Menge während einer Übertragung.
+
+Ein 10 MB großes Original belegt im Beispiel mit allen technischen Kopien 25 MB. Dem Kunden werden 10 MB angerechnet, im Betrieb werden 25 MB erfasst. Die Werte illustrieren den Unterschied und legen keinen festen Vervielfachungsfaktor fest. Eine Erweiterung ist nur nach Zustimmung möglich.
+
+---
+
+## P8.86 · Speicherwarnungen und Speichergrenzen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-86-001](../decisions/REGISTER.md#dec-p8-86-001) · **PF-P8-86** · **GEPLANT**
+
+Das Portal prüft den verfügbaren Speicher vor jedem Upload. Speicherwarnungen und die Grenze für weitere Uploads sind im Master Admin konfigurierbar.
+
+| Startwert für die Belegung | Reaktion |
+| ---: | --- |
+| 80 % | Im Kundenportal auf den Verbrauch hinweisen. |
+| 95 % | Im Kundenportal und zusätzlich per E-Mail warnen. |
+| 100 % | Weitere Uploads mit zusätzlichem Speicherbedarf blockieren. |
+
+Auch unterhalb von 100 % darf ein Upload den verfügbaren Rest nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) nicht überschreiten. Das Portal zeigt große und aktuell ungenutzte Dateien. Der Kunde kann seine Auswahl ändern, nach [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien) den Papierkorb manuell leeren oder ein passendes Medienpaket nach [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) wählen. MIA darf beim Aufräumen helfen. Geschützte Verwendungen und die Entscheidung des Kunden bleiben maßgeblich.
+
+Die bestehende Website bleibt erreichbar. Sobald wieder ausreichend Platz verfügbar ist, hebt das System die entsprechende Uploadsperre automatisch auf. Keine eigenmächtige Löschung und keine automatische kostenpflichtige Buchung. Die tatsächliche Kapazität des Systems und die Regeln für Besucheranhänge nach [P8.48](#p848--gesamtverbrauch-und-speichergrenzen) bleiben gesondert zu prüfen.
+
+---
+
+## P8.87 · Kostenpflichtige Speichererweiterungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-87-001](../decisions/REGISTER.md#dec-p8-87-001) · **PF-P8-87** · **GEPLANT**
+
+Für ONE, BUSINESS und PRO sind freiwillige, kombinierbare Medienpakete je Website als monatlich kündbare Zusatzprodukte im bestehenden Pricebook vorgesehen. Die Abrechnung erfolgt über die reguläre MAGICKS-Rechnung.
+
+**Beschlossene konfigurierbare Planwerte.** Die Erweiterungen enthalten auch die Bilderkontingente nach [P8.88](#p888--kombinierte-medienpakete). Die Preise sind monatliche Nettobeträge. Die endgültige wirtschaftliche Prüfung erfolgt in P13.
+
+| Zusätzlicher Speicher | Zusätzliche Bildplätze für die Website | Monatspreis netto |
+| ---: | ---: | ---: |
+| 5 GB | 100 | 6,90 € |
+| 10 GB | 200 | 9,90 € |
+| 25 GB | 500 | 19,90 € |
+| 50 GB | 1.000 | 29,90 € |
+| 100 GB | 2.000 | 49,90 € |
+
+Der Master Admin verwaltet Größen, Kontingente, Preise und Rabatte über [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook). Die wirksame Vertragsversion schützt bestehende Konditionen. Eine neue Preisliste verändert laufende Verträge nicht automatisch. MIA darf passende Angebote erklären. Der Kunde sieht die Wirkung und den Preis vor der ausdrücklichen Bestätigung.
+
+Nach erfolgreicher Buchung das Paket automatisch freischalten. Für Wechsel und Teilperioden gilt [P8.97](#p897--anteilige-abrechnung-von-medienpaketen). Kündigung und Verkleinerung richten sich nach [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente). Weder der Hinweis auf eine Grenze noch eine Empfehlung ist eine Bestellung. Eine Erweiterung des Kundenkontingents löst keine automatische Infrastrukturbeschaffung aus.
+
+---
+
+## P8.88 · Kombinierte Medienpakete
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-88-001](../decisions/REGISTER.md#dec-p8-88-001) · **PF-P8-88** · **GEPLANT**
+
+Jedes Medienpaket erweitert Speicher und Bilderkontingent gemeinsam. Den zusätzlichen 5, 10, 25, 50 und 100 GB entsprechen zunächst 100, 200, 500, 1.000 und 2.000 weitere veröffentlichte Bilder.
+
+Die verbindliche Zuordnung der Planwerte steht in der Tabelle unter [P8.87](#p887--kostenpflichtige-speichererweiterungen). Im Master Admin lassen sich die beiden Paketbestandteile unabhängig konfigurieren. Bei Kombination mehrerer gebuchter Pakete die jeweils wirksamen Werte zum Grundkontingent nach [P8.89](#p889--inklusivspeicher-der-website-tarife) addieren. Die Berechnung erfolgt je Website. Es gibt keine automatische Buchung und keinen zusätzlichen Anspruch auf KI-Bildgenerierungen.
+
+Beispiel für BUSINESS mit dem kleinsten Zusatzpaket. Aus 5 GB und 100 Bildern werden 10 GB und 200 Bilder für monatlich 6,90 € netto zusätzlich. Mehrere Verwendungen desselben Bildes zählen einmal. Die getrennte Prüfung beider Grenzen folgt [P8.85](#p885--berechnung-des-kundenspeichers) und [P8.92](#p892--zählung-des-bilderkontingents). Für die günstigste passende Kombination gilt [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete).
+
+---
+
+## P8.89 · Inklusivspeicher der Website-Tarife
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-89-001](../decisions/REGISTER.md#dec-p8-89-001) · **PF-P8-89** · **GEPLANT**
+
+Je Website und Vertrag gelten als konfigurierbare Startwerte für den Inklusivspeicher **ONE 1 GB**, **BUSINESS 5 GB** und **PRO 25 GB**.
+
+| Website-Tarif | Inklusivspeicher | Unterschiedliche veröffentlichte Bilder |
+| --- | ---: | ---: |
+| ONE | 1 GB | 20 |
+| BUSINESS | 5 GB | 100 |
+| PRO | 25 GB | 500 |
+
+Für alle drei Tarife gelten die Bildoptimierung nach [P8.73](#p873--automatische-bildoptimierung), die technischen Sicherungen nach [P8.26](#p826--getrennter-backup-speicher-und-restic) und die Erweiterbarkeit nach [P8.87](#p887--kostenpflichtige-speichererweiterungen). Im Master Admin individuelle Sonderkontingente und kostenlose Erhöhungen ermöglichen. Die wirksame Vertragsversion nach [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook) bleibt maßgeblich. Besucheranhänge nach [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage) bis [P8.48](#p848--gesamtverbrauch-und-speichergrenzen) haben eigene Grenzen.
+
+Der Objektspeicher wird entsprechend der tatsächlichen Nutzung belegt. Die Summe aller vertraglichen Kontingente wird nicht physisch vorreserviert. Davon zu unterscheiden ist die kurzfristige Reservierung für Uploads nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads). P13 prüft die Wirtschaftlichkeit anhand gemessener Nutzung und Kosten.
+
+Rechenbeispiel mit dezimalen Einheiten. 1.000 BUSINESS-Websites haben zusammen 5 TB Inklusivspeicher. Bei durchschnittlich 300 MB Originalen sind das 300 GB an Originalen. Technische Kopien und weitere Betriebskosten separat erfassen. Das Beispiel ist keine Nutzungsprognose.
+
+---
+
+## P8.90 · Kündigung und Verkleinerung von Medienpaketen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-90-001](../decisions/REGISTER.md#dec-p8-90-001) · **PF-P8-90** · **GEPLANT**
+
+Die Kündigung eines Medienpakets, seine Verkleinerung oder ein Wechsel in einen kleineren Website-Tarif darf an einer Überschreitung der künftigen Grenzen nicht scheitern. Bei Überschreitung gilt ab der wirksamen Umstellung eine konfigurierbare Übergangsfrist von zunächst **30 Tagen**.
+
+1. Bei der Auswahl sofort den erwarteten Verbrauch mit beiden künftigen Grenzen vergleichen. Überschreitung und Folgen bereits vor Bestätigung anzeigen. Die bisherige Leistung bleibt bis zum wirksamen Wechsel erhalten. Für Medienpakete wird die Reduzierung oder Kündigung zum Ende der Abrechnungsperiode wirksam.
+2. Zum Wechsel erneut prüfen. Nur bei tatsächlicher Überschreitung die Frist starten. Die Website bleibt online. Weitere speichererhöhende Uploads bei überschrittenem Speicher sperren. Beim Bilderlimit keine zusätzliche Überschreitung zulassen. Verringerung, Download und zulässiges Löschen bleiben möglich. MIA darf beim Aufräumen helfen.
+3. Sobald die Grenzen wieder eingehalten sind, die zugehörigen Einschränkungen aufheben. Bleibt nach der Frist eine Überschreitung bestehen, nach [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente) an den Master Admin eskalieren. Keine automatische Löschung, Verlängerung des Zusatzpakets oder kostenpflichtige Nachbuchung.
+
+Bei BUSINESS mit 5 GB Grundkontingent und 10 GB Erweiterung sind von 15 GB beispielsweise 12 GB belegt. Nach Wegfall der Erweiterung liegen 7 GB über der neuen Grenze. Der Wechsel löst keine neue Website-Mietperiode aus. Die Kündigung des gesamten Website-Vertrags nach [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende) hat eigene Folgen.
+
+---
+
+## P8.91 · Dauerhafte Überschreitung der Medienkontingente
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-91-001](../decisions/REGISTER.md#dec-p8-91-001) · **PF-P8-91** · **GEPLANT**
+
+Bei einer weiterhin bestehenden Überschreitung nach der Übergangsfrist bleibt die Website online. MAGICKS erinnert den Kunden automatisch, zeigt den Fall dem Master Admin und schränkt nur die betroffenen Funktionen ein.
+
+| Bereich | Verhalten bei fortbestehender Überschreitung |
+| --- | --- |
+| Bestehende Website und Kontaktformulare | Online und aktiv. Eigene Schutzregeln der Formulare bleiben wirksam. |
+| Portal, Download und Bereinigung | Im Rahmen der bestehenden Rechte weiter zugänglich. Löschen und Reduzieren ermöglichen. |
+| Reine Textänderungen | Weiterhin zulässig. Rechte, Qualitätssicherung und Freigabe bleiben wirksam. |
+| Zusätzlicher Speicher oder weitere veröffentlichte Bilder | Solange die jeweilige Grenze überschritten ist, keine weitere Erhöhung in dieser Kategorie. |
+| Passende Medienpakete | Freiwillige Nachbuchung mit ausdrücklicher Bestätigung ermöglichen. |
+
+Dauerhafte Überschreitungen und tatsächliche Mehrkosten je Kunde im Master Admin hervorheben. Der Owner kann eine individuelle Kulanzfrist gewähren. Die jeweilige Einschränkung automatisch aufheben, sobald der Verbrauch wieder in den erlaubten Rahmen fällt. Bei exakt voller Belegung gilt für zusätzliche Uploads weiterhin [P8.86](#p886--speicherwarnungen-und-speichergrenzen).
+
+Die Überwachung läuft regelbasiert ohne zusätzliche KI-Kosten. Der spätere Assistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) darf innerhalb seiner Befugnisse unterstützen. Keine automatische Löschung oder Zusatzrechnung. Weitere vertragliche Maßnahmen bei dauerhaft ungelösten Fällen sind in P11C und P12 zu klären.
+
+---
+
+## P8.92 · Zählung des Bilderkontingents
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-92-001](../decisions/REGISTER.md#dec-p8-92-001) · **PF-P8-92** · **GEPLANT**
+
+Für das Bilderkontingent zählt jedes unterschiedliche veröffentlichte Bild je Website einmal. Maßgeblich ist vor jeder Veröffentlichung die geplante vollständige Zielfassung. Das Speicherkontingent wird separat geprüft.
+
+| Bestand | Kundenspeicher | Bilderkontingent |
+| --- | --- | --- |
+| Veröffentlichtes Original | Einmal | Einmal |
+| Unveröffentlichtes Original in der Mediathek | Einmal | Kein Bildplatz |
+| Ausschließlich im Entwurf verwendetes Original | Einmal | Kein Bildplatz |
+| Original im Papierkorb | Einmal bis zur endgültigen Entfernung aus dem Papierkorb | Kein Bildplatz |
+| Automatisch optimierte Variante | Keine zusätzliche Anrechnung | Kein zusätzlicher Bildplatz |
+| Ausschließlich in der Versionshistorie erhaltenes Bild | Keine Anrechnung | Kein Bildplatz |
+| Mehrfach eingebundenes Original | Einmal | Einmal |
+
+Die Zeilen werden für dieselbe Datei nicht addiert. Solange eine Veröffentlichung noch auf das bisherige Bild verweist, zählt es in der aktuellen Fassung. Erst beim tatsächlichen Wechsel gilt die neue Belegung. Ein Austausch bei vollem Bilderkontingent ist möglich, wenn für das neue Original genügend Speicher verfügbar ist und die Zielfassung das Bilderlimit einhält. Verbleibt eine weitere Verwendung des alten Motivs, beide Bilder berücksichtigen.
+
+Bei Überschreitung vor der Veröffentlichung passende Lösungen zeigen. Bisherige Freigabe und Live-Stand nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) bis zur erfolgreichen Umschaltung erhalten. Der Abbau einer bestehenden Überschreitung gemäß [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente) bleibt möglich. Für eine Wiederherstellung weiterhin Sperren und aktuelle Rechte nach [P8.79](#p879--ereignisbasierte-synchronisierung) beachten. Das Backend ermittelt beide Werte ohne KI.
+
+---
+
+## P8.93 · Speicherreservierung bei parallelen Uploads
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-93-001](../decisions/REGISTER.md#dec-p8-93-001) · **PF-P8-93** · **GEPLANT**
+
+Vor jeder Übertragung reserviert das Backend den zusätzlich benötigten Speicher im Kontingent der Website. Es führt Prüfung und Reservierung gemeinsam in der bestehenden PostgreSQL-Datenbank aus.
+
+Das Portal zeigt belegten, reservierten und tatsächlich verfügbaren Speicher getrennt. Vom wirksamen Kontingent die einmalig angerechneten Originale und die noch offenen Reservierungen abziehen. Bei einer Überschreitung den verfügbaren Rest mit null und den Mehrverbrauch gesondert anzeigen. Auch bei parallelen Anfragen darf kein Rest zweimal vergeben werden. Die reale Speicherkapazität nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) bleibt separat zu prüfen.
+
+- Nach erfolgreicher Speicherung die zugehörige Reservierung in tatsächlichen Verbrauch überführen. Eine Datei darf zu keinem Zeitpunkt doppelt angerechnet werden.
+- Bei ausdrücklichem Abbruch den ungenutzten Anteil sofort freigeben. Bei Verbindungsabbruch fortsetzbare Übertragungen und die Bereinigung nach [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) gemeinsam behandeln.
+- Vollständig empfangene Dateien mit ausstehender Speicherung oder Sicherung nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) weiterhin genau einmal berücksichtigen. Sie bleiben bei Ablauf der Frist für unvollständige Übertragungen geschützt.
+- Bei Sammelaufträgen die bestätigte Auswahl nach [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz) und die tatsächliche Wiederverwendung nach [P8.95](#p895--erkennung-doppelter-dateien) berücksichtigen. Erneute Zustellung eines Auftrags erzeugt keine zweite Reservierung.
+
+Die Reservierung wirkt innerhalb der Vertragsgrenze. Sie belegt nicht vorab die gesamte Speichermenge beim Anbieter. Kein weiterer Dienst oder KI-Einsatz.
+
+---
+
+## P8.94 · Sammeluploads bei unzureichendem Speicherplatz
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-94-001](../decisions/REGISTER.md#dec-p8-94-001) · **PF-P8-94** · **GEPLANT**
+
+Reicht der verfügbare Speicher für eine Dateiserie nicht aus, zeigt das Portal vor der Übertragung den Bedarf, die verbleibende Kapazität und die Differenz. Der Kunde entscheidet über die Auswahl.
+
+Der Kunde kann Dateien abwählen, eine passende Teilmenge vorschlagen lassen, Platz schaffen, den Papierkorb leeren oder die Freigabe laufender Reservierungen abwarten. Vor einer Empfehlung zur Speichererweiterung die Duplikate nach [P8.95](#p895--erkennung-doppelter-dateien) berücksichtigen. Bei weiterem Bedarf ein passendes Paket gemäß [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) mit Preis anbieten.
+
+Beispiel mit 100 ausgewählten Dateien und 1 GB zusätzlichem Bedarf nach der Prüfung. Bei 600 MB verfügbarem Speicher fehlen im dezimal gerechneten Beispiel 400 MB. Das Portal kann die Erweiterung um 5 GB und 100 zusätzliche Bilder für 6,90 € netto monatlich anzeigen, sofern diese nach der Vertragsprüfung passt.
+
+Die ursprüngliche Dateiauswahl soweit technisch möglich erhalten. Nach Aufräumen, Ablauf einer Reservierung oder erfolgreicher Buchung erneut prüfen, nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) reservieren und den Auftrag mit der gewählten Auswahl fortsetzen. Keine ungefragte Teilauswahl, kein stilles Verwerfen und keine automatische kostenpflichtige Buchung. Für Verbindungsabbrüche gilt [P8.81](#p881--intelligente-wiederaufnahme-von-uploads).
+
+---
+
+## P8.95 · Erkennung doppelter Dateien
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-95-001](../decisions/REGISTER.md#dec-p8-95-001) · **PF-P8-95** · **GEPLANT**
+
+Vor einer Speicherempfehlung prüft MAGICKS anhand des Inhalts und geeigneter Prüfsummen, welche Dateien im berechtigten Projekt oder innerhalb der aktuellen Auswahl exakt identisch sind.
+
+Der Dateiname allein entscheidet weder über Gleichheit noch über Verschiedenheit. Das Backend prüft die Übereinstimmung zuverlässig und wahrt die Zugriffsrechte aus [P8.77](#p877--mandantentrennung-im-objektspeicher). Ein Hinweis des Endgeräts allein erlaubt keinen Dateizugriff. Weder Suchergebnisse noch die Existenz von Dateien eines anderen Projekts dürfen offengelegt werden.
+
+Vorhandene Dateien zur Wiederverwendung anbieten. Nach Zustimmung nur den noch benötigten Speicher reservieren und die übrigen Dateien übertragen. Bei Wiederverwendung bleiben die ursprünglichen Rechte und Sperren erhalten. Eine erneute Einbindung zählt nach [P8.85](#p885--berechnung-des-kundenspeichers) und [P8.92](#p892--zählung-des-bilderkontingents) kein zweites Mal. Nur ähnlich aussehende Bilder bleiben getrennt.
+
+Bei 100 ausgewählten Dateien mit 30 bereits vorhandenen Originalen verbleiben nach bestätigter Wiederverwendung 70 neue Dateien. Eine beispielhafte Ersparnis von 350 MB ergibt sich nur, wenn die wiederverwendeten Dateien zusammen diese Größe haben. Die technische Erkennung benötigt keine kostenpflichtige KI. Eine spätere optische Ähnlichkeitssuche bleibt eine Option.
+
+---
+
+## P8.96 · Empfehlung der günstigsten passenden Medienpakete
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-96-001](../decisions/REGISTER.md#dec-p8-96-001) · **PF-P8-96** · **GEPLANT**
+
+Das Backend ermittelt regelbasiert die günstigste tatsächlich passende Kombination von Medienpaketen. Dafür berücksichtigt es Speicherbedarf und Bilderkontingent gemeinsam sowie bestehende Pakete, wirksame Rabatte und Vertragsbedingungen.
+
+Zuerst den Bedarf nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) bis [P8.95](#p895--erkennung-doppelter-dateien) bestimmen. Aus beiden Grenzen nach [P8.88](#p888--kombinierte-medienpakete) und [P8.89](#p889--inklusivspeicher-der-website-tarife) die verbleibende Lücke ermitteln. Eine Kombination muss beide Anforderungen erfüllen. Reicht das bestehende Paket aus, ist kein zusätzlicher Kauf erforderlich. Bei der Auswahl auch den Ersatz bestehender Pakete prüfen. Für einen sofortigen Bedarf nur rechtzeitig wirksame Änderungen berücksichtigen.
+
+Die günstigste passende Lösung, den bisherigen und neuen Monatspreis, die Differenz und eine mögliche Ersparnis transparent darstellen. Größere Pakete als freiwillige Alternativen mit Mehrkapazität und Mehrpreis zeigen. MIA darf die Berechnung erläutern. Das Backend bestimmt die Beträge nach [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook). Nur nach ausdrücklicher Kundenbestätigung wechseln und bereits abgerechnete Leistungen berücksichtigen.
+
+**Beispiel ohne Rabatt.** Bei bereits gebuchten 5 GB für 6,90 € und weiteren benötigten 5 GB kosten zwei kleine Pakete zusammen 13,80 €. Ein 10-GB-Paket kostet 9,90 € und enthält ebenfalls 200 zusätzliche Bilder. Der Wechsel erhöht die monatlichen Kosten um **3,00 €** und spart gegenüber zwei kleinen Paketen **3,90 €** monatlich. Für den angebrochenen Zeitraum gilt [P8.97](#p897--anteilige-abrechnung-von-medienpaketen).
+
+---
+
+## P8.97 · Anteilige Abrechnung von Medienpaketen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001) · **PF-P8-97** · **GEPLANT**
+
+Im Monatsmodell schaltet MAGICKS eine Erweiterung nach erfolgreicher Buchung sofort frei. Für den Rest der laufenden Abrechnungsperiode fällt nur der anteilige Mehrpreis an. Der bisherige Abrechnungsstichtag bleibt bestehen.
+
+Vor Bestätigung die bisherige und neue monatliche Belastung einschließlich wirksamer Rabatte sowie den anteiligen Aufpreis für die Restperiode ausweisen. Bei erstmaliger Erweiterung gilt der anteilige zusätzliche Paketpreis. Beim Wechsel die Differenz der wirksamen Monatspreise mit dem verbleibenden Anteil der Abrechnungsperiode multiplizieren. Über die reguläre MAGICKS-Rechnung abrechnen.
+
+**Beispiel zur halben Abrechnungsperiode.** Wechsel von 5 GB für 6,90 € auf 10 GB für 9,90 € ohne Rabatt. Der monatliche Mehrpreis beträgt 3,00 €. Wenn noch genau die Hälfte der Abrechnungsperiode verbleibt, beträgt der einmalige Aufpreis für den verbleibenden Zeitraum **1,50 € netto**. Ab der nächsten vollständigen Periode gelten für das neue Medienpaket 9,90 € netto monatlich.
+
+Bei mehreren Wechseln die jeweils wirksame Leistung und bereits berücksichtigte Beträge je Zeitraum abgleichen. Derselbe bestätigte Auftrag darf nur einmal freischalten und nur einmal berechnet werden. Bei unklarem Buchungsstatus vor einer Wiederholung den Ausgang klären. Verkleinerungen und Kündigungen von Medienpaketen gelten zum Periodenende nach [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen).
+
+Die Sonderfälle Jahreszahlung und Vertragspause nach [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) und [P5.19](P5-Aenderungen.md#p519--vertragspause) bleiben für P11 bis P11C offen. Dort Zeitbasis, Rundung, Rabatte, Buchungsnachweis und Rechnungsdarstellung ausarbeiten. Mietbeginn und Freigabe einer Website nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) bleiben unberührt.
 
 ---
 
@@ -1372,3 +1621,18 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.80 | [DEC-P8-80-001](../decisions/REGISTER.md#dec-p8-80-001) | **PF-P8-80** | **GEPLANT** | [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.32](#p832--funktionen-im-kritischen-notbetrieb), [P8.33](#p833--rückkehr-in-den-normalbetrieb), [P8.75](#p875--austauschbare-speicheranbindung), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads) | R2 fällt aus. Empfang anzeigen und verschlüsselt puffern. Nach Rückkehr ist R2 vollständig, aber die externe Sicherung der Zuordnung fehlt noch. Auch nach 24 Stunden keine Bestätigung, Freigabe oder Bereinigung. Nach geprüftem Abschluss genau einmal bestätigen und den Puffer entfernen. |
 | P8.81 | [DEC-P8-81-001](../decisions/REGISTER.md#dec-p8-81-001) | **PF-P8-81** | **GEPLANT** | [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) | Die Verbindung bricht nach 38 von 50 Dateien ab. Nur die fehlenden Teile der übrigen 12 fortsetzen. Eine aktive Fortsetzung verhindert die Bereinigung. Nach 24 Stunden Inaktivität unvollständige Reste entfernen. Das andere Projekt und vollständig wartende Dateien bleiben unberührt. |
 | P8.82 | [DEC-P8-82-001](../decisions/REGISTER.md#dec-p8-82-001) | **PF-P8-82** | **GEPLANT** | [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.74](#p874--automatische-speicherbereinigung), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.79](#p879--ereignisbasierte-synchronisierung) | Ein Bild erscheint auf drei Seiten. Nur eine Verwendung ersetzen. Die Vorschau zeigt zwei unveränderte Seiten. Bei Entfernung aller Verwendungen vor Lücken warnen. Nach Sperre darf auch eine Wiederherstellung das alte Bild nicht freigeben. |
+| P8.83 | [DEC-P8-83-001](../decisions/REGISTER.md#dec-p8-83-001) | **PF-P8-83** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.82](#p882--intelligente-verwendungsverwaltung), [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge) | Beim Ersetzen aller drei Vorkommen wird ein viertes hinzugefügt. Das Portal zeigt die neue Verwendung. Ohne Bestätigung bleibt die vierte Stelle unberührt. Unabhängige Bearbeitungen laufen weiter. |
+| P8.84 | [DEC-P8-84-001](../decisions/REGISTER.md#dec-p8-84-001) | **PF-P8-84** | **GEPLANT** | [P8.74](#p874--automatische-speicherbereinigung), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.82](#p882--intelligente-verwendungsverwaltung), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.92](#p892--zählung-des-bilderkontingents), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Ein Kunde holt am zehnten Tag ein Logo zurück. Es erscheint nur privat und wird einmal gezählt. Beim Leeren des Papierkorbs bleiben die für eine geschützte Fassung benötigten Daten erhalten. |
+| P8.85 | [DEC-P8-85-001](../decisions/REGISTER.md#dec-p8-85-001) | **PF-P8-85** | **GEPLANT** | [P8.48](#p848--gesamtverbrauch-und-speichergrenzen), [P8.73](#p873--automatische-bildoptimierung), [P8.74](#p874--automatische-speicherbereinigung), [P8.78](#p878--intelligenter-medien-notbetrieb), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.92](#p892--zählung-des-bilderkontingents), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) | Ein Original mit 10 MB und insgesamt 25 MB realem Verbrauch wird dreimal eingebunden. Für den Kunden bleiben es 10 MB, auch nach Verschieben in den Papierkorb und privater Wiederherstellung. Ausschließlich historische Bestände ausnehmen. |
+| P8.86 | [DEC-P8-86-001](../decisions/REGISTER.md#dec-p8-86-001) | **PF-P8-86** | **GEPLANT** | [P8.48](#p848--gesamtverbrauch-und-speichergrenzen), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | Bei 80 % erscheint der Portalhinweis, bei 95 % zusätzlich die E-Mail. Ein zu großer Upload scheitert bereits vor 100 %. Bei voller Belegung bleibt die Website erreichbar. Nach Freigabe ausreichender Kapazität kann der Upload wieder starten. |
+| P8.87 | [DEC-P8-87-001](../decisions/REGISTER.md#dec-p8-87-001) | **PF-P8-87** | **GEPLANT** | [P2.5](P2-Pricebook.md#p25--zusatzleistungen), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.88](#p888--kombinierte-medienpakete), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen) | Eine Warnung und die Empfehlung von MIA erzeugen keine Bestellung. Nach bestätigter erfolgreicher Buchung werden Speicher und Bilder für die gewählte Website einmal freigeschaltet und über die reguläre Rechnung abgerechnet. |
+| P8.88 | [DEC-P8-88-001](../decisions/REGISTER.md#dec-p8-88-001) | **PF-P8-88** | **GEPLANT** | [P2.2](P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.92](#p892--zählung-des-bilderkontingents), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | BUSINESS erhält mit 5 GB Zusatzspeicher 10 GB und 200 Bilder insgesamt. Eine zweite Einbindung desselben Bildes kostet keinen weiteren Bildplatz. Die Buchung ändert kein KI-Kontingent. |
+| P8.89 | [DEC-P8-89-001](../decisions/REGISTER.md#dec-p8-89-001) | **PF-P8-89** | **GEPLANT** | [P2.1](P2-Pricebook.md#p21--tarifstruktur-und-abrechnungseinheit), [P2.2](P2-Pricebook.md#p22--paketumfang-und-leistungsgrenzen), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.48](#p848--gesamtverbrauch-und-speichergrenzen), [P8.73](#p873--automatische-bildoptimierung), [P8.75](#p875--austauschbare-speicheranbindung), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) | Zwei Websites eines Kunden haben eigene Kontingente. Eine kostenlose Erhöhung für die erste ändert die zweite nicht. Bei 1.000 BUSINESS-Websites mit je 300 MB Originalen sind es 300 GB Originale, ohne feste Vorbelegung von 5 TB. |
+| P8.90 | [DEC-P8-90-001](../decisions/REGISTER.md#dec-p8-90-001) | **PF-P8-90** | **GEPLANT** | [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.88](#p888--kombinierte-medienpakete), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen), [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende) | Bei 12 von 15 GB die 10-GB-Erweiterung kündigen. Sofort vor 7 GB Überschreitung warnen, aber erst ab wirksamer Senkung auf 5 GB die 30 Tage zählen. Vor Ablauf auf 5 GB reduzieren. Keine Eskalation, wenn auch das Bilderlimit eingehalten ist. |
+| P8.91 | [DEC-P8-91-001](../decisions/REGISTER.md#dec-p8-91-001) | **PF-P8-91** | **GEPLANT** | [P8.48](#p848--gesamtverbrauch-und-speichergrenzen), [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen), [P8.92](#p892--zählung-des-bilderkontingents), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | Nach Fristablauf liegt ein Projekt über dem Speicherlimit. Kontaktformular und Textkorrektur funktionieren, zusätzliche speichererhöhende Uploads bleiben gesperrt. Der Owner sieht die Mehrkosten. Nach Bereinigung unter die Grenze entfällt die Sperre automatisch. |
+| P8.92 | [DEC-P8-92-001](../decisions/REGISTER.md#dec-p8-92-001) | **PF-P8-92** | **GEPLANT** | [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.74](#p874--automatische-speicherbereinigung), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.82](#p882--intelligente-verwendungsverwaltung), [P8.83](#p883--schutz-bei-gleichzeitigen-medienänderungen), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen), [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) | Bei BUSINESS das hundertste Bild vollständig ersetzen. Trotz zeitweise 101 gespeicherter Originale zählt die Zielfassung 100 Bilder. Bleibt das alte Bild auf einer anderen Seite eingebunden, wären es 101. Vor der Umschaltung eine Lösung anbieten und den aktuellen Stand erhalten. |
+| P8.93 | [DEC-P8-93-001](../decisions/REGISTER.md#dec-p8-93-001) | **PF-P8-93** | **GEPLANT** | [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz), [P8.95](#p895--erkennung-doppelter-dateien) | Bei 500 MB Rest reserviert A 400 MB. B kann weitere 400 MB nicht reservieren. Nach vollständigem Abbruch von A ohne übernommene Daten sind 500 MB verfügbar. Bei erfolgreichem Abschluss von A verbleiben 100 MB. |
+| P8.94 | [DEC-P8-94-001](../decisions/REGISTER.md#dec-p8-94-001) | **PF-P8-94** | **GEPLANT** | [P8.81](#p881--intelligente-wiederaufnahme-von-uploads), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.95](#p895--erkennung-doppelter-dateien), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | Von 1 GB zusätzlichem Bedarf passen nur 600 MB. 400 MB fehlen. Keine willkürliche Teilmenge hochladen. Der Kunde bestätigt eine kleinere Auswahl oder schafft Platz. Vor Fortsetzung nochmals prüfen und reservieren. |
+| P8.95 | [DEC-P8-95-001](../decisions/REGISTER.md#dec-p8-95-001) | **PF-P8-95** | **GEPLANT** | [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.92](#p892--zählung-des-bilderkontingents), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz) | 30 von 100 Dateien sind im Projekt unter anderen Namen vorhanden. Nach Zustimmung nur 70 neue übertragen. Eine weitere Serie enthält dieselbe Datei zweimal. Bei Wiederverwendung einmal anrechnen. Nur ähnliche Dateien und Daten eines anderen Projekts getrennt halten. |
+| P8.96 | [DEC-P8-96-001](../decisions/REGISTER.md#dec-p8-96-001) | **PF-P8-96** | **GEPLANT** | [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.88](#p888--kombinierte-medienpakete), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz), [P8.95](#p895--erkennung-doppelter-dateien), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen) | Zwei 5-GB-Pakete kosten 13,80 € monatlich. Ein 10-GB-Paket kostet 9,90 €. Beim Wechsel von einem kleinen Paket beträgt der Mehrpreis 3,00 €, die Ersparnis gegenüber zwei kleinen 3,90 €. Zusätzlich einen Fall mit viel freiem Speicher und zu wenigen Bildplätzen prüfen. |
+| P8.97 | [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001) | **PF-P8-97** | **GEPLANT** | [P2.5](P2-Pricebook.md#p25--zusatzleistungen), [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung), [P5.19](P5-Aenderungen.md#p519--vertragspause), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | Bei genau einer halben Restperiode beträgt die Differenz zwischen 9,90 € und 6,90 € anteilig 1,50 € netto. Doppelte Erfolgsmeldungen erzeugen keinen zweiten Aufpreis. Bei einem weiteren Wechsel nur die neu hinzukommende Differenz für die verbleibende Zeit ansetzen. |

@@ -136,6 +136,8 @@ Jede **erfolgreiche Veröffentlichung** erzeugt eine nachvollziehbare **Version*
 
 Für die Ausgabe gelten [P8.72](P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) und [P8.73](P8-Hosting-und-Domains.md#p873--automatische-bildoptimierung). Datei und Verwendung nach [P8.82](P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) getrennt führen. Geschützte Fassungen erhalten ihre Medienbezüge nach [P8.74](P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung). Vor dem Wechsel die benötigten Notfallkopien nach [P8.79](P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) prüfen. Auch nach einer Wiederherstellung bleiben Sperren und Löschungen gegenüber der öffentlichen Auslieferung wirksam.
 
+Für den Austausch eines Bildes den aktuellen Stand nach [P8.83](P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) und die resultierenden Verwendungen der gesamten Zielfassung nach [P8.92](P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) prüfen. Ein ausschließlich in der Versionshistorie gespeichertes Bild bleibt geschützt und verbraucht weder Kundenspeicher noch Bildplatz. Eine private Rückholung nach [P8.84](P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien) stellt die Live-Freigabe nicht wieder her.
+
 **Im aktiven Abo:** ONE **7**, BUSINESS **30**, PRO **90** Tage (wie P2.2 Versionshistorie). Kunde wählt über Portal oder MIA, sieht Vorschau und Auswirkungen, **bestätigt**.
 
 **BESCHLOSSEN — Wiederherstellung:**

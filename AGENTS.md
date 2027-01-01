@@ -1,8 +1,8 @@
 # AGENTS.md · Arbeitsanleitung für Cursor Agents
 
 **Repository:** `FATIHS-MGCKS/MAGICKS-alpha`
-**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7B.1–P7B.27** und **P8.1–P8.82** dokumentiert, Entscheidungs-Snapshot 2026-12-31)
-**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P8_82_CHECKPOINT` · Vorgänger PR **#19** / `MAGICKS_P8_67_CHECKPOINT`)
+**Modus:** Nur Planung und Dokumentation (Stand P0B–P7.20, **P7A fachlich abgeschlossen**, **P7B.1–P7B.27** und **P8.1–P8.97** dokumentiert, Entscheidungs-Snapshot 2026-12-31)
+**PR-Stand:** **zur Owner-Prüfung** (Doku-Operation `MAGICKS_P8_97_CHECKPOINT` · Vorgänger PR **#20** / `MAGICKS_P8_82_CHECKPOINT`)
 
 **Leitsatz:** **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert), [GRUNDLAGEN](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung)).
 
@@ -20,7 +20,7 @@ Dieses Repository ist **ohne Chatverlauf, externe Anhänge oder lokale Owner-Dat
 6. [docs/concept/P7-Modelle-und-Kosten.md](docs/concept/P7-Modelle-und-Kosten.md) — **Primäre Fachquelle** Modelle, Kosten, Budget, Anbieterkandidaten (P7.1–P7.20)
 7. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — **Primäre Fachquelle** P7A-Vorprüfung, **P7A.9.1–9.22**, **P7A.10**–**P7A.14** beschlossen (inkl. Audit 01–04)
 8. [docs/concept/P7B-Testlabor.md](docs/concept/P7B-Testlabor.md) — **Primäre Fachquelle** P7B-Planung **P7B.1–P7B.27**; **Ausführung** kostenpflichtiger Tests **ausstehend**
-9. [docs/concept/P8-Hosting-und-Domains.md](docs/concept/P8-Hosting-und-Domains.md) — **Primäre Fachquelle** Hosting, Domains, Veröffentlichung, Betrieb, Kontaktformulare und Medien **P8.1–P8.82** · Beschaffung/Deploy **ausstehend**
+9. [docs/concept/P8-Hosting-und-Domains.md](docs/concept/P8-Hosting-und-Domains.md) — **Primäre Fachquelle** Hosting, Domains, Veröffentlichung, Betrieb, Kontaktformulare und Medien **P8.1–P8.97** · Beschaffung/Deploy **ausstehend**
 10. Konsolidierte Fachkapitel unter [docs/concept/](docs/concept/)
 11. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 12. [docs/MASTERPLAN.md](docs/MASTERPLAN.md)
@@ -41,7 +41,7 @@ Historische Planungsphasen dürfen in REGISTER oder Fußnoten **zur Herkunft** g
 10. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 11. Bei Admin-/Prozessfragen: [docs/admin/HILFE.md](docs/admin/HILFE.md)
 
-**Nächster Gesprächspunkt:** Owner-Prüfung **P8.68–P8.82** einschließlich der geänderten Einführung des Objektspeichers nach [P8.75](docs/concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) und der getrennten Sicherung nach [P8.26](docs/concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic). P8 bleibt offen. **P7A** fachlich **abgeschlossen** (2026-12-29). Kein automatischer Start weiterer Planung, P7B-Ausführung, Beschaffung oder Implementierung. MAGICKS Insights und der interne [KI-Betriebsassistent](docs/MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) bleiben eigene Planungsaufgaben.
+**Nächster Gesprächspunkt:** Owner-Prüfung **P8.83–P8.97** mit Medienpaketen nach [P8.87](docs/concept/P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen) und [P8.88](docs/concept/P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete), getrennter Zählung nach [P8.92](docs/concept/P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) und anteiliger Abrechnung nach [P8.97](docs/concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen). P8 bleibt offen. **P7A** fachlich **abgeschlossen** (2026-12-29). Kein automatischer Start weiterer Planung, P7B-Ausführung, Beschaffung oder Implementierung. MAGICKS Insights und der interne [KI-Betriebsassistent](docs/MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) bleiben eigene Planungsaufgaben.
 
 **Vier Auditkorrekturen (27.12.2026) — bei Doku-Änderungen alle Fundstellen angleichen:**
 

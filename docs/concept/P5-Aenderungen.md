@@ -175,6 +175,8 @@ Strukturierte Selbstpflege für Öffnungszeiten, Kontaktdaten, Anschrift, Social
 
 Technisch einfache Selbständerungen innerhalb Nutzungs-, Speicher- und Umfangsgrenzen **ohne** Änderungskontingent. **MIA** bleibt Alternative. Freigaben, Rechte, Sicherheit und QA auch bei Selbstpflege. Umfang und Grenzen **je Paket** im Master Admin.
 
+Die Mediathek zeigt Speicher und veröffentlichte Bilder getrennt nach [P8.85](P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) und [P8.92](P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents). Papierkorb und private Rückholung folgen [P8.84](P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien). Bei knapper Kapazität gelten [P8.86](P8-Hosting-und-Domains.md#p886--speicherwarnungen-und-speichergrenzen) und [P8.93](P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) bis [P8.96](P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete). Eine Paketempfehlung ist keine Bestellung.
+
 ---
 
 ## P5.12 · Redesign mit Treuevorteilen
@@ -231,6 +233,8 @@ Portal und MIA: Eingang, Warteschlange, Bearbeitung, QA, ausstehende Freigabe, A
 
 Unabhängige Arbeiten **parallel** möglich. Vor Veröffentlichung: aktuellen Versionsstand und betroffene Inhalte prüfen. Bei **Widerspruch** nachfragen (z. B. zwei abweichende Telefonnummern). Redesign und Inhaltsänderungen **kontrolliert** zusammenführen. Termin und Inhalt bei Überschneidungen prüfen. **Keine** stillen Überschreibungen oder Doppelbelastungen. Beteiligte Benutzer nachvollziehbar. [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) und [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) — **keine** zusätzliche Echtzeit-Kollaborationsplattform.
 
+Für geänderte Medienverwendungen gilt [P8.83](P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen). Bei parallelen Uploads den verfügbaren Speicher nach [P8.93](P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) gemeinsam prüfen und reservieren.
+
 ---
 
 ## P5.17 · Eingangskanäle
@@ -268,6 +272,8 @@ Während Pause: Portal nutzen, Inhalte **ansehen**, eigene Medien im Speicherrah
 **BESCHLOSSEN** · **Variante C** ([DEC-P5-20-001](../decisions/REGISTER.md#dec-p5-20-001))
 
 **Laufzeit bis Periodenende:** Website **online**. Reguläre Änderungen, Selbstverwaltung und Kontingente bis dahin verfügbar. Laufende Pause wird durch Kündigung **nicht** automatisch aufgehoben. Vor Nachkauf auf Vertragsende **hinweisen**. **Keine** neuen Aufträge mit Fertigstellung **nach** Vertragsende; **keine** Termine danach. Laufende Aufträge **individuell**. Änderungsauftrag **verlängert** Vertrag **nicht** automatisch.
+
+Bei fortbestehendem Website-Vertrag gelten für den Wegfall eines Medienpakets und kleinere Kontingente [P8.90](P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente). Die Übergangsfrist verlängert keinen gekündigten Website-Vertrag. Abrechnung im Monatsmodell nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen). Für die Pause und Jahreszahlung bleiben die Sonderfälle offen.
 
 **Nach Vertragsende:** gemietete Website **offline**. Keine regulären Änderungen, kein weiterer Verbrauch im beendeten Abo. Inhaltszugriff **nur lesend** im vorgesehenen Rahmen. Eigene Inhalte **exportieren**; Domain **unabhängig** von Website-Ablöse übertragbar. Ablöse und Reaktivierung gemäß [P1.7](P1-Produkt.md), [P4.13](P4-Website-Engine.md#p413--ablöse-und-portabilität) bis **90 Tage** ab Vertragsende.
 
