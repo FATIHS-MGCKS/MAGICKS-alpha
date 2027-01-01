@@ -128,7 +128,7 @@ Kanäle **MIA** und **E-Mail**. Während **Ruhen:** **keine** weitere kostenpfli
 
 **BESCHLOSSEN** · **Variante C** ([DEC-P5-9-001](../decisions/REGISTER.md#dec-p5-9-001))
 
-Kunden wählen Veröffentlichungsmodus:
+Der Hauptbenutzer wählt nach [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) und [P8.102](P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern) einen gemeinsamen Modus für alle Benutzer der Website. Nur er bestätigt kostenpflichtige Leistungen und erteilt erforderliche manuelle Veröffentlichungsfreigaben.
 
 | Modus | Bedeutung |
 | --- | --- |
@@ -234,6 +234,8 @@ Portal und MIA: Eingang, Warteschlange, Bearbeitung, QA, ausstehende Freigabe, A
 Unabhängige Arbeiten **parallel** möglich. Vor Veröffentlichung: aktuellen Versionsstand und betroffene Inhalte prüfen. Bei **Widerspruch** nachfragen (z. B. zwei abweichende Telefonnummern). Redesign und Inhaltsänderungen **kontrolliert** zusammenführen. Termin und Inhalt bei Überschneidungen prüfen. **Keine** stillen Überschreibungen oder Doppelbelastungen. Beteiligte Benutzer nachvollziehbar. [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) und [P4B.10](P4B-Skills.md#p4b10--kontextmanagement-und-ki-gedächtnis) — **keine** zusätzliche Echtzeit-Kollaborationsplattform.
 
 Für geänderte Medienverwendungen gilt [P8.83](P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen). Bei parallelen Uploads den verfügbaren Speicher nach [P8.93](P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) gemeinsam prüfen und reservieren.
+
+Ein Mitarbeiterwechsel nach [P8.103](P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen) oder die Löschung des persönlichen Verlaufs nach [P8.111](P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) lässt bestehende Aufträge und ihre Historie bestehen. Die getrennte Übergabe nach [P8.112](P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) sichert die notwendigen freigegebenen Angaben. Nach Entzug des Zugangs gehen offene Rückfragen an den Hauptbenutzer.
 
 ---
 

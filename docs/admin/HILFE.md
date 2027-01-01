@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.97** dokumentiert · **2026-12-31** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.112** dokumentiert · **2027-01-01** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -144,7 +144,7 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ### Fall: Zusätzlicher Portalbenutzer oder Mail-Postfach
 
-**Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat nach Bestätigung ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung). Website-Pause: Mail kann weiterlaufen.
+**Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat anteilig ab Aktivierung nach vorheriger Kostenbestätigung des Hauptbenutzers ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung). Website-Pause: Mail kann weiterlaufen.
 
 ---
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-97-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-112-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -675,6 +675,46 @@ Im Beispiel ohne Rabatt steigt der Monatspreis der Erweiterung von 6,90 € auf 
 Bei 12 GB Nutzung und künftig 5 GB fehlen 7 GB. Der Hinweis erscheint bereits bei der Kündigung des Zusatzpakets. Die zunächst 30 Tage Übergangsfrist beginnen erst mit der Umstellung. Website und Kontaktformulare bleiben bei laufendem Vertrag aktiv. Texte kannst du weiterhin ändern. Du kannst Dateien herunterladen, aufräumen oder ein passendes Paket buchen. Die Überschreitung löst weder eine Löschung noch eine Zusatzrechnung aus.
 
 Wenn die Grenze nach Ablauf der Frist weiterhin überschritten ist, erhält der Kunde eine Erinnerung. Der Master Admin zeigt die betroffene Website und die tatsächlichen Mehrkosten. Der Owner kann individuell Kulanz gewähren. Sobald wieder Platz frei ist, sind entsprechende Uploads automatisch möglich. Für Bildplätze gilt die jeweilige Grenze gesondert. Siehe [P8.90](../concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](../concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente).
+
+### Warum ist mein Medienpaket noch nicht verfügbar?
+
+„Buchung eingegangen – Freischaltung läuft“ bedeutet, dass die Bestätigung vorliegt. Bitte nicht erneut bestellen. Der Aufpreis beginnt erst, wenn Speicher und Bildplätze zusammen nutzbar sind. Bis dahin kannst du als Hauptbenutzer die ausstehende Freischaltung kostenlos stornieren. Nach erfolgreicher Aktivierung erhältst du eine Bestätigung. Siehe [P8.98](../concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) und [P8.99](../concept/P8-Hosting-und-Domains.md#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung).
+
+**Hinweis für den Master Admin.** Beim offenen Auftrag den Ausgang vor jedem weiteren Versuch klären. Startwerte sind sofort, nach 1 und 5 Minuten, Alarm nach 15 Minuten, automatisches Storno nach 24 Stunden nur bei eindeutigem Fehlschlag. Bei unklarem Ausgang gesondert prüfen. Den Vorgang und etwaige Rechnungskorrekturen nachvollziehen.
+
+### Warum muss ich ein weiteres Paket nochmals bestätigen?
+
+Bei einem identischen Paket innerhalb von 24 Stunden zeigt MAGICKS die bisherige Buchung, die neuen Gesamtgrenzen und die monatlichen Gesamtkosten. So kannst du nach [P8.100](../concept/P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) bewusst erweitern oder abbrechen. Bei einem Doppelklick entsteht nur eine Bestellung.
+
+### Was können meine Mitarbeiter erledigen?
+
+Sie können mit MIA sprechen, Änderungen beauftragen, Vorschauen ansehen und Medien verwalten. Als Hauptbenutzer verwaltest du Benutzer, Vertrag und Rechnungen. Du entscheidest über Kosten und notwendige manuelle Veröffentlichungsfreigaben. Der Modus gilt für die gesamte Website. Im Standard können einfache Änderungen wie Öffnungszeiten nach Prüfung automatisch online gehen. Preisänderungen brauchen dort deine Freigabe. Siehe [P8.101](../concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) und [P8.102](../concept/P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern).
+
+### Wie lade ich jemanden ein oder ersetze eine Person?
+
+Vorname, Nachname und E-Mail-Adresse genügen. Bei Mehrkosten bestätigst du den Preis vor dem Versand. Nach 3 Tagen erinnert MAGICKS einmal an die offene Einladung. Nach 7 Tagen verfällt sie. Du kannst sie zurückziehen oder erneut senden. Kosten für einen neuen Zusatzplatz entstehen anteilig ab erfolgreicher Aktivierung.
+
+Mit „Benutzer ersetzen“ nutzt du denselben Platz weiter. Der alte Zugriff endet sofort. Bei ersatzlosem Entfernen reduziert MAGICKS ungenutzte Zusatzplätze zum Periodenende und bestätigt die Ersparnis. Bis dahin kannst du bezahlte Plätze erneut verwenden. Siehe [P8.103](../concept/P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen), [P8.104](../concept/P8-Hosting-und-Domains.md#p8104--automatische-anpassung-bezahlter-benutzerplätze) und [P8.105](../concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer).
+
+### Kann ich mit einem Konto mehrere Websites betreuen?
+
+Ja. Wähle das Unternehmen und die Website. Bei nur einer Website entfällt die Auswahl. Beim Login öffnet sich die zuletzt verwendete Website, sofern du noch Zugriff hast. Laufende Änderungen bleiben beim ursprünglichen Auftrag. Dein persönliches MIA-Gespräch gehört zur jeweiligen Website. Siehe [P8.106](../concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites).
+
+### Wer kann meinen Chat und meine Dateien sehen?
+
+Dein Gespräch bleibt im Kundenportal privat, auch wenn du darin mehrere Themen besprichst. Das Team sieht den Auftrag mit den dafür benötigten Angaben und dem Status. Aus einer internen Kalkulation kann MIA beispielsweise freigegebene Verkaufspreise übernehmen. Die Kalkulation bleibt privat. Ein ausdrücklich für die Website bestimmtes Logo wird Teil der Mediathek. Ist der Zweck unklar, fragt MIA nach. Siehe [P8.107](../concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) und [P8.108](../concept/P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme).
+
+Ein 10-MB-Bild im Chat und in der Mediathek zählt zusammen 10 MB. Der Hauptbenutzer sieht den Verbrauch privater Anhänge als Summe. Eigene Dateien kannst du einzeln verwalten. Siehe [P8.109](../concept/P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge).
+
+### Was geschieht nach dem Entfernen eines Benutzers?
+
+Der Zugang zur betroffenen Website endet sofort. Der Nachfolger erhält keinen fremden Chat. Innerhalb von 30 Tagen können bei Rückkehr derselben Person noch vorhandene private Daten wiederhergestellt werden. Danach werden ausschließlich private Anhänge gemäß [P8.110](../concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs) vorbehaltlich der Aufbewahrungsregeln entfernt. Gemeinsame Medien und andere Websites bleiben erhalten.
+
+### Was bleibt, wenn ich meinen Chat lösche?
+
+Du kannst auch nur einzelne Anhänge entfernen. Beim Löschen des Gesprächs verschwindet der Verlauf. Ausschließlich private Anhänge kommen zunächst für 30 Tage in deinen privaten Papierkorb. Bis zur endgültigen Entfernung belegen sie Speicher. Gemeinsame Medien, die Website, bestätigte Firmenangaben und notwendige Nachweise bleiben erhalten.
+
+Ein laufender Auftrag verwendet die dafür gesicherten Angaben. Fehlt etwas, fragt MIA gezielt nach. Nach einem Mitarbeiterwechsel erhält der Hauptbenutzer die offene Frage. Siehe [P8.111](../concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) und [P8.112](../concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern).
 
 ---
 

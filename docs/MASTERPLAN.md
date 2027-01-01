@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.97** dokumentiert · **2026-12-31** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.112** dokumentiert · **2027-01-01** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -20,7 +20,7 @@
 | **P7** | Modelle & Kostenvergleich | **P7.1–P7.20** dokumentiert, fachlich beschlossen (Konzept); Umsetzung **OFFEN** — [P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) |
 | **P7A** | Evaluierung externer Kandidaten & Skills (Vorprüfung) | [P7A-Evaluierung.md](concept/P7A-Evaluierung.md): **P7A.9.1–9.22** + **P7A.10**–**P7A.14** beschlossen — Planung **abgeschlossen** |
 | **P7B** | Benchmarking (Messung vor Produktionsbudgets) | Planung **P7B.1–P7B.27** dokumentiert ([P7B-Testlabor](concept/P7B-Testlabor.md)); **Ausführung** kostenpflichtiger Vergleiche **ausstehend** |
-| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.97** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)) · Betrieb/Beschaffung **ausstehend** |
+| **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.112** dokumentiert ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)) · Betrieb/Beschaffung **ausstehend** |
 | **KI-Betriebsassistent** | [Persönlicher Assistent des Owners](#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Eigener künftiger Planungsworkstream gemäß [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). Schnittstellen bei der Architektur berücksichtigen. Umsetzung später. |
 | **P8B** | E-Mail-Gateway · MAGICKS Mail | Planung — siehe unten |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
@@ -33,7 +33,7 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.97**)
+**Nächster Gesprächspunkt:** Owner-Prüfung des P8-Zwischenstands (**P8.1–P8.112**)
 **Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, weitere P8-Punkte, **P8B/P9**, MAGICKS Insights oder den KI-Betriebsassistenten ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
@@ -52,7 +52,7 @@
 | [concept/P7-Modelle-und-Kosten.md](concept/P7-Modelle-und-Kosten.md) | P7.1–P7.20 inkl. 15 Leitprinzipien, PF-P7 |
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
-| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.97 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung, Verfügbarkeit, Störungsprüfung, Selbstheilung, Alarmierung, Laststeuerung, Medienspeicher, Uploads, Medienpakete und deren Abrechnung, PF-P8-01–97 |
+| [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.112 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung, Verfügbarkeit, Störungsprüfung, Selbstheilung, Alarmierung, Laststeuerung, Medienspeicher, Uploads, Medienpakete, Abrechnung, Benutzerzugänge, private Anhänge und Aufträge, PF-P8-01–112 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -116,9 +116,9 @@ Die [fünf empfohlenen Stufen](concept/P7A-Evaluierung.md#p7a1414--testumfang-un
 
 ## P8 · Hosting, Veröffentlichung, Domains, Deployment (Planung)
 
-**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-97-001](decisions/REGISTER.md#dec-p8-97-001) · **PF-P8-01**–**97** **GEPLANT**
+**Primärdokument:** [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) · Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-112-001](decisions/REGISTER.md#dec-p8-112-001) · **PF-P8-01**–**112** **GEPLANT**
 
-**Status:** **P8.1–P8.97** als Konzept dokumentiert (**2026-12-31**), **zur Owner-Prüfung**. Der Zwischenstand ergänzt PR **#20** (P8.1–P8.82) um 15 Punkte und gleicht die Medienkontingente mit dem Pricebook ab. Die Gesamtphase P8 bleibt offen. **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
+**Status:** **P8.1–P8.112** als Konzept dokumentiert (**2027-01-01**), **zur Owner-Prüfung**. Der Zwischenstand ergänzt PR **#21** (P8.1–P8.97) um 15 Punkte. Die einfache Benutzerverwaltung ersetzt die bisherige Rollenwahl im Kundenportal. Die Gesamtphase P8 bleibt offen. **Keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku.
 
 **Startrichtung (Konzept):** Eigener **Hostinger-VPS** für MAGICKS (SYNQDRIVE-KVM ausgeschlossen, [DEC-P0-001](decisions/REGISTER.md#dec-p0-001)); gemeinsamer Webserver mit **strikt getrennten Kundenprojekten** und isolierter KI-Erstellung ([P8.2](concept/P8-Hosting-und-Domains.md#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), Nachweise [P7A.9.22](concept/P7A-Evaluierung.md#p7a922--isolierte-arbeitsumgebung-des-website-developers)). **Versionsbasierte Veröffentlichung**, Rückkehr zum letzten sicheren Stand, **einmaliger Mietbeginn** bei erster erfolgreicher Live-Schaltung ([P8.3](concept/P8-Hosting-und-Domains.md#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), P3.12, P4.12).
 
@@ -179,9 +179,17 @@ Die genannten Zeiten und Schwellen sind konfigurierbare Startwerte. Die Pflichte
 - [P8.86](concept/P8-Hosting-und-Domains.md#p886--speicherwarnungen-und-speichergrenzen) warnt zunächst bei 80 % und 95 % und begrenzt zusätzliche Uploads bei 100 %. [P8.89](concept/P8-Hosting-und-Domains.md#p889--inklusivspeicher-der-website-tarife) sieht 1 GB, 5 GB und 25 GB für ONE, BUSINESS und PRO vor. Die fünf kombinierbaren Medienpakete nach [P8.87](concept/P8-Hosting-und-Domains.md#p887--kostenpflichtige-speichererweiterungen) und [P8.88](concept/P8-Hosting-und-Domains.md#p888--kombinierte-medienpakete) stehen im [Pricebook](concept/P2-Pricebook.md#p25--zusatzleistungen).
 - Bei Überschreitung nach Verkleinerung ab Wirksamkeit zunächst 30 Tage Übergang und danach Eskalation vorsehen. Nach [P8.90](concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente) bleiben laufende Websites, Formulare, Bereinigung und Textpflege geschützt.
 - Vor Sammeluploads Inhalte auf Duplikate prüfen, den Kunden entscheiden lassen und benötigten Platz reservieren. Übertragungen und Bestätigungen nach [P8.80](concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) und [P8.81](concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) abgleichen. Siehe [P8.93](concept/P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) bis [P8.95](concept/P8-Hosting-und-Domains.md#p895--erkennung-doppelter-dateien).
-- Das Backend ermittelt die günstigste passende Paketkombination nach [P8.96](concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete). MIA erklärt die Auswahl. Nach Bestätigung und erfolgreicher Buchung Erweiterungen sofort freischalten und nach [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) anteilig abrechnen. Keine automatische kostenpflichtige Buchung.
+- Das Backend ermittelt die günstigste passende Paketkombination nach [P8.96](concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete). MIA erklärt die Auswahl. Nach Bestätigung durch den Hauptbenutzer und erfolgreicher Buchung Erweiterungen sofort freischalten und nach [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) anteilig abrechnen. Keine automatische kostenpflichtige Buchung.
 
 **Für P11 bis P11C offen.** Zeitbasis, Rundung, Abrechnung mehrerer Wechsel, Jahreszahlung und Pause klären. Weitere Maßnahmen nach dauerhaft ungelöster Überschreitung mit P12 abstimmen. Die wirtschaftliche Bewertung der Planwerte bleibt P13 vorbehalten.
+
+**Freischaltung, Benutzer und private MIA-Gespräche von [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern)**
+
+- **Medienpakete.** Beide Kontingente gemeinsam bereitstellen und den Aufpreis erst ab tatsächlicher Nutzbarkeit ansetzen. [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) und [P8.99](concept/P8-Hosting-und-Domains.md#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung) regeln Verzögerung, Wiederholung, Storno und Rechnungskorrektur. [P8.100](concept/P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) schützt geräteübergreifend vor versehentlichen Mehrfachbuchungen.
+- **MAGICKS übernimmt die Komplexität.** Jede neue Funktion auf Entlastung der Kunden prüfen. Die fünf früheren Kundenrollen in [P0B.6](foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer) sind durch [P8.101](concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) ersetzt. Ein Hauptbenutzer, weitere Benutzer mit festen Befugnissen und ein gemeinsamer Veröffentlichungsmodus nach [P8.102](concept/P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern). Der Hauptbenutzer bestätigt Kosten und notwendige manuelle Veröffentlichungen gesondert.
+- **Benutzerplätze.** [P8.103](concept/P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen) bis [P8.105](concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) regeln Austausch, Entfernung und Aktivierung. Der Zugriff endet sofort, die Zahl bezahlter Plätze sinkt bei Wegfall des Bedarfs zum Periodenende. Vor Einladung Kosten bestätigen, erst bei Aktivierung eines neu benötigten Platzes anteilig abrechnen. Die Werte nach [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) gelten weiterhin.
+- **Persönlicher Kontext.** [P8.106](concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) bis [P8.109](concept/P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge) trennen Websites, persönliche Gespräche, private Quellen und gemeinsame Aufträge. Pro Website jedes Original einmal anrechnen. Die Übersicht enthält private Mengen nur zusammengefasst.
+- **Entzug und Löschung.** [P8.110](concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs) bis [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) trennen private Anhänge, persönliche Gesprächsverläufe und für Aufträge gesicherte Angaben. P12 prüft insbesondere Fristen, Löschsperren, Aufbewahrung und Sicherungen. P11 bis P11C klären anteilige Aktivierung, Fehlberechnungen und Sonderperioden.
 
 **Nachweise vor Betrieb.** Die Schutzziele und Meldewege, der tatsächliche Ressourcenverbrauch, die Auswertung bei Messlücken und die mit P12 zu prüfenden Rechte und Pflichten sind bei den [offenen Nachweisen](OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) erfasst. Eine Anbieterwahl, Kostenfreigabe oder Vertragszusage ergibt sich daraus nicht.
 
@@ -222,6 +230,8 @@ Für [P8.59](concept/P8-Hosting-und-Domains.md#p859--fehlalarme-und-ausfallbest�
 Für [P8.68](concept/P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen) bis [P8.71](concept/P8-Hosting-und-Domains.md#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) Sperren, Prüfläufe und Last zentral steuern. Für [P8.72](concept/P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) bis [P8.82](concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) Dateikennungen, Rechte, Versionen, Verwendungen, Prüfsummen und den Stand der unabhängigen Sicherung je Projekt führen. Den bestehenden Auftragsweg für Migration, Synchronisierung und Wiederaufnahme nutzen.
 
 Für [P8.83](concept/P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) bis [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) in der bestehenden PostgreSQL-Datenbank getrennt nachvollziehen, welche Originale gespeichert, welche Uploads reserviert und welche Bilder veröffentlicht sind. Bei Änderungen des Vertrags, der Dateiverwendungen und des Buchungsstands konkurrierende Vorgänge abgleichen.
+
+Für [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.105](concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) die verbindliche Zustandsprüfung bei Storno, Wiederholung, parallelem Kauf und Platzvergabe vorsehen. Nach [P8.106](concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) bis [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) Zugriffe je Person und Website erzwingen, entzogene Sitzungsrechte sofort berücksichtigen und freigegebene Auftragsdaten unabhängig von privaten Gesprächen und Anhängen erhalten. Keine Offenlegung über Dateisuche, Status, Protokolle oder Vorschauen.
 
 ### Planungsnotiz · Transaktionsmails der MAGICKS-Plattform (Vormerkung)
 
@@ -266,6 +276,8 @@ Unter **Master Admin → AI Center → Test Studio** die Bereiche **Empfohlene T
 - **Betriebsgrenzen.** Im Master Admin Zeitfenster, Lebenszeichen, überfällige Prüfungen, Last, Eingriffe und Freigabe nach Entlastung gemäß [P8.68](concept/P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen) bis [P8.71](concept/P8-Hosting-und-Domains.md#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) abbilden.
 - **Medienverwaltung.** Für [P8.72](concept/P8-Hosting-und-Domains.md#p872--versionsbasiertes-caching-und-ladegeschwindigkeit) bis [P8.82](concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung) Cache-Leerung, Verbrauch, Einsparungen, Notfallkopien, offene Übertragungen und Bereinigungen im Master Admin vorsehen. Im Kundenportal Fortschritt, Speicherstatus, Verwendungen, Auswahl und Vorschau zeigen.
 - **Medienkontingente.** Im Portal Verbrauch, Reservierungen, verfügbare Menge, Bildplätze, Papierkorb und Angebotsvergleich zeigen. Im Master Admin Schwellen, Fristen, Pakete, Sonderkontingente, Konflikte, Mehrkosten und Kulanz je Website verwalten. Siehe [P8.84](concept/P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien) bis [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen).
+- **Benutzerverwaltung.** Gemäß [P8.101](concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) bis [P8.106](concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) ohne konfigurierbare Kundenrollen gestalten. Dem Hauptbenutzer Kaufentscheidungen, Freigaben, Einladungen und die Wirkung eines Wechsels oder einer Entfernung zeigen. Offene Freischaltungen nach [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.100](concept/P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) eindeutig kennzeichnen.
+- **MIA und Speicher.** Gemäß [P8.107](concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) bis [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) den eigenen Verlauf je Website öffnen, die gemeinsame Auftragsansicht begrenzen und die Folgen einer Löschung erklären. Private Mengen zusammenfassen. Eigene Anhänge bleiben einzeln verwaltbar.
 
 Hilfe mit Suche/Kontext: siehe [HILFE.md](admin/HILFE.md) — Ziel **P10** nach Implementierungsfreigabe.
 
@@ -346,11 +358,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P8_97_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8_112_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
-| Entscheidungs-Snapshot | 2026-12-31 |
-| Vorgänger | PR **#20** / `MAGICKS_P8_82_CHECKPOINT` · Merge verifiziert [`ceefbc8`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/20) |
+| Entscheidungs-Snapshot | 2027-01-01 |
+| Vorgänger | PR **#21** / `MAGICKS_P8_97_CHECKPOINT` · Merge verifiziert [`e47c39c`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/21) |
 
-**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`).
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`) · `MAGICKS_P8_82_CHECKPOINT` · PR #20 (`ceefbc8`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

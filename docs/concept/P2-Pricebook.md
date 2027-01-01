@@ -5,6 +5,8 @@
 
 **Ergänzung vom 31.12.2026** · Inklusivspeicher, Medienpakete und Monatsabrechnung nach [P8.85](P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) bis [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen). P13 prüft die Wirtschaftlichkeit.
 
+**Ergänzung vom 01.01.2027** · Bei verzögerter Freischaltung gelten [P8.98](P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.100](P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen). Für Portalbenutzer gelten [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) bis [P8.106](P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites).
+
 **Leseschlüssel:** *Startwert* = vereinbarte, änderbare Einstellung · *Vorschlag* = noch zu prüfen · *Offen* = ausstehend · Beträge **netto EUR**, sofern nicht anders angegeben.
 
 **Hinweis P4.10 / P7A.9.11 / P7A.9.12:** Spalte „SEO“ in P2.2 durch [P4.10](P4-Website-Engine.md#p410--seo-und-geo-grundausstattung) präzisiert. **Keyword-/Wettbewerbsrecherche bei Ersterstellung** in **ONE, BUSINESS, PRO** enthalten ([DEC-P7A-9-11-001](../decisions/REGISTER.md#dec-p7a-9-11-001)) — Teilbudget innerhalb P2.3, **kein** Kundenaufpreis. **Grund-Besucherstatistik** paketgestaffelt ([DEC-P7A-9-12-001](../decisions/REGISTER.md#dec-p7a-9-12-001)). Laufendes **MAGICKS Insights** separat ([P3.13](P3-Kundenreise.md#p313--betreuung-insights-und-zusatzangebote), [MASTERPLAN](../MASTERPLAN.md#magicks-insights-planungsworkstream)).
@@ -117,7 +119,7 @@ Für eine aufpreispflichtige Hauptdomain gilt nach Prüfung der Inklusivregeln d
 
 Pakete lassen sich kombinieren. Beide Bestandteile sind im Master Admin unabhängig einstellbar. Zusätzliche KI-Bildgenerierungen sind nicht enthalten. Die günstigste passende Kombination gemäß [P8.96](P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete) einschließlich der wirksamen Rabatte und Vertragsbedingungen vor Bestätigung anzeigen. Keine automatische Buchung.
 
-Im Monatsmodell Erweiterungen nach erfolgreicher Buchung sofort freischalten. Den anteiligen Aufpreis für die Restperiode nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) über die reguläre Rechnung erfassen. Der Stichtag bleibt unverändert. Verkleinerungen und Kündigungen von Medienpaketen wirken zum Periodenende. Für Überschreitungen nach der Umstellung gelten [P8.90](P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente). Jahreszahlung und Pause bleiben für P11 bis P11C offen.
+Im Monatsmodell Erweiterungen nach erfolgreicher Buchung sofort freischalten. Den anteiligen Aufpreis für die Restperiode nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) über die reguläre Rechnung erfassen. Der Stichtag bleibt unverändert. Verkleinerungen und Kündigungen von Medienpaketen wirken zum Periodenende. Für Überschreitungen nach der Umstellung gelten [P8.90](P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente). Jahreszahlung und Pause bleiben für P11 bis P11C offen. Verbindliche Freigabe durch den Hauptbenutzer. Den Aufpreis erst ab vollständiger Nutzbarkeit beider Kontingente gemäß [P8.98](P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) ansetzen. Storno offener Vorgänge nach [P8.99](P8-Hosting-und-Domains.md#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung) und Mehrfachbuchungen nach [P8.100](P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) prüfen.
 
 **Vorschlag — einzeln konfigurierbar, rabattierbar, tarifabhängig:**
 
@@ -311,15 +313,19 @@ Siehe auch [REGISTER](../decisions/REGISTER.md).
 
 **BESCHLOSSEN** ([P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer)):
 
-| Paket | Inklusive Benutzer (Owner zählt als bestätigte Startkonfiguration) |
+| Paket | Inklusive Benutzer (Hauptbenutzer zählt mit) |
 | --- | ---: |
 | ONE | 1 |
 | BUSINESS | 3 |
 | PRO | 10 |
 
-Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklicher Kostenbestätigung**. Pricebook konfigurierbar. Interner Support zählt nicht. **Keine** zusätzlichen KI- oder Änderungskontingente durch Zusatznutzer.
+Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich bei Aktivierung nach **ausdrücklicher Kostenbestätigung** des Hauptbenutzers vor Versand. Pricebook konfigurierbar. Interner Support zählt nicht. **Keine** zusätzlichen KI- oder Änderungskontingente durch Zusatznutzer.
 
-**Beispiel (Abnahme P0B.16):** ONE mit Owner plus einer weiteren Person → 1,99 € monatlich zusätzlich nach Zustimmung, **gleiches** Website-Kontingent. BUSINESS mit Owner plus zwei weiteren Personen → **drei Plätze enthalten**.
+**Beispiel (Abnahme P0B.16):** ONE mit Hauptbenutzer plus einer weiteren Person → 1,99 € monatlich zusätzlich nach Zustimmung und Aktivierung, **gleiches** Website-Kontingent. BUSINESS mit Hauptbenutzer plus zwei weiteren Personen → **drei Plätze enthalten**.
+
+Je Website gilt die einfache Benutzerverwaltung aus [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website). Beim Austausch nach [P8.103](P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen) denselben Platz weiterverwenden. Bei ersatzlosem Wegfall kündigt MAGICKS nicht benötigte Zusatzplätze nach [P8.104](P8-Hosting-und-Domains.md#p8104--automatische-anpassung-bezahlter-benutzerplätze) automatisch zum Periodenende. Bis dahin bezahlte Plätze weiterverwenden und den künftigen Bedarf abgleichen. Der Zugang der entfernten Person endet sofort.
+
+Gemäß [P8.105](P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) zunächst enthaltene und bezahlte Plätze nutzen. Offene, widerrufene oder verfallene Einladungen allein kosten nichts. Nur bei erfolgreicher Aktivierung eines neu benötigten bezahlten Platzes den ersten Monat ab diesem Zeitpunkt anteilig berechnen. Preise und Vertragsversion nach [P2.11](#p211--master-admin-und-pricebook) wahren. Rundung, Stichtag und Sonderperioden bleiben für P11 bis P11C offen.
 
 Der reine Abruf eines geschützten Formularanhangs mit Einmalcode nach [P8.44](P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) ist in ONE, BUSINESS und PRO ohne Aufpreis enthalten. Er zählt nicht als zusätzlicher Portalbenutzer und erfordert kein MAGICKS-Mail-Postfach. Die Preise und Zustimmungsregeln für echte zusätzliche Benutzer gelten unverändert.
 

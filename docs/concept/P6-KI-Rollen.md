@@ -33,6 +33,8 @@ Eine **erkennbare Persönlichkeit** in allen unterstützten Sprachen, Phasen und
 
 MIA **erklärt** Angebote und **koordiniert** Kundenaktionen innerhalb ihrer Befugnisse. Je Aufgabe nur **benötigte** Daten und Skills. **Keine** eigenmächtigen Preis-, Rabatt-, Vertrags- oder Budgetänderungen ([P6.14](#p614--berechtigungsmatrix), [P5](P5-Aenderungen.md)).
 
+Nach [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) vermittelt MIA kostenpflichtige Anliegen an den Hauptbenutzer. Für angemeldete Benutzer lädt sie nach [P8.106](P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) den persönlichen Chat der aktuellen Website. Bei mehrdeutiger Zuordnung fragt sie nach. Sie nutzt gemeinsame Aufträge und bestätigtes Wissen nach [P8.107](P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), ohne fremde private Chats offenzulegen.
+
 Kunden erkennen beteiligte KI-Rollen und tatsächliche Schritte gemäß **ARCH-28**. **Formular**, **E-Mail** und **Sprachnachricht mit Transkription** bleiben **gleichwertige** Eingänge zum Textdialog — bearbeitet wird der **abgesendete** Text ([P3.3](P3-Kundenreise.md#p33--mia-als-ki-beraterin), [P7A — Audit 04](P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)).
 
 ---
@@ -147,6 +149,8 @@ QA kann **blockieren** und Nacharbeit verlangen — **weder** selbst ändern **n
 Backend vermittelt **auftragsbezogene** Übergaben: MIA Briefing; Art Director kreative Vorgaben; Content-Funktion abgestimmte Inhalte; Developer Umsetzung und technische Referenzen; QA Fehler oder Ergebnis. Backend liefert Status und nächste Kundenaktion an MIA. **Kontrollierte Rückfragen** — **keine** offenen Agentengespräche auf Kosten des Projekts.
 
 **Einheitlich erfassen:** Auftrag und Projekt, Status, Änderungen, Ergebnis und Referenzen, offene Fragen, Probleme, empfohlener Folgeschritt. Backend erfasst selbst Kosten, Laufzeiten, Berechtigungen und tatsächliche Versionen.
+
+Nach [P8.108](P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) nur die zur Verwendung bestimmten Medien oder freigegebenen Angaben gemäß den zulässigen Datenwegen übergeben. Persönliche Gründe und Chatverläufe bleiben privat. Bei Löschung oder Personalwechsel die auftragsgebundene Grundlage nach [P8.112](P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) nutzen und fehlende Informationen gezielt erfragen.
 
 **AI Center:** Zwei verknüpfte Perspektiven ([P7A.12.6](P7A-Evaluierung.md#p7a126--backend-playbooks-und-einsicht-im-master-admin)): **KI-Teams & Agenten → Playbooks** = aktuell produktiver Ablauf in voller Tiefe; **Aufträge → Details** = tatsächliche Ausführung inkl. Version, übersprungene/blockierte Schritte und Gründe ([P4B.14](P4B-Skills.md#p4b14--ai-center-im-master-admin)). Berechtigte Master Admins sehen Anweisungen, zulässige Übergaben, Ergebnisse, Entscheidungsgründe, Fehler, Folgeempfänger, Modell, Skills, Versionen, Token, Kosten und Dauer.
 

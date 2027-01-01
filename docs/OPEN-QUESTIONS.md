@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.97** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2026-12-31** (`MAGICKS_P8_97_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.112** dokumentiert (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2027-01-01** (`MAGICKS_P8_112_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.97** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-97-001](decisions/REGISTER.md#dec-p8-97-001), **PF-P8-01**–**97** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
+**P8.1–P8.112** dokumentiert — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-112-001](decisions/REGISTER.md#dec-p8-112-001), **PF-P8-01**–**112** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. Kein automatischer Start weiterer P8-Punkte, von P8B, P9 oder der Implementierung.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Noch offene Nachweise (Auswahl)
 
-Die folgenden Nachweise betreffen die Planung bis P8.97. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
+Die folgenden Nachweise betreffen die Planung bis P8.112. Sie erteilen keine Beschaffungs- oder Betriebsfreigabe.
 
 | Thema | Verbleibende Klärung |
 | --- | --- |
@@ -84,6 +84,13 @@ Die folgenden Nachweise betreffen die Planung bis P8.97. Sie erteilen keine Besc
 | Verkleinerung und Überschreitung | Für [P8.90](concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](concept/P8-Hosting-und-Domains.md#p891--dauerhafte-überschreitung-der-medienkontingente) den tatsächlichen Stichtag, getrennte Überschreitungen, Rückkehr zur normalen Nutzung, Erinnerungen, individuelle Kulanz und Mehrkosten prüfen. P11C und P12 klären dauerhaft ungelöste Fälle. |
 | Reservierung und Wiederverwendung | Für [P8.93](concept/P8-Hosting-und-Domains.md#p893--speicherreservierung-bei-parallelen-uploads) bis [P8.95](concept/P8-Hosting-und-Domains.md#p895--erkennung-doppelter-dateien) gleichzeitige Anfragen, Nachweis der Übereinstimmung, Rechte, Wiederanlauf und Teilabbrüche prüfen. Die Frist aus [P8.81](concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads) darf vollständig empfangene wartende Dateien nach [P8.80](concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) nicht erfassen. |
 | Paketwahl und Abrechnung | Für [P8.96](concept/P8-Hosting-und-Domains.md#p896--empfehlung-der-günstigsten-passenden-medienpakete) und [P8.97](concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) gültige Rabatte, verfügbare Kombinationen, Wechselketten und wiederholte Bestätigungen prüfen. P11 bis P11C konkretisieren Zeitbasis, Rundung, Rechnungsdarstellung, Jahreszahlung und Pause. OQ-20 bleibt offen. |
+| Aktivierung und Storno | [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) und [P8.99](concept/P8-Hosting-und-Domains.md#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung) in P9 und P11 bis P11C auf Teilerfolg, Zeitbasis, Periodenwechsel, widersprüchliche Rückmeldungen, automatische Korrektur und einen noch ungeklärten Status bei Ablauf von 24 Stunden prüfen. |
+| Mehrfachbuchungen | [P8.100](concept/P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) bei mehreren Geräten, inzwischen geänderten Paketen oder Rabatten und der 24-Stunden-Grenze prüfen. Wiederholte Übermittlung von bewusster weiterer Bestellung unterscheiden. |
+| Einfache Zugänge und Freigaben | [P8.101](concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) und [P8.102](concept/P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern) in P9 und P10 für direkte Zugriffe und alle drei Veröffentlichungsmodi prüfen. Wechsel des Hauptbenutzers und Vertretung im Ausfallfall klären. Keine delegierten Kaufrechte voraussetzen. |
+| Plätze und Einladung | [P8.103](concept/P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen), [P8.104](concept/P8-Hosting-und-Domains.md#p8104--automatische-anpassung-bezahlter-benutzerplätze) und [P8.105](concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) bei zeitgleichen Annahmen, ungenutzten Ersatzeinladungen, Widerruf, Neuversand und Periodenwechsel prüfen. P11 bis P11C klären die anteilige Rechnung und den Bedarf vor dem Stichtag. |
+| Persönliche Kontexte | [P8.106](concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) und [P8.107](concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) bei mehreren geöffneten Fenstern, entferntem Zugang, gemischten Anliegen, Suchergebnissen und Benachrichtigungen prüfen. Nur bestätigte gemeinsame Angaben und erforderliche Auftragsdaten weitergeben. |
+| Anhänge und Speicher | Bei [P8.108](concept/P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) und [P8.109](concept/P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge) zulässige Datenwege, Duplikaterkennung, getrennte Zugriffe und eindeutige Summen bei mehrfachen Verwendungen prüfen. Keine Offenlegung privater Treffer über Dateinamen, Vorschauen oder Speicheranzeigen. |
+| Entzug, Löschung und Aufträge | Für [P8.110](concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.111](concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) und [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) mit P12 Fristen bei Überschneidung, Verläufe ausgeschiedener Benutzer, Löschsperren, Nachweise, Sicherungen und temporäre Arbeitsdateien klären. Wiederaufnahme nach Entzug und gleichzeitige Auftragsübergabe und Löschung prüfen. |
 
 ## Bekannte Konfliktprüfung
 
