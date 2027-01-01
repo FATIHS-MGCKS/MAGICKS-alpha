@@ -167,6 +167,8 @@ Für den Austausch eines Bildes den aktuellen Stand nach [P8.83](P8-Hosting-und-
 
 **Nach gesicherter Ablösezahlung:** Stand sichern → Rechte und Abhängigkeiten prüfen → interne Verbindungen und Zugangsdaten entfernen → statische Dateien zusammenstellen → unabhängig testen → geschützt bereitstellen → Domaintransfer oder Anschluss-Hosting koordinieren.
 
+Ein Wechsel des Hauptbenutzers nach [P8.124](P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ist keine Ablöse. Bei einer beauftragten Domainumstellung [P8.116](P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) beachten und abhängige Maildienste schützen.
+
 **Übergabe umfasst:** HTML/CSS/JavaScript, responsive Gestaltung und Animationen, übertragbare Texte, Bilder und Schriften, SEO/GEO-Struktur, Sprachen, statischen Katalogstand, Installationsanleitung, technische Dokumentation, Lizenzhinweise.
 
 **Ausgeschlossen:** Portal, interne Engine, Skills, Agenten, Versionshistorie, laufende Dienste.

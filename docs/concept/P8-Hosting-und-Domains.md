@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.112 dokumentiert · Entscheidungs-Snapshot **2027-01-01** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.124 fachlich abgeschlossen · Entscheidungs-Snapshot **2027-01-01** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 112 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.98–P8.112 ergänzen PR #21 um Freischaltung und Abrechnung, einfache Benutzerzugänge, private MIA-Gespräche, Anhänge und gemeinsame Aufträge. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 124 bestätigten Planungspunkte schließen P8 fachlich ab. Auf dem Stand von PR #22 ergänzen [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) Ausbau und Kosten, den künftigen Betriebsassistenten, Domainwechsel, persönliche Alarme, Wiederanlauf, Formularzustellung und den sicheren Wechsel des Hauptbenutzers. Ab Produktion sind gemäß [P8.75](#p875--austauschbare-speicheranbindung) ein externer Objektspeicher und gemäß [P8.26](#p826--getrennter-backup-speicher-und-restic) eine unabhängige Sicherung erforderlich. Alle 124 Prüffälle sind **GEPLANT**. Der [Abschlussabgleich](../MASTERPLAN.md#abschlussabgleich-p8) ordnet offene Nachweise zu. Keine Betriebsfreigabe oder automatische Folgephase.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-112-001](../decisions/REGISTER.md#dec-p8-112-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](../decisions/REGISTER.md#dec-p8-124-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -19,7 +19,7 @@ Start mit einem **eigenen, ausschließlich für MAGICKS vorgesehenen Hostinger-V
 
 Der Ausbau richtet sich nach dem nachgewiesenen Bedarf. Cloudflare for SaaS kann später Kundendomains vor den weiterhin bei Hostinger liegenden Ursprung schalten. Der eigentliche Hostingwechsel ist eine gesonderte spätere Entscheidung. Weitere Ausbaustufen sind ein separater Entwicklungs- und Test-VPS, schrittweise Auslagerung einzelner Kundenwebsites zu Cloudflare, ein eigener PostgreSQL-VPS und schließlich Redundanz. Workers for Platforms bleibt eine spätere Option für besondere Funktionen. Keine feste Migrationspflicht. Hardware, Kosten, Standort, Last und Sicherheitsnachweise vor dem Betrieb prüfen.
 
-Die Nachweise aus P7A.9.22 und P7A.11.4 bleiben erforderlich. Bei unzureichender Isolation oder Lastproblemen haben Schutz der Live-Websites und nötigenfalls frühere Trennung von Erstellung und Tests Vorrang. Vor Erweiterungen Messwerte, Engpass, Optimierungsmöglichkeiten, erwartete Wirkung und zusätzliche Kosten im Master Admin zeigen. Erweiterung nur nach Owner-Freigabe.
+Die Nachweise aus P7A.9.22 und P7A.11.4 bleiben erforderlich. Bei unzureichender Isolation oder Lastproblemen haben Schutz der Live-Websites und nötigenfalls frühere Trennung von Erstellung und Tests Vorrang. Vor Erweiterungen Messwerte, Engpass, Optimierungsmöglichkeiten, erwartete Wirkung und zusätzliche Kosten im Master Admin zeigen. Erweiterung nur nach Owner-Freigabe. Ist-Zustände, Verlauf und Empfehlungen beschreibt [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau).
 
 ---
 
@@ -173,7 +173,7 @@ Die **nachträgliche Kopiererkennung** ist lediglich vorgemerkt. Sie steht unter
 
 MIA erfragt die vorhandene Domain und die betroffenen Dienste. Aktuelle DNS-Konfiguration, Zuständigkeit und vorhandene E-Mail-Wege prüfen. Falls eine unterstützte Schnittstelle und die erforderliche Berechtigung vorliegen, die freigegebene Einrichtung automatisieren. Sonst eine individuelle Schritt-für-Schritt-Anleitung anbieten. Die geführte Einrichtung steht als Startweg bereit. Weitere Direktanbindungen können schrittweise folgen.
 
-Nur erforderliche Website-Einträge ändern. Vorhandene Mail- und Fremddienste berücksichtigen, unklare Auswirkungen vor einer Änderung auflösen. Anschließend die DNS-Zuordnung und HTTPS automatisch prüfen. Fortschritt, offene Schritte und Fehler im Portal anzeigen. Der Kunde kann beim bisherigen Anbieter bleiben. Bei bloßer Verbindung übernimmt MAGICKS keine dortige Registrierung, Abbuchung oder Verlängerung.
+Nur erforderliche Website-Einträge ändern. Vorhandene Mail- und Fremddienste berücksichtigen, unklare Auswirkungen vor einer Änderung auflösen. Anschließend die DNS-Zuordnung und HTTPS automatisch prüfen. Fortschritt, offene Schritte und Fehler im Portal anzeigen. Der Kunde kann beim bisherigen Anbieter bleiben. Bei bloßer Verbindung übernimmt MAGICKS keine dortige Registrierung, Abbuchung oder Verlängerung. Den freigegebenen Wechsel gemäß [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung) absichern und [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer) beachten.
 
 ---
 
@@ -183,7 +183,7 @@ Nur erforderliche Website-Einträge ändern. Vorhandene Mail- und Fremddienste b
 
 MIA erfasst den Transferwunsch. Vorab Domain, Rechte, Voraussetzungen, Kosten, bisherige DNS-Konfiguration sowie mögliche Abhängigkeiten von Hosting-, Mail- und Fremddiensten prüfen. Nötige Transfercodes geschützt im Kundenportal erfassen. Codes gehören weder in MIA-Gespräche noch in Protokolle oder Berichte. Kritische Aktion gemäß P0B.4 erneut bestätigen. Kundenbestätigung nach Darstellung der Folgen einholen. Danach den Auftrag über das Gateway zum ausgewählten Anbieter leiten und dessen Status verfolgen. Abschließend Domain, Website, DNS, HTTPS und Mailkonfiguration prüfen.
 
-Der Kunde bleibt Domaininhaber. Kein automatischer Postfachumzug und keine eigenmächtige Kündigung seines alten Hostingvertrags. Bei unklarer Mailversorgung, unklarem Auftragsstatus oder Sonderfällen manuell klären. Status im Kundenportal und Master Admin zeigen. Kosten eines Standardtransfers im Paketbudget übernehmen, soweit die Gesamtkalkulation passt. Prüfen, ob der Transfer bereits eine Verlängerung enthält. Aufpreise erfordern vorab eine wirksame Preisregel und Bestätigung.
+Der Kunde bleibt Domaininhaber. Kein automatischer Postfachumzug und keine eigenmächtige Kündigung seines alten Hostingvertrags. Bei unklarer Mailversorgung, unklarem Auftragsstatus oder Sonderfällen manuell klären. Status im Kundenportal und Master Admin zeigen. Kosten eines Standardtransfers im Paketbudget übernehmen, soweit die Gesamtkalkulation passt. Prüfen, ob der Transfer bereits eine Verlängerung enthält. Aufpreise erfordern vorab eine wirksame Preisregel und Bestätigung. Freigabe und Umgang mit Transfercodes regelt [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer).
 
 ---
 
@@ -232,7 +232,7 @@ Der frühere monatliche Vorschlag von 1,90 € für eine weitere Domain ist übe
 
 Bei bestätigter Kündigung der Website die automatische Verlängerung **der ans Website-Abo gebundenen, von MAGICKS verwalteten Domains** deaktivieren. Den Status beim Anbieter abgleichen und unklare Fälle eskalieren. Bis zum bezahlten Ende zugesagte Leistungen aufrechterhalten. Eine bereits bezahlte Zusatzdomain bleibt bis zum Ende ihrer eigenen bezahlten Periode verfügbar. Kein rückwirkender Preiswechsel, keine Doppelberechnung, keine vorzeitige Löschung. Ein früherer Transfer bleibt möglich. Separat abgeschlossene Domain- und E-Mail-Verträge bleiben unberührt.
 
-**Beispiel.** Im Januar wurde eine zusätzliche Domain für ein volles Jahr zu 39,90 € bezahlt. Im März endet das Website-Abo. Die Domain bleibt bis zum Ende der bezahlten Jahresperiode verfügbar. Erst für eine anschließende ausdrücklich bestätigte eigenständige Verwaltung gilt als Startpreis 79,90 € für das folgende Jahr. Bei erneuter Website-Miete die dann gültigen Paketkonditionen zur nächsten Verlängerung berücksichtigen. Die bereits vom Anbieter berechnete Restlaufzeit einer inklusiven Hauptdomain und eine durch den Kunden separat bezahlte Jahresleistung unterscheiden. Endet etwa die Domainperiode vor der bezahlten Website-Laufzeit, ist der Übergang rechtzeitig zu klären. Die zugesagte Leistung bleibt bis zum bezahlten Ende geschuldet. Die konkrete Abwicklung ist [offen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl).
+**Beispiel.** Im Januar wurde eine zusätzliche Domain für ein volles Jahr zu 39,90 € bezahlt. Im März endet das Website-Abo. Die Domain bleibt bis zum Ende der bezahlten Jahresperiode verfügbar. Erst für eine anschließende ausdrücklich bestätigte eigenständige Verwaltung gilt als Startpreis 79,90 € für das folgende Jahr. Bei erneuter Website-Miete die dann gültigen Paketkonditionen zur nächsten Verlängerung berücksichtigen. Die bereits vom Anbieter berechnete Restlaufzeit einer inklusiven Hauptdomain und eine durch den Kunden separat bezahlte Jahresleistung unterscheiden. Für die notwendige Überbrückung der enthaltenen Standarddomain bis zum bezahlten Website-Ende gilt [P8.115](#p8115--inklusivdomain-bis-zum-bezahlten-website-ende).
 
 ---
 
@@ -245,7 +245,7 @@ Bei bestätigter Kündigung der Website die automatische Verlängerung **der ans
 | Aktives ONE, BUSINESS oder PRO ohne gekündigte Domainbindung | Die von MAGICKS verwaltete enthaltene Standarddomain automatisch verlängern. Keine neue Kostenbestätigung für die enthaltene Leistung und keine Zusatzrechnung. |
 | Aktive Zusatzdomain mit vereinbarter Verlängerung | Vorab Preis ankündigen. Nach vereinbarter Vorauszahlung zur Verlängerung 39,90 € jährlich als Startwert. |
 | Eigenständige Domain mit vereinbarter Verlängerung | Vorab Preis ankündigen. Nach vereinbarter Vorauszahlung zur Verlängerung 79,90 € jährlich als Startwert. |
-| Gekündigte Website oder einzeln gekündigte Domain | Nur die betroffene Verlängerungsautomatik deaktivieren. Bezahlte Zeit und unabhängige Verträge bleiben gemäß [P8.17](#p817--bezahlte-restlaufzeit-und-kündigung) erhalten. |
+| Gekündigte Website oder einzeln gekündigte Domain | Nur die betroffene Verlängerungsautomatik deaktivieren. Bezahlte Zeit und unabhängige Verträge bleiben gemäß [P8.17](#p817--bezahlte-restlaufzeit-und-kündigung) erhalten. Notwendige Überbrückung gemäß [P8.115](#p8115--inklusivdomain-bis-zum-bezahlten-website-ende) gesondert absichern. |
 | Nur extern verbundene Domain | Externe Zuständigkeit anzeigen. Keine eigenmächtige Verlängerung durch MAGICKS. |
 
 Bei **drohendem Domainverlust** die auf den letzten sicheren Handlungszeitpunkt des tatsächlichen Anbieters und der Endung bezogene Erinnerungskette vorsehen. Startwerte sind 60 Tage für Erstinformation, 30 Tage für Optionen, 14 Tage für dringende Erinnerung, 7 Tage für die Warnung vor möglichen Mailausfällen und 48 Stunden für letzte Warnung samt interner Eskalation. Technische Vorlaufzeiten und frühere Kündigungsfristen berücksichtigen. Bei später Kündigung nur noch sinnvolle Hinweise senden. Im Master Admin konfigurierbar machen.
@@ -286,9 +286,9 @@ Konkrete Kulanzbeträge, Kriterien, Mahnfristen, Eskalations- und Vertragsfolgen
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-22-001](../decisions/REGISTER.md#dec-p8-22-001) · **PF-P8-22** · **GEPLANT**
 
-Im einfachen Modus externe Dienste verbinden, Weiterleitungen und Subdomains einrichten, Verifizierungseinträge hinzufügen und über MIA Hilfe erhalten. Den Expertenmodus mit vollständiger DNS-Verwaltung nur berechtigten Benutzern zugänglich machen. Änderungen vorab technisch prüfen, Auswirkungen auf Website, Verifizierung und bestehende Maildienste verständlich anzeigen, kritische Änderungen gemäß P0B.4 durch erneute Identitätsbestätigung schützen. Änderungshistorie und kontrollierte Wiederherstellung vorheriger Einstellungen vorsehen. Nach einer Änderung das Ergebnis prüfen.
+Im einfachen Modus externe Dienste verbinden, Weiterleitungen und Subdomains einrichten, Verifizierungseinträge hinzufügen und über MIA Hilfe erhalten. Den Expertenmodus mit vollständiger DNS-Verwaltung im Kundenportal nur dem Hauptbenutzer der Website zugänglich machen. Änderungen vorab technisch prüfen, Auswirkungen auf Website, Verifizierung und bestehende Maildienste verständlich anzeigen, kritische Änderungen gemäß P0B.4 durch erneute Identitätsbestätigung schützen. Änderungshistorie und kontrollierte Wiederherstellung vorheriger Einstellungen vorsehen. Nach einer Änderung das Ergebnis prüfen.
 
-Der Master Admin unterstützt zentral bei den von MAGICKS betreuten Domains, sieht Änderungen und Fehler im Rahmen seiner Rechte und kann kontrolliert eingreifen. Rechte und Zuständigkeit bei externen Domains nach P8.13 einhalten. MIA erteilt keine Berechtigung und erhält keine Geheimnisse. Die konkrete Oberfläche bleibt P10.
+Der Master Admin unterstützt zentral bei den von MAGICKS betreuten Domains, sieht Änderungen und Fehler im Rahmen seiner Rechte und kann kontrolliert eingreifen. Rechte und Zuständigkeit bei externen Domains nach P8.13 einhalten. MIA erteilt keine Berechtigung und erhält keine Geheimnisse. Die konkrete Oberfläche bleibt P10. Für beide Ansichten gelten [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer).
 
 ---
 
@@ -361,7 +361,7 @@ Alle folgenden Werte sind bestätigte **Startwerte**. Intervalle, Aufbewahrung u
 | Wöchentliche Stände | 4 Wochen |
 | Monatliche Stände | 3 Monate |
 
-Automatische Integritätsprüfungen, Warnungen bei fehlgeschlagenen Sicherungen, Schutz vor versehentlicher und unbefugter Löschung, Speicherüberwachung und monatliche Wiederherstellungstests anhand ausgewählter Projekte vorsehen. Prüfen, wie sich neu veröffentlichte Seiten einschließlich ihrer Medien konsistent wiederherstellen lassen. Die Zuordnung ereignisbezogener Stände zu Aufbewahrungsreihen, konkrete Sicherungstechnik, Last, Löschverfahren und Einhaltung der Datenverlustziele aus [P8.29](#p829--datenverlust-und-sicherungsziele) sind noch zu prüfen. Aus einem Intervall folgt keine garantierte Datenverlustgrenze.
+Automatische Integritätsprüfungen, Warnungen bei fehlgeschlagenen Sicherungen, Schutz vor versehentlicher und unbefugter Löschung, Speicherüberwachung und monatliche Wiederherstellungstests anhand ausgewählter Projekte vorsehen. Prüfen, wie sich neu veröffentlichte Seiten einschließlich ihrer Medien konsistent wiederherstellen lassen. Die Zuordnung ereignisbezogener Stände zu Aufbewahrungsreihen, konkrete Sicherungstechnik, Last, Löschverfahren und Einhaltung der Datenverlustziele aus [P8.29](#p829--datenverlust-und-sicherungsziele) sind noch zu prüfen. Aus einem Intervall folgt keine garantierte Datenverlustgrenze. Prüfrhythmus und isolierte Vollprobe siehe [P8.122](#p8122--regelmäßige-wiederherstellungsproben).
 
 **Drei voneinander unabhängige Fristen**
 
@@ -394,7 +394,7 @@ Zum Start kein dauerhaft bezahlter Ersatzserver. Ein Ausfall wird nach dem gepla
 | MAGICKS-Plattform | 4 Stunden |
 | Vollständiges System | 8 Stunden |
 
-Die drei Zeiten sind gestaffelte Zielwerte für denselben Ausfall. Keine Addition zu 14 Stunden. Keine garantierte Verfügbarkeit, keine zugesicherte Vertragsfrist und keine bereits nachgewiesene Wiederherstellungszeit. Startzeitpunkt der Messung, Erkennungszeit bei Ausfall der lokalen Überwachung, Reihenfolge technischer Abhängigkeiten, Bereitstellungszeiten und praktische Nachweise bleiben zu klären. P8.27 und spätere Wiederanlaufproben müssen die Annahmen überprüfen. Bedarfsgerechte Redundanz bleibt spätere Option nach Owner-Freigabe.
+Die drei Zeiten sind gestaffelte Zielwerte für denselben Ausfall. Keine Addition zu 14 Stunden. Keine garantierte Verfügbarkeit, keine zugesicherte Vertragsfrist und keine bereits nachgewiesene Wiederherstellungszeit. Den gemeinsamen Messbeginn regelt [P8.121](#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf). Erkennungszeit bei Ausfall der lokalen Überwachung, Reihenfolge technischer Abhängigkeiten, Bereitstellungszeiten und praktische Nachweise bleiben zu klären. P8.27 und spätere Wiederanlaufproben müssen die Annahmen überprüfen. Bedarfsgerechte Redundanz bleibt spätere Option nach Owner-Freigabe.
 
 Die Aktualität der Daten regelt [P8.29](#p829--datenverlust-und-sicherungsziele). Fällt ausschließlich der externe Speicher aus, gelten [P8.30](#p830--ausfall-des-externen-sicherungsziels) bis [P8.34](#p834--kundeninformation-bei-störungen). Die automatische Rückkehr nach einer solchen Störung ersetzt die Freigabe beim vollständigen Wiederanlauf nicht.
 
@@ -418,7 +418,7 @@ Die Aktualität der Daten regelt [P8.29](#p829--datenverlust-und-sicherungsziele
 
 **Zusammenspiel mit [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle).** Regelmäßige Sicherungen bleiben erhalten. Bei wichtigen Dateien kommt die sofortige Sicherung hinzu. Für PostgreSQL ist ergänzend eine fortlaufende externe Archivierung des Änderungsprotokolls (WAL) mit passender Basissicherung vorgesehen. Maßgeblich ist der tatsächlich wiederherstellbare Stand. Ein erfolgreich gestarteter Sicherungsauftrag allein belegt das Ziel nicht.
 
-**Einführung.** Entwicklung und interne Tests laufen zunächst auf einem eigenen MAGICKS-VPS mit simulierten Sicherungsabläufen. In dieser Zeit fehlt die externe Kopie. Unmittelbar vor Produktionsbeginn ist die getrennte Sicherung aus [P8.26](#p826--getrennter-backup-speicher-und-restic) einzurichten und praktisch auf Wiederherstellbarkeit zu prüfen. Vor dem ersten echten Kunden sind Last, Datenkonsistenz und Wiederanlauf nachzuweisen. Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. Zusätzlich ist dann der externe Objektspeicher aus [P8.75](#p875--austauschbare-speicheranbindung) für Betriebsmedien erforderlich. Vor endgültiger Speicherbestätigung nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) den Bestand im Objektspeicher sowie die davon unabhängige Wiederherstellbarkeit einschließlich Metadaten prüfen.
+**Einführung.** Entwicklung und interne Tests laufen zunächst auf einem eigenen MAGICKS-VPS mit simulierten Sicherungsabläufen. In dieser Zeit fehlt die externe Kopie. Unmittelbar vor Produktionsbeginn ist die getrennte Sicherung aus [P8.26](#p826--getrennter-backup-speicher-und-restic) einzurichten und praktisch auf Wiederherstellbarkeit zu prüfen. Vor dem ersten echten Kunden sind Last, Datenkonsistenz und Wiederanlauf nachzuweisen. Zum Produktionsstart ist ein externer Backup-Anbieter vorgesehen. Zusätzlich ist dann der externe Objektspeicher aus [P8.75](#p875--austauschbare-speicheranbindung) für Betriebsmedien erforderlich. Vor endgültiger Speicherbestätigung nach [P8.80](#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) den Bestand im Objektspeicher sowie die davon unabhängige Wiederherstellbarkeit einschließlich Metadaten prüfen. Den Ablauf der isolierten Probe regelt [P8.122](#p8122--regelmäßige-wiederherstellungsproben).
 
 Die Zielwerte gelten für den Verlust des VPS bei verfügbarer, intakter externer Sicherung. Sie sind interne Planungsziele. Für ausstehende Bestätigungen oder den gleichzeitigen Verlust beider Systeme besteht keine Nullverlustzusage. In **Backups & Wiederherstellung** sieht der Master Admin ungesicherte Dateien, Rückstand in Minuten, Fehler, letzte erfolgreiche Integritätsprüfung sowie änderbare Intervalle und Warnungen. Für Formulardaten gelten zusätzlich die zweckgebundenen Löschregeln aus [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.43](#p843--abruf-und-löschung-der-anhänge). Temporäre Anhänge von Websitebesuchern sind keine bestätigten Projektdateien der Vertragskunden. Ihr Sicherungsverfahren bleibt zu klären.
 
@@ -535,7 +535,7 @@ Vor Veröffentlichung ist die Hauptadresse des jeweiligen Kontaktformulars zu ve
 | Ausgang unklar | Zuerst Status klären. Keine parallele Zustellung oder blinde Wiederholung |
 | Spätere Rückmeldung nach Inhaltslöschung | Technischen Fehler melden. Eine bereits gelöschte Nachricht lässt sich nicht mehr weiterleiten. |
 
-Bei Zustellproblemen wird der Kunde über das Portal und die separate Vertragskontaktadresse informiert. Bei dauerhaftem Fehler erfolgt die Benachrichtigung sofort. Anhaltende Probleme lösen eine Warnung im Master Admin aus. Die Vertragskontaktadresse dient der Benachrichtigung und wird dadurch nicht zum freigegebenen Empfänger von Besucheranfragen. Bei sensiblen Anfragen gelten die zusätzlichen Prüfvorbehalte aus [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb).
+Bei Zustellproblemen wird der Kunde über das Portal und die separate Vertragskontaktadresse informiert. Bei dauerhaftem Fehler erfolgt die Benachrichtigung sofort. Anhaltende Probleme lösen eine Warnung im Master Admin aus. Die Vertragskontaktadresse dient der Benachrichtigung und wird dadurch nicht zum freigegebenen Empfänger von Besucheranfragen. Bei sensiblen Anfragen gelten die zusätzlichen Prüfvorbehalte aus [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb). Statusabgleich, Schlusswarnung und Eskalation richten sich nach [P8.123](#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen).
 
 ---
 
@@ -549,7 +549,7 @@ Bei Zustellproblemen wird der Kunde über das Portal und die separate Vertragsko
 | --- | --- | --- |
 | Bestätigte Übergabe der Anfrage an den Maildienst für das Unternehmen | Sofort automatisch löschen | Eigene Abruffrist nach [P8.43](#p843--abruf-und-löschung-der-anhänge) beginnt |
 | Endgültig fehlgeschlagene Übergabe ohne Erfolg | Nur solange zur Zustellung erforderlich, spätestens nach 72 Stunden automatisch löschen | Spätestens 72 Stunden nach Eingang löschen |
-| Unklarer Ausgang beim Fristende | Keine unbegrenzte Verlängerung. Nachrichtentext spätestens bei Fristende löschen und den Status ohne erneuten Blindversand klären | Keine neue Abruffrist ohne nachgewiesene Übergabe. Sonderfall verspäteter Rückmeldungen offen für P9 und P12 |
+| Unklarer Ausgang beim Fristende | Keine unbegrenzte Verlängerung. Nachrichtentext spätestens bei Fristende löschen und den Status ohne erneuten Blindversand klären | Ebenfalls spätestens bei Fristende löschen. Auch bei einer späten Rückmeldung keine neue Abruffrist gemäß [P8.123](#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) |
 
 Der technische Verlauf enthält Statusinformationen ohne Nachrichtentext. Die Wiederherstellung aus einer Sicherung darf gelöschte Inhalte und abgelaufene Zugriffe nicht wieder zugänglich machen. Die Eingangsbestätigung an den Besucher aus [P8.39](#p839--eingangsbestätigung-für-besucher) löst die Löschung der für das Unternehmen bestimmten Nachricht nicht aus. [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und die Prüfung in P12 gelten weiterhin. Die technische Umsetzung von Löschung, Ausnahmen und Wiederherstellung aus Sicherungen bleibt zu prüfen.
 
@@ -636,7 +636,7 @@ Während der Frist bleibt nur der geschützte Abruf der betreffenden Dateien mö
 
 **Beispiel mit verzögerter Übergabe.** Eine Anfrage geht am Freitag um 17 Uhr ein. Am Montag um 9 Uhr, nach 64 Stunden in einer Woche ohne Zeitumstellung, bestätigt der Maildienst die Übergabe. Der Nachrichtentext wird dann gelöscht. Die Datei bleibt bis zum folgenden Montag um 9 Uhr abrufbar, sofern der Kunde sie nicht früher löscht. Ohne erfolgreiche Übergabe bei endgültigem Fehlschlag endet die Aufbewahrung spätestens am ersten Montag um 17 Uhr.
 
-Die Angabe von sieben Tagen bezeichnet die Abrufzeit nach der Übergabe. Die vorherige Wartezeit kann die gesamte technische Speicherdauer verlängern. Die Downloadfunktion begründet kein dauerhaftes Nachrichtenarchiv. Das Zugangsmodell steht in [P8.44](#p844--zugriff-auf-formularanhänge). Löschkonzept, verspätete Statusmeldungen, Sicherungskopien, technische Zugriffskontrolle und datenschutzrechtliche Bewertung sind in P9 und P12 zu klären.
+Die Angabe von sieben Tagen bezeichnet die Abrufzeit nach der Übergabe. Die vorherige Wartezeit kann die gesamte technische Speicherdauer verlängern. Die Downloadfunktion begründet kein dauerhaftes Nachrichtenarchiv. Das Zugangsmodell steht in [P8.44](#p844--zugriff-auf-formularanhänge). Löschkonzept, verspätete Statusmeldungen, Sicherungskopien, technische Zugriffskontrolle und datenschutzrechtliche Bewertung sind in P9 und P12 zu klären. Für die bereits festgelegten Folgen eines unklaren oder verspäteten Ergebnisses gilt [P8.123](#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen).
 
 ---
 
@@ -697,7 +697,7 @@ Dateien aus einem noch nicht abgesendeten Besucherformular liegen nur vorüberge
 | Formular noch in Bearbeitung | Inaktivität, Entfernen oder Abbruch nach diesem Abschnitt. Keine Kundenmediathek und keine reguläre Sicherung dieser temporären Dateien. |
 | Abgesendet und erfolgreich als Anfrage angenommen | Zustellfenster nach [P8.35](#p835--kontaktanfragen-bei-zustellstörungen) und [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes). Die Bereinigung ungesendeter Uploads darf diese Anhänge nicht mehr erfassen. |
 | Übergabe an den Maildienst für das Unternehmen bestätigt | Sieben Tage Abruf als Startwert nach [P8.43](#p843--abruf-und-löschung-der-anhänge), vorbehaltlich früherer Löschung |
-| Endgültiger Fehlschlag ohne Übergabe | Löschung spätestens 72 Stunden nach Eingang. Unklare Ausgänge bleiben gemäß [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) gesondert zu klären. |
+| Fehlgeschlagene oder bis zum Fristende unbestätigte Übergabe | Spätestens 72 Stunden nach Eingang löschen. Spätere Rückmeldungen gemäß [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.123](#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) ohne erneuten Zugriff abgleichen. |
 
 Im Master Admin sind die Inaktivitätsfrist, der Speicherverbrauch und die automatischen Bereinigungen sichtbar. Das vorläufige Hochladen ist kein bestätigter Projektstand nach [P8.29](#p829--datenverlust-und-sicherungsziele). Die technische Trennung von regulären Sicherungen, der Aktivitätsnachweis und die gleichzeitige Annahme und Bereinigung sind in P9 und P12 zu prüfen.
 
@@ -732,7 +732,7 @@ Für den Start konkretisiert [P8.58](#p858--leichtgewichtige-überwachung-und-er
 
 Im Master Admin unter **Systemstatus & Monitoring** die verfügbaren Ergebnisse über die Anbieterschnittstelle zusammenführen. Erreichbarkeit, Verfügbarkeit, Ausfalldauer, Verlauf, betroffene Projekte und Alarmregeln anzeigen. Bei einem Ausfall des Master Admin müssen die externen Alarme unabhängig weiterlaufen. Vor Produktionsstart Ausfall, Entwarnung und Abgleich nach Rückkehr praktisch prüfen.
 
-Zusätzlich nach [P8.69](#p869--überwachung-der-überwachung) die Lebenszeichen der internen Überwachung extern kontrollieren und intern die fälligen Website-Prüfungen abgleichen.
+Zusätzlich nach [P8.69](#p869--überwachung-der-überwachung) die Lebenszeichen der internen Überwachung extern kontrollieren und intern die fälligen Website-Prüfungen abgleichen. Den bevorzugten Tarif und die noch nachzuweisenden Funktionen beschreibt [P8.119](#p8119--externe-alarmierung-und-sms-guthaben).
 
 ---
 
@@ -746,10 +746,10 @@ Lokale Betriebsdaten und interne Prozesse werden über [P8.24](#p824--überwachu
 | --- | --- | --- |
 | Information | Routinewartung | Anzeige im Master Admin |
 | Warnung | Speicher wird knapp | E-Mail |
-| Hoch | Einzelne Kundenwebsite ausgefallen | E-Mail vorgesehen. SMS-Zuordnung noch offen. |
-| Kritisch | Gesamter VPS ausgefallen | Unabhängiger Direktalarm an den Owner. E-Mail vorgesehen. SMS-Zuordnung noch offen. |
+| Hoch | Einzelne Kundenwebsite ausgefallen | Sofort E-Mail und nach 5 Minuten SMS, falls die Störung anhält. |
+| Kritisch | Gesamter VPS ausgefallen | Sofort unabhängiger Direktalarm per E-Mail und SMS an den Owner. |
 
-**Geändert durch [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent).** Die Startkanäle sind E-Mail an ein unabhängig erreichbares Postfach und SMS. Telegram ist zurückgestellt. Anrufe gehören weiterhin nicht zum Startumfang. Für welche Alarmstufen und Wiederholungen SMS eingesetzt werden, bleibt ebenso offen wie Anbieter und Kosten. Vor Einsatz die unabhängige Zustellung prüfen. Gemeinsame Ursachen bündeln, betroffene Websites einzeln nachvollziehbar lassen. Kritische Vorfälle ohne Empfangsbestätigung des Owners erneut melden. Die genauen Abstände bleiben offen. Nach bestätigter Wiederherstellung gemäß [P8.60](#p860--wiederherstellung-und-automatische-entwarnung) automatisch entwarnen. Die persönliche Alarmierung bei Sicherungsstörungen nach [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko) und die Eskalation kritischer Domainvorfälle nach [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) bleiben erhalten.
+Die Startkanäle aus [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) sind E-Mail an ein unabhängig erreichbares Postfach und SMS. Telegram ist zurückgestellt. Anrufe gehören weiterhin nicht zum Startumfang. [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) legen die konfigurierbaren Stufen und Erinnerungen fest. Für Anbieter, Kosten und Zustellnachweis gilt [P8.119](#p8119--externe-alarmierung-und-sms-guthaben). Gemeinsame Ursachen bündeln, betroffene Websites einzeln nachvollziehbar lassen. Nach bestätigter Wiederherstellung gemäß [P8.60](#p860--wiederherstellung-und-automatische-entwarnung) automatisch entwarnen. Die persönliche Alarmierung bei Sicherungsstörungen nach [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko) und die Eskalation kritischer Domainvorfälle nach [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) bleiben erhalten.
 
 Im Master Admin sollen Kanäle, Schwellen, Ruhezeiten und Wiederholungen einstellbar sein, soweit die Schnittstelle dies unterstützt. Kritische Meldungen müssen auch während Ruhezeiten durchkommen. Verfügbarkeit der Kanäle, Rückmeldung einer Bestätigung, Wiederholungen, Bündelung und synchronisierte Einstellungen beim Anbieter nachweisen. Kundenbenachrichtigungen richten sich gesondert nach [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) und [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall).
 
@@ -1052,7 +1052,7 @@ Ein bereits automatisch ausgeführtes Rollback nach [P8.3](#p83--versionsbasiert
 
 Ergebnis umgehend prüfen. Für die Entwarnung gilt [P8.60](#p860--wiederherstellung-und-automatische-entwarnung). Bei Fehlschlag **sofort eskalieren**, auch wenn der nächste reguläre Erinnerungszeitpunkt später liegt. Keine zweite automatische Maßnahme. Anlass, Freigabegrundlage, Ausführung, Prüfergebnis und Eskalation im Master Admin nachvollziehbar protokollieren.
 
-Ausgeschlossen sind automatischer VPS-Neustart, Datenbankwiederherstellung, DNS-Änderungen, zusätzliche Infrastrukturbuchungen und KI-Codeänderungen im Rahmen der Selbstheilung. Der Wiederanlauf nach [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) bleibt getrennt. Weder diese Regeln noch der spätere Assistent verändern die unabhängige Freigabeprüfung.
+Ausgeschlossen sind automatischer VPS-Neustart, Datenbankwiederherstellung, DNS-Änderungen, zusätzliche Infrastrukturbuchungen und KI-Codeänderungen im Rahmen der Selbstheilung. Der Wiederanlauf nach [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) bleibt getrennt. Weder diese Regeln noch der spätere Assistent verändern die unabhängige Freigabeprüfung. Die eng begrenzte Rückkehr innerhalb einer autorisierten Umstellung nach [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung) gehört zum Umstellungsauftrag.
 
 Vor einem automatischen Dienstneustart auch das störungsübergreifende Zeitfenster nach [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen) prüfen.
 
@@ -1062,7 +1062,7 @@ Vor einem automatischen Dienstneustart auch das störungsübergreifende Zeitfens
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-67-001](../decisions/REGISTER.md#dec-p8-67-001) · **PF-P8-67** · **GEPLANT**
 
-**Zum Start.** Für persönliche Alarme sind **E-Mail und SMS** vorgesehen. Diese Entscheidung ersetzt die frühere Kanalwahl in [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001). Telegram bleibt zurückgestellt. Den SMS-Anbieter, seine Kosten und die unabhängige Zustellung vor Einführung prüfen. Die genaue Zuordnung von SMS zu den Dringlichkeitsstufen sowie die Abstände der konfigurierbaren Erinnerungen und Eskalationen bleiben offen.
+**Zum Start.** Für persönliche Alarme sind **E-Mail und SMS** vorgesehen. Diese Entscheidung ersetzt die frühere Kanalwahl in [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001). Telegram bleibt zurückgestellt. Den SMS-Anbieter, seine Kosten und die unabhängige Zustellung vor Einführung prüfen. Die Stufen stehen in [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner), die Anbieterprüfung in [P8.119](#p8119--externe-alarmierung-und-sms-guthaben) und die Erinnerungen in [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme).
 
 Bei bestätigtem Ausfall den Owner sofort nach [P8.50](#p850--persönliche-alarmierung-des-owners) alarmieren. Eine ausstehende Bestätigung durch den Owner betrifft seine Erinnerungen. Sie verschiebt weder die Kundenmeldungen nach [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) noch die Eskalation bei fehlgeschlagener Reparatur nach [P8.66](#p866--kontrollierte-selbstheilung). Der unabhängige direkte Notfallalarm muss auch funktionieren, wenn KI, AI Gateway, Master Admin oder der gesamte MAGICKS-VPS ausfallen. Ein Chatbot darf keine Voraussetzung für diesen Weg sein.
 
@@ -1078,7 +1078,7 @@ Bei bestätigtem Ausfall den Owner sofort nach [P8.50](#p850--persönliche-alarm
 
 **Architektur jetzt berücksichtigen.** Verwaltungsfunktionen über kontrollierte interne Schnittstellen zugänglich planen. Rechte und Freigabegrenzen zentral im Backend durchsetzen. Sämtliche Entscheidungen und Aktionen einschließlich abgelehnter Versuche, Bestätigungen und Ergebnisse nachvollziehbar protokollieren. Für KI-Aufrufe das interne AI Gateway nach [P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway) mit OpenRouter gemäß [P7A.9.19](P7A-Evaluierung.md#p7a919--ki-aufrufe-und-kontrollierte-ersatzwege) vorsehen. Mandantengrenzen, Budgets, Freigaben und der KI-Not-Aus nach [P6.15](P6-KI-Rollen.md#p615--not-aus-und-kontrollierter-wiederanlauf) bleiben wirksam. Kein zusätzlicher Reparaturversuch und kein eigener Kundenversand durch den Assistenten.
 
-**Beispiel für die Grenze.** Nach einem freigegebenen Dienstneustart sind mehrere Websites wieder erreichbar. Der Assistent darf nach bestätigter Entwarnung den Verlauf erklären und Speichermangel als begründete Vermutung kennzeichnen. Er darf daraus keine Befugnis ableiten, die parallele Erstellung zu drosseln oder denselben Dienst erneut automatisch zu starten.
+**Beispiel für die Grenze.** Nach einem freigegebenen Dienstneustart sind mehrere Websites wieder erreichbar. Der Assistent darf nach bestätigter Entwarnung den Verlauf erklären und Speichermangel als begründete Vermutung kennzeichnen. Er darf daraus keine Befugnis ableiten, die parallele Erstellung zu drosseln oder denselben Dienst erneut automatisch zu starten. Die spätere Auswertung von Ist-Zuständen und Kosten durch den Grok-Bot beschreibt [P8.114](#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit).
 
 ---
 
@@ -1597,11 +1597,12 @@ Je Website gibt es einen Hauptbenutzer und weitere Benutzer mit einheitlichen Be
 | Kostenpflichtige Leistungen verbindlich buchen, ändern oder stornieren | Ja | Über MIA anfragen |
 | Vertrags- und Rechnungsinformationen einsehen und verwalten | Ja | Kein Zugriff |
 | Benutzer einladen, ersetzen und entfernen | Ja | Kein Zugriff |
+| Domainänderungen gemäß [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer) beauftragen und freigeben | Ja, bei kritischen Aktionen mit starker Bestätigung | Über MIA anfragen |
 | Veröffentlichungsmodus festlegen und erforderliche manuelle Freigaben erteilen | Ja | Kein Zugriff |
 
 Braucht ein Mitarbeiter eine kostenpflichtige Leistung, legt MIA dem Hauptbenutzer die konkrete Leistung und die Kosten zur Entscheidung vor. Ohne ausdrückliche Bestätigung entsteht kein Kauf. Diese Grenze gilt auch für Medienpakete und zusätzliche Benutzer. Die Abstimmung erfordert keinen selbst eingerichteten Genehmigungsprozess.
 
-Das Backend prüft die Befugnis für die jeweilige Person, Website und Aktion auch bei direkten Aufrufen. Die Trennung der Unternehmen, die Bestätigung kritischer Aktionen nach [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), die KI-Befugnisse nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und interne Betriebsrechte bleiben bestehen. Die Vereinfachung betrifft das Kundenportal. Die Benutzerzahlen und Preise aus [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert.
+Das Backend prüft die Befugnis für die jeweilige Person, Website und Aktion auch bei direkten Aufrufen. Die Trennung der Unternehmen, die Bestätigung kritischer Aktionen nach [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), die KI-Befugnisse nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und interne Betriebsrechte bleiben bestehen. Die Vereinfachung betrifft das Kundenportal. Die Benutzerzahlen und Preise aus [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert. Für den Wechsel des Hauptbenutzers je Website gilt [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website).
 
 ---
 
@@ -1784,6 +1785,206 @@ Temporäre Arbeitsdateien nach Abschluss gemäß [P0B.11](../foundation/GRUNDLAG
 
 ---
 
+## P8.113 · Systemstatus und bedarfsgerechter Ausbau
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-113-001](../decisions/REGISTER.md#dec-p8-113-001) · **PF-P8-113** · **GEPLANT**
+
+Im Master Admin unter „Systemstatus & Monitoring“ sind aktuelle Werte, Verlauf und verbleibende Reserven einsehbar. Jede Erweiterung erfordert die ausdrückliche Freigabe des Owners.
+
+Nach [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau) startet MAGICKS auf einem eigenen Hostinger-VPS. Als Planwert gilt KVM 4 mit 4 vCPU, 16 GB RAM und 200 GB. Der SYNQDRIVE-Server bleibt ausgeschlossen. Ab Produktion kommen der externe S3-kompatible Medienspeicher (R2 bevorzugt) und eine unabhängige externe Sicherung hinzu. Dienste so trennbar halten, dass später gezielt ausgelagert werden kann.
+
+Die Ansicht verbindet CPU, RAM, lokalen Speicher, Objektspeicher, Datenbankgröße und -leistung, Netzwerkverkehr, aktive Websites, laufende Builds und deren Dauer, Warteschlangen, Antwortzeiten, Fehler, Verfügbarkeit je Dienst und Infrastrukturkosten. Zeitpunkt, Verlauf, Datenlücken und Auswirkungen auf Kunden zeigen. Messreihen gemäß [P8.65](#p865--speicherdauer-der-monitoring-daten) aufbewahren. Für die Kundensicht gilt [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten).
+
+| Belegter Engpass | Nach Prüfung der günstigeren Optimierungen erwägen |
+| --- | --- |
+| Anhaltend zu wenig CPU oder RAM auf dem Gesamtsystem | Bestehenden VPS vergrößern |
+| Erstellung oder Tests beeinträchtigen Live-Websites | Entwicklung und Tests auf einen eigenen VPS verlagern |
+| PostgreSQL begrenzt das System | Datenbank optimieren, bei Bedarf eigener Datenbank-VPS |
+| Hoher Auslieferungsverkehr auf Kundendomains | Cloudflare CDN für Kundendomains prüfen. Die Medienauslieferung aus [P8.76](#p876--auslieferung-von-bildern-und-medien) ist davon unabhängig. |
+| Einzelne besonders große Website | Gezielt diese Website auslagern |
+| Höhere Anforderungen an Verfügbarkeit | Redundanz anhand des belegten Risikos bewerten |
+
+Jede Empfehlung nennt Engpass, Entwicklung, Folgen, Dringlichkeit, erwartete Wirkung, monatliche Mehrkosten und günstigere Alternativen. Unbekannte Werte kennzeichnen. Nach [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) begründen einzelne Spitzen oder die Websitezahl allein keinen Ausbau. [P8.70](#p870--dynamisches-ressourcenmanagement) und [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites) bleiben Sofortschutz. Keine neuen festen Ausbauschwellen oder automatischen Bestellungen.
+
+---
+
+## P8.114 · Grok-Bot für Betrieb und Wirtschaftlichkeit
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-114-001](../decisions/REGISTER.md#dec-p8-114-001) · **PF-P8-114** · **GEPLANT**
+
+Der spätere interne KI-Geschäftsführer „Grok-Bot“ soll Betriebszustand und Wirtschaftlichkeit laufend im Blick behalten. Die regelbasierte Überwachung arbeitet eigenständig weiter.
+
+Dies erweitert den [Planungsworkstream für den Betriebsassistenten](../MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) aus [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). „Grok-Bot“ ist ein Arbeitsname für den persönlichen Assistenten des Owners. MIA bleibt die Kundenberaterin. Der Name legt weder Modell noch Anbieter oder API fest. Nach Freigabe laufen KI-Aufrufe über das vorgesehene AI Gateway mit OpenRouter.
+
+Der Assistent wertet nur freigegebene Ist-Werte und Verläufe aus [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau) regelmäßig und bei Ereignissen aus. Er soll Ursachen eingrenzen, früh vor Kapazitätsgrenzen warnen und passende Maßnahmen samt Kosten empfehlen. Reale Einzelkosten je Website nach P7A.10 mit Kundenwachstum, Umsatz, Infrastrukturkosten je Kunde, Margen, saisonalen Effekten und Einsparmöglichkeiten zusammenführen. Annahmen, Datenlücken und Unsicherheit kenntlich machen. Ohne belastbare Daten keine Hochrechnung. P13 bleibt für die wirtschaftliche Prüfung zuständig.
+
+Aktionen je Vorgang nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) prüfen und protokollieren. Beraten, Unterstützen und Autonom bleiben innerhalb von A0–A4. A4 braucht menschliche Freigabe. Der Assistent darf weder selbst Kapazität kaufen noch weitere Reparaturversuche auslösen, Alarme quittieren oder Kundenfristen verändern. Kritische Meldungen erreichen den Owner auch ohne KI.
+
+---
+
+## P8.115 · Inklusivdomain bis zum bezahlten Website-Ende
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-115-001](../decisions/REGISTER.md#dec-p8-115-001) · **PF-P8-115** · **GEPLANT**
+
+Läuft die enthaltene Standarddomain vor dem bezahlten Ende der gekündigten Website ab, übernimmt MAGICKS die zur Vertragserfüllung notwendige Verlängerung vollständig.
+
+**Beispiel.** Die von MAGICKS verwaltete Inklusivdomain läuft am 10. Juli aus. Die Website ist bis zum 31. Juli bezahlt. MAGICKS sichert die Nutzung bis dahin rechtzeitig, auch wenn der Anbieter ausschließlich ein volles Jahr berechnet. Dem Kunden wird dafür nichts zusätzlich berechnet. Die tatsächlichen Kosten dem Kundenprojekt zuordnen und in P13 bei der Marge berücksichtigen.
+
+Die automatische Verlängerung bleibt gemäß [P8.17](#p817--bezahlte-restlaufzeit-und-kündigung) abgeschaltet. Nur die erforderliche Überbrückung ist gedeckt. Aus dem zusätzlichen Anbieterjahr entsteht kein neuer kostenpflichtiger Kundenvertrag. Die Kundenrechte an der Domain bleiben erhalten. Der Transfer ist bei MAGICKS gemäß [P8.16](#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) kostenlos, Gebühren Dritter sind möglich. Eine anschließende kostenpflichtige Verwaltung setzt eine ausdrückliche neue Zustimmung voraus.
+
+Vor jeder Maßnahme Transferstatus, abweichende wirksame Kundenweisung und Anbieterfristen prüfen. Bei Konflikten rechtzeitig eskalieren. Einen Transfer oder ausdrücklichen Verzicht nicht eigenmächtig überschreiben. Für Zusatzdomains, Premiumangebote, externe Domains und eigenständige Verträge gelten ihre eigenen Bedingungen. Siehe [P8.15](#p815--kundenwahl-bei-kündigung-der-website) bis [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) und [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende).
+
+---
+
+## P8.116 · Sichere Rückkehr bei einer DNS-Umstellung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-116-001](../decisions/REGISTER.md#dec-p8-116-001) · **PF-P8-116** · **GEPLANT**
+
+Nur im Rahmen einer vorab autorisierten Domainumstellung darf MAGICKS eigene DNS-Änderungen kontrolliert auf den gesicherten funktionierenden Stand zurücksetzen.
+
+1. Vor dem Wechsel Berechtigung und Rückkehrweg prüfen. Erreichbare DNS-Einträge sichern, geplante Änderungen abgrenzen und bisheriges Ziel verfügbar halten. Mail und Fremddienste einschließlich ihrer Einträge erfassen. Neue Website vorab prüfen.
+2. Nur freigegebene Einträge ändern. Danach die echte Domain, Zielauflösung, Website, HTTPS, Mail und weitere betroffene Dienste prüfen. Verzögerte DNS-Verteilung von einem bestätigten Fehler unterscheiden.
+3. Bei bestätigtem Fehler nur die selbst geänderten Einträge zurücknehmen, sofern sie noch dem eigenen Änderungsstand entsprechen und das alte Ziel weiter funktioniert. Bei fremden Zwischenänderungen, fehlender Sicherheit oder unklarem Ausgang anhalten und alarmieren. Nach der Rückkehr erneut prüfen.
+4. Vorherigen Stand, Auftrag, Änderungen, Prüfungen und Ergebnis geschützt protokollieren. Ohne steuerbare Schnittstelle führt MIA den berechtigten Hauptbenutzer durch die manuellen Schritte. Altes Hosting erst nach gesicherter Funktion aller abhängigen Dienste zur Kündigung empfehlen.
+
+[P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer) regelt die Autorisierung. Dies ist ein Teil des freigegebenen Wechsels nach [P8.13](#p813--bestehende-domain-ohne-transfer-verbinden), [P8.14](#p814--freiwilliger-vollständiger-domaintransfer) und [P8.22](#p822--dns-verwaltung-im-kundenportal). Das DNS-Verbot der allgemeinen Selbstheilung nach [P8.66](#p866--kontrollierte-selbstheilung) bleibt bestehen. Auch der spätere Assistent hat keine pauschale Änderungsbefugnis.
+
+---
+
+## P8.117 · Domainänderungen durch den Hauptbenutzer
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-117-001](../decisions/REGISTER.md#dec-p8-117-001) · **PF-P8-117** · **GEPLANT**
+
+Nur der Hauptbenutzer der jeweiligen Website darf kundenveranlasste Domainänderungen beauftragen und freigeben. Kritische Vorgänge erfordern eine erneute starke Identitätsbestätigung.
+
+Das gilt für Registrierung, Kündigung, Transfer in beide Richtungen, DNS, Nameserver, Subdomains, Weiterleitungen, Inhaberdaten, Transfercodes und kostenpflichtige Domainleistungen. Vor Ausführung Website, Domain, Aktion, Folgen und gegebenenfalls Preis zeigen. Berechtigung, Identität und konkrete Freigabe im Backend prüfen. Transfercodes und andere Geheimnisse über einen geschützten Weg verarbeiten und aus MIA-Chat, KI-Kontext und Protokollen heraushalten.
+
+Weitere Benutzer dürfen MIA einen Wunsch mitteilen. MIA erklärt die Folgen und legt dem Hauptbenutzer den Vorgang vor. Es entsteht keine frei konfigurierbare Rollenverwaltung. Inhaberrechte und notwendige externe Nachweise bleiben verbindlich. Bereits autorisierte Verlängerungen, Zertifikatserneuerungen und die begrenzte Rückkehr aus [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung) laufen innerhalb ihres Auftrags weiter. Bei einem Wechsel des Hauptbenutzers Befugnisse erneut prüfen. Siehe [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P8.101](#p8101--einfache-benutzerverwaltung-je-website) und [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website).
+
+---
+
+## P8.118 · Alarmstufen und Kanäle für den Owner
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-118-001](../decisions/REGISTER.md#dec-p8-118-001) · **PF-P8-118** · **GEPLANT**
+
+Persönliche Meldungen an den Owner folgen vier konfigurierbaren Dringlichkeitsstufen. Kritische Alarme gehen rund um die Uhr sofort per E-Mail und SMS über einen unabhängigen Weg heraus.
+
+| Stufe | Beispiel | Startregel |
+| --- | --- | --- |
+| Information | Routinewartung | Im Master Admin anzeigen |
+| Warnung | Speicherreserve wird knapp | E-Mail an den Owner |
+| Hoch | Einzelne Kundenwebsite bestätigt ausgefallen | Sofort E-Mail und nach 5 Minuten zusätzlich SMS, wenn die Störung anhält |
+| Kritisch | VPS-Ausfall, unmittelbar drohender Datenverlust oder Domainverlust | Sofort E-Mail und SMS, auch in Ruhezeiten. Danach [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) |
+
+Dies präzisiert [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). Ab bestätigtem Vorfall beziehungsweise unmittelbarer Gefahr handeln. Den externen Direktalarm unabhängig von VPS, KI und Master Admin ermöglichen. Das Postfach muss unabhängig erreichbar sein. Gleiche Ursachen bündeln und betroffene Projekte einzeln kenntlich machen. Eine Verschärfung sofort neu bewerten. Der Fehlschlag einer freigegebenen Reparatur nach [P8.66](#p866--kontrollierte-selbstheilung) löst sofort die Eskalation aus. Dringliche Maßnahmen aus [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall) und [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko) niemals auf eine Erinnerung verschieben.
+
+Entwarnung nach [P8.60](#p860--wiederherstellung-und-automatische-entwarnung). Telegram bleibt zurückgestellt, Anrufe sind zum Start nicht vorgesehen. Die Kundenmeldungen nach [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) und [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall) behalten eigene Fristen. Der spätere Grok-Bot kann Ereignisse auswerten, ohne den Direktweg zu steuern.
+
+---
+
+## P8.119 · Externe Alarmierung und SMS-Guthaben
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-119-001](../decisions/REGISTER.md#dec-p8-119-001) · **PF-P8-119** · **GEPLANT**
+
+HetrixTools Free ist der bevorzugte Prüfkandidat für externe Überwachung und SMS. Für den Einstieg sind 100 zusätzliche SMS-Credits für 10 USD als Planwert vorgesehen.
+
+Gemäß [P8.49](#p849--unabhängige-außenüberwachung), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) und [P8.69](#p869--überwachung-der-überwachung) die Plattform, das Backend und eine Referenzwebsite extern prüfen sowie die Lebenszeichen der internen Überwachung kontrollieren. Die einzelnen Kundendomains bleiben lokal überwacht. Ein Referenzcheck deckt keine beliebige Einzelstörung ab. UptimeRobot bleibt Alternative. Ein zusätzlicher SMS-Anbieter entfällt nur, wenn der unabhängige Weg alle Anforderungen erfüllt.
+
+**Prüfstand 01.01.2027, vor Bezug erneut prüfen.** Für Free mit 0 USD monatlicher Grundgebühr, 15 Uptime-Monitoren im Minutentakt und ohne monatlich enthaltene SMS kalkulieren. Je SMS und Empfängernummer einen Credit ansetzen, rechnerisch 0,10 USD. Zugekaufte Credits verfallen laut Anbieter nicht. Warnung bei höchstens 20 verbleibenden Credits aktivieren und Zustellung an das Kontopostfach prüfen. Ohne Guthaben entfallen SMS. Den E-Mail-Versand aufrechterhalten und die Lücke sichtbar eskalieren. Keine automatische Aufladung.
+
+Beim kostenlosen Tarif spätestens alle 90 Tage am Anbieter-Dashboard anmelden. Ab Tag 60 nach dem letzten bestätigten Login an die manuelle Anmeldung erinnern. Eine API-Abfrage nicht als Login werten. Guthaben, letzte bestätigte Anmeldung und Warnstatus im Master Admin nachvollziehbar halten, bei fehlender Schnittstelle manuell nachweisen.
+
+**Vor Produktion offen.** Tarif, Preis, deutsche Rufnummern, tatsächliche Zustellung, Schnittstellen, Ausfälle, Ruhezeiten, Lebenszeichen und die Übergabe rein lokal erkannter Vorfälle überprüfen. Für [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) den kompletten Ablauf einschließlich Quittierung, Entwarnung und Abgleich nach Rückkehr des VPS nachweisen. Eine einheitliche Verzögerung oder regelmäßige Wiederholung allein belegt den benötigten Kanalwechsel nicht. Bei einer Lücke Alternative oder Ergänzung mit Kosten zur Entscheidung vorlegen. Keine Beschaffungsfreigabe.
+
+Anbieterangaben zur Nachprüfung – [Tarif und Aktivität](https://hetrixtools.com/pricing/uptime-monitor/), [SMS-Guthaben](https://docs.hetrixtools.com/sms-credits/), [Guthabenwarnung](https://docs.hetrixtools.com/low-sms-credit-warnings/), [Verzögerung](https://docs.hetrixtools.com/alert-only-after-x-minutes-of-downtime/) und [Wiederholungen](https://docs.hetrixtools.com/repeated-alerts/).
+
+---
+
+## P8.120 · Erinnerungen bis zur Bestätigung kritischer Alarme
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-120-001](../decisions/REGISTER.md#dec-p8-120-001) · **PF-P8-120** · **GEPLANT**
+
+Bei einem unveränderten kritischen Vorfall erinnert das System den Owner bis zur Quittierung oder bestätigten Behebung. Die Zeitpunkte beziehen sich auf den ersten kritischen Alarm.
+
+| Abstand zum Erstalarm | Kanäle als konfigurierbarer Startwert |
+| --- | --- |
+| Sofort | E-Mail und SMS nach [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner) |
+| Nach 5 Minuten | SMS |
+| Nach 15 Minuten | E-Mail und SMS |
+| Nach 30 Minuten | SMS |
+| Danach stündlich | E-Mail, solange der Vorfall offen und unquittiert ist |
+
+Die erste Zeile ist derselbe Alarm wie in [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner). Für eine Nummer kosten vier SMS bei 0,10 USD rechnerisch 0,40 USD. Weitere Empfänger oder eine Entwarnungs-SMS können zusätzliche Credits verbrauchen.
+
+**Quittiert** bedeutet, dass der Owner die Meldung zur Kenntnis genommen hat. Nur die persönlichen Erinnerungen für diesen unveränderten Vorfall enden. Überwachung, Störungsstatus, notwendige Maßnahmen und die Kundenkommunikation laufen weiter. Eine Verschärfung sofort melden. **Behoben** setzt die technische Bestätigung nach [P8.60](#p860--wiederherstellung-und-automatische-entwarnung) voraus. Dann Erinnerungen beenden und automatisch entwarnen, auch nach einer Quittierung. Laufende Erinnerungen nach Wiederanlauf abgleichen. Der Grok-Bot startet keine eigene Erinnerungskette.
+
+---
+
+## P8.121 · Messbeginn und Bericht beim vollständigen Wiederanlauf
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-121-001](../decisions/REGISTER.md#dec-p8-121-001) · **PF-P8-121** · **GEPLANT**
+
+Bei vollständigem Ausfall laufen die internen Wiederherstellungsziele gemeinsam ab dem belegten Ausfallbeginn. Fehlt der Beleg, zählt die technische Ausfallbestätigung.
+
+Die Ziele aus [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf) bleiben bei **2 Stunden** für öffentliche Kundenwebsites, **4 Stunden** für die MAGICKS-Plattform und **8 Stunden** für das vollständige System. Weder addieren noch nach einem Teilerfolg neu starten. Maßgeblich ist je Stufe die geprüfte Wiederverfügbarkeit. Bereitstellung des Ersatzsystems, Wartezeiten und ausstehende Owner-Freigaben zählen mit und werden gesondert ausgewiesen. Eine spätere Quittierung verschiebt den Beginn nicht.
+
+**Beispiel.** Der Ausfall ist ab 08:10 Uhr belegt und wird um 08:25 Uhr bestätigt. Die Zielzeiten sind 10:10, 12:10 und 16:10 Uhr. Ohne früheren Beleg sind es 10:25, 12:25 und 16:25 Uhr.
+
+Bei drohender Überschreitung früh warnen. Nach jedem vollständigen Ausfall Beginn und Beleg, Erkennung, Teilziele, Ist-Zeiten, Wartezeiten, Ursachen, Auswirkungen, Datenstand und Verbesserungen dokumentieren. [P8.29](#p829--datenverlust-und-sicherungsziele) bewertet den Datenverlust getrennt. Es handelt sich um interne Ziele ohne SLA-Zusage. Der spätere Grok-Bot darf beobachten, den Bericht vorbereiten und Empfehlungen geben. Daraus entsteht keine Befugnis zur produktiven Wiederherstellung.
+
+---
+
+## P8.122 · Regelmäßige Wiederherstellungsproben
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-122-001](../decisions/REGISTER.md#dec-p8-122-001) · **PF-P8-122** · **GEPLANT**
+
+Täglich die Integrität der Sicherungen automatisch prüfen, monatlich ausgewählte Projekte wiederherstellen und halbjährlich einen vollständigen Wiederanlauf isoliert simulieren.
+
+Eine vollständige Probe ist auch vor Produktionsbeginn und zusätzlich nach wesentlichen Infrastrukturänderungen vorgesehen. Die Sicherungsintervalle aus [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) und die laufende Prüfung kritischer Dateien aus [P8.29](#p829--datenverlust-und-sicherungsziele) gelten unverändert.
+
+1. Vorübergehend eine getrennte Umgebung bereitstellen. Zugriff auf Notfallanleitung, Zugänge und Schlüssel auch ohne produktiven VPS und Master Admin prüfen. Kein dauerhaft bezahlter zweiter VPS. Kostenpflichtige Ressourcen brauchen vorherige Owner-Freigabe.
+2. Den Wiederanlauf aus der unabhängigen externen Sicherung anhand des vorgesehenen Notfallwegs erproben. Datenbank, Konfiguration, Websites, Medien, Versionen und Zuordnung je Mandant überprüfen. Abgelaufene Zugriffe und gelöschte Inhalte dürfen nicht wieder aufleben.
+3. Ausgehenden Verkehr aus der Testumgebung sperren. Externe Wirkungen simulieren. Kein produktiver DNS-Wechsel, kein Versand, keine Zahlungen oder echten Kundenaktionen. Testdaten und Zugriffe je Mandant isolieren.
+4. Zeiten nach [P8.121](#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf) und Datenstand nach [P8.29](#p829--datenverlust-und-sicherungsziele) auswerten. Ergebnisse, Abweichungen und Folgemaßnahmen im Master Admin festhalten, Mängel nachprüfen und Umgebung samt Testkopien kontrolliert entfernen. Der spätere Grok-Bot kann Berichte analysieren.
+
+Alle Proben sind **GEPLANT**. Eine bestandene Integritätsprüfung allein belegt keinen erfolgreichen Wiederanlauf.
+
+---
+
+## P8.123 · Einfache Eskalation bei unzustellbaren Kontaktanfragen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-123-001](../decisions/REGISTER.md#dec-p8-123-001) · **PF-P8-123** · **GEPLANT**
+
+Bei dauerhaften Zustellfehlern sofort informieren und vor Fristablauf genau eine letzte Warnung senden, falls die Anfrage noch offen ist. Ohne bestätigte Übergabe am Fristende Text und Anhänge löschen.
+
+Die Frist aus [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes) läuft ab Eingang, als Startwert höchstens 72 Stunden. Bei eindeutig vorübergehendem Fehler kontrolliert im verbleibenden Fenster wiederholen. Bei unklarem Ausgang zuerst den Status klären. Keine blinde Wiederholung, parallele Zustellung oder neue Frist. Die verifizierte Ersatzadresse aus [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse) ist nur bei bestätigtem Fehlschlag, ausdrücklicher Freigabe und noch verfügbarer Nachricht zulässig.
+
+Bei dauerhaftem Fehler das Unternehmen sofort über Portal und Vertragskontakt informieren. Der Vertragskontakt erhält dadurch keinen Nachrichteninhalt. Vor Ablauf bei weiterhin offenem Vorgang einmal abschließend warnen. Bei wiederkehrenden Problemen automatisch an den Master Admin eskalieren. Der genaue Vorlauf der letzten Warnung ist noch festzulegen. Keine zusätzliche Warnserie.
+
+- Bei rechtzeitig bestätigter Übergabe an den Maildienst für das Unternehmen den Text sofort löschen. Erst diese Bestätigung startet die geschützte Abruffrist von sieben Tagen für Anhänge gemäß [P8.43](#p843--abruf-und-löschung-der-anhänge). Die Besucherbestätigung aus [P8.39](#p839--eingangsbestätigung-für-besucher) hat darauf keinen Einfluss.
+- Bei Fristende auch bei unklarem Ausgang Text und Anhänge löschen. Nur den erforderlichen technischen Status ohne Inhalt behalten. Späte Rückmeldungen zum Vorgang abgleichen, Fehler gemäß [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse) melden und den Kundenstatus aktualisieren. Kein erneuter Versand, keine neue Abruffrist, keine Wiederherstellung aus Sicherungen oder Rekonstruktion durch KI.
+
+**Grundsatz für alle Phasen.** MAGICKS übernimmt die Komplexität. Vor jeder neuen Funktion prüfen, ob sie notwendig ist, ob bestehende Funktionen sie abdecken, welchen tatsächlichen Nutzen sie bringt und ob es einfacher geht. Schutzregeln und notwendige Freigaben bleiben erhalten.
+
+---
+
+## P8.124 · Geschützter Wechsel des Hauptbenutzers je Website
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-124-001](../decisions/REGISTER.md#dec-p8-124-001) · **PF-P8-124** · **GEPLANT**
+
+Der Wechsel des Hauptbenutzers gilt je Website. Er verlangt eine starke erneute Bestätigung, die Annahme durch den Nachfolger und eine widerrufbare Wartezeit von 24 Stunden.
+
+1. Der aktuelle Hauptbenutzer wählt die Website und den konkreten Nachfolger. Wirkung und Empfänger eindeutig anzeigen. Den Wechsel mit einem bereits eingerichteten starken Verfahren erneut bestätigen und an genau diese Angaben binden. Eine offene Sitzung, ein E-Mail-Code oder eine Nachricht an MIA allein genügt nicht.
+2. Die vorgesehene Person einladen und die Annahme über ihr geprüftes Konto verlangen. Den bisherigen Hauptbenutzer über seine bisherige E-Mail-Adresse informieren. Die Übergabe bleibt während der 24 Stunden ausstehend und kann vor Vollzug abgebrochen werden. Bis dahin erhält die eingeladene Person keine neuen Hauptbenutzerrechte.
+3. Unmittelbar nach Änderungen an E-Mail oder Sicherheitsverfahren keine Übergabe zulassen. Fehlender Faktor, verlorener Zugriff oder verdächtiger Vorgang führen zur gesonderten Prüfung der Identität und der Vertretungsbefugnis für das Unternehmen. Kein automatischer Ersatzweg über ein neues Postfach oder einen frisch eingerichteten Schlüssel.
+4. Vor Vollzug Frist, Annahme, Widerruf, Berechtigung und unveränderte Zielperson erneut prüfen. Genau einen Hauptbenutzer je Website sicherstellen. Bisherige Hauptbenutzerrechte auch in offenen Sitzungen entziehen, beide Seiten informieren und den Verlauf ohne Geheimnisse protokollieren.
+
+Andere Websites, Vertragspartei, Inhalte und Domaininhaberschaft bleiben unverändert. Ein rechtlicher Vertrags- oder Inhaberwechsel ist gesondert zu prüfen. Private MIA-Chats und private Anhänge gehen nicht auf die neue Person über. Gemeinsame Aufträge bleiben nach [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) und [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) erhalten. Für einen vollständigen Zugangsentzug gelten [P8.103](#p8103--benutzer-ersetzen-oder-entfernen) und [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs). Keine Stellvertreterrollen.
+
+**Eigener Workstream [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit).** Er vertieft [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), einschließlich Zwei-Faktor-Authentifizierung, Wiederherstellung, Beginn der Wartezeit und Schutz nach kürzlichen Änderungen. Der Workstream wird separat geplant. [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer) und die einfachen Befugnisse aus [P8.101](#p8101--einfache-benutzerverwaltung-je-website) gelten weiter.
+
+---
+
 ## Zuordnung Register und geplante Prüffälle
 
 Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verknüpft. Die Beispiele beschreiben erwartetes Verhalten; es wurden weder Produkte getestet noch Kundenvorgänge ausgeführt.
@@ -1839,7 +2040,7 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.47 | [DEC-P8-47-001](../decisions/REGISTER.md#dec-p8-47-001) | **PF-P8-47** | **GEPLANT** | [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P8.46](#p846--fehler-bei-einzelnen-anhängen), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Bewusst entfernte Datei sofort löschen. Nach 59 Minuten Inaktivität ist eine weitere Datei noch vorhanden. Nach 60 Minuten ohne Aktivität wird sie bereinigt. Eine zuvor angenommene Anfrage bleibt von diesem Lauf unberührt. Keine reguläre Sicherung der ungesendeten Dateien. |
 | P8.48 | [DEC-P8-48-001](../decisions/REGISTER.md#dec-p8-48-001) | **PF-P8-48** | **GEPLANT** | [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.42](#p842--inklusivumfang-und-grenzen-pro-anfrage), [P8.46](#p846--fehler-bei-einzelnen-anhängen), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) | Viele für sich zulässige Anfragen erzeugen eine Warnung. Bei kritischem Speicherstand pausieren neue Anhänge. Eine Textanfrage kann bei erfolgreicher Speicherung weiter eingehen. Keine automatische Zusatzbelastung und keine vorzeitige Löschung bereits angenommener Dateien. |
 | P8.49 | [DEC-P8-49-001](../decisions/REGISTER.md#dec-p8-49-001) | **PF-P8-49** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.2](#p82--gemeinsamer-webserver-mit-getrennten-kundenprojekten), [P8.24](#p824--überwachung-und-alarmierung), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) | Der gemeinsame VPS samt Master Admin fällt aus. Externe Prüfpunkte erkennen den Ausfall und alarmieren ohne Rückruf an das ausgefallene Backend. Separat eine einzelne fehlerhafte Kundendomain bei intakter Referenz betrachten. |
-| P8.50 | [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001) | **PF-P8-50** | **GEPLANT** | [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.24](#p824--überwachung-und-alarmierung), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) | Während der Ruhezeit fallen VPS und KI aus. Einen gebündelten kritischen Direktalarm über den unabhängigen Weg vorsehen. E-Mail und SMS als Startkanäle prüfen, ohne eine SMS-Stufe vorzugeben. Bei ausbleibender Quittierung erneut melden und nach bestätigter Behebung entwarnen. Telegram bleibt zurückgestellt. |
+| P8.50 | [DEC-P8-50-001](../decisions/REGISTER.md#dec-p8-50-001) | **PF-P8-50** | **GEPLANT** | [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.24](#p824--überwachung-und-alarmierung), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) | Während der Ruhezeit fallen VPS und KI aus. Einen gebündelten kritischen Direktalarm über den unabhängigen Weg vorsehen. Sofort E-Mail und SMS gemäß [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner) prüfen. Bei ausbleibender Quittierung erneut melden und nach bestätigter Behebung entwarnen. Telegram bleibt zurückgestellt. |
 | P8.51 | [DEC-P8-51-001](../decisions/REGISTER.md#dec-p8-51-001) | **PF-P8-51** | **GEPLANT** | [P8.34](#p834--kundeninformation-bei-störungen), [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.54](#p854--flexible-wartungsplanung), [P8.57](#p857--betriebszustände-und-teilstörungen), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen) | Bei Bestätigung um 10:30 Uhr und belegtem Beginn um 10:01 Uhr einmal sofort mailen, erstes Update um 11:01 Uhr. Ohne belegten Beginn Portal um 10:35 Uhr, Mail um 10:45 Uhr, Updates ab 11:30 Uhr und 13:30 Uhr. Bei wiederholten Signalen keine Doppelmail. Bei bestätigter Behebung Folgemeldungen stoppen. |
 | P8.52 | [DEC-P8-52-001](../decisions/REGISTER.md#dec-p8-52-001) | **PF-P8-52** | **GEPLANT** | [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.34](#p834--kundeninformation-bei-störungen), [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.53](#p853--öffentliche-statusseite-und-private-betriebsansichten), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) | Ein Ausfall tritt vor der ersten Mail ein. Die externe Zustellung erreicht ausschließlich betroffene Kunden mit aktueller Adresse. Beim Wiederanlauf trifft dasselbe Signal erneut ein. Versandstände abgleichen, eine bereits versendete Meldung nicht wiederholen und genau einmal entwarnen. |
 | P8.53 | [DEC-P8-53-001](../decisions/REGISTER.md#dec-p8-53-001) | **PF-P8-53** | **GEPLANT** | [P8.24](#p824--überwachung-und-alarmierung), [P8.49](#p849--unabhängige-außenüberwachung), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.54](#p854--flexible-wartungsplanung), [P8.56](#p856--messzeiträume-und-auswertung-der-verfügbarkeit), [P8.57](#p857--betriebszustände-und-teilstörungen), [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer) | Bei ausgefallenem Portal die unabhängige Statusseite prüfen. Öffentliche Angaben erlauben keinen Rückschluss auf einzelne Kunden. Ein angemeldeter Kunde sieht nur eigene freigegebene Projekte. Im Master Admin lässt sich eine Wartungsankündigung verwalten. |
@@ -1902,3 +2103,15 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.110 | [DEC-P8-110-001](../decisions/REGISTER.md#dec-p8-110-001) | **PF-P8-110** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge), [P8.111](#p8111--gespräch-oder-einzelne-anhänge-löschen), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) | Nach Entzug scheitert ein früherer Abruf sofort. Bei Rückkehr an Tag 20 können derselben Person noch vorhandene Daten wieder zugeordnet werden. Ohne Rückkehr nach 30 Tagen private Einzeldatei entfernen, gemeinsame Datei und Website B erhalten. |
 | P8.111 | [DEC-P8-111-001](../decisions/REGISTER.md#dec-p8-111-001) | **PF-P8-111** | **GEPLANT** | [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P8.82](#p882--intelligente-verwendungsverwaltung), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) | Zuerst einen privaten Anhang entfernen. Der Chat bleibt nutzbar. Danach den Verlauf löschen. Eine ausschließlich private Datei liegt im privaten Papierkorb, die veröffentlichte Speisekarte bleibt erreichbar und der laufende Auftrag bleibt erhalten. |
 | P8.112 | [DEC-P8-112-001](../decisions/REGISTER.md#dec-p8-112-001) | **PF-P8-112** | **GEPLANT** | [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge), [P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.111](#p8111--gespräch-oder-einzelne-anhänge-löschen) | Chat mit privater PDF nach Auftragserteilung löschen. MIA arbeitet mit den freigegebenen Angaben weiter. Bei Personalwechsel geht eine fehlende Preisangabe als gezielte Rückfrage an den Hauptbenutzer. Die private PDF und der Chat bleiben unzugänglich. Temporäre Arbeitsdateien nach Abschluss bereinigen. |
+| P8.113 | [DEC-P8-113-001](../decisions/REGISTER.md#dec-p8-113-001) | **PF-P8-113** | **GEPLANT** | [P8.1](#p81--eigener-hostinger-vps-und-bedarfsabhängiger-ausbau), [P8.65](#p865--speicherdauer-der-monitoring-daten), [P8.70](#p870--dynamisches-ressourcenmanagement), [P8.71](#p871--schutz-vor-überlastung-durch-einzelne-kundenwebsites), [P8.75](#p875--austauschbare-speicheranbindung), [P8.76](#p876--auslieferung-von-bildern-und-medien), [P7A.11.4](P7A-Evaluierung.md#p7a114--technisch-und-wirtschaftlich-begründeter-ausbau) | Bei stabiler Websitezahl erzeugen Builds eine Warteschlange und bremsen Live-Seiten. Verlauf zeigen, Optimierung und separaten Entwicklungs-VPS vergleichen. Bei einer Einzelspitze keine Buchung auslösen. |
+| P8.114 | [DEC-P8-114-001](../decisions/REGISTER.md#dec-p8-114-001) | **PF-P8-114** | **GEPLANT** | [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent), [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen), [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau), [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [Planungsworkstream für den Betriebsassistenten](../MASTERPLAN.md#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Bei saisonaler Last Kosten je Website und Unsicherheit zeigen. Ohne belastbare Historie keine Wachstumszahl erfinden. Bei abgeschalteter KI müssen Alarmierung und Überwachung weiterlaufen. |
+| P8.115 | [DEC-P8-115-001](../decisions/REGISTER.md#dec-p8-115-001) | **PF-P8-115** | **GEPLANT** | [P8.15](#p815--kundenwahl-bei-kündigung-der-website), [P8.16](#p816--endgültige-domain-startpreise-und-zahlungsrhythmus), [P8.17](#p817--bezahlte-restlaufzeit-und-kündigung), [P8.18](#p818--reguläre-verlängerung-oder-drohender-domainverlust), [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P5.20](P5-Aenderungen.md#p520--kündigung-und-vertragsende) | Ablauf 10. Juli, Website-Ende 31. Juli. Nur Jahresverlängerung möglich. Kosten intern erfassen, Automatik ausgeschaltet lassen. Mit laufendem Transfer den Konflikt vor jeder Änderung klären. |
+| P8.116 | [DEC-P8-116-001](../decisions/REGISTER.md#dec-p8-116-001) | **PF-P8-116** | **GEPLANT** | [P8.13](#p813--bestehende-domain-ohne-transfer-verbinden), [P8.14](#p814--freiwilliger-vollständiger-domaintransfer), [P8.22](#p822--dns-verwaltung-im-kundenportal), [P8.23](#p823--automatisches-https-und-zertifikatsverwaltung), [P8.66](#p866--kontrollierte-selbstheilung), [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer) | Bei falschem Webziel nur die eigenen unveränderten Einträge zurücksetzen. Eine parallel geänderte Mailkonfiguration erhalten. Bei fremder Änderung desselben Eintrags stoppen und alarmieren. |
+| P8.117 | [DEC-P8-117-001](../decisions/REGISTER.md#dec-p8-117-001) | **PF-P8-117** | **GEPLANT** | [P8.18](#p818--reguläre-verlängerung-oder-drohender-domainverlust), [P8.22](#p822--dns-verwaltung-im-kundenportal), [P8.23](#p823--automatisches-https-und-zertifikatsverwaltung), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung), [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Ein weiterer Benutzer beantragt eine Weiterleitung. Direkte Änderung und Codeabruf sperren, Anfrage weitergeben. Kritische Änderung nur mit aktueller starker Bestätigung des Hauptbenutzers. |
+| P8.118 | [DEC-P8-118-001](../decisions/REGISTER.md#dec-p8-118-001) | **PF-P8-118** | **GEPLANT** | [P8.19](#p819--fehlgeschlagene-verlängerung-als-geschäftskritischer-vorfall), [P8.31](#p831--längerer-ausfall-und-verbleibendes-risiko), [P8.49](#p849--unabhängige-außenüberwachung), [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.60](#p860--wiederherstellung-und-automatische-entwarnung), [P8.66](#p866--kontrollierte-selbstheilung), [P8.119](#p8119--externe-alarmierung-und-sms-guthaben), [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) | Eine einzelne Website erholt sich vor Minute fünf. Nur die erste Ausfallmail und die passende Entwarnung vorsehen. Bei VPS-Ausfall nachts einen gemeinsamen kritischen Direktalarm für alle betroffenen Websites auslösen. |
+| P8.119 | [DEC-P8-119-001](../decisions/REGISTER.md#dec-p8-119-001) | **PF-P8-119** | **GEPLANT** | [P8.49](#p849--unabhängige-außenüberwachung), [P8.58](#p858--leichtgewichtige-überwachung-und-ereignisbasierte-prüfungen), [P8.69](#p869--überwachung-der-überwachung), [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner), [P8.120](#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) | Beim Übergang von 21 auf 20 Credits warnen. Bei null Credits fehlende SMS erkennen. Login-Erinnerung an Tag 60, Frist 90 Tage und einen lokal erkannten Ausfall bei externer Verfügbarkeit prüfen. |
+| P8.120 | [DEC-P8-120-001](../decisions/REGISTER.md#dec-p8-120-001) | **PF-P8-120** | **GEPLANT** | [P8.50](#p850--persönliche-alarmierung-des-owners), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.52](#p852--kundenversand-bei-vollständigem-serverausfall), [P8.60](#p860--wiederherstellung-und-automatische-entwarnung), [P8.118](#p8118--alarmstufen-und-kanäle-für-den-owner), [P8.119](#p8119--externe-alarmierung-und-sms-guthaben) | Ohne Quittierung vier SMS bis Minute 30 zählen. Bei Quittierung in Minute 7 bleiben es zwei. Der Zustand bleibt gestört, Kundenfristen laufen weiter. Eine bestätigte Erholung entwarnt. |
+| P8.121 | [DEC-P8-121-001](../decisions/REGISTER.md#dec-p8-121-001) | **PF-P8-121** | **GEPLANT** | [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.30](#p830--ausfall-des-externen-sicherungsziels), [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen), [P8.114](#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P8.122](#p8122--regelmäßige-wiederherstellungsproben) | Ausfall 08:10, Bestätigung 08:25, spätere Owner-Reaktion. 10:10, 12:10 und 16:10 als Ziele prüfen. Ohne früheren Beleg jeweils 15 Minuten später messen. Wartezeiten separat ausweisen. |
+| P8.122 | [DEC-P8-122-001](../decisions/REGISTER.md#dec-p8-122-001) | **PF-P8-122** | **GEPLANT** | [P8.25](#p825--umfang-der-sicherungen-und-wiederherstellung), [P8.26](#p826--getrennter-backup-speicher-und-restic), [P8.27](#p827--änderbare-sicherungs--und-aufbewahrungsintervalle), [P8.28](#p828--automatisierter-wiederanlauf-auf-abruf), [P8.29](#p829--datenverlust-und-sicherungsziele), [P8.121](#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf) | Ohne produktiven Master Admin ein Projekt und danach den vollständigen Stand isoliert prüfen. Eine falsche Medienzuordnung erkennen, externe Wirkungen verhindern, Abweichung berichten und Testkopien entfernen. |
+| P8.123 | [DEC-P8-123-001](../decisions/REGISTER.md#dec-p8-123-001) | **PF-P8-123** | **GEPLANT** | [P8.35](#p835--kontaktanfragen-bei-zustellstörungen), [P8.36](#p836--verifizierte-empfänger-und-ersatzadresse), [P8.37](#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.39](#p839--eingangsbestätigung-für-besucher), [P8.43](#p843--abruf-und-löschung-der-anhänge), [P8.47](#p847--bereinigung-nicht-abgesendeter-uploads), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Nach Fehler und einer Schlusswarnung ist der Ausgang bei Stunde 72 unklar. Text und Dateien löschen. Bei Rückmeldung in Stunde 73 nur den technischen Status berichtigen. Bei Bestätigung in Stunde 64 dagegen sieben Tage Abruf ab Übergabe. |
+| P8.124 | [DEC-P8-124-001](../decisions/REGISTER.md#dec-p8-124-001) | **PF-P8-124** | **GEPLANT** | [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern), [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) | Mit gestohlener Sitzung und neuer E-Mail-Adresse Wechsel blockieren. Widerruf während der 24 Stunden verhindert den Vollzug. Bei gültigem Abschluss alte Rechte auch in offenen Sitzungen entziehen. Andere Website und private Gespräche unverändert lassen. |

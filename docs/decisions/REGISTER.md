@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.112 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.112** beschlossen (Konzept, **2027-01-01**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.124 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -3266,7 +3266,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Anbieterstatus abgleichen und Fristkonflikte eskalieren. Kein rückwirkender Preiswechsel. Erst für eine neu bestätigte Folgeperiode gilt der passende Tarif. Prüffall **PF-P8-17** ist **GEPLANT**. |
 | **Relevante Alternativen** | Der Kunde kann früher transferieren oder eine eigenständige Verwaltung wählen. |
 | **Abgrenzungen** | Eigenständige Domain- und Mailverträge sind nicht von der Website-Kündigung erfasst. |
-| **Offene Details** | Abweichende Anbieterfristen und die Versorgung bis zum Ende zugesagter Leistungen sind operativ zu klären. |
+| **Offene Details** | Für die in [P8.115](../concept/P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende) beschlossene Überbrückung Anbieterfristen und Sonderfälle klären. MAGICKS trägt die notwendige Verlängerung der Inklusivdomain. |
 | **Quelle** | [P8.17](../concept/P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3356,7 +3356,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Auswirkungen vorab anzeigen, kritische Änderungen nach P0B.4 erneut bestätigen, Ergebnisse prüfen und vorherige Einstellungen nachvollziehbar wiederherstellen können. Prüffall **PF-P8-22** ist **GEPLANT**. |
 | **Relevante Alternativen** | Einfache Verbindungen, Weiterleitungen, Subdomains und Verifizierungen sind ohne Expertenmodus möglich. |
 | **Abgrenzungen** | Die externe Zuständigkeit nach P8.13 bleibt bestehen. MIA vergibt keine Rechte und erhält keine Geheimnisse. |
-| **Offene Details** | P10 konkretisiert die Ansichten. Providerunterstützung und Rückkehr zur vorherigen Konfiguration sind zu prüfen. |
+| **Offene Details** | P10 konkretisiert beide Ansichten. Providerunterstützung, sichere Rückkehr nach [P8.116](../concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und Durchsetzung der Befugnisse aus [P8.117](../concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) prüfen. |
 | **Quelle** | [P8.22](../concept/P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3464,7 +3464,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Ersatz-VPS freigeben, Infrastruktur wieder aufbauen und externen Stand prüfen. Externe Aufträge vor Wiederaufnahme abgleichen. Nach DNS-, HTTPS-, Funktions- und Integritätsprüfung stufenweise wieder in Betrieb gehen. Prüffall **PF-P8-28** ist **GEPLANT**. |
 | **Relevante Alternativen** | Spätere Redundanz bleibt nach Bedarf und Owner-Freigabe möglich. |
 | **Abgrenzungen** | Die drei Zeiten werden nicht addiert. Nachweise stehen aus. Die Zielwerte sind keine vertraglichen Zusagen. |
-| **Offene Details** | Messbeginn, Erkennungszeit, Abhängigkeiten, Bereitstellung und praktische Wiederanlaufproben bleiben offen. Zum Datenverlust siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele), zur isolierten Speicherstörung [P8.30](../concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels) bis [P8.33](../concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb). |
+| **Offene Details** | Messbeginn gemäß [P8.121](../concept/P8-Hosting-und-Domains.md#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf). Erkennung, Abhängigkeiten, Bereitstellung und praktische Zielerreichung gemäß [P8.122](../concept/P8-Hosting-und-Domains.md#p8122--regelmäßige-wiederherstellungsproben) prüfen. Zum Datenverlust siehe [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele), zur isolierten Speicherstörung [P8.30](../concept/P8-Hosting-und-Domains.md#p830--ausfall-des-externen-sicherungsziels) bis [P8.33](../concept/P8-Hosting-und-Domains.md#p833--rückkehr-in-den-normalbetrieb). |
 | **Quelle** | [P8.28](../concept/P8-Hosting-und-Domains.md#p828--automatisierter-wiederanlauf-auf-abruf) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3626,7 +3626,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Ein neuer Versuch verlängert die Frist nicht. Dauerhafte Fehler sofort melden und bei weiter offenem Vorgang vor Ablauf erneut warnen. Nach endgültigem Fehlschlag spätestens bei Fristende löschen. Prüffall **PF-P8-37** ist **GEPLANT**. |
 | **Relevante Alternativen** | Verwerfen nach dem ersten Fehler oder unbefristete Aufbewahrung. |
 | **Abgrenzungen** | Der technische Verlauf enthält keinen Nachrichtentext. Die Besucherbestätigung ist keine Übergabe an das Unternehmen. Für Dateien gilt zusätzlich P8.43. |
-| **Offene Details** | Umgang mit unklarem Status, verspäteten Rückmeldungen, Löschung aus Sicherungen und Nachweisen in P9 und P12 klären. |
+| **Offene Details** | Gemäß [P8.123](../concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) auch bei unklarem Ausgang Text und Anhänge spätestens bei Fristende löschen. Statusabgleich, Löschung aus Sicherungen und Nachweise in P9 und P12 klären. |
 | **Quelle** | [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3734,7 +3734,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Das Ablaufdatum mit Uhrzeit in der Mail anzeigen. Vorzeitige Löschung durch den berechtigten Kunden erlauben. Bei Ablauf automatisch löschen und nach jeder Löschung den Zugriff unterbinden. Prüffall **PF-P8-43** ist **GEPLANT**. |
 | **Relevante Alternativen** | Frist ab Upload oder erst ab dem ersten Download. |
 | **Abgrenzungen** | Der Nachrichtentext wird nach bestätigter Übergabe sofort gelöscht. Die Wartezeit kann zur Abruffrist hinzukommen. Es entsteht kein Archiv. |
-| **Offene Details** | Nachweis des Ablaufzeitpunkts bei verzögerter Übergabe, unklare Rückmeldungen, Löschkonzept, Sicherungen und technische Umsetzung des Zugangs nach [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) in P9 und P12 klären. |
+| **Offene Details** | Ablaufzeitpunkt bei verzögerter Übergabe, technische Umsetzung von [P8.123](../concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen), Löschkonzept, Sicherungen und Zugang nach [P8.44](../concept/P8-Hosting-und-Domains.md#p844--zugriff-auf-formularanhänge) in P9 und P12 prüfen. |
 | **Quelle** | [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3842,7 +3842,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Die zentralen Ziele nach P8.58 von außen beobachten. Ergebnisse über die Anbieterschnittstelle in den Master Admin übernehmen und die unabhängigen Meldewege prüfen. Prüffall **PF-P8-49** ist **GEPLANT**. |
 | **Relevante Alternativen** | Rein lokale Überwachung oder dauerhaft bezahlter zweiter Monitoringserver. |
 | **Abgrenzungen** | Ergänzt DEC-P8-24-001 hinsichtlich Zeitpunkt und Umfang. Keine Anbieterbindung, keine automatische Kostenfreigabe. Die Referenzwebsite ersetzt keine Einzelprüfung. |
-| **Offene Details** | Tarifgrenzen, Intervalle, Schnittstelle, Meldewege, Ausfallfolgen und Wirksamkeit vor Produktionsbeginn prüfen. |
+| **Offene Details** | Tarifgrenzen, Intervalle, Schnittstelle und Ausfallfolgen gemäß [P8.119](../concept/P8-Hosting-und-Domains.md#p8119--externe-alarmierung-und-sms-guthaben) sowie die Alarmfolge von [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](../concept/P8-Hosting-und-Domains.md#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) vor Produktion nachweisen. |
 | **Quelle** | [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -3860,7 +3860,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Regeln extern hinterlegen, im Master Admin soweit unterstützt verwalten, Ursachen bündeln, bei ausbleibender Bestätigung kritische Alarme wiederholen und nach Behebung entwarnen. Prüffall **PF-P8-50** ist **GEPLANT**. |
 | **Relevante Alternativen** | Nur E-Mail oder gleichzeitige Meldung jedes Ereignisses auf allen Kanälen. |
 | **Abgrenzungen** | [DEC-P8-67-001](#dec-p8-67-001) ersetzt die bisherige Startwahl in diesem Eintrag. Telegram ist zurückgestellt, Anrufe sind zum Start nicht vorgesehen. Kritische Alarme bleiben auch in Ruhezeiten aktiv. Der Kundenversand bleibt eigenständig. |
-| **Offene Details** | SMS-Zuordnung nach Dringlichkeit, Anbieter, Kosten, Quittierung und genaue Erinnerungsintervalle klären. Unabhängiges Postfach, Schnittstellenumfang und Synchronisation vor Einsatz prüfen. |
+| **Offene Details** | Die konfigurierbaren Startwerte stehen in [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](../concept/P8-Hosting-und-Domains.md#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme). Unabhängiges Postfach, SMS-Zustellung, Kosten, Quittierung und Synchronisation gemäß [P8.119](../concept/P8-Hosting-und-Domains.md#p8119--externe-alarmierung-und-sms-guthaben) nachweisen. |
 | **Quelle** | [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -4148,7 +4148,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Dienstneustart, sichere Wiederholung einer ungefährlichen Aufgabe oder Rückkehr gemäß P8.3. Vollständig protokollieren, sofort prüfen und bei Fehlschlag unmittelbar eskalieren. Prüffall **PF-P8-66** ist **GEPLANT**. |
 | **Relevante Alternativen** | Ausschließlich manuelles Eingreifen oder mehrere automatische Reparaturen hintereinander. |
 | **Abgrenzungen** | Keine KI-Codeänderung, kein VPS-Neustart, keine Datenbankwiederherstellung, DNS-Änderung oder Infrastrukturbuchung. Kein weiterer automatischer Versuch durch den Assistenten. |
-| **Offene Details** | Freigabeliste und Zuordnung zum selben Vorfall präzisieren. Sichere Wiederholbarkeit und Schutz vor paralleler Auslösung nachweisen. |
+| **Offene Details** | Freigabeliste und Zuordnung zum selben Vorfall präzisieren. Sichere Wiederholbarkeit und Schutz vor paralleler Auslösung nachweisen. Die Rückkehr aus [P8.116](../concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) bleibt Teil des autorisierten Wechsels. |
 | **Quelle** | [P8.66](../concept/P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -4166,7 +4166,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | Unabhängigen Notfallweg erhalten. Kontrollierte Schnittstellen, zentrale Rechte, vollständiges Protokoll und das interne AI Gateway mit OpenRouter einplanen. Je Aktion Beraten, Unterstützen oder Autonom innerhalb A0–A4 vorsehen. Prüffall **PF-P8-67** ist **GEPLANT**. |
 | **Relevante Alternativen** | Frühere Kanalwahl mit Telegram oder ausschließlich über einen Chatbot zugestellte Alarme. |
 | **Abgrenzungen** | Ersetzt die Kanalwahl von [DEC-P8-50-001](#dec-p8-50-001). Kundenfristen, A4-Freigabepflicht und Reparaturgrenze bleiben bestehen. Keine zusätzliche produktive KI-Rolle zum Start. |
-| **Offene Details** | SMS-Anbieter, Kosten, Stufenzuordnung, Eskalationsintervalle und unabhängige Zustellung prüfen. Später Aktionskatalog, Freigaben, Datenzugriffe und Bedienung festlegen. |
+| **Offene Details** | Startwerte gemäß [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](../concept/P8-Hosting-und-Domains.md#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme). Anbieter, Kosten und unabhängige Zustellung nach [P8.119](../concept/P8-Hosting-und-Domains.md#p8119--externe-alarmierung-und-sms-guthaben) prüfen. Künftigen Grok-Bot gemäß [P8.114](../concept/P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit) im eigenen Workstream konkretisieren. |
 | **Quelle** | [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -4778,7 +4778,7 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Konsequenz** | P0B.6 angleichen. MIA vermittelt kostenpflichtige Wünsche. Das Backend erzwingt die festen Grenzen. Den Grundsatz zur Entlastung der Kunden auf alle Funktionen anwenden. Prüffall **PF-P8-101** ist **GEPLANT**. |
 | **Relevante Alternativen** | Die frühere Rollenwahl ist ERSETZT. Delegierte Kaufrechte und Mitarbeiterbudgets wurden verworfen. |
 | **Abgrenzungen** | Die internen KI-Rollen, der Master Admin, Mandantenschutz, Sicherheitsprüfungen, Benutzerzahlen und Preise bleiben bestehen. |
-| **Offene Details** | P9 und P10 prüfen Zugriff, Entzug und Hauptbenutzerwechsel. Eine Vertretungsregel ist hier nicht beschlossen. |
+| **Offene Details** | P9 und P10 prüfen Zugriff, Entzug, Domainbefugnisse gemäß [P8.117](../concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) und Wechsel nach [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website). Keine Vertretungsrolle beschlossen. |
 | **Quelle** | [P8.101](../concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
@@ -4978,6 +4978,222 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Der Auftrag erhält nur die für seinen Zweck freigegebenen Daten. Er ersetzt weder die Kostenbestätigung noch notwendige Veröffentlichungsfreigaben. |
 | **Offene Details** | P9 prüft gleichzeitige Auftragserteilung und Löschung. P12 klärt Aufbewahrung und Bereinigung der Arbeitsdateien. |
 | **Quelle** | [P8.112](../concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-113-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-113-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Im Master Admin unter „Systemstatus & Monitoring“ sind aktuelle Werte, Verlauf und verbleibende Reserven einsehbar. Jede Erweiterung erfordert die ausdrückliche Freigabe des Owners. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.113) |
+| **Geltungsbereich** | Systemstatus und bedarfsgerechter Ausbau |
+| **Grund** | Engpässe müssen vor einer Investition sichtbar und messbar sein. |
+| **Konsequenz** | Die Ansicht führt Ist-Werte, Trends und Kosten mit konkreten Handlungsoptionen zusammen. Prüffall **PF-P8-113** ist **GEPLANT**. |
+| **Relevante Alternativen** | Pauschale Aufrüstung ab einer Websitezahl oder auf Vorrat. |
+| **Abgrenzungen** | P8.70 und P8.71 regeln die Laststeuerung. P8.75 und P8.76 gelten ab Produktion. |
+| **Offene Details** | P9, P10 und P13 prüfen Messquellen, Darstellung, Isolation und Kosten. |
+| **Quelle** | [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-114-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-114-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der spätere interne KI-Geschäftsführer „Grok-Bot“ soll Betriebszustand und Wirtschaftlichkeit laufend im Blick behalten. Die regelbasierte Überwachung arbeitet eigenständig weiter. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.114) |
+| **Geltungsbereich** | Grok-Bot für Betrieb und Wirtschaftlichkeit |
+| **Grund** | Der Owner braucht frühzeitig verständliche Empfehlungen auf Basis der tatsächlichen Lage. |
+| **Konsequenz** | Betriebsdaten und zugehörige Kosten kontrolliert bereitstellen. Die Auswertung kann später ergänzt werden. Prüffall **PF-P8-114** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ständige KI-Abfragen für jede Messung oder Übernahme der Aufgabe durch MIA. |
+| **Abgrenzungen** | Kein Startzwang, Anbieterentscheid oder zusätzliches Recht. A4 und Budgetgrenzen bleiben erhalten. |
+| **Offene Details** | Eigener Workstream für Zugriff, Auswertungstakt, Datenqualität und Kosten. P13 bewertet die Kalkulation. |
+| **Quelle** | [P8.114](../concept/P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-115-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-115-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Läuft die enthaltene Standarddomain vor dem bezahlten Ende der gekündigten Website ab, übernimmt MAGICKS die zur Vertragserfüllung notwendige Verlängerung vollständig. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.115) |
+| **Geltungsbereich** | Inklusivdomain bis zum bezahlten Website-Ende |
+| **Grund** | Die Website muss bis zum bezahlten Ende erreichbar bleiben. |
+| **Konsequenz** | Den unvermeidbaren Anbieteraufwand intern erfassen. Keine neue Kundenrechnung oder dauerhafte Reaktivierung. Prüffall **PF-P8-115** ist **GEPLANT**. |
+| **Relevante Alternativen** | Vorzeitige Abschaltung oder Weiterberechnung des Anbieterjahrs. |
+| **Abgrenzungen** | Nur die enthaltene verwaltete Standarddomain. Kundenrechte und andere Verträge bleiben erhalten. |
+| **Offene Details** | Anbieterfristen und Sonderfälle in P11 bis P12B, tatsächliche Marge in P13 prüfen. |
+| **Quelle** | [P8.115](../concept/P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-116-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-116-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur im Rahmen einer vorab autorisierten Domainumstellung darf MAGICKS eigene DNS-Änderungen kontrolliert auf den gesicherten funktionierenden Stand zurücksetzen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.116) |
+| **Geltungsbereich** | Sichere Rückkehr bei einer DNS-Umstellung |
+| **Grund** | Ein fehlgeschlagener Wechsel darf keine funktionierenden Fremddienste oder zwischenzeitlichen Änderungen zerstören. |
+| **Konsequenz** | Vorherige und eigene Werte vergleichen, Erfolg erneut prüfen und Unsicherheit melden. Prüffall **PF-P8-116** ist **GEPLANT**. |
+| **Relevante Alternativen** | Gesamte DNS-Zone blind zurückspielen oder unbegrenzt automatisch reparieren. |
+| **Abgrenzungen** | Nur der freigegebene Umstellungsauftrag. P8.66 erlaubt keine allgemeinen DNS-Reparaturen. |
+| **Offene Details** | Zugriff je Anbieter, Verteilungsdauer, sichere Rückkehr und manuelle Anleitung nachweisen. |
+| **Quelle** | [P8.116](../concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-117-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-117-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur der Hauptbenutzer der jeweiligen Website darf kundenveranlasste Domainänderungen beauftragen und freigeben. Kritische Vorgänge erfordern eine erneute starke Identitätsbestätigung. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.117) |
+| **Geltungsbereich** | Domainänderungen durch den Hauptbenutzer |
+| **Grund** | Eine unberechtigte Änderung könnte Website und Mail gleichzeitig übernehmen oder abschalten. |
+| **Konsequenz** | MIA vermittelt Anfragen. Das Backend erzwingt die jeweilige Freigabe auch bei direktem Zugriff. Prüffall **PF-P8-117** ist **GEPLANT**. |
+| **Relevante Alternativen** | Freier Zugriff für Mitarbeiter oder kundenseitig definierte DNS-Rollen. |
+| **Abgrenzungen** | Freigegebene Routinevorgänge nach P8.18 und P8.23 bleiben möglich. Inhaberschaft bleibt getrennt. |
+| **Offene Details** | Sicheren Geheimnisweg, Nachweis und erneute Identitätsprüfung mit P9, P10 und dem Sicherheitsworkstream ausarbeiten. |
+| **Quelle** | [P8.117](../concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-118-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-118-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Persönliche Meldungen an den Owner folgen vier konfigurierbaren Dringlichkeitsstufen. Kritische Alarme gehen rund um die Uhr sofort per E-Mail und SMS über einen unabhängigen Weg heraus. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.118) |
+| **Geltungsbereich** | Alarmstufen und Kanäle für den Owner |
+| **Grund** | Bei einem Totalausfall muss der Owner unabhängig vom betroffenen System handeln können. |
+| **Konsequenz** | Startkanäle und Stufen stehen fest. Sammelursachen zusammenfassen, bei Verschärfung sofort handeln. Prüffall **PF-P8-118** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jede Warnung per SMS oder ausschließlich über den Master Admin melden. |
+| **Abgrenzungen** | Ergänzt DEC-P8-50-001 und DEC-P8-67-001. Kundenmeldungen folgen P8.51 und P8.52. |
+| **Offene Details** | P8.119 und P8.120 erfordern einen Zustellungs- und Ausfallnachweis vor Produktion. |
+| **Quelle** | [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-119-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-119-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | HetrixTools Free ist der bevorzugte Prüfkandidat für externe Überwachung und SMS. Für den Einstieg sind 100 zusätzliche SMS-Credits für 10 USD als Planwert vorgesehen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.119) |
+| **Geltungsbereich** | Externe Alarmierung und SMS-Guthaben |
+| **Grund** | Die Außenüberwachung soll auch bei einem VPS-Ausfall bezahlbar und erreichbar bleiben. |
+| **Konsequenz** | Guthaben und Anmeldepflicht überwachen. Die tatsächliche unabhängige Alarmkette vor Einführung belegen. Prüffall **PF-P8-119** ist **GEPLANT**. |
+| **Relevante Alternativen** | UptimeRobot oder ein ergänzender SMS-Dienst bei nachgewiesenen Lücken. |
+| **Abgrenzungen** | Alle Preise sind Planwerte. Weder Einkauf noch verbindliche Anbieterauswahl. |
+| **Offene Details** | Empfang in Deutschland, Kosten, Lebenszeichen, Tarifbedingungen und Stufen einschließlich Rückmeldung nachweisen. |
+| **Quelle** | [P8.119](../concept/P8-Hosting-und-Domains.md#p8119--externe-alarmierung-und-sms-guthaben) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-120-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-120-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei einem unveränderten kritischen Vorfall erinnert das System den Owner bis zur Quittierung oder bestätigten Behebung. Die Zeitpunkte beziehen sich auf den ersten kritischen Alarm. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.120) |
+| **Geltungsbereich** | Erinnerungen bis zur Bestätigung kritischer Alarme |
+| **Grund** | Ein unbeachteter kritischer Alarm darf nicht untergehen. Unbegrenzte SMS würden unnötige Kosten verursachen. |
+| **Konsequenz** | Ein Vorfall hat einen Verlauf mit Erstalarm, Erinnerungen, Quittierung und bestätigter Behebung. Prüffall **PF-P8-120** ist **GEPLANT**. |
+| **Relevante Alternativen** | Beliebig viele SMS oder Erledigung durch bloße Empfangsbestätigung. |
+| **Abgrenzungen** | Nur persönliche kritische Alarme. P8.51, P8.52 und die technische Prüfung bleiben unabhängig. |
+| **Offene Details** | Externe Abbildung der Abstände und Kanäle samt Quittierung und Wiederanlauf prüfen. |
+| **Quelle** | [P8.120](../concept/P8-Hosting-und-Domains.md#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-121-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-121-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei vollständigem Ausfall laufen die internen Wiederherstellungsziele gemeinsam ab dem belegten Ausfallbeginn. Fehlt der Beleg, zählt die technische Ausfallbestätigung. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.121) |
+| **Geltungsbereich** | Messbeginn und Bericht beim vollständigen Wiederanlauf |
+| **Grund** | Ein später Alarm oder eine lange Serverbereitstellung darf die gemessene Ausfallzeit nicht verkürzen. |
+| **Konsequenz** | Für jede Stufe Ziel und Ist ab demselben Zeitpunkt berichten, drohende Überschreitung melden. Prüffall **PF-P8-121** ist **GEPLANT**. |
+| **Relevante Alternativen** | Messung erst ab Owner-Reaktion oder drei nacheinander beginnende Fristen. |
+| **Abgrenzungen** | Interne Zeitziele ohne Garantie. Datenverlust und isolierte Speicherstörungen bleiben getrennt. |
+| **Offene Details** | Belegqualität, Erkennung bei VPS-Ausfall und reale Zeiten durch P8.122 nachweisen. |
+| **Quelle** | [P8.121](../concept/P8-Hosting-und-Domains.md#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-122-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-122-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Täglich die Integrität der Sicherungen automatisch prüfen, monatlich ausgewählte Projekte wiederherstellen und halbjährlich einen vollständigen Wiederanlauf isoliert simulieren. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.122) |
+| **Geltungsbereich** | Regelmäßige Wiederherstellungsproben |
+| **Grund** | Eine lesbare Sicherung beweist weder korrekte Zuordnung noch rechtzeitige Wiederverfügbarkeit. |
+| **Konsequenz** | Wiederherstellbarkeit, Zeiten, Rechte und Bereinigung in getrennten Proben belegen. Prüffall **PF-P8-122** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur Dateiprüfungen oder ein dauerhaft betriebener Ersatzserver. |
+| **Abgrenzungen** | Keine Produktivumschaltung oder Testfreigabe. Kostenpflichtige Ressourcen nur nach gesonderter Zustimmung. |
+| **Offene Details** | P9 und P14 klären Isolation, Schlüsselzugriff, Messverfahren, Belege und Bereinigung. |
+| **Quelle** | [P8.122](../concept/P8-Hosting-und-Domains.md#p8122--regelmäßige-wiederherstellungsproben) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-123-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-123-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei dauerhaften Zustellfehlern sofort informieren und vor Fristablauf genau eine letzte Warnung senden, falls die Anfrage noch offen ist. Ohne bestätigte Übergabe am Fristende Text und Anhänge löschen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.123) |
+| **Geltungsbereich** | Einfache Eskalation bei unzustellbaren Kontaktanfragen |
+| **Grund** | Das Unternehmen muss rechtzeitig reagieren können, ohne unnötige Meldungen oder länger gespeicherte Inhalte. |
+| **Konsequenz** | Nur innerhalb der Frist wiederholen, einmal abschließend warnen, wiederkehrende Fehler zentral eskalieren. Die vier Einfachheitsfragen gelten phasenübergreifend. Prüffall **PF-P8-123** ist **GEPLANT**. |
+| **Relevante Alternativen** | Mehrere feste Vorwarnungen oder unbegrenzte Aufbewahrung bei unklarem Status. |
+| **Abgrenzungen** | P8.35 bis P8.37, P8.39 und P8.43 bleiben maßgeblich. Technische Statusklärung verlängert keine Frist. |
+| **Offene Details** | P9 und P12 prüfen Warnvorlauf, Statusnachweise, verspätete Rückmeldungen, Löschung und Sicherungen. |
+| **Quelle** | [P8.123](../concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-124-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-124-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Wechsel des Hauptbenutzers gilt je Website. Er verlangt eine starke erneute Bestätigung, die Annahme durch den Nachfolger und eine widerrufbare Wartezeit von 24 Stunden. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.124) |
+| **Geltungsbereich** | Geschützter Wechsel des Hauptbenutzers je Website |
+| **Grund** | Eine kompromittierte Sitzung darf keine vollständige Übergabe an einen Angreifer ermöglichen. |
+| **Konsequenz** | Starken Nachweis, gezielte Annahme, Warnung an die bisherige Adresse, Widerruf und wirksamen Rechteentzug absichern. Eigenen Sicherheitsworkstream führen. Prüffall **PF-P8-124** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortwechsel per Sitzung oder E-Mail allein, allgemeines Rollen- und Stellvertretersystem. |
+| **Abgrenzungen** | Präzisiert P0B.4 und P8.101. Keine Übertragung von Vertrag, Domaininhaberschaft oder privatem Chat. |
+| **Offene Details** | Sicherheitsworkstream für Faktoren, Fristbeginn, Sperre nach Änderungen, Vertretungsnachweis und sichere Wiederherstellung. P9 und P10 prüfen Vollzug. |
+| **Quelle** | [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 

@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.112** dokumentiert · **2027-01-01** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **2027-01-01** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -465,7 +465,7 @@ Register: [DEC-P7A-11-001](../decisions/REGISTER.md#dec-p7a-11-001) … **DEC-P7
 
 ## Domains, Veröffentlichung, Betrieb (P8 — Planung)
 
-**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-112-001
+**Quelle:** [P8-Hosting-und-Domains.md](../concept/P8-Hosting-und-Domains.md) · Register DEC-P8-1-001 … DEC-P8-124-001
 
 ### Domain prüfen, ohne sie zu bestellen
 
@@ -520,7 +520,7 @@ Nach einer Störung des externen Speichers prüft MAGICKS Erreichbarkeit, Nachsi
 
 1. Anhand der Vorgangsnummer Website, Status und bisherige Versuche prüfen. Die Inhalte bleiben standardmäßig ausgeblendet. Bei unklarem Versandstatus zuerst den Ausgang klären.
 2. Bei vorübergehenden Fehlern innerhalb der Frist kontrolliert wiederholen. Bei bestätigtem Fehlschlag ist eine automatische Weiterleitung an eine verifizierte, ausdrücklich freigegebene Ersatzadresse möglich, solange der Inhalt noch vorhanden ist. Die Vertragskontaktadresse dient der Benachrichtigung.
-3. Bei dauerhaftem Fehler den Kunden sofort über Portal und Vertragskontakt informieren. Vor Fristende bei offenem Vorgang erneut warnen. Nach Löschung ist ein Neuversand ausgeschlossen. Siehe [P8.35](../concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes).
+3. Bei dauerhaftem Fehler den Kunden sofort über Portal und Vertragskontakt informieren. Bei offenem Vorgang vor Fristende einmal abschließend warnen. Wiederkehrende Fehler gemäß [P8.123](../concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen) an den Master Admin melden. Nach Löschung ist ein Neuversand ausgeschlossen. Siehe [P8.35](../concept/P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes).
 
 Der Kunde kann im Portal die Hauptadresse verifizieren, eine Ersatzadresse freigeben und eine Testmail auslösen. Die optionale Eingangsbestätigung an Besucher ist je Formular zunächst aus. Die Weiterleitung geht an das Unternehmen. Dessen Antwort geht an den Besucher. Eine Antwort des Besuchers auf die Bestätigung geht an das Unternehmen. Dafür ist kein MAGICKS-Mail-Postfach erforderlich. Der Master Admin sieht Versandkonfiguration, Auffälligkeiten, blockierte Versuche und tatsächliche Kosten. Geschätzte vermiedene Kosten werden getrennt angezeigt. Siehe [P8.38](../concept/P8-Hosting-und-Domains.md#p838--mehrstufiger-schutz-vor-formularmissbrauch) bis [P8.40](../concept/P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen).
 
@@ -555,13 +555,13 @@ Ein Besucher lädt ein Foto und eine ZIP-Datei hoch. Das Formular markiert die Z
 | Das Formular bleibt offen oder das Browserfenster wird geschlossen. | Nach anfangs 60 Minuten ohne Aktivität werden die ungesendeten Dateien gelöscht. Entfernen und ausdrücklicher Abbruch wirken sofort. |
 | MAGICKS hat die Anfrage angenommen. | Die Bereinigung ungesendeter Dateien endet für diese Anfrage. Für die Zustellung gelten 72 Stunden ab Eingang. |
 | Der Maildienst bestätigt die Übergabe. | Der Nachrichtentext wird gelöscht. Für die freigegebenen Dateien beginnen sieben Tage Abrufzeit. Der Kunde kann sie früher löschen. |
-| Die Zustellung scheitert endgültig ohne Übergabe. | Text und Anhänge spätestens 72 Stunden nach Eingang löschen. Bei unklarem Status zuerst den Ausgang klären. |
+| Auch bei Fristende fehlt eine bestätigte Übergabe. | Text und Anhänge spätestens 72 Stunden nach Eingang löschen, auch bei ungewissem Ausgang. Spätere Meldungen nur noch technisch abgleichen. Siehe [P8.123](../concept/P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen). |
 
 Die Zeitwerte sind die vorgesehenen Startwerte aus [P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.43](../concept/P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge) und [P8.47](../concept/P8-Hosting-und-Domains.md#p847--bereinigung-nicht-abgesendeter-uploads). Der Master Admin zeigt Bereinigungen, Speichernutzung und Kosten je Projekt sowie die gesamte VPS-Belegung. Bei knappem Platz zuerst neue Anhänge begrenzen. Bereits angenommene Anfragen bleiben geschützt. Eine Textanfrage bleibt möglich, solange sie sicher gespeichert werden kann. Es wird kein kostenpflichtiges Zusatzpaket automatisch gebucht. Siehe [P8.48](../concept/P8-Hosting-und-Domains.md#p848--gesamtverbrauch-und-speichergrenzen).
 
 ### Wer erfährt von einem Ausfall?
 
-- **Owner.** Bei bestätigtem Ausfall erhältst du sofort einen internen Alarm. E-Mail und SMS sind die geplanten Startkanäle. Telegram ist zurückgestellt. Bei Totalausfall muss dich ein externer Dienst direkt erreichen, selbst wenn VPS und KI ausfallen. HetrixTools ist ein Prüfkandidat. SMS-Anbieter, Zuordnung zu Alarmstufen, Kosten und genaue Erinnerungsintervalle sind offen. Siehe [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung), [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners) und [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent).
+- **Owner.** Informationen erscheinen im Master Admin, Warnungen kommen per E-Mail. Bei einem bestätigten einzelnen Website-Ausfall kommt sofort eine E-Mail und nach 5 Minuten weiterer Störung eine SMS. Bei kritischen Vorfällen kommen sofort beide Meldungen, auch nachts und unabhängig von VPS, KI und Master Admin. Telegram bleibt zurückgestellt. Siehe [P8.49](../concept/P8-Hosting-und-Domains.md#p849--unabhängige-außenüberwachung), [P8.50](../concept/P8-Hosting-und-Domains.md#p850--persönliche-alarmierung-des-owners), [P8.67](../concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) und [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner).
 - **Betroffene Kunden.** Bei fortdauerndem Website-Ausfall sind ein Portalhinweis nach 5 Minuten, eine E-Mail nach 15 Minuten und ein Update nach 60 Minuten vorgesehen. Danach folgen alle zwei Stunden weitere Meldungen. Bei Behebung enden die Folgemeldungen. Bereits informierte Kunden erhalten eine Entwarnung. Siehe [P8.51](../concept/P8-Hosting-und-Domains.md#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen).
 - **Bei vollständigem Serverausfall.** Ein unabhängiger Versandweg soll die Kunden erreichen, auch wenn das Portal ausfällt. Beim Wiederanlauf zuerst die bereits gesendeten Meldungen abgleichen. Cloudflare Workers und Resend sind dafür Prüfkandidaten. Siehe [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall).
 
@@ -715,6 +715,34 @@ Der Zugang zur betroffenen Website endet sofort. Der Nachfolger erhält keinen f
 Du kannst auch nur einzelne Anhänge entfernen. Beim Löschen des Gesprächs verschwindet der Verlauf. Ausschließlich private Anhänge kommen zunächst für 30 Tage in deinen privaten Papierkorb. Bis zur endgültigen Entfernung belegen sie Speicher. Gemeinsame Medien, die Website, bestätigte Firmenangaben und notwendige Nachweise bleiben erhalten.
 
 Ein laufender Auftrag verwendet die dafür gesicherten Angaben. Fehlt etwas, fragt MIA gezielt nach. Nach einem Mitarbeiterwechsel erhält der Hauptbenutzer die offene Frage. Siehe [P8.111](../concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) und [P8.112](../concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern).
+
+### Woran erkenne ich, ob der Server ausreicht?
+
+Unter **Systemstatus & Monitoring** siehst du die aktuellen Werte und deren Verlauf. Vergleiche etwa die Dauer laufender Builds mit den Antwortzeiten der Kundenseiten. Bei einem Engpass zeigt MAGICKS günstigere Verbesserungen, den erwarteten Nutzen eines Ausbaus und die monatlichen Mehrkosten. Du entscheidest über jeden Ausbau. Der spätere Grok-Bot soll die Daten regelmäßig mit Kosten und Margen abgleichen. Siehe [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) und [P8.114](../concept/P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit).
+
+### Die Domain läuft vor dem bezahlten Website-Ende ab. Wer zahlt?
+
+Läuft die enthaltene Standarddomain am 10. Juli aus und die gekündigte Website bis 31. Juli, übernimmt MAGICKS die nötige Verlängerung. Es entsteht kein neues Kundenabo. Bei Transfer oder abweichender Weisung den Vorgang vorab prüfen. Siehe [P8.115](../concept/P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende).
+
+### Wer kann die Domain umstellen?
+
+Nur der Hauptbenutzer der Website kann den Auftrag freigeben. Andere können über MIA anfragen. Gib keinen Transfercode im Chat ein. Prüfe Website, HTTPS, Mail und weitere Dienste vor Kündigung des alten Hostings. Bei einem bestätigten Fehler nur eigene Änderungen im genehmigten Umfang zurücknehmen. Bei unklarer Lage oder zwischenzeitlichen fremden Änderungen den Vorgang anhalten und melden. Siehe [P8.116](../concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](../concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer).
+
+### Was passiert nach einem kritischen Alarm?
+
+Ohne Bestätigung folgen nach 5 Minuten eine SMS, nach 15 Minuten E-Mail und SMS, nach 30 Minuten eine SMS und danach stündlich eine E-Mail. Mit deiner Quittierung stoppst du die persönlichen Erinnerungen. Der Vorfall bleibt bis zur bestätigten Behebung offen. Die Kundenmeldungen haben eigene Fristen. Siehe [P8.118](../concept/P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) und [P8.120](../concept/P8-Hosting-und-Domains.md#p8120--erinnerungen-bis-zur-bestätigung-kritischer-alarme).
+
+Beim bevorzugten Prüfkandidaten HetrixTools Free das SMS-Guthaben im Blick behalten. Bei 20 oder weniger Credits warnen. Ohne Guthaben sind SMS nicht verfügbar. Ab Tag 60 an die rechtzeitige Anmeldung innerhalb von 90 Tagen erinnern. Die tatsächliche Eignung ist noch nachzuweisen. Siehe [P8.119](../concept/P8-Hosting-und-Domains.md#p8119--externe-alarmierung-und-sms-guthaben).
+
+### Wie lese ich den Wiederanlaufbericht?
+
+Vergleiche die Ist-Zeiten ab belegtem Ausfallbeginn, sonst ab technischer Bestätigung, mit den internen Zielen von 2, 4 und 8 Stunden. Die Zeiten laufen parallel. Prüfe Wartezeiten, Datenstand und Abweichungen. Die geplanten täglichen Integritätsprüfungen, monatlichen Stichproben und halbjährlichen Vollproben haben unterschiedliche Zwecke. Siehe [P8.121](../concept/P8-Hosting-und-Domains.md#p8121--messbeginn-und-bericht-beim-vollständigen-wiederanlauf) und [P8.122](../concept/P8-Hosting-und-Domains.md#p8122--regelmäßige-wiederherstellungsproben).
+
+### Was tun, wenn die Übergabe einer Website unerwartet angekündigt wird?
+
+Brich einen nicht veranlassten Wechsel vor Vollzug ab und melde den Verdacht über einen bekannten Zugang. Prüfe die betroffene Website und deine Sitzungen. Bei verlorenem Zugriff ist eine gesonderte Prüfung nötig. Eine E-Mail allein überträgt keine Rechte.
+
+Der bisherige Hauptbenutzer bestätigt die konkrete Person mit einem vorhandenen starken Verfahren. Der Nachfolger muss annehmen. Die bisherige Adresse wird informiert. Während der 24 Stunden ist ein Widerruf möglich. Vertrag, Domaininhaber und private Chats bleiben unverändert. Siehe [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) und [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit).
 
 ---
 
