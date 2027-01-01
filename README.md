@@ -6,10 +6,10 @@
 
 | Kennzahl | Wert |
 | --- | --- |
-| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (Planung **abgeschlossen**) · **P7B.1–P7B.27** · **P8.1–P8.124** (fachlich abgeschlossen) |
-| **Entscheidungs-Snapshot** | **2027-01-01** (`MAGICKS_P8_124_CHECKPOINT`) |
+| **Konzept** | P1–P4.13 · P0B · **P4B.1–P4B.15** · **P5.1–P5.20** · **P6.1–P6.20** (inkl. P6.19.1) · **P7.1–P7.20** (dokumentiert) · **P7A** (Planung **abgeschlossen**) · **P7B.1–P7B.27** · **P8.1–P8.124** (fachlich abgeschlossen) · **P8B.1–P8B.15** (Zwischenstand) |
+| **Entscheidungs-Snapshot** | **2027-01-01** (`MAGICKS_P8B_15_CHECKPOINT`) |
 | **Status** | **zur Owner-Prüfung** |
-| **Nächster Gesprächspunkt** | Owner-Prüfung des [P8-Abschlusses](docs/MASTERPLAN.md#abschlussabgleich-p8) mit [P8.113](docs/concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](docs/concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website). 124 geplante Prüffälle. Beschaffung, P7B-Ausführung und Betrieb ausstehend. P8B erst nach Merge und eigener Freigabe. |
+| **Nächster Gesprächspunkt** | Owner-Prüfung von [MAGICKS Mail](docs/concept/P8B-MAGICKS-Mail.md) nach PR #23. 15 neue Prüffälle geplant. [Offene Nachweise](docs/OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) vor Beschaffung und Betrieb beachten. Die Phase bleibt offen. |
 | **Leitsatz** | **KI nur bei tatsächlichem Mehrwert** ([P6.20](docs/concept/P6-KI-Rollen.md#p620--ki-nur-bei-tatsächlichem-mehrwert)) |
 | **Kundenportal** | [MAGICKS übernimmt die Komplexität](docs/foundation/GRUNDLAGEN.md#leitprinzipien-ki-und-produktentwicklung). Ein Hauptbenutzer und weitere Benutzer je Website nach [P8.101](docs/concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website). |
 | **Implementierung** | **Nicht freigegeben** — [AGENTS.md](AGENTS.md) |
@@ -26,7 +26,8 @@
 8. [docs/concept/P7A-Evaluierung.md](docs/concept/P7A-Evaluierung.md) — P7A-Vorprüfung und Auditkorrekturen
 9. [docs/concept/P7B-Testlabor.md](docs/concept/P7B-Testlabor.md) — Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen
 10. [docs/concept/P8-Hosting-und-Domains.md](docs/concept/P8-Hosting-und-Domains.md) — Hosting, Domains, Veröffentlichung, Monitoring, Backups
-11. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
-12. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
+11. [docs/concept/P8B-MAGICKS-Mail.md](docs/concept/P8B-MAGICKS-Mail.md) — Kundenpostfächer, Aliasse, Laufzeiten, bestehende Maildienste und Einrichtung
+12. [docs/decisions/REGISTER.md](docs/decisions/REGISTER.md)
+13. [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
 
 *Your business. Our magic.*

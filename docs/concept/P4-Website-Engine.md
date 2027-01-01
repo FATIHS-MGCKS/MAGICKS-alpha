@@ -169,6 +169,8 @@ Für den Austausch eines Bildes den aktuellen Stand nach [P8.83](P8-Hosting-und-
 
 Ein Wechsel des Hauptbenutzers nach [P8.124](P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ist keine Ablöse. Bei einer beauftragten Domainumstellung [P8.116](P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) beachten und abhängige Maildienste schützen.
 
+Bei der Ablöse die Weiterführung von MAGICKS Mail nach [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) separat erklären. Postfachinhalte und Zugänge gehören nicht zum Website-Export. Für Maildienste Dritter gelten [P8B.12](P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) und [P8B.13](P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug).
+
 **Übergabe umfasst:** HTML/CSS/JavaScript, responsive Gestaltung und Animationen, übertragbare Texte, Bilder und Schriften, SEO/GEO-Struktur, Sprachen, statischen Katalogstand, Installationsanleitung, technische Dokumentation, Lizenzhinweise.
 
 **Ausgeschlossen:** Portal, interne Engine, Skills, Agenten, Versionshistorie, laufende Dienste.

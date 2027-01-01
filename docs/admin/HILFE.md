@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **2027-01-01** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.15** Zwischenstand · **2027-01-01** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -145,6 +145,38 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 ### Fall: Zusätzlicher Portalbenutzer oder Mail-Postfach
 
 **Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat anteilig ab Aktivierung nach vorheriger Kostenbestätigung des Hauptbenutzers ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung). Website-Pause: Mail kann weiterlaufen.
+
+## MAGICKS Mail im Kundenportal und im Master Admin
+
+Geplanter Hilfetext für [P8B.1–P8B.15](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+
+### Welche Adresse brauche ich?
+
+Für mehrere Adressen im selben Eingang genügt ein kostenloser Alias. Für einen vertraulichen Eingang mit eigener Anmeldung wähle ein Postfach. Das erste kostet 9,99 €, jedes weitere derselben Domain 4,99 € netto im Monat. Einrichtung und 25 GB je Postfach sind enthalten. Vor einer Umwandlung siehst du die neue Zustellung und den Preis. Alte Nachrichten wechseln nicht automatisch den Empfänger. Einzelheiten stehen in [P8B.6](../concept/P8B-MAGICKS-Mail.md#p8b6--kostenlose-aliasse-und-eigene-postfächer) bis [P8B.8](../concept/P8B-MAGICKS-Mail.md#p8b8--ein-postfach-in-einen-alias-umwandeln).
+
+### Wie richte ich mein Postfach ein?
+
+Der Hauptbenutzer übergibt dir einen geschützten Link. Er gilt einmal für 24 Stunden. Ist er abgelaufen oder widerrufen, bitte den Hauptbenutzer um einen neuen Link. Lege dein Passwort selbst fest. Teile es weder im Chat noch per E-Mail. Folge der Anleitung für dein Smartphone oder dein E-Mail-Programm am Computer. Du brauchst keinen bezahlten Portalplatz. Der Hauptbenutzer kann den Einrichtungsstand sehen und den Link widerrufen oder neu erstellen. Siehe [P8B.14](../concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) und [P8B.15](../concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs).
+
+### Was passiert bei knappem Speicher?
+
+Prüfe die tatsächliche Belegung im Portal. Bei 80, 90, 95 und 100 % gibt es abgestufte Hinweise. Du kannst Platz schaffen oder nach Kostenbestätigung auf 50 GB für 2,99 € oder 100 GB für 7,99 € zusätzlich im Monat erweitern. Alle Preise sind netto. Der anteilige Aufpreis zählt ab Freischaltung. Die gebuchte Größe und den Bearbeitungsstand getrennt prüfen. Bleibt die Freischaltung aus, keine zweite Buchung auslösen.
+
+Eine kleinere Größe gilt regulär zum Periodenende. Prüfe vorab, ob die Nachrichten hineinpassen. MAGICKS erinnert sieben Tage und einen Tag vorher. Bei Überschreitung ist einmalig eine kostenlose Frist von 30 Tagen vorgesehen, sofern technisch möglich. Bei weiterhin zu viel belegtem Speicher hilft der Support. Keine automatische Löschung oder ungefragte Verlängerung. Siehe [P8B.2](../concept/P8B-MAGICKS-Mail.md#p8b2--speicherstufen-je-postfach) bis [P8B.5](../concept/P8B-MAGICKS-Mail.md#p8b5--freischaltung-und-abrechnung-einer-erweiterung).
+
+### Wie kann ich kündigen?
+
+Prüfe zuerst, wo die Adresse verwendet wird. Ersetze bei Bedarf Formularziele und Kontaktangaben mit den vorgesehenen Freigaben. Ordne Aliasse neu zu oder gib sie ausdrücklich auf. Sichere benötigte Nachrichten über den geschützten Export, soweit du dazu berechtigt bist. Nur der Hauptbenutzer kann nach erneuter starker Bestätigung kündigen. Ein Widerruf ist bis zum Wirksamwerden möglich. Eine frühere Zugangssperre kannst du getrennt veranlassen. Siehe [P8B.9](../concept/P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen).
+
+### Was bleibt beim Websitewechsel?
+
+Dein bestehender Maildienst bleibt erhalten. Der Websitewechsel beinhaltet keinen Umzugsservice für E-Mails. Bei gesicherter Domain und Zustellung kann MAGICKS Mail auch nach dem Ende deiner Website weiterlaufen. Die eingeschränkte Verwaltung bleibt kostenlos. Die Weiterführung einer Inklusivdomain gegen Entgelt erfordert deine ausdrückliche Wahl. Siehe [P8B.10](../concept/P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) bis [P8B.13](../concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug).
+
+### Interne Prüfung vor einer Freigabe
+
+Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
+
+Der erstmalige Verkauf an reine Mail-Neukunden bleibt zum Start deaktiviert. Eine spätere zentrale Freigabe nach [P8B.11](../concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) betrifft die Neuaufnahme. Bereits laufende Verträge dürfen auch bei ausgeschaltetem Einzelvertrieb erweitert werden.
 
 ---
 

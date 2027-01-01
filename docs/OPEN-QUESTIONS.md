@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · Insights-Workstream **OFFEN** · Snapshot **2027-01-01** (`MAGICKS_P8_124_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · **P8B.1–P8B.15** Zwischenstand · Insights-Workstream **OFFEN** · Snapshot **2027-01-01** (`MAGICKS_P8B_15_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. **Nächster Schritt:** Owner-Prüfung. P8B erst nach Merge und gesonderter Freigabe. Kein automatischer Start weiterer Phasen oder der Implementierung.
+**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. PR #23 ist übernommen. [P8B.1–P8B.15](concept/P8B-MAGICKS-Mail.md) sind als Konzept bestätigt, die [Mail-Nachweise](#p8b--offene-nachweise-für-magicks-mail) stehen aus. Owner-Prüfung des Zwischenstands, keine automatische Folgephase.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -92,8 +92,25 @@ P8.1–P8.124 ist fachlich abgeschlossen. Die folgenden Punkte sind offene Nachw
 | Anhänge und Speicher | Bei [P8.108](concept/P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) und [P8.109](concept/P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge) zulässige Datenwege, Duplikaterkennung, getrennte Zugriffe und eindeutige Summen bei mehrfachen Verwendungen prüfen. Keine Offenlegung privater Treffer über Dateinamen, Vorschauen oder Speicheranzeigen. |
 | Entzug, Löschung und Aufträge | Für [P8.110](concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.111](concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) und [P8.112](concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) mit P12 Fristen bei Überschneidung, Verläufe ausgeschiedener Benutzer, Löschsperren, Nachweise, Sicherungen und temporäre Arbeitsdateien klären. Wiederaufnahme nach Entzug und gleichzeitige Auftragsübergabe und Löschung prüfen. |
 
+## P8B · Offene Nachweise für MAGICKS Mail
+
+Der Zwischenstand enthält 15 geplante Prüffälle. Die folgenden Fragen sind vor der jeweiligen Freigabe zu klären. Sie verändern keine bestehenden OQ-IDs.
+
+| Bezug | Risiko und offene Frage | Klärung |
+| --- | --- | --- |
+| [P8B.1](concept/P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail) | Welche Vertragsbedingungen erlauben Weiterverkauf unter eigener Marke, Fremddomains und monatliche Beendigung? Anbieterpreise, Support, Versandgrenzen, Absender, Zustellung, Ausfälle, Auftragsverarbeitung, Unterauftragnehmer und Standorte prüfen. Sperren, Reaktivieren, Export und Wiederherstellung einzelner Postfächer müssen belastbar sein. | P8B, P9, P12, P13 |
+| [P8B.2](concept/P8B-MAGICKS-Mail.md#p8b2--speicherstufen-je-postfach), [P8B.3](concept/P8B-MAGICKS-Mail.md#p8b3--warnungen-bei-knappem-postfachspeicher) | Wie aktuell sind nutzbarer Speicher und Warnungen? Was passiert bei vollem Postfach mit ein- und ausgehenden Nachrichten? Erreichen Warnungen auch die hinterlegte externe Kontaktadresse? Einkaufskosten je Stufe prüfen. | P8B, P9, P10, P13 |
+| [P8B.4](concept/P8B-MAGICKS-Mail.md#p8b4--speichererweiterung-verkleinern-oder-kündigen), [P8B.5](concept/P8B-MAGICKS-Mail.md#p8b5--freischaltung-und-abrechnung-einer-erweiterung) | Wie funktionieren manuelle Verkleinerung, Fristbeginn und 30 Tage Kulanz? Vorgehen ohne Kulanzmöglichkeit oder bei fortgesetzter Überschreitung klären. Mehrfachklick, Zeitüberschreitung und verspätete Freischaltung ohne doppelte Kosten abgleichen. Stichtag, Rundung, Vertragsversionen und Sonderperioden klären. | P9, P11–P11C, P13 |
+| [P8B.6](concept/P8B-MAGICKS-Mail.md#p8b6--kostenlose-aliasse-und-eigene-postfächer) bis [P8B.8](concept/P8B-MAGICKS-Mail.md#p8b8--ein-postfach-in-einen-alias-umwandeln) | Unbegrenzte Aliasse und Versand unter Alias verifizieren. Wie gelingen beide Umwandlungen ohne Zustelllücke, Doppelzustellung, vorzeitige Löschung oder Offenlegung alter Nachrichten? Zugriffssperre und geschützten Export zusammen prüfen. | P8B, P9, P12 |
+| [P8B.9](concept/P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) | Lassen sich Verlängerung, Sperre, Widerruf, Export und endgültige Löschung zeitlich trennen? Was gilt bei kurzfristiger Kündigung, beim letzten Postfach oder bei alleiniger Wiederherstellungsadresse? Fristen und Berechtigungen festlegen. | Kontosicherheit, P10–P12 |
+| [P8B.10](concept/P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen), [P8B.11](concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) | Wer verwaltet den eigenständigen Mailvertrag nach Website-Ende oder bei mehreren Websites? Fortbestand einer Domain, Einschränkung des Portals, Abrechnung bei ausbleibender Domainwahl und Unterscheidung von Bestandskunden und Neukunden nachweisen. | P8B, P9–P13 |
+| [P8B.12](concept/P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen), [P8B.13](concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) | Wie lassen sich vorhandene Dienste erkennen und unbeabsichtigte DNS-Änderungen schon beim Zuordnen der Domain verhindern? Unklare Zustände, externe DNS-Verwaltung und autorisierte Rückkehr prüfen. Kein Migrationsauftrag. | P8B, P9, P12 |
+| [P8B.14](concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer), [P8B.15](concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) | Gelingt die Einrichtung beider Gerätewege ohne Webmail und ohne Website-Einladung? Geschützte Übergabe, Missbrauch eines weitergegebenen Links, einmalige Einlösung, Ablauf, Widerruf, erneute Ausstellung, sichere Wiederherstellung und Aussagekraft des Einrichtungsstatus nachweisen. | Kontosicherheit, P8B, P9, P10, P12 |
+
 ## Bekannte Konfliktprüfung
 
 Abgleich **P3.1/3.8/3.9** mit **P4.7.1** — **ERSETZT** dokumentiert.
+
+[P1.10](concept/P1-Produkt.md#p110--langfristige-entwicklung) ist mit [P8B.11](concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) abgeglichen. Der spätere reine Mailvertrieb bleibt von der Website-Zusatzleistung zum Start getrennt. [DEC-P8-14-001](decisions/REGISTER.md#dec-p8-14-001) und [P8B.13](concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) unterscheiden Domaintransfer und zurückgestellten Mailumzug. Die frühere Frage nach Webmail ist durch [P8B.14](concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) für den Marktstart entschieden.
 
 Neue Konflikte: hier eintragen mit beiden Fundstellen und Owner-Frage.
