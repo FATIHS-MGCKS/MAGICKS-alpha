@@ -18,6 +18,7 @@ Ergänzen die ARCH-Prinzipien; ausführlich in [P4B-Skills](../concept/P4B-Skill
 1. **Kreative Freiheit innerhalb klar definierter Grenzen** — für alle MAGICKS-KI-Teams.
 2. **So einfach wie möglich, so komplex wie erforderlich.**
 3. **Zusätzliche Komplexität nur mit nachvollziehbarem Nutzen** für Qualität, Sicherheit oder Wirtschaftlichkeit.
+4. **MAGICKS übernimmt die Komplexität.** Prüft bei jeder neuen Funktion, welche Arbeit, Entscheidungen und Einstellungen MAGICKS den Kunden abnehmen kann. Haltet notwendige Freigaben verständlich und wahrt die technischen Schutzregeln. Beispiel für die Anwendung ist die einfache Benutzerverwaltung nach [P8.101](../concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website).
 
 Keine unnötigen Agentenrollen, Parallel-Infrastruktur, Verwaltungsoberflächen oder Datenbanken. Keine dauerhaften KI-Prozesse ohne Wirtschaftlichkeitsnachweis. Wiederverwendung vor Neubau. **Sicherheitskontrollen** dürfen durch Vereinfachung **nicht** entfallen ([P4B.3–P4B.15](../concept/P4B-Skills.md)).
 
@@ -178,10 +179,14 @@ Ab Entwicklung gemeinsame Nachweise für Risiken, Rollen, Zugriffe, Lieferanten,
 **BESCHLOSSEN:** Gemeinsame Infrastruktur, **strikte logische Trennung**; dedizierte Ressourcen später nur bei wirtschaftlichem Bedarf.
 
 - **Unternehmen** = Mandant; Mitgliedschaften über mehrere Mandanten möglich; eigene Website-Abos.
-- Rechte pro Projekt einschränkbar: Owner (Unternehmen/Vertrag), Admin (Websites/Team), Editor (Inhalte/Aufträge), Billing (Rechnungen/erlaubte Zahlungsfunktionen), Viewer (lesen).
+- **ERSETZT durch [DEC-P8-101-001](../decisions/REGISTER.md#dec-p8-101-001)** · Die frühere Aufteilung der Portalbenutzer in fünf Kundenrollen entfällt. Je Website gibt es einen Hauptbenutzer und weitere Benutzer mit festen Befugnissen nach [P8.101](../concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website). Persönliche Ausgabenlimits und eine konfigurierbare Rechtematrix sind verworfen.
+- Alle Benutzer der Website können mit MIA arbeiten, Änderungen beauftragen, Medien verwalten und Vorschauen ansehen. Nur der Hauptbenutzer verwaltet Benutzer, Vertrag und Rechnungen, bestätigt Kosten und entscheidet über den gemeinsamen Veröffentlichungsmodus sowie notwendige manuelle Freigaben nach [P8.102](../concept/P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern).
+- Die Zugriffskontrolle pro Person, Mandant, Website und Aktion bleibt verbindlich. Ein persönliches Konto kann über [P8.106](../concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) mehrere Unternehmen betreuen. Gespräche und Anhänge bleiben nach [P8.107](../concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) und [P8.108](../concept/P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) privat.
 - Daten, Dateien, KI-Kontexte, Integrationen, Versionen und Budgets passend abgrenzen. Technische Umsetzung **OFFEN**.
 
-**BESCHLOSSEN — Benutzer je Website-Abo (Startkonfiguration):** ONE **1**, BUSINESS **3**, PRO **10** inklusive Owner. Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklicher Kostenbestätigung**. Pricebook konfigurierbar. Interner Support zählt nicht. Keine zusätzlichen KI- oder Änderungskontingente. E-Mail-Postfächer separat ([P2](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)).
+**BESCHLOSSEN — Benutzer je Website-Abo (Startkonfiguration):** ONE **1**, BUSINESS **3**, PRO **10** einschließlich Hauptbenutzer. Jeder **zusätzliche** Benutzer **1,99 €** netto monatlich nach **ausdrücklicher Kostenbestätigung**. Pricebook konfigurierbar. Interner Support zählt nicht. Keine zusätzlichen KI- oder Änderungskontingente. E-Mail-Postfächer separat ([P2](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)).
+
+Einladungen, Austausch und Entfernung nach [P8.103](../concept/P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen) bis [P8.105](../concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) berücksichtigen bezahlte Plätze und künftige Ersparnisse. Zusätzliche Kosten vor Versand bestätigen lassen. Die anteilige Berechnung eines neuen Platzes beginnt erst bei Aktivierung.
 
 ---
 
@@ -243,6 +248,9 @@ Plattformbetrieb, Vertragsbeziehung und Kundenwebsite **getrennt**. Vorgesehene 
 | Aktive Versionshistorie | 7 / 30 / 90 Tage (ONE/BUSINESS/PRO) |
 | Ungenutzte Bildvarianten | Zunächst 30 Tage ab Wegfall der letzten geschützten Verwendung. Vor dem Löschen erneut prüfen. Bewusst gespeicherte Originale bleiben erhalten. Siehe [P8.74](../concept/P8-Hosting-und-Domains.md#p874--automatische-speicherbereinigung) und [P8.82](../concept/P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung). |
 | Regulär gelöschte Dateien im Medienpapierkorb | Zunächst 30 Tage ab Verschieben in den Papierkorb gemäß [P8.84](../concept/P8-Hosting-und-Domains.md#p884--papierkorb-und-wiederherstellung-gelöschter-medien). Private Wiederherstellung und früheres manuelles Leeren möglich. Vor endgültigem Entfernen geschützte Verwendungen und Sperren prüfen. Die Frist für Bildvarianten läuft eigenständig. |
+| Gesperrte private Anhänge nach Entzug des Website-Zugangs | Ab Entzug sofort gesperrt. Ausschließlich privat verwendete Dateien nach zunächst 30 Tagen löschen. Rückkehr derselben Person und verbleibende Nutzungen nach [P8.110](../concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs) prüfen. |
+| Privater Papierkorb für Chat-Anhänge | Zunächst 30 Tage ab Verschieben nach [P8.111](../concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen). Die Löschung des Verlaufs ist davon getrennt. |
+| Benötigte Auftragsdaten und temporäre Arbeitsdateien | Nur erforderliche freigegebene Angaben nach [P8.112](../concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) übernehmen. Temporäre Arbeitsdateien nach Abschluss gemäß Richtlinie entfernen. Fristüberschneidungen, verbleibende Nachweise und Sicherungen in P12 klären. |
 | Unvollständige Übertragungen im Kundenportal | Zunächst 24 Stunden Inaktivität gemäß [P8.81](../concept/P8-Hosting-und-Domains.md#p881--intelligente-wiederaufnahme-von-uploads). Vollständig empfangene Dateien mit ausstehender Speicherung oder Sicherung bleiben geschützt. |
 | Verschlüsselter Puffer bei Ausfall des Objektspeichers | Nach Übertragung und geprüftem Abschluss gemäß [P8.29](../concept/P8-Hosting-und-Domains.md#p829--datenverlust-und-sicherungsziele) und [P8.80](../concept/P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) die temporäre Kopie löschen. |
 | Nachrichtentext im Kundenkontaktformular | Nur zustellungsbedingt. Ab Eingang höchstens 72 Stunden als Startwert. Bei bestätigter Übergabe für das Unternehmen sofort automatisch löschen ([P8.37](../concept/P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes)). |
@@ -322,16 +330,16 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 31.12.2026** · `MAGICKS_P8_97_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 01.01.2027** · `MAGICKS_P8_112_CHECKPOINT` · **Zur Owner-Prüfung**
 
-Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.97](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.83–P8.97 ergänzen PR #20 um Medienverwaltung, Speicher- und Bildergrenzen sowie die Abrechnung von Medienpaketen. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von weiteren P8-Punkten, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
+Die Vorprüfung [P7A](../concept/P7A-Evaluierung.md) ist seit dem 29.12.2026 fachlich abgeschlossen. [P7B.1–P7B.27](../concept/P7B-Testlabor.md) (PR #15) und [P8.1–P8.112](../concept/P8-Hosting-und-Domains.md) sind dokumentiert. P8.98–P8.112 ergänzen PR #21 um die Freischaltung von Medienpaketen, feste Benutzerzugänge sowie den Schutz privater Chats, Dateien und gemeinsamer Aufträge. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. [OQ-24](../OPEN-QUESTIONS.md) (Content Specialist) bleibt offen. Der nächste Schritt ist die Owner-Prüfung des P8-Zwischenstands. Kein Start von weiteren P8-Punkten, P8B, P9, Implementierung oder kostenpflichtigen Tests ohne gesonderte Freigabe.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
 | Fall | Soll |
 | --- | --- |
-| ONE, Owner plus eine weitere Person | 1,99 € netto monatlich zusätzlich nach Zustimmung, gleiches Website-Kontingent |
-| BUSINESS, Owner plus zwei Personen | Drei Plätze enthalten |
+| ONE, Hauptbenutzer plus eine weitere Person | 1,99 € netto monatlich zusätzlich nach Zustimmung und Aktivierung, gleiches Website-Kontingent |
+| BUSINESS, Hauptbenutzer plus zwei Personen | Drei Plätze enthalten |
 | Drei Postfächer derselben Domain | 19,97 € netto monatlich; nach Wegfall des ersten 14,98 € bei zwei verbleibenden |
 | Zwei Domains mit je einem Postfach | Zusammen 19,98 € netto monatlich |
 | Website pausiert, Mail aktiv | Website-Konditionen der Pause; Mail separat aktiv |

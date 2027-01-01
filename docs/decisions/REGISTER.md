@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8.97 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.97** beschlossen (Konzept, **2026-12-31**) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8.112 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.112** beschlossen (Konzept, **2027-01-01**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -4708,6 +4708,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Das beschlossene Modell betrifft laufende Monatsperioden. Keine Vorentscheidung zu Jahresvorauszahlung, Pause oder Erstattung. |
 | **Offene Details** | P11 bis P11C behandeln Zeitbasis, Rundung, Wechselketten, Rechnungspositionen, Rabatte, Jahreszahlung und Pause. |
 | **Quelle** | [P8.97](../concept/P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-98-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-98-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Speicher und Bildplätze eines Medienpakets werden gemeinsam nutzbar. Der anteilige Aufpreis beginnt erst mit der vollständigen Freischaltung beider Kontingente. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.98) |
+| **Geltungsbereich** | Vollständige Freischaltung von Medienpaketen |
+| **Grund** | Bei einem Teilerfolg fehlt ein Bestandteil der bezahlten Leistung. |
+| **Konsequenz** | Beide Grenzen zusammen wirksam setzen, den Zeitpunkt belegen, bisherigen Umfang erhalten und den Kunden informieren. Prüffall **PF-P8-98** ist **GEPLANT**. |
+| **Relevante Alternativen** | Bei der Bestellung oder bereits nach einer Teilerhöhung abrechnen. |
+| **Abgrenzungen** | Ergänzt P8.87 und P8.97 für Verzögerungen. Die Preise und der Abrechnungsstichtag bleiben bestehen. |
+| **Offene Details** | P9 prüft den gemeinsamen Wechsel. P11 bis P11C klären Rundung und den Übergang in eine neue Periode. |
+| **Quelle** | [P8.98](../concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-99-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-99-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ausstehende bestätigte Freischaltungen kontrolliert wiederholen. Bis zur Aktivierung kann der Hauptbenutzer kostenlos stornieren. Nach 24 Stunden nur einen eindeutig fehlgeschlagenen Vorgang automatisch stornieren. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.99) |
+| **Geltungsbereich** | Wiederholung und Stornierung einer ausstehenden Freischaltung |
+| **Grund** | Ein vorübergehender Fehler soll weder zum zweiten Kauf noch zu einer verspäteten Aktivierung nach Storno führen. |
+| **Konsequenz** | Versuche sofort, nach 1 und 5 Minuten, Meldung nach 15 Minuten, Entscheidung nach 24 Stunden. Fehlberechnungen automatisch korrigieren und Schritte protokollieren. Prüffall **PF-P8-99** ist **GEPLANT**. |
+| **Relevante Alternativen** | Unbegrenzt wiederholen oder nach Zeitablauf jeden unbekannten Ausgang als Fehlschlag behandeln. |
+| **Abgrenzungen** | Konfigurierbare Startwerte. P8.66 und P8.68 begrenzen weiterhin betriebliche Reparaturen. Der Betriebsassistent bleibt ein späterer Workstream. |
+| **Offene Details** | P9 prüft konkurrierende Rückmeldungen, P10 die Bedienung und P11 bis P11C die Korrektur von Rechnungsbeträgen. |
+| **Quelle** | [P8.99](../concept/P8-Hosting-und-Domains.md#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-100-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-100-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Eine mehrfach übermittelte Bestellung gilt einmal. Eine weitere identische Buchung derselben Website innerhalb von 24 Stunden nach erfolgreicher Buchung erfordert eine zusätzliche Bestätigung. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.100) |
+| **Geltungsbereich** | Schutz vor versehentlichen Mehrfachbuchungen |
+| **Grund** | Mehrere Geräte und wiederholte Klicks können denselben Kundenwunsch mehrfach übermitteln. |
+| **Konsequenz** | Identische laufende Käufe blockieren, den Gesamtpreis offenlegen und eine bewusste weitere Bestellung ermöglichen. Prüffall **PF-P8-100** ist **GEPLANT**. |
+| **Relevante Alternativen** | Gleiche Pakete grundsätzlich verbieten oder jede Übermittlung als neuen Kauf behandeln. |
+| **Abgrenzungen** | Die Zusatzfrage gilt für den neuen identischen Kauf. Sie erlaubt keine Wiederholung desselben Auftrags. |
+| **Offene Details** | P9 prüft gleichzeitige Eingaben und P10 den Warnhinweis bei Änderungen zwischen Anzeige und Bestätigung. |
+| **Quelle** | [P8.100](../concept/P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-101-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-101-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Je Website gibt es einen Hauptbenutzer und weitere Benutzer mit einheitlichen Befugnissen. Die bisherige Auswahl zwischen fünf Kundenrollen in P0B.6 ist **ERSETZT**. Der Hauptbenutzer verwaltet den Vertrag und bestätigt alle kostenpflichtigen Leistungen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.101) |
+| **Geltungsbereich** | Einfache Benutzerverwaltung je Website |
+| **Grund** | Das Unternehmen soll Menschen einladen können, ohne Zugriffs- und Budgetregeln entwerfen zu müssen. |
+| **Konsequenz** | P0B.6 angleichen. MIA vermittelt kostenpflichtige Wünsche. Das Backend erzwingt die festen Grenzen. Den Grundsatz zur Entlastung der Kunden auf alle Funktionen anwenden. Prüffall **PF-P8-101** ist **GEPLANT**. |
+| **Relevante Alternativen** | Die frühere Rollenwahl ist ERSETZT. Delegierte Kaufrechte und Mitarbeiterbudgets wurden verworfen. |
+| **Abgrenzungen** | Die internen KI-Rollen, der Master Admin, Mandantenschutz, Sicherheitsprüfungen, Benutzerzahlen und Preise bleiben bestehen. |
+| **Offene Details** | P9 und P10 prüfen Zugriff, Entzug und Hauptbenutzerwechsel. Eine Vertretungsregel ist hier nicht beschlossen. |
+| **Quelle** | [P8.101](../concept/P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-102-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-102-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer legt den Veröffentlichungsmodus einmal je Website für alle Benutzer fest. Nur er erteilt erforderliche manuelle Veröffentlichungsfreigaben. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.102) |
+| **Geltungsbereich** | Veröffentlichung bei mehreren Benutzern |
+| **Grund** | Ein Mitarbeiter kann Routineaufgaben erledigen, ohne die Schutzregeln der Website zu verändern. |
+| **Konsequenz** | Alle Eingänge verwenden denselben Modus. Erforderliche Freigaben gehen an den Hauptbenutzer. Prüffall **PF-P8-102** ist **GEPLANT**. |
+| **Relevante Alternativen** | Individuelle Modi je Mitarbeiter oder automatische Freigabe jeder bezahlten Änderung. |
+| **Abgrenzungen** | P5.9 bleibt maßgeblich. Eine Preisänderung auf der Website und die Bestellung einer kostenpflichtigen Leistung sind getrennte Vorgänge. |
+| **Offene Details** | P10 prüft die gemeinsame Anzeige des Modus und die Zuordnung manueller Freigaben. |
+| **Quelle** | [P8.102](../concept/P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-103-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-103-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer kann einen weiteren Benutzer ersetzen oder ersatzlos entfernen. Beim Ersetzen bleibt der Platz ohne zusätzliche Kosten bestehen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.103) |
+| **Geltungsbereich** | Benutzer ersetzen oder entfernen |
+| **Grund** | Bei einem Personalwechsel sollen Website und laufende Arbeiten erhalten bleiben. |
+| **Konsequenz** | Aktive Zugriffe auf die betroffene Website entziehen, den Platz erneut vergeben und die bisherige Zuordnung in der Historie bewahren. Prüffall **PF-P8-103** ist **GEPLANT**. |
+| **Relevante Alternativen** | Personenkonto umbenennen oder einen zusätzlichen Platz verkaufen. |
+| **Abgrenzungen** | Ein Benutzerwechsel überträgt keinen persönlichen Chat und ändert keinen anderen Website-Zugang. |
+| **Offene Details** | P9 prüft aktive Sitzungen und Hintergrundaufträge. P10 und P11C klären den Umgang mit abgelaufenen Ersatzeinladungen. |
+| **Quelle** | [P8.103](../concept/P8-Hosting-und-Domains.md#p8103--benutzer-ersetzen-oder-entfernen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-104-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-104-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Beim ersatzlosen Entfernen kündigt MAGICKS nicht mehr benötigte Zusatzplätze automatisch zum Ende der Abrechnungsperiode. Bereits bezahlte Plätze bleiben bis dahin wiederverwendbar. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.104) |
+| **Geltungsbereich** | Automatische Anpassung bezahlter Benutzerplätze |
+| **Grund** | Ein Wegfall von Zugängen soll auch ohne separate Kündigung die künftigen Kosten senken. |
+| **Konsequenz** | Die Ersparnis bestätigen, bezahlte Restlaufzeit wahren und vor dem Stichtag den tatsächlichen Bedarf abgleichen. Prüffall **PF-P8-104** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ungenutzte Plätze dauerhaft berechnen oder beim erneuten Besetzen nochmals kassieren. |
+| **Abgrenzungen** | Die Reduzierung zum Periodenende betrifft hier Benutzerplätze. Sie ändert keine Medienpakete oder Mailverträge. |
+| **Offene Details** | P11 bis P11C klären Stichtag, bestehende Verträge, Sonderperioden und noch nicht angenommene Einladungen. |
+| **Quelle** | [P8.104](../concept/P8-Hosting-und-Domains.md#p8104--automatische-anpassung-bezahlter-benutzerplätze) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-105-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-105-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer lädt mit Vorname, Nachname und E-Mail-Adresse ein. Neue Kosten sind vor dem Versand zu bestätigen. Berechnet wird ein zusätzlicher Platz erst ab erfolgreicher Aktivierung, im ersten Monat anteilig. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.105) |
+| **Geltungsbereich** | Einladung und Aktivierung weiterer Benutzer |
+| **Grund** | Eine ungenutzte Einladung darf keine Rechnung auslösen. |
+| **Konsequenz** | Nach 3 Tagen erinnern und nach 7 Tagen verfallen lassen. Widerruf, Neuversand und bestehende Konten unterstützen. Aktivierung und Kosten nur einmal erfassen. Prüffall **PF-P8-105** ist **GEPLANT**. |
+| **Relevante Alternativen** | Schon beim Versand abbuchen oder ein zweites persönliches Konto erzwingen. |
+| **Abgrenzungen** | Das bestätigte Entgelt bleibt 1,99 € netto monatlich pro zusätzlich benötigtem Benutzer gemäß P2.12. Keine weiteren KI- oder Änderungskontingente. |
+| **Offene Details** | P9 und P10 klären Neuversand und die Abgrenzung paralleler Einladungen. P11 bis P11C prüfen Teilperioden und Preiswechsel. |
+| **Quelle** | [P8.105](../concept/P8-Hosting-und-Domains.md#p8105--einladung-und-aktivierung-weiterer-benutzer) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-106-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-106-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ein persönliches MAGICKS-Konto kann ohne feste Anzahlgrenze mehreren Unternehmen und Websites zugeordnet sein. Jede Website behält ihre Zugänge, Verträge, Abrechnung, Kontingente, Medien und Gesprächsverläufe. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.106) |
+| **Geltungsbereich** | Ein Konto für mehrere Unternehmen und Websites |
+| **Grund** | Eine Person kann mehrere Betriebe betreuen und benötigt dafür nur einen Login. |
+| **Konsequenz** | Die zuletzt zulässige Website anzeigen, bei Bedarf wechseln und die Bindung jedes laufenden Vorgangs erhalten. Prüffall **PF-P8-106** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigene Logins je Unternehmen oder ein einziger gemeinsamer Chat für das Konto. |
+| **Abgrenzungen** | Keine Übernahme von Rechten, Kontingenten, Dateien oder Aufträgen durch den Kontextwechsel. |
+| **Offene Details** | P9 und P10 prüfen getrennte Fenster, abgelaufene Zugänge und die Wiederaufnahme laufender Vorgänge. |
+| **Quelle** | [P8.106](../concept/P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-107-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-107-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Jeder Benutzer hat pro Website einen persönlichen durchgängigen MIA-Chat für alle Themen. Gemeinsam sichtbar sind eigenständige Website-Aufträge mit erforderlichem Inhalt und Status. Der Gesprächsverlauf bleibt privat. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.107) |
+| **Geltungsbereich** | Persönlicher MIA-Chat und gemeinsame Aufträge |
+| **Grund** | Menschen formulieren Wünsche und persönliche Hintergründe in einer Nachricht. Das Team braucht den Arbeitsauftrag. |
+| **Konsequenz** | Nur die nötigen Angaben übergeben, bei Unklarheit nachfragen und gemeinsames Wissen auf bestätigte Fakten beschränken. Prüffall **PF-P8-107** ist **GEPLANT**. |
+| **Relevante Alternativen** | Getrennte Gesprächsmodi oder ein für das Team lesbarer Gesamtverlauf. |
+| **Abgrenzungen** | Verträge, Rechnungen und Freigaben bleiben beim Hauptbenutzer. Zugelassene interne Prüfungen bleiben an P0B.4 und P0B.12 gebunden. |
+| **Offene Details** | P9 und P10 prüfen die Sichtbarkeit in Listen, Suche und Benachrichtigungen. P12 prüft die Datenverwendung. |
+| **Quelle** | [P8.107](../concept/P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-108-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-108-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Neue Chat-Anhänge bleiben zunächst privat. Nur ein eindeutiger Verwendungsauftrag erlaubt, eine dafür bestimmte Datei in die gemeinsame Mediathek zu übernehmen. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.108) |
+| **Geltungsbereich** | Private Chat-Anhänge und gezielte Übernahme |
+| **Grund** | Eine Quelle für eine Änderung kann vertrauliche Informationen enthalten. |
+| **Konsequenz** | Je Anhang den konkreten Zweck beachten und vor unklarer Weitergabe fragen. Private Vorlagen bleiben außerhalb der Teamansicht. Prüffall **PF-P8-108** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alle Anhänge automatisch veröffentlichen oder vom Kunden getrennte Ablagen verlangen. |
+| **Abgrenzungen** | Eine Nutzung als Quelle erlaubt weder die Weitergabe des Originals noch den Versand an beliebige KI-Anbieter. |
+| **Offene Details** | P9 und P12 prüfen die Trennung von privaten Dateien, erlaubten Auszügen, Mediathek und öffentlicher Ausgabe. |
+| **Quelle** | [P8.108](../concept/P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-109-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-109-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Jede dauerhaft gespeicherte Originaldatei zählt pro Website einmal. Der Hauptbenutzer sieht den privaten Speicherverbrauch aller Benutzer zusammengefasst. Nur die betreffende Person kann ihre eigenen privaten Anhänge einsehen und verwalten. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.109) |
+| **Geltungsbereich** | Einmalige Speicheranrechnung für Chat-Anhänge |
+| **Grund** | Die Website braucht eine verständliche Kostenübersicht ohne Einblick in persönliche Ablagen. |
+| **Konsequenz** | Originale nur einmal belasten und private Mengen zusammenfassen. Technische Kopien getrennt für den Betrieb messen. Prüffall **PF-P8-109** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigene kostenpflichtige Chat-Kontingente oder zweimalige Anrechnung nach Übernahme. |
+| **Abgrenzungen** | Speicher und veröffentlichte Bilder sind getrennte Grenzen. Technische Gleichheit erweitert keine Befugnis. |
+| **Offene Details** | P9 prüft eindeutige Summen bei geteilten Referenzen, ohne fremde private Treffer offenzulegen. P10 prüft die Ansicht. |
+| **Quelle** | [P8.109](../concept/P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-110-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-110-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Beim Entzug des Website-Zugangs sperrt MAGICKS private Anhänge auf dieser Website sofort. Ausschließlich privat verwendete Dateien werden nach zunächst 30 Tagen ab Entzug automatisch gelöscht. Erst die endgültige Entfernung gibt deren Speicher frei. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.110) |
+| **Geltungsbereich** | Private Anhänge nach Entzug des Website-Zugangs |
+| **Grund** | Ein Mitarbeiterwechsel soll keine persönlichen Unterlagen weitergeben und keine Unternehmensinhalte entfernen. |
+| **Konsequenz** | Sofort sperren, Rückkehr derselben Person ermöglichen und den privaten Verbrauch nach endgültiger Entfernung freigeben. Prüffall **PF-P8-110** ist **GEPLANT**. |
+| **Relevante Alternativen** | Private Daten an den Nachfolger übertragen oder alle Dateien sofort vernichten. |
+| **Abgrenzungen** | Startwert ab Website-Entzug. Kein Zugriff auf fremde Verläufe und kein Eingriff in andere Unternehmen. |
+| **Offene Details** | P12 prüft die endgültigen Fristen, den Umgang mit Überschneidungen, Aufbewahrungspflichten, Backups und Löschsperren. |
+| **Quelle** | [P8.110](../concept/P8-Hosting-und-Domains.md#p8110--private-anhänge-nach-entzug-des-website-zugangs) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-111-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-111-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Benutzer können den eigenen MIA-Verlauf einer Website löschen oder einzelne Anhänge entfernen. Ausschließlich private Anhänge gelangen für zunächst 30 Tage in den privaten Papierkorb. Bestehende Website-Inhalte und Aufträge bleiben erhalten. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.111) |
+| **Geltungsbereich** | Gespräch oder einzelne Anhänge löschen |
+| **Grund** | Die persönliche Unterhaltung ist keine Voraussetzung für den Fortbestand einer Website. |
+| **Konsequenz** | Vorab informieren, Chat und Anhänge gezielt löschen können und verbleibende geschützte Zwecke erhalten. Prüffall **PF-P8-111** ist **GEPLANT**. |
+| **Relevante Alternativen** | Löschen aller Geschäftsdaten mit dem Chat oder nur ein Ausblenden des Gesprächs. |
+| **Abgrenzungen** | Der private Papierkorb schützt Anhänge. Er verlängert keine Frist für entfernte Gesprächsinhalte. |
+| **Offene Details** | P12 legt die endgültigen Löschregeln für Kopien, Sicherungen und Nachweise fest. P9 prüft geteilte Verwendungen. |
+| **Quelle** | [P8.111](../concept/P8-Hosting-und-Domains.md#p8111--gespräch-oder-einzelne-anhänge-löschen) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
+
+---
+
+## DEC-P8-112-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8-112-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Auftragserteilung sichert MAGICKS automatisch nur die für die Ausführung benötigten und freigegebenen Informationen beim Auftrag. Der Auftrag bleibt unabhängig vom persönlichen MIA-Verlauf bearbeitbar. |
+| **Datum** | 2027-01-01 (Zusammenführung P8.112) |
+| **Geltungsbereich** | Laufende Aufträge unabhängig vom Chat sichern |
+| **Grund** | Laufende Arbeiten müssen bei Chatlöschung oder Personalwechsel ohne Zugriff auf private Unterhaltung fortgesetzt werden können. |
+| **Konsequenz** | Erforderliche Angaben getrennt sichern, fehlende Details nachfragen und temporäre Arbeitsdateien regelgerecht entfernen. Prüffall **PF-P8-112** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einen gesamten privaten Chat archivieren oder alle laufenden Aufträge bei Chatlöschung abbrechen. |
+| **Abgrenzungen** | Der Auftrag erhält nur die für seinen Zweck freigegebenen Daten. Er ersetzt weder die Kostenbestätigung noch notwendige Veröffentlichungsfreigaben. |
+| **Offene Details** | P9 prüft gleichzeitige Auftragserteilung und Löschung. P12 klärt Aufbewahrung und Bereinigung der Arbeitsdateien. |
+| **Quelle** | [P8.112](../concept/P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) · [Prüffälle](../concept/P8-Hosting-und-Domains.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl) |
 
 ---
 

@@ -40,6 +40,8 @@ Spezialagenten im Hintergrund — Rollen/Modelle/Kosten **P6**, **P7**, **P9**, 
 
 Profil: Stammdaten, Kontakte, Öffnungszeiten, Angebot, Zielgruppen, Medien, Marke, Online-Präsenz, Ziele, Sprachen. Widersprüche → Nachfrage; Bestätigung vor Verwendung.
 
+Im angemeldeten Portal wechselt der Benutzer die Website gemäß [P8.106](P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites). MIA verarbeitet gemischte Anliegen in einem persönlichen Gespräch nach [P8.107](P8-Hosting-und-Domains.md#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge). In das gemeinsame Profil gelangen nur bestätigte Angaben. Für Anlagen und die sichere Auftragsübergabe gelten [P8.108](P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) und [P8.112](P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern).
+
 ## P3.5 · Designwünsche und Referenzen
 
 **BESCHLOSSEN:** KI-Empfehlung, Galerie, Referenz-URL, Screenshot, freie Beschreibung, optional Paarvergleich. **Designprofil** pro Website (Stil, Farben, Typo, Bild, Bewegung, Layout, Ausdrucksstärke) — versioniert, siehe P4.5/P4.9.
@@ -150,6 +152,8 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 Bei Medienänderungen zeigt das Portal die betroffenen Verwendungen und eine Vorschau nach [P8.82](P8-Hosting-und-Domains.md#p882--intelligente-verwendungsverwaltung). Dateien mit ausstehender Speicherung oder Sicherung nach [P8.80](P8-Hosting-und-Domains.md#p880--kontrollierte-zwischenspeicherung-bei-ausfall-des-objektspeichers) dürfen nicht veröffentlicht werden. Vor dem Wechsel die benötigten Notfallkopien nach [P8.79](P8-Hosting-und-Domains.md#p879--ereignisbasierte-synchronisierung) prüfen.
 
 Den gewählten Stand bei Medienkonflikten nach [P8.83](P8-Hosting-und-Domains.md#p883--schutz-bei-gleichzeitigen-medienänderungen) erneut abgleichen. Vor jeder Veröffentlichung die unterschiedlichen Bilder der geplanten Zielfassung gemäß [P8.92](P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents) zählen. Bei Überschreitung Lösungen anbieten. Ein Paketwechsel nach [P8.97](P8-Hosting-und-Domains.md#p897--anteilige-abrechnung-von-medienpaketen) verändert den ersten Mietbeginn nicht.
+
+Nur der Hauptbenutzer bestätigt kostenpflichtige Leistungen und erteilt nötige manuelle Freigaben nach [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website) und [P8.102](P8-Hosting-und-Domains.md#p8102--veröffentlichung-bei-mehreren-benutzern). Für Medienpakete bei gestörter Aktivierung oder Mehrfachbestellung gelten [P8.98](P8-Hosting-und-Domains.md#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.100](P8-Hosting-und-Domains.md#p8100--schutz-vor-versehentlichen-mehrfachbuchungen).
 
 ## P3.13 · Betreuung, Insights und Zusatzangebote
 

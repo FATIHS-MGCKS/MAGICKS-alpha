@@ -1,11 +1,11 @@
 # MAGICKS · P8 · Hosting, Veröffentlichung, Domains und Betrieb
 
-**Stand:** P8.1–P8.97 dokumentiert · Entscheidungs-Snapshot **2026-12-31** · **Zur Owner-Prüfung**
+**Stand:** P8.1–P8.112 dokumentiert · Entscheidungs-Snapshot **2027-01-01** · **Zur Owner-Prüfung**
 **Typ:** Planungsdokument — **keine** Implementierung, Beschaffung, Deploy oder Betriebsfreigabe durch diese Doku
 
-Die 97 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.83–P8.97 ergänzen PR #20 um die Verwaltung der Mediathek, Speicher und Bildplätze, freiwillige Medienpakete, Uploads und anteilige Abrechnung. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
+Die 112 bestätigten Planungspunkte beschreiben Hosting, Domain-Gateway, Veröffentlichung, Sicherungen, Kontaktformulare, Überwachung und Medien. Die Regeln für die Alarmierung und den Fristbeginn aus [P8.50](#p850--persönliche-alarmierung-des-owners) und [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) sowie der künftige Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) bleiben bestehen. P8.98–P8.112 ergänzen PR #21 um Freischaltung und Abrechnung, einfache Benutzerzugänge, private MIA-Gespräche, Anhänge und gemeinsame Aufträge. [P8.75](#p875--austauschbare-speicheranbindung) ändert die bisherige Ausbaufolge. Zum Produktionsstart kommen zum eigenen VPS der externe Objektspeicher und die davon unabhängige Sicherung hinzu. Die Gesamtphase P8 bleibt offen. Alle Prüffälle sind **GEPLANT**. Nachweise, Beschaffung und Umsetzung stehen aus.
 
-**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001)
+**Vorgänger:** [P7B.1–P7B.27](P7B-Testlabor.md) (Testlabor, Planung) · Register [DEC-P8-1-001](../decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-112-001](../decisions/REGISTER.md#dec-p8-112-001)
 
 **Abgrenzung:** [P2](P2-Pricebook.md) Tarife und Vertragsversionen · [P3](P3-Kundenreise.md) Mietbeginn · [P4](P4-Website-Engine.md) Versionen · [P5](P5-Aenderungen.md) Kündigung · [P7A](P7A-Evaluierung.md) Nachweise Isolation/Ausbau · Einzelheiten zu Betrieb, Verträgen und Freigaben stehen bei den [offenen Nachweisen](../OPEN-QUESTIONS.md#p8--noch-offene-nachweise-auswahl). P9 bis P12 bleiben spätere Planungsaufgaben.
 
@@ -1322,7 +1322,7 @@ Die Papierkorbfrist beginnt mit dem Verschieben in den Papierkorb. Für ungenutz
 
 Für das Speicherkontingent einer Website zählt jede gespeicherte Originaldatei einmal. Das gilt auch für ungenutzte Originale in der Mediathek, Entwürfe und Dateien im Papierkorb.
 
-Mehrere Verwendungen derselben Datei erhöhen die angerechnete Größe nicht. Bis zum endgültigen Entfernen aus dem Papierkorb zählt das Original weiter. Nach einer Wiederherstellung keine zweite Anrechnung auslösen. Wenn ausschließlich die Versionshistorie das Bild benötigt, gilt die Ausnahme in [P8.92](#p892--zählung-des-bilderkontingents).
+Mehrere Verwendungen derselben Datei erhöhen die angerechnete Größe nicht. Bis zum endgültigen Entfernen aus dem Papierkorb zählt das Original weiter. Nach einer Wiederherstellung keine zweite Anrechnung auslösen. Wenn ausschließlich die Versionshistorie das Bild benötigt, gilt die Ausnahme in [P8.92](#p892--zählung-des-bilderkontingents). Für Originale aus persönlichen MIA-Chats und die zusammengefasste Speicheransicht gilt [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge).
 
 Automatisch erzeugte Bildvarianten, technische Zwischenspeicher, Notfallkopien und Backups bleiben außerhalb des Kundenkontingents. Der Master Admin erfasst den tatsächlichen Verbrauch und die tatsächlichen Kosten separat je Kunde und Website. Ein Kundenkontingent und der physisch belegte Speicher können deshalb deutlich voneinander abweichen. Die Reservierung aus [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) begrenzt die noch verfügbare Menge während einer Übertragung.
 
@@ -1342,7 +1342,7 @@ Das Portal prüft den verfügbaren Speicher vor jedem Upload. Speicherwarnungen 
 | 95 % | Im Kundenportal und zusätzlich per E-Mail warnen. |
 | 100 % | Weitere Uploads mit zusätzlichem Speicherbedarf blockieren. |
 
-Auch unterhalb von 100 % darf ein Upload den verfügbaren Rest nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) nicht überschreiten. Das Portal zeigt große und aktuell ungenutzte Dateien. Der Kunde kann seine Auswahl ändern, nach [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien) den Papierkorb manuell leeren oder ein passendes Medienpaket nach [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) wählen. MIA darf beim Aufräumen helfen. Geschützte Verwendungen und die Entscheidung des Kunden bleiben maßgeblich.
+Auch unterhalb von 100 % darf ein Upload den verfügbaren Rest nach [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) nicht überschreiten. Das Portal zeigt große und aktuell ungenutzte Dateien. Der Kunde kann seine Auswahl ändern, nach [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien) den Papierkorb manuell leeren oder ein passendes Medienpaket nach [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) wählen. MIA darf beim Aufräumen helfen. Geschützte Verwendungen und die Entscheidung des Kunden bleiben maßgeblich. Private Dateien dürfen nur der jeweiligen Person einzeln angezeigt werden. Für die Übersicht des Hauptbenutzers gilt [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge).
 
 Die bestehende Website bleibt erreichbar. Sobald wieder ausreichend Platz verfügbar ist, hebt das System die entsprechende Uploadsperre automatisch auf. Keine eigenmächtige Löschung und keine automatische kostenpflichtige Buchung. Die tatsächliche Kapazität des Systems und die Regeln für Besucheranhänge nach [P8.48](#p848--gesamtverbrauch-und-speichergrenzen) bleiben gesondert zu prüfen.
 
@@ -1366,7 +1366,7 @@ Für ONE, BUSINESS und PRO sind freiwillige, kombinierbare Medienpakete je Websi
 
 Der Master Admin verwaltet Größen, Kontingente, Preise und Rabatte über [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook). Die wirksame Vertragsversion schützt bestehende Konditionen. Eine neue Preisliste verändert laufende Verträge nicht automatisch. MIA darf passende Angebote erklären. Der Kunde sieht die Wirkung und den Preis vor der ausdrücklichen Bestätigung.
 
-Nach erfolgreicher Buchung das Paket automatisch freischalten. Für Wechsel und Teilperioden gilt [P8.97](#p897--anteilige-abrechnung-von-medienpaketen). Kündigung und Verkleinerung richten sich nach [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente). Weder der Hinweis auf eine Grenze noch eine Empfehlung ist eine Bestellung. Eine Erweiterung des Kundenkontingents löst keine automatische Infrastrukturbeschaffung aus.
+Nach erfolgreicher Buchung das Paket automatisch freischalten. Für Wechsel und Teilperioden gilt [P8.97](#p897--anteilige-abrechnung-von-medienpaketen). Kündigung und Verkleinerung richten sich nach [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen) und [P8.91](#p891--dauerhafte-überschreitung-der-medienkontingente). Weder der Hinweis auf eine Grenze noch eine Empfehlung ist eine Bestellung. Eine Erweiterung des Kundenkontingents löst keine automatische Infrastrukturbeschaffung aus. Verbindlich bestätigt der Hauptbenutzer nach [P8.101](#p8101--einfache-benutzerverwaltung-je-website). Bei Verzögerungen und wiederholten Bestellungen gelten [P8.98](#p898--vollständige-freischaltung-von-medienpaketen) bis [P8.100](#p8100--schutz-vor-versehentlichen-mehrfachbuchungen).
 
 ---
 
@@ -1495,7 +1495,7 @@ Die ursprüngliche Dateiauswahl soweit technisch möglich erhalten. Nach Aufräu
 
 Vor einer Speicherempfehlung prüft MAGICKS anhand des Inhalts und geeigneter Prüfsummen, welche Dateien im berechtigten Projekt oder innerhalb der aktuellen Auswahl exakt identisch sind.
 
-Der Dateiname allein entscheidet weder über Gleichheit noch über Verschiedenheit. Das Backend prüft die Übereinstimmung zuverlässig und wahrt die Zugriffsrechte aus [P8.77](#p877--mandantentrennung-im-objektspeicher). Ein Hinweis des Endgeräts allein erlaubt keinen Dateizugriff. Weder Suchergebnisse noch die Existenz von Dateien eines anderen Projekts dürfen offengelegt werden.
+Der Dateiname allein entscheidet weder über Gleichheit noch über Verschiedenheit. Das Backend prüft die Übereinstimmung zuverlässig und wahrt die Zugriffsrechte aus [P8.77](#p877--mandantentrennung-im-objektspeicher). Ein Hinweis des Endgeräts allein erlaubt keinen Dateizugriff. Weder Suchergebnisse noch die Existenz von Dateien eines anderen Projekts dürfen offengelegt werden. Auch innerhalb derselben Website bleiben private Anhänge anderer Personen nach [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge) verborgen.
 
 Vorhandene Dateien zur Wiederverwendung anbieten. Nach Zustimmung nur den noch benötigten Speicher reservieren und die übrigen Dateien übertragen. Bei Wiederverwendung bleiben die ursprünglichen Rechte und Sperren erhalten. Eine erneute Einbindung zählt nach [P8.85](#p885--berechnung-des-kundenspeichers) und [P8.92](#p892--zählung-des-bilderkontingents) kein zweites Mal. Nur ähnlich aussehende Bilder bleiben getrennt.
 
@@ -1521,7 +1521,7 @@ Die günstigste passende Lösung, den bisherigen und neuen Monatspreis, die Diff
 
 **BESCHLOSSEN (Konzept)** · [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001) · **PF-P8-97** · **GEPLANT**
 
-Im Monatsmodell schaltet MAGICKS eine Erweiterung nach erfolgreicher Buchung sofort frei. Für den Rest der laufenden Abrechnungsperiode fällt nur der anteilige Mehrpreis an. Der bisherige Abrechnungsstichtag bleibt bestehen.
+Im Monatsmodell schaltet MAGICKS eine Erweiterung nach erfolgreicher Buchung sofort frei. Für den Rest der laufenden Abrechnungsperiode fällt nur der anteilige Mehrpreis an. Der bisherige Abrechnungsstichtag bleibt bestehen. Bei einer Verzögerung zählt nach [P8.98](#p898--vollständige-freischaltung-von-medienpaketen) der Zeitpunkt, ab dem beide zugesagten Kontingente gemeinsam nutzbar sind.
 
 Vor Bestätigung die bisherige und neue monatliche Belastung einschließlich wirksamer Rabatte sowie den anteiligen Aufpreis für die Restperiode ausweisen. Bei erstmaliger Erweiterung gilt der anteilige zusätzliche Paketpreis. Beim Wechsel die Differenz der wirksamen Monatspreise mit dem verbleibenden Anteil der Abrechnungsperiode multiplizieren. Über die reguläre MAGICKS-Rechnung abrechnen.
 
@@ -1530,6 +1530,257 @@ Vor Bestätigung die bisherige und neue monatliche Belastung einschließlich wir
 Bei mehreren Wechseln die jeweils wirksame Leistung und bereits berücksichtigte Beträge je Zeitraum abgleichen. Derselbe bestätigte Auftrag darf nur einmal freischalten und nur einmal berechnet werden. Bei unklarem Buchungsstatus vor einer Wiederholung den Ausgang klären. Verkleinerungen und Kündigungen von Medienpaketen gelten zum Periodenende nach [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen).
 
 Die Sonderfälle Jahreszahlung und Vertragspause nach [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) und [P5.19](P5-Aenderungen.md#p519--vertragspause) bleiben für P11 bis P11C offen. Dort Zeitbasis, Rundung, Rabatte, Buchungsnachweis und Rechnungsdarstellung ausarbeiten. Mietbeginn und Freigabe einer Website nach [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand) bleiben unberührt.
+
+---
+
+## P8.98 · Vollständige Freischaltung von Medienpaketen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-98-001](../decisions/REGISTER.md#dec-p8-98-001) · **PF-P8-98** · **GEPLANT**
+
+Speicher und Bildplätze eines Medienpakets werden gemeinsam nutzbar. Der anteilige Aufpreis beginnt erst mit der vollständigen Freischaltung beider Kontingente.
+
+Der Hauptbenutzer bestätigt die Kosten nach [P8.101](#p8101--einfache-benutzerverwaltung-je-website). Im Regelfall stehen beide Erweiterungen sofort zur Verfügung. Bei einer Verzögerung zeigt das Portal **„Buchung eingegangen – Freischaltung läuft“**. Es bietet keinen zweiten Kauf zur Behebung des Fehlers an. Die bisherigen Leistungen und Dateien bleiben verfügbar.
+
+Das Backend gleicht den bestätigten Auftrag mit Vertrag und wirksamen Grenzen der Website ab. Es übernimmt beide neuen Grenzen in einem Schritt. Ein Teilerfolg löst keine Berechnung aus. Bei unklarem Ausgang erst den Buchungsstand klären. Für die Wiederaufnahme gilt [P8.99](#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung). Dieselbe Bestellung darf nur einmal wirksam werden und nur einmal auf der Rechnung erscheinen.
+
+Nach erfolgreicher Freischaltung den Kunden benachrichtigen. Für den verbleibenden Zeitraum nach [P8.97](#p897--anteilige-abrechnung-von-medienpaketen) ab vollständiger Freischaltung nur den anteiligen Mehrpreis berechnen. Abrechnungsstichtag und Beginn der Website-Miete bleiben unverändert.
+
+**Beispiel BUSINESS.** Das Paket für 6,90 € netto monatlich erhöht 5 GB und 100 Bildplätze auf 10 GB und 200 Bildplätze. Zeigt ein Zwischensystem bereits 10 GB, das andere erst 100 Bildplätze, bleibt der Auftrag offen. Entscheidend ist die belegte Nutzbarkeit. Eine verspätete Benachrichtigung allein verschiebt den Leistungsbeginn nicht.
+
+---
+
+## P8.99 · Wiederholung und Stornierung einer ausstehenden Freischaltung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-99-001](../decisions/REGISTER.md#dec-p8-99-001) · **PF-P8-99** · **GEPLANT**
+
+Ausstehende bestätigte Freischaltungen kontrolliert wiederholen. Bis zur Aktivierung kann der Hauptbenutzer kostenlos stornieren. Nach 24 Stunden nur einen eindeutig fehlgeschlagenen Vorgang automatisch stornieren.
+
+Der Master Admin kann die Zeitabstände einstellen. Die Startwerte beziehen sich auf den bestätigten Auftrag. Die Frist beginnt bei einem neuen Versuch nicht von vorn.
+
+| Zeitpunkt | Maßnahme bei noch offenem Auftrag |
+| --- | --- |
+| Sofort | Beide Kontingente wie in [P8.98](#p898--vollständige-freischaltung-von-medienpaketen) freischalten. |
+| Nach 1 Minute | Status prüfen und bei belegtem Fehlschlag die Freischaltung desselben Auftrags erneut versuchen. |
+| Nach 5 Minuten | Erneut abgleichen und bei weiter bestehendem eindeutigem Fehler nochmals versuchen. |
+| Nach 15 Minuten | Den Master Admin über den ausstehenden Vorgang alarmieren. |
+| Nach 24 Stunden | Bei eindeutigem Fehlschlag automatisch stornieren. Unklare Fälle gesondert prüfen. |
+
+Vor jedem Versuch Erfolg, laufende Verarbeitung und Stornierung prüfen. Solange der Ausgang unklar ist, bleiben erneute Ausführung, erneute Belastung und automatische Stornierung gesperrt. Eine gewünschte Stornierung sofort berücksichtigen, weitere Versuche sperren und den tatsächlichen Ausgang klären. Stornierung und Freischaltung müssen sich gegenseitig ausschließen. Nach wirksamer Stornierung dürfen weder ein wartender Versuch noch eine verspätete Erfolgsmeldung das Paket aktivieren. Für bereits wirksame Pakete gilt [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen).
+
+Fehlberechnungen automatisch korrigieren und alle Schritte mit Zeitpunkt, Auftrag und Ergebnis nach [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) protokollieren. P11 bis P11C konkretisieren den Rechnungsweg. Die Wiederholungen betreffen die Leistung eines bestehenden Auftrags. Sie lösen weder neue Käufe noch zusätzliche Dienstneustarts nach [P8.66](#p866--kontrollierte-selbstheilung) und [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen) aus. Der spätere interne Betriebsassistent nach [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) darf solche Fälle im Rahmen seiner Befugnisse analysieren und beheben. MIA bleibt die Ansprechpartnerin der Kunden.
+
+---
+
+## P8.100 · Schutz vor versehentlichen Mehrfachbuchungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-100-001](../decisions/REGISTER.md#dec-p8-100-001) · **PF-P8-100** · **GEPLANT**
+
+Eine mehrfach übermittelte Bestellung gilt einmal. Eine weitere identische Buchung derselben Website innerhalb von 24 Stunden nach erfolgreicher Buchung erfordert eine zusätzliche Bestätigung.
+
+Das Backend prüft vor jeder verbindlichen Buchung den aktuellen Stand geräteübergreifend. Auch bei einem Doppelklick, erneutem Senden oder wiederholter Rückmeldung bleibt es bei einem Kauf je Auftrag. Solange eine identische Bestellung für die Website läuft, die nächste blockieren und den laufenden Status anbieten. Nach einer zwischenzeitlichen Änderung die Auswahl und die wirksamen Kosten neu ermitteln.
+
+Bewusst kombinierte Pakete nach [P8.87](#p887--kostenpflichtige-speichererweiterungen) bleiben möglich. Vor einer weiteren identischen Buchung innerhalb des Warnfensters den bisherigen Kauf nennen, zum Beispiel „Du hast bereits ein Paket mit 10 GB gebucht. Möchtest du weitere 10 GB für zusätzlich 9,90 € netto monatlich buchen?“ Vor der Bestätigung die neuen Gesamtkontingente, die monatlichen Gesamtkosten der Website mit geltenden Rabatten und den anteiligen Aufpreis nach [P8.97](#p897--anteilige-abrechnung-von-medienpaketen) zeigen. Eine ausdrückliche zweite Bestellung oder einen Abbruch anbieten. Auch nach Ablauf des Warnfensters ist jede kostenpflichtige Buchung vom Hauptbenutzer zu bestätigen.
+
+---
+
+## P8.101 · Einfache Benutzerverwaltung je Website
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-101-001](../decisions/REGISTER.md#dec-p8-101-001) · **PF-P8-101** · **GEPLANT**
+
+Je Website gibt es einen Hauptbenutzer und weitere Benutzer mit einheitlichen Befugnissen. Die bisherige Auswahl zwischen fünf Kundenrollen in P0B.6 ist **ERSETZT**. Der Hauptbenutzer verwaltet den Vertrag und bestätigt alle kostenpflichtigen Leistungen.
+
+**MAGICKS übernimmt die Komplexität.** Bei jeder neuen Funktion prüfen, welche Arbeit, Entscheidungen und Einstellungen MAGICKS den Kunden abnehmen kann. Für eine Einladung genügen Name und E-Mail-Adresse. Eine erforderliche Kostenbestätigung bleibt sichtbar. Es gibt keine Rollenauswahl, individuelle Rechtematrix oder Ausgabenlimits für Mitarbeiter.
+
+| Aufgabe im Kundenportal | Hauptbenutzer | Weitere Benutzer |
+| --- | --- | --- |
+| MIA nutzen, Änderungen beauftragen, Medien verwalten und Vorschauen ansehen | Ja | Ja |
+| Kostenpflichtige Leistungen verbindlich buchen, ändern oder stornieren | Ja | Über MIA anfragen |
+| Vertrags- und Rechnungsinformationen einsehen und verwalten | Ja | Kein Zugriff |
+| Benutzer einladen, ersetzen und entfernen | Ja | Kein Zugriff |
+| Veröffentlichungsmodus festlegen und erforderliche manuelle Freigaben erteilen | Ja | Kein Zugriff |
+
+Braucht ein Mitarbeiter eine kostenpflichtige Leistung, legt MIA dem Hauptbenutzer die konkrete Leistung und die Kosten zur Entscheidung vor. Ohne ausdrückliche Bestätigung entsteht kein Kauf. Diese Grenze gilt auch für Medienpakete und zusätzliche Benutzer. Die Abstimmung erfordert keinen selbst eingerichteten Genehmigungsprozess.
+
+Das Backend prüft die Befugnis für die jeweilige Person, Website und Aktion auch bei direkten Aufrufen. Die Trennung der Unternehmen, die Bestätigung kritischer Aktionen nach [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), die KI-Befugnisse nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und interne Betriebsrechte bleiben bestehen. Die Vereinfachung betrifft das Kundenportal. Die Benutzerzahlen und Preise aus [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert.
+
+---
+
+## P8.102 · Veröffentlichung bei mehreren Benutzern
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-102-001](../decisions/REGISTER.md#dec-p8-102-001) · **PF-P8-102** · **GEPLANT**
+
+Der Hauptbenutzer legt den Veröffentlichungsmodus einmal je Website für alle Benutzer fest. Nur er erteilt erforderliche manuelle Veröffentlichungsfreigaben.
+
+Für laufende Änderungen gelten die drei bestehenden Modi aus [P5.9](P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen). Es gibt keine Mitarbeitereinstellungen.
+
+| Modus | Auftrag eines beliebigen Benutzers |
+| --- | --- |
+| Volle Kontrolle | Der Hauptbenutzer gibt jede Änderung manuell frei. |
+| Standard | Einfache zulässige Änderungen wie Öffnungszeiten nach Prüfung automatisch veröffentlichen. Preisänderungen manuell freigeben. |
+| Maximale Automatisierung | Nur dafür freigegebene Fälle automatisch veröffentlichen. Für Preise ist die ausdrückliche Zulassung im Master Admin erforderlich. |
+
+Rechtstexte und externe Integrationen erfordern immer eine manuelle Freigabe durch den Hauptbenutzer. Die Kostenbestätigung vor Ausführung nach [P8.101](#p8101--einfache-benutzerverwaltung-je-website) und die Veröffentlichungsfreigabe sind getrennte Entscheidungen. Qualitätssicherung, Versionsschutz und Rückkehr zur vorherigen Fassung nach [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) und [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung) gelten auch bei Automatik. Die besonderen Voraussetzungen für die Erstveröffentlichung nach [P5.7](P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung) bleiben bestehen.
+
+---
+
+## P8.103 · Benutzer ersetzen oder entfernen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-103-001](../decisions/REGISTER.md#dec-p8-103-001) · **PF-P8-103** · **GEPLANT**
+
+Der Hauptbenutzer kann einen weiteren Benutzer ersetzen oder ersatzlos entfernen. Beim Ersetzen bleibt der Platz ohne zusätzliche Kosten bestehen.
+
+Über **„Benutzer ersetzen“** den Namen und die E-Mail-Adresse des Nachfolgers angeben. Mit dem bestätigten Wechsel endet der Zugriff der bisherigen Person auf diese Website sofort, auch in aktiven Sitzungen. MAGICKS lädt die neue Person gemäß [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer) auf den bisherigen Platz ein. Ein bezahlter Platz wird zum bestehenden Preis weiterverwendet.
+
+Bilder, Dateien der Website, veröffentlichte Inhalte, Änderungshistorie und offene Aufträge bleiben beim Unternehmen. Die Historie zeigt weiterhin, wer tatsächlich gehandelt hat. Ein Nachfolger erhält weder Zugangsdaten noch persönliche Gespräche oder private Anhänge der bisherigen Person. Zugänge zu anderen Websites bleiben erhalten.
+
+Beim ersatzlosen Entfernen gilt derselbe sofortige Zugriffsentzug. Für die Kosten gilt [P8.104](#p8104--automatische-anpassung-bezahlter-benutzerplätze). Vor dem Bestätigen über die Folgen für private Daten nach [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs) informieren. Auftragsbezogene Rückfragen behandelt [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern).
+
+---
+
+## P8.104 · Automatische Anpassung bezahlter Benutzerplätze
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-104-001](../decisions/REGISTER.md#dec-p8-104-001) · **PF-P8-104** · **GEPLANT**
+
+Beim ersatzlosen Entfernen kündigt MAGICKS nicht mehr benötigte Zusatzplätze automatisch zum Ende der Abrechnungsperiode. Bereits bezahlte Plätze bleiben bis dahin wiederverwendbar.
+
+Pro Website die enthaltenen Plätze, weiter benötigten Zugänge und bereits bezahlten Plätze abgleichen. Der Zugang der entfernten Person endet sofort. Der Hauptbenutzer erhält eine Bestätigung mit dem Wirksamkeitsdatum und der künftigen Ersparnis. Ein zweiter Kündigungsschritt entfällt.
+
+Bei Wiederbesetzung vor Periodenende einen bezahlten Platz ohne zweite Berechnung nutzen. Die vorgemerkte Reduzierung an den tatsächlichen Bedarf anpassen und die künftigen Kosten vor Bestätigung offenlegen. Ein reiner Austausch nach [P8.103](#p8103--benutzer-ersetzen-oder-entfernen) lässt den Platz bestehen. Für geänderte Konditionen zwischen Einladung und Annahme gilt [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer).
+
+**Beispiel BUSINESS.** Drei Plätze sind enthalten. Bei fünf aktiven Benutzern einschließlich Hauptbenutzer kosten die zwei Zusatzplätze zusammen 3,98 € netto monatlich. Nach dem Entfernen von zwei Personen sinkt der Zuschlag zum Periodenende auf 0 €. Wird vorher ein Platz erneut benötigt, beträgt der zukünftige Zuschlag 1,99 € netto monatlich. Der bereits bezahlte Zeitraum bleibt einmal berechnet.
+
+---
+
+## P8.105 · Einladung und Aktivierung weiterer Benutzer
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-105-001](../decisions/REGISTER.md#dec-p8-105-001) · **PF-P8-105** · **GEPLANT**
+
+Der Hauptbenutzer lädt mit Vorname, Nachname und E-Mail-Adresse ein. Neue Kosten sind vor dem Versand zu bestätigen. Berechnet wird ein zusätzlicher Platz erst ab erfolgreicher Aktivierung, im ersten Monat anteilig.
+
+1. Zunächst enthaltene und bereits bezahlte Plätze der Website berücksichtigen. Wird ein weiterer kostenpflichtiger Platz benötigt, vor dem Versand den Preis nach [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) und die künftige Wirkung zeigen und ausdrücklich bestätigen lassen.
+2. Eine persönliche Einladungs-E-Mail senden. Ist die Einladung nach **3 Tagen** noch offen, einmal erinnern. Nach **7 Tagen** verfällt sie. Der Hauptbenutzer kann eine offene Einladung zurückziehen oder erneut versenden.
+3. Bei Annahme die Einladung, Person, Website, aktuellen Plätze und bestätigten Kosten erneut abgleichen. Bei einem vorhandenen MAGICKS-Konto dieses verwenden. Erst die erfolgreiche Aktivierung begründet einen kostenpflichtigen Zusatzplatz. Ohne Annahme entstehen keine Kosten.
+4. Eine abgelaufene, widerrufene oder schon eingelöste Einladung darf keinen Zugang oder weiteren Kauf auslösen. Bei parallelen Annahmen denselben freien Platz höchstens einmal belegen. Entstünden bislang unbestätigte Kosten, zuerst den Hauptbenutzer fragen. Den Mitarbeitern keine Rechnungsdaten offenlegen.
+
+Bei einem neu benötigten kostenpflichtigen Platz nur den Zeitraum ab Aktivierung anrechnen. Bereits bezahlte Zeit nach [P8.104](#p8104--automatische-anpassung-bezahlter-benutzerplätze) bleibt berücksichtigt. Die konkrete Zeitbasis und Rundung sind für P11 bis P11C offen.
+
+---
+
+## P8.106 · Ein Konto für mehrere Unternehmen und Websites
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-106-001](../decisions/REGISTER.md#dec-p8-106-001) · **PF-P8-106** · **GEPLANT**
+
+Ein persönliches MAGICKS-Konto kann ohne feste Anzahlgrenze mehreren Unternehmen und Websites zugeordnet sein. Jede Website behält ihre Zugänge, Verträge, Abrechnung, Kontingente, Medien und Gesprächsverläufe.
+
+Nach dem Login die zuletzt verwendete Website öffnen, sofern die Person noch Zugriff besitzt. Bei nur einer verfügbaren Website entfällt die Auswahl. Bei mehreren Websites Unternehmen und Website eindeutig anzeigen und einen einfachen Wechsel ermöglichen. Eine früher gewählte, nicht mehr zugängliche Website darf weder Inhalte noch MIA-Verlauf laden.
+
+Beim Wechsel zeigt MIA den persönlichen Verlauf für die gewählte Website. Vor jedem Auftrag die aktuelle Zuordnung prüfen. Bei mehrdeutigen Anweisungen fragt MIA vor der Ausführung nach. Bereits gestartete Aufträge, Übertragungen und offene Entscheidungen bleiben ihrer ursprünglichen Website zugeordnet, auch bei mehreren geöffneten Fenstern. Ein Wechsel darf keine Aktion auf eine andere Website umlenken.
+
+Die Grenzen nach [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer) und [P8.77](#p877--mandantentrennung-im-objektspeicher) gelten auch zwischen Websites eines Unternehmens. Ein Login ersetzt keine Einladung. Derselbe Mensch kann auf Website A Hauptbenutzer und auf Website B weiterer Benutzer sein. Plätze zählen je Website-Abo nach [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail).
+
+---
+
+## P8.107 · Persönlicher MIA-Chat und gemeinsame Aufträge
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-107-001](../decisions/REGISTER.md#dec-p8-107-001) · **PF-P8-107** · **GEPLANT**
+
+Jeder Benutzer hat pro Website einen persönlichen durchgängigen MIA-Chat für alle Themen. Gemeinsam sichtbar sind eigenständige Website-Aufträge mit erforderlichem Inhalt und Status. Der Gesprächsverlauf bleibt privat.
+
+Kunden brauchen weder einen Themenwechsel zu markieren noch Gespräche aufzuteilen. Auch wenn Privates und Geschäftliches im selben Satz stehen, bleibt der vollständige Dialog bei der schreibenden Person. Der Hauptbenutzer erhält durch seine Stellung keinen Zugriff auf die Chats anderer Personen.
+
+| Information | Sichtbarkeit im Kundenportal |
+| --- | --- |
+| Persönlicher Verlauf mit MIA | Nur die betreffende Person für diese Website |
+| Auftrag, erforderlicher Änderungsinhalt, Status und gemeinsame Mediathek | Alle zugelassenen Benutzer dieser Website |
+| Vertragsdaten, Rechnungen, Kostenentscheidungen und manuelle Freigaben | Hauptbenutzer |
+
+MIA übernimmt nur erforderliche, zur Verwendung freigegebene Angaben in einen eigenständigen Auftrag. Keine vollständigen Chatnachrichten, privaten Begründungen oder vertraulichen Beilagen ins Team übernehmen. Vor einer unklaren Weitergabe gezielt nachfragen. Für das gemeinsame Unternehmensprofil nach [P3.4](P3-Kundenreise.md#p34--unternehmensprofil-über-mehrere-kanäle) nur bestätigte Angaben verwenden. MIA darf auf einen bereits bestehenden Auftrag derselben Website hinweisen und doppelte Arbeit nach [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge) vermeiden. Sie durchsucht oder zitiert dazu keine fremden privaten Gespräche.
+
+**Beispiel.** Eine Person begründet privat, warum ab Montag andere Öffnungszeiten gelten. Im gemeinsamen Auftrag stehen „Öffnungszeiten ab Montag auf 17–22 Uhr ändern“ und der Bearbeitungsstand. Die persönliche Erklärung bleibt im Chat. Für den zulässigen Datenweg gelten [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) und [P7A.10.2](P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität).
+
+---
+
+## P8.108 · Private Chat-Anhänge und gezielte Übernahme
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-108-001](../decisions/REGISTER.md#dec-p8-108-001) · **PF-P8-108** · **GEPLANT**
+
+Neue Chat-Anhänge bleiben zunächst privat. Nur ein eindeutiger Verwendungsauftrag erlaubt, eine dafür bestimmte Datei in die gemeinsame Mediathek zu übernehmen.
+
+| Wunsch | Verarbeitung |
+| --- | --- |
+| Verkaufspreise aus einer internen Kalkulation übernehmen | Nur die gewünschten freigegebenen Werte an den Auftrag übergeben. Einkaufspreise, Margen und Original bleiben privat. |
+| Ein Dokument als Informationsquelle oder ein Bild als Designinspiration verwenden | Die Quelle bleibt privat. Nur die erforderlichen zulässigen Angaben verwenden. |
+| Ein konkretes Foto für die Veröffentlichung oder ein Logo für die Website einsetzen | Nur die dafür bestimmte Datei in die gemeinsame Mediathek übernehmen. |
+| Verwendungszweck unklar | Datei privat lassen und vor der Weitergabe gezielt nachfragen. |
+
+Ein Upload gibt keine pauschale Zustimmung für alle Anlagen derselben Nachricht. Ordnerpflege und manuelle Sichtbarkeitseinstellungen entfallen. Für die zulässige Verarbeitung interner Dokumente gelten [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb), [P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway) und [P7A.10.2](P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität). Wenn eine sichere, erlaubte Übernahme der nötigen Angaben nicht möglich ist, gezielt nach diesen Angaben fragen.
+
+Die Übernahme in die Mediathek veröffentlicht noch nichts. Nutzungsrechte, technische Prüfungen, Freigaben und QA nach [P4.9](P4-Website-Engine.md#p49--inhalte-medien-profile), [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe) und [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern) gelten weiter. Private Originale bleiben auch bei Speicherung im Objektspeicher vor öffentlichem Abruf und dem öffentlichen Medien-Cache geschützt. Für Anhänge von Website-Besuchern gelten weiterhin [P8.41](#p841--optionale-anhänge-im-kontaktformular) bis [P8.44](#p844--zugriff-auf-formularanhänge).
+
+---
+
+## P8.109 · Einmalige Speicheranrechnung für Chat-Anhänge
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-109-001](../decisions/REGISTER.md#dec-p8-109-001) · **PF-P8-109** · **GEPLANT**
+
+Jede dauerhaft gespeicherte Originaldatei zählt pro Website einmal. Der Hauptbenutzer sieht den privaten Speicherverbrauch aller Benutzer zusammengefasst. Nur die betreffende Person kann ihre eigenen privaten Anhänge einsehen und verwalten.
+
+Für Chat-Anhänge gelten die Speicher-, Reservierungs- und Schutzregeln aus [P8.85](#p885--berechnung-des-kundenspeichers), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads) und [P8.95](#p895--erkennung-doppelter-dateien). Ein 10-MB-Bild im Chat belegt 10 MB. Die Übernahme desselben Originals in die Mediathek und weitere Einbindungen verursachen keinen zweiten Speicherabzug. Bildvarianten, Arbeitskopien und Backups sind technische Kosten. Das Bilderkontingent richtet sich allein nach [P8.92](#p892--zählung-des-bilderkontingents).
+
+**Beispiel einer Website mit 5 GB.** Die Übersicht zeigt für jede angerechnete Datei nur einen Speicherposten. Bei zusätzlicher Verwendung in der Mediathek darf derselbe Inhalt die Summe nicht erhöhen.
+
+| Speicherbereich | Angerechnete Menge |
+| --- | ---: |
+| Gemeinsame Mediathek | 2,8 GB |
+| Private Chat-Anhänge insgesamt | 450 MB |
+| Papierkorb | 250 MB |
+| **Belegung** | **3,5 von 5 GB** |
+
+Die Zusammenfassung nennt keine fremden Dateinamen, Personen, Inhalte, Vorschaubilder oder Einzelverbräuche. Das gilt auch beim Aufräumen, in Suchergebnissen und bei der Duplikaterkennung. Die identische Datei in einer fremden privaten Ablage darf keinen Hinweis oder Zugriff für andere Benutzer auslösen. Beim Löschen nur eines Bezugs zuerst verbleibende Verwendungen prüfen. Die Ausnahme für reine Versionshistorie bleibt bestehen.
+
+---
+
+## P8.110 · Private Anhänge nach Entzug des Website-Zugangs
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-110-001](../decisions/REGISTER.md#dec-p8-110-001) · **PF-P8-110** · **GEPLANT**
+
+Beim Entzug des Website-Zugangs sperrt MAGICKS private Anhänge auf dieser Website sofort. Ausschließlich privat verwendete Dateien werden nach zunächst 30 Tagen ab Entzug automatisch gelöscht. Erst die endgültige Entfernung gibt deren Speicher frei.
+
+Den Hauptbenutzer vor dem Entfernen oder Ersetzen über die Folgen informieren. Mit dem Entzug nach [P8.103](#p8103--benutzer-ersetzen-oder-entfernen) endet der Zugriff der bisherigen Person auch über offene Sitzungen und ältere Abrufwege. Hauptbenutzer und Nachfolger erben weder private Chats noch Anhänge.
+
+Bei erneuter Aufnahme derselben Person auf derselben Website innerhalb der **30 Tage** können ihre noch vorhandenen privaten Daten wiederhergestellt werden. Diese Möglichkeit gilt nicht für einen Nachfolger, eine andere Person mit derselben E-Mail-Adresse oder bereits endgültig gelöschte Daten. Andere Websites und Unternehmen des persönlichen Kontos bleiben unberührt.
+
+Vor der endgültigen Löschung geschützte Verwendungen, Aufträge und Löschsperren prüfen. Gemeinsame Medien, veröffentlichte Inhalte und nach [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) gesicherte Auftragsdaten bleiben erhalten. Nur die private Zuordnung entfernen, wenn das Original weiterhin gebraucht wird. Die Frist betrifft ausschließlich private Anhänge. Sie legt keine pauschale Löschfrist für sämtliche Chats fest. [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und die Prüfung in P12 bleiben maßgeblich.
+
+---
+
+## P8.111 · Gespräch oder einzelne Anhänge löschen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-111-001](../decisions/REGISTER.md#dec-p8-111-001) · **PF-P8-111** · **GEPLANT**
+
+Benutzer können den eigenen MIA-Verlauf einer Website löschen oder einzelne Anhänge entfernen. Ausschließlich private Anhänge gelangen für zunächst 30 Tage in den privaten Papierkorb. Bestehende Website-Inhalte und Aufträge bleiben erhalten.
+
+Vor einer Chatlöschung die Folgen verständlich anzeigen, etwa „Dein Gesprächsverlauf wird gelöscht. Deine Website, bereits erteilte Aufträge und gemeinsam verwendete Dateien bleiben erhalten.“ Danach den persönlichen Verlauf löschen. Zum Entfernen einzelner Anhänge muss der Benutzer den Chat nicht löschen.
+
+Die **30 Tage** ab dem Verschieben gelten für ausschließlich private Anhänge im privaten Papierkorb. Der gelöschte Gesprächsverlauf gehört nicht in diesen Papierkorb. Solange das Original dort liegt, bleibt der Speicher nach [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge) belegt. Bei gemeinsam genutzten Dateien nur den privaten Bezug entfernen. Vor endgültigem Löschen verbleibende Nutzungen und Sperren prüfen.
+
+Unverändert bleiben die gemeinsame Mediathek, veröffentlichte Inhalte, laufende Aufträge, bestätigte Unternehmensinformationen und erforderliche Vertrags- und Abrechnungsnachweise. Keine Kopie des vollständigen Gesprächs als Auftragsnachweis anlegen. Für den Austritt gilt [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), für die sichere Weiterarbeit [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern). P12 konkretisiert Löschung, Fristüberschneidungen und zulässige Ausnahmen nach [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung).
+
+---
+
+## P8.112 · Laufende Aufträge unabhängig vom Chat sichern
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8-112-001](../decisions/REGISTER.md#dec-p8-112-001) · **PF-P8-112** · **GEPLANT**
+
+Bei Auftragserteilung sichert MAGICKS automatisch nur die für die Ausführung benötigten und freigegebenen Informationen beim Auftrag. Der Auftrag bleibt unabhängig vom persönlichen MIA-Verlauf bearbeitbar.
+
+Das Backend bindet die erforderlichen Angaben oder zulässigen Medienbezüge an den konkreten Auftrag und die richtige Website nach [P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben). Private Begleitinformationen und vollständige Chats bleiben außen vor. Keine pauschale Kopie privater Quellen. Der gemeinsame Status und Inhalt bleiben auf das Erforderliche nach [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) beschränkt. Zugriffsrechte, Kostenbestätigung und Veröffentlichungsvorgaben nach [P8.101](#p8101--einfache-benutzerverwaltung-je-website) und [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern) gelten weiter.
+
+**Beispiel.** Der Auftrag übernimmt die freigegebenen Gerichte und Preise aus einer privaten Speisekarte. Auch wenn der Benutzer danach den Chat löscht, kann die Bearbeitung mit diesen Angaben weiterlaufen. Die Originaldatei muss dafür nicht in die gemeinsame Mediathek gelangen.
+
+Fehlen notwendige Angaben, fragt MIA gezielt nach. Nach dem Ausscheiden der beauftragenden Person gehen offene Rückfragen an den Hauptbenutzer. Dabei keine privaten Begründungen oder unveröffentlichten Unterlagen des früheren Benutzers preisgeben. Bis zur Klärung keine fehlenden Inhalte erfinden oder unbestätigt veröffentlichen.
+
+Temporäre Arbeitsdateien nach Abschluss gemäß [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) und den in P12 zu prüfenden Regeln entfernen. Bestehende Aufträge, freigegebene Ergebnisse, benötigte Verwendungen und erforderliche Nachweise bleiben nach ihren eigenen Regeln erhalten. Eine Chatlöschung löst weder einen neuen Auftrag noch eine zweite Berechnung aus.
 
 ---
 
@@ -1636,3 +1887,18 @@ Jeder Abschnitt ist mit einem Registereintrag und einem geplanten Prüffall verk
 | P8.95 | [DEC-P8-95-001](../decisions/REGISTER.md#dec-p8-95-001) | **PF-P8-95** | **GEPLANT** | [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.79](#p879--ereignisbasierte-synchronisierung), [P8.81](#p881--intelligente-wiederaufnahme-von-uploads), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.92](#p892--zählung-des-bilderkontingents), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz) | 30 von 100 Dateien sind im Projekt unter anderen Namen vorhanden. Nach Zustimmung nur 70 neue übertragen. Eine weitere Serie enthält dieselbe Datei zweimal. Bei Wiederverwendung einmal anrechnen. Nur ähnliche Dateien und Daten eines anderen Projekts getrennt halten. |
 | P8.96 | [DEC-P8-96-001](../decisions/REGISTER.md#dec-p8-96-001) | **PF-P8-96** | **GEPLANT** | [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.88](#p888--kombinierte-medienpakete), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.94](#p894--sammeluploads-bei-unzureichendem-speicherplatz), [P8.95](#p895--erkennung-doppelter-dateien), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen) | Zwei 5-GB-Pakete kosten 13,80 € monatlich. Ein 10-GB-Paket kostet 9,90 €. Beim Wechsel von einem kleinen Paket beträgt der Mehrpreis 3,00 €, die Ersparnis gegenüber zwei kleinen 3,90 €. Zusätzlich einen Fall mit viel freiem Speicher und zu wenigen Bildplätzen prüfen. |
 | P8.97 | [DEC-P8-97-001](../decisions/REGISTER.md#dec-p8-97-001) | **PF-P8-97** | **GEPLANT** | [P2.5](P2-Pricebook.md#p25--zusatzleistungen), [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung), [P5.19](P5-Aenderungen.md#p519--vertragspause), [P8.3](#p83--versionsbasierte-veröffentlichung-und-rückkehr-zum-letzten-sicheren-stand), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete) | Bei genau einer halben Restperiode beträgt die Differenz zwischen 9,90 € und 6,90 € anteilig 1,50 € netto. Doppelte Erfolgsmeldungen erzeugen keinen zweiten Aufpreis. Bei einem weiteren Wechsel nur die neu hinzukommende Differenz für die verbleibende Zeit ansetzen. |
+| P8.98 | [DEC-P8-98-001](../decisions/REGISTER.md#dec-p8-98-001) | **PF-P8-98** | **GEPLANT** | [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.88](#p888--kombinierte-medienpakete), [P8.89](#p889--inklusivspeicher-der-website-tarife), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen), [P8.99](#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung), [P8.101](#p8101--einfache-benutzerverwaltung-je-website) | BUSINESS erhält zunächst nur eine interne Bestätigung für den Speicher. Es bleiben 5 GB und 100 Plätze wirksam. Erst bei 10 GB und 200 Plätzen gemeinsam beginnt der Aufpreis. Eine verspätete Kopie des Erfolgs ändert den Zeitpunkt und den Betrag nicht. |
+| P8.99 | [DEC-P8-99-001](../decisions/REGISTER.md#dec-p8-99-001) | **PF-P8-99** | **GEPLANT** | [P8.66](#p866--kontrollierte-selbstheilung), [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent), [P8.68](#p868--schutz-vor-wiederholten-automatischen-reparaturen), [P8.90](#p890--kündigung-und-verkleinerung-von-medienpaketen), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen), [P8.98](#p898--vollständige-freischaltung-von-medienpaketen), [P0B.12](../foundation/GRUNDLAGEN.md#p0b12--nachvollziehbarkeit) | Storno in Minute 3 verhindert die Wiederholung nach 5 Minuten und jede verspätete Aktivierung. Ohne Storno nach 15 Minuten alarmieren. Bei 24 Stunden mit eindeutigem Fehler automatisch stornieren, bei unklarem Ergebnis nur prüfen. Einen Abrechnungsfehler genau einmal korrigieren. |
+| P8.100 | [DEC-P8-100-001](../decisions/REGISTER.md#dec-p8-100-001) | **PF-P8-100** | **GEPLANT** | [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.88](#p888--kombinierte-medienpakete), [P8.96](#p896--empfehlung-der-günstigsten-passenden-medienpakete), [P8.97](#p897--anteilige-abrechnung-von-medienpaketen), [P8.98](#p898--vollständige-freischaltung-von-medienpaketen), [P8.99](#p899--wiederholung-und-stornierung-einer-ausstehenden-freischaltung), [P8.101](#p8101--einfache-benutzerverwaltung-je-website) | Smartphone und Computer senden gleichzeitig denselben Paketwunsch. Nur ein Kauf wird wirksam. Am selben Tag erfordert ein zweites identisches Paket eine eigene Bestätigung mit Summen. Abbruch lässt Kosten und Kontingente unverändert. |
+| P8.101 | [DEC-P8-101-001](../decisions/REGISTER.md#dec-p8-101-001) | **PF-P8-101** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix), [P8.87](#p887--kostenpflichtige-speichererweiterungen), [P8.100](#p8100--schutz-vor-versehentlichen-mehrfachbuchungen), [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern), [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer) | Ein Mitarbeiter kann eine Änderung einreichen und Mehrbedarf melden. Direkter Kauf und Abruf der Rechnung bleiben gesperrt. MIA fragt den Hauptbenutzer. Nur dessen ausdrückliche Bestätigung ermöglicht die kostenpflichtige Bestellung. |
+| P8.102 | [DEC-P8-102-001](../decisions/REGISTER.md#dec-p8-102-001) | **PF-P8-102** | **GEPLANT** | [P5.7](P5-Aenderungen.md#p57--ausbleibende-kundenrückmeldung-erstveröffentlichung), [P5.9](P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen), [P4.11](P4-Website-Engine.md#p411--qualitätssicherung-und-freigabe), [P4.12](P4-Website-Engine.md#p412--versionsverwaltung-und-wiederherstellung), [P8.101](#p8101--einfache-benutzerverwaltung-je-website) | Im Standard ändern sich zulässige Öffnungszeiten nach QA automatisch. Eine Preisänderung wartet auf den Hauptbenutzer. Eine externe Integration wartet in allen drei Modi. Die vorherige Kostenbestätigung genügt für diese Freigabe nicht. |
+| P8.103 | [DEC-P8-103-001](../decisions/REGISTER.md#dec-p8-103-001) | **PF-P8-103** | **GEPLANT** | [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.104](#p8104--automatische-anpassung-bezahlter-benutzerplätze), [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern), [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge) | Ein bezahlter vierter BUSINESS-Platz wird ersetzt. Die alte Sitzung verliert den Website-Zugriff sofort. Auftrag und Urheberschaft bleiben bestehen. Nach Annahme kostet der Platz weiter 1,99 € netto monatlich. Der neue Benutzer sieht keinen fremden Chat. |
+| P8.104 | [DEC-P8-104-001](../decisions/REGISTER.md#dec-p8-104-001) | **PF-P8-104** | **GEPLANT** | [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer) | BUSINESS mit fünf Benutzern kostet 3,98 € zusätzlich. Nach zwei Entfernungen fallen künftig 0 € an. Bei einer Wiederbesetzung vor dem Stichtag fällt im bezahlten Zeitraum kein zweites Entgelt und künftig nur 1,99 € an. |
+| P8.105 | [DEC-P8-105-001](../decisions/REGISTER.md#dec-p8-105-001) | **PF-P8-105** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.104](#p8104--automatische-anpassung-bezahlter-benutzerplätze), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites) | Eine Einladung bleibt offen. Erinnerung an Tag 3, Verfall an Tag 7 und keine Kosten. Zwei Annahmen treffen auf einen enthaltenen Platz. Für Mehrkosten fehlt die Zustimmung. Keine kostenpflichtige Aktivierung ohne Bestätigung, bei späterer Aktivierung genau ein anteiliger Zuschlag. |
+| P8.106 | [DEC-P8-106-001](../decisions/REGISTER.md#dec-p8-106-001) | **PF-P8-106** | **GEPLANT** | [P0B.6](../foundation/GRUNDLAGEN.md#p0b6--mandanten-und-benutzer), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.105](#p8105--einladung-und-aktivierung-weiterer-benutzer), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge) | Eine Person wechselt von A nach B, während A veröffentlicht wird. Nur A ändert sich. Der Verlauf und die Kaufrechte von A fehlen in B. Nach Entzug von A öffnet sich beim Login direkt die einzige verbleibende Website B. |
+| P8.107 | [DEC-P8-107-001](../decisions/REGISTER.md#dec-p8-107-001) | **PF-P8-107** | **GEPLANT** | [P3.4](P3-Kundenreise.md#p34--unternehmensprofil-über-mehrere-kanäle), [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge), [P6.2](P6-KI-Rollen.md#p62--mia-als-zentrale-ansprechpartnerin), [P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) | Privater Anlass und neue Öffnungszeiten stehen in derselben Nachricht. Nur Zeiten, Gültigkeit und Auftragsstatus sind für das Team sichtbar. MIA erkennt eine doppelte Anfrage über den Auftrag. Eine unklare Weitergabe wartet auf Klärung. |
+| P8.108 | [DEC-P8-108-001](../decisions/REGISTER.md#dec-p8-108-001) | **PF-P8-108** | **GEPLANT** | [P4.9](P4-Website-Engine.md#p49--inhalte-medien-profile), [P6.16](P6-KI-Rollen.md#p616--internes-ai-gateway), [P7A.10.2](P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität), [P8.76](#p876--auslieferung-von-bildern-und-medien), [P8.77](#p877--mandantentrennung-im-objektspeicher), [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge) | Eine Nachricht enthält eine Kalkulation und ein zur Nutzung bestimmtes Logo. Nur das Logo gelangt in die Mediathek. Der Auftrag enthält ausschließlich die gewünschten Verkaufspreise. Keine Margen, private Vorschau oder öffentliche Originaladresse. |
+| P8.109 | [DEC-P8-109-001](../decisions/REGISTER.md#dec-p8-109-001) | **PF-P8-109** | **GEPLANT** | [P8.82](#p882--intelligente-verwendungsverwaltung), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.85](#p885--berechnung-des-kundenspeichers), [P8.86](#p886--speicherwarnungen-und-speichergrenzen), [P8.92](#p892--zählung-des-bilderkontingents), [P8.93](#p893--speicherreservierung-bei-parallelen-uploads), [P8.95](#p895--erkennung-doppelter-dateien), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.111](#p8111--gespräch-oder-einzelne-anhänge-löschen) | Ein 10-MB-Original im Chat und in der Mediathek zählt zusammen 10 MB. 2,8 GB plus 450 MB plus 250 MB ergeben 3,5 GB. Ein anderer Benutzer sieht weder den privaten Dateinamen noch einen Duplikathinweis. |
+| P8.110 | [DEC-P8-110-001](../decisions/REGISTER.md#dec-p8-110-001) | **PF-P8-110** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.106](#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge), [P8.111](#p8111--gespräch-oder-einzelne-anhänge-löschen), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) | Nach Entzug scheitert ein früherer Abruf sofort. Bei Rückkehr an Tag 20 können derselben Person noch vorhandene Daten wieder zugeordnet werden. Ohne Rückkehr nach 30 Tagen private Einzeldatei entfernen, gemeinsame Datei und Website B erhalten. |
+| P8.111 | [DEC-P8-111-001](../decisions/REGISTER.md#dec-p8-111-001) | **PF-P8-111** | **GEPLANT** | [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P8.82](#p882--intelligente-verwendungsverwaltung), [P8.84](#p884--papierkorb-und-wiederherstellung-gelöschter-medien), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.109](#p8109--einmalige-speicheranrechnung-für-chat-anhänge), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.112](#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) | Zuerst einen privaten Anhang entfernen. Der Chat bleibt nutzbar. Danach den Verlauf löschen. Eine ausschließlich private Datei liegt im privaten Papierkorb, die veröffentlichte Speisekarte bleibt erreichbar und der laufende Auftrag bleibt erhalten. |
+| P8.112 | [DEC-P8-112-001](../decisions/REGISTER.md#dec-p8-112-001) | **PF-P8-112** | **GEPLANT** | [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung), [P5.16](P5-Aenderungen.md#p516--gleichzeitige-aufträge), [P6.10](P6-KI-Rollen.md#p610--strukturierte-übergaben), [P8.101](#p8101--einfache-benutzerverwaltung-je-website), [P8.102](#p8102--veröffentlichung-bei-mehreren-benutzern), [P8.103](#p8103--benutzer-ersetzen-oder-entfernen), [P8.107](#p8107--persönlicher-mia-chat-und-gemeinsame-aufträge), [P8.108](#p8108--private-chat-anhänge-und-gezielte-übernahme), [P8.110](#p8110--private-anhänge-nach-entzug-des-website-zugangs), [P8.111](#p8111--gespräch-oder-einzelne-anhänge-löschen) | Chat mit privater PDF nach Auftragserteilung löschen. MIA arbeitet mit den freigegebenen Angaben weiter. Bei Personalwechsel geht eine fehlende Preisangabe als gezielte Rückfrage an den Hauptbenutzer. Die private PDF und der Chat bleiben unzugänglich. Temporäre Arbeitsdateien nach Abschluss bereinigen. |

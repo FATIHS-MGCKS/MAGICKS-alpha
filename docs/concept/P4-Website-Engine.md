@@ -90,6 +90,8 @@ Motion Briefing im Designprofil; ruhige Variante, `prefers-reduced-motion`, Mobi
 - Medienpriorität: Kundeneigenes → autorisiertes Unternehmensmaterial → frei nutzbare Stock → passende KI-Bilder; **kein** Vortäuschen echter Unternehmensfotos; Herkunft/Rechte dokumentieren; Optimierung + Alternativtexte
 - Logo gemäß P3.6
 
+Bei Anhängen aus einem persönlichen MIA-Gespräch gemäß [P8.108](P8-Hosting-und-Domains.md#p8108--private-chat-anhänge-und-gezielte-übernahme) zwischen privater Quelle, freigegebenem Auszug und ausdrücklich zur Verwendung bestimmter Datei unterscheiden. Nur die benötigten Auftragsdaten nach [P8.112](P8-Hosting-und-Domains.md#p8112--laufende-aufträge-unabhängig-vom-chat-sichern) sichern. Ein freigegebenes Original nach [P8.109](P8-Hosting-und-Domains.md#p8109--einmalige-speicheranrechnung-für-chat-anhänge) einmal auf den Speicher anrechnen. Die Übernahme in die Mediathek ersetzt keine Veröffentlichung.
+
 **PLANWERT:** internes einmaliges Produktionsbildbudget **1 € / 2,50 € / 5 €** (ONE/BUSINESS/PRO) innerhalb Erstellungsgrenzen — **getrennt** von Akquisevorschau, **ohne** garantiertes Kontingent. Zusatzproduktion laut Pricebook.
 
 **OFFEN:** Datenstruktur Business-/Design-/Technikprofil (Designprofil beschlossen, Schema offen).
