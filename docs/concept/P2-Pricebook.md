@@ -183,7 +183,7 @@ Kunden wählen zwischen abgeschalteter Website, Hinweisseite (Logo + Kontakt) od
 
 **PLANWERT — Beispiel:** fünf volle Pausenmonate → 49,50 € Pausengebühr.
 
-**BESCHLOSSEN:** Bei **Kündigung** endet das vereinbarte Wiederherstellungsfenster nach **90 Tagen ab Vertragsende** (nicht unbegrenzt wie bei Pause).
+**BESCHLOSSEN:** Bei **Kündigung** endet das vereinbarte Wiederherstellungsfenster nach **90 Tagen ab Vertragsende** (nicht unbegrenzt wie bei Pause). Kosten der notwendigen Verlängerung einer enthaltenen Standarddomain bis zum bezahlten Ende trägt MAGICKS gemäß [P8.115](P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende). Keine Zusatzrechnung, P13 berücksichtigt die tatsächlichen Kosten.
 
 **OFFEN:** taggenaue Abrechnung, Zeitzone, Zusatzabos während Pause, Jahresguthaben, Neustart externer Synchronisierungen.
 
