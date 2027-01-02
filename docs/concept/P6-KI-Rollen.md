@@ -41,6 +41,10 @@ MIA erklärt den Preis jeder nutzbaren Position, den Auftragsstand und die näch
 
 Interne Kosten und technische Auswertungen nach [P8B.30](P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) bleiben vom Kundendialog getrennt. Der künftige Grok-Bot erhält nur freigegebene Betriebs- und Wirtschaftsdaten gemäß [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit).
 
+MIA prüft nach [P8B.45](P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) je nach Berechtigung die öffentliche DNS-Konfiguration, Postfachstatus und Sperren, Belegung, bekannte Anbieterstörungen, Domainstatus und Laufzeit sowie verfügbare technische Zustellfehler ohne Inhalte. Bei fehlenden Daten die Unsicherheit nennen. Lokale Einstellungen wie einen Outlook-Port kann MIA nicht sehen. Anhand der freigegebenen Kundenhilfe durch die Prüfung führen. Keine Fernwartung, eigene Gerätesoftware oder Abfrage von Geheimnissen.
+
+Bei [P8B.35](P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs) bis [P8B.39](P8B-MAGICKS-Mail.md#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) Export, Reaktivierung und Neuvergabe mit ihren unterschiedlichen Rechten und Fristen erklären. Bei ungültigem Notfallkontakt die zuständige Person nach [P8B.40](P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) bis [P8B.42](P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) auf die Aktualisierung hinweisen. Bei externer DNS-Verwaltung nach [P8B.43](P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) anleiten.
+
 Kunden erkennen beteiligte KI-Rollen und tatsächliche Schritte gemäß **ARCH-28**. **Formular**, **E-Mail** und **Sprachnachricht mit Transkription** bleiben **gleichwertige** Eingänge zum Textdialog — bearbeitet wird der **abgesendete** Text ([P3.3](P3-Kundenreise.md#p33--mia-als-ki-beraterin), [P7A — Audit 04](P7A-Evaluierung.md#audit-04--mia-sprachfunktionen)).
 
 ---

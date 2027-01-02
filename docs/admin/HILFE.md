@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.30** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.45** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -148,7 +148,7 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ## MAGICKS Mail im Kundenportal und im Master Admin
 
-Geplanter Hilfetext für [P8B.1–P8B.30](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+Geplanter Hilfetext für [P8B.1–P8B.45](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
 
 ### Welche Adresse brauche ich?
 
@@ -188,6 +188,38 @@ Nutze für Passwortänderungen und Rücksetzungen den vorgesehenen Weg des Maila
 
 Spam- und Virenschutz sind enthalten. Schau bei fehlenden E-Mails auch im Spamordner nach. Für gelöschte E-Mails prüfe zuerst den Papierkorb. Weitere Möglichkeiten hängen vom Anbieter und seinen Fristen ab. Das Postfach dient der normalen Geschäftskorrespondenz. Versandgrenzen erfährst du vor der Buchung. Newsletter und Massenversand sind ausgeschlossen.
 
+### Wer kümmert sich nach dem Website-Ende um meine E-Mails?
+
+Wenn Domain und Mailzustellung gesichert sind, kann dein Mailvertrag weiterlaufen. Der Hauptbenutzer, der die Buchung für die Website vorgenommen hat, behält den eingeschränkten Portalzugang kostenlos, bis die Zuständigkeit wirksam übertragen wird. Eine andere Website deines Unternehmens gibt dir keinen automatischen Zugriff auf diesen Vertrag.
+
+### Ab wann habe ich 30 Tage Zeit?
+
+| Was ist passiert? | Wie geht es weiter? |
+| --- | --- |
+| Du hast nur die Website gekündigt. | Prüfe die Wahl für deine Domain. Die Kündigung allein startet keine Rettungsfrist für dein Postfach. |
+| Du hast die Domain nachweislich verloren. | Ab diesem Zeitpunkt ruhen die Gebühren für die betroffenen Postfächer und Speichererweiterungen. Du hast 30 Tage zur Rettung. Bei Rückgewinnung beginnen die Gebühren erst wieder, wenn das bestätigte Postfach nutzbar ist. |
+| Du hast ein Postfach regulär gekündigt. | Am bezahlten Ende stoppen für dieses Postfach Versand und Empfang. Ab dann hast du 30 Tage für den kostenlosen Export oder eine ausdrücklich bestätigte kostenpflichtige Reaktivierung. |
+
+Bei Domainverlust erinnern wir sieben Tage und 24 Stunden vor Fristablauf, bei regulärer Kündigung sieben Tage und 24 Stunden vor der vorgesehenen Löschung. Ein berechtigter, rechtzeitig beantragter Export oder eine Wiederherstellung bleibt bis zum Abschluss geschützt. Eine erneute Anfrage startet keine weiteren 30 Tage.
+
+### Kann ich alte Nachrichten sichern und die Adresse neu verwenden?
+
+Du kannst dein eigenes Postfach mit Ordnern und Anhängen kostenlos exportieren. MIA erklärt dir den passenden Weg im Mailprogramm oder über den Postfachanbieter. Während der Rettungsfrist musst du dich dafür erneut ausweisen. Die Vertragsverwaltung allein erlaubt keinen Export fremder Postfächer.
+
+Der Hauptbenutzer kann nach erneuter starker Bestätigung das alte Postfach für Berechtigte reaktivieren, ein neues leeres Postfach buchen oder die Adresse als kostenlosen Alias für ein vorhandenes Postfach nutzen. Bei Neuvergabe bleiben die bisherigen Daten getrennt. Falls der Anbieter das noch nicht sicher gewährleisten kann, musst du die Freigabe abwarten.
+
+Auch nach dem Ende des letzten Postfachs kannst du als Bestandskunde während der 30 Tage im eingeschränkten Portal zurückkehren oder neu buchen. Danach brauchst du zum Marktstart für eine neue Mailbuchung wieder eine Website, sofern kein Mailvertrag mehr besteht. Andere Domainverträge bleiben bestehen.
+
+### Wer erhält eine Warnung?
+
+Bei einer Störung wird der zuständige Hauptbenutzer informiert. Bei kritischen Ereignissen erhält der gemeinsame Notfallkontakt eine zusammengefasste Warnung. Ist die Adresse dauerhaft nicht erreichbar, erscheint im Portal ein Hinweis. Der Hauptbenutzer der ersten Mailbuchung oder sein bestätigter Nachfolger kann die Adresse nach erneuter starker Bestätigung ändern. Die neue Adresse muss verifiziert werden.
+
+### Wie prüfe ich die Mail-Einstellungen?
+
+Verwaltet MAGICKS die DNS-Einträge deiner Domain, richten wir sie im freigegebenen Umfang ein. Bei externer Verwaltung zeigen wir dir die benötigten Werte zum Kopieren und prüfen anschließend die veröffentlichten Einträge. Die laufende Prüfung ist kostenlos. Bei einer von dir vorgenommenen Änderung erklären wir die Auswirkung und holen vor einer Korrektur deine Bestätigung ein.
+
+Wenn zum Beispiel Outlook auf dem iPhone keine E-Mails anzeigt, nenne MIA dein Gerät, das Programm und ob Versand oder Empfang betroffen ist. MIA kann die verfügbaren technischen Meldungen prüfen und dich durch die Einstellungen führen. MIA kann dein Gerät nicht auslesen. Teile keine Passwörter oder E-Mail-Inhalte.
+
 ### Interne Prüfung vor einer Freigabe
 
 Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
@@ -197,6 +229,10 @@ Der erstmalige Verkauf an reine Mail-Neukunden bleibt zum Start deaktiviert. Ein
 Bei Sperren [P8B.26](../concept/P8B-MAGICKS-Mail.md#p8b26--gesperrte-oder-kompromittierte-postfächer) beachten. Den Notfallkontakt nach [P8B.27](../concept/P8B-MAGICKS-Mail.md#p8b27--unabhängige-notfallkontaktadresse) nur zur Benachrichtigung nutzen. Bei Ausfällen nach [P8B.28](../concept/P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanbieters) Verwaltung, Versand und Empfang gesondert beurteilen. Erst nach geprüfter Wiederherstellung entwarnen. Nach [P8B.29](../concept/P8B-MAGICKS-Mail.md#p8b29--datensicherung-und-wiederherstellung-von-e-mails) den Pflichtnachweis für technische Sicherung und Wiederanlauf getrennt von optionalen Einzelabrufen führen.
 
 Unter **Masterdaten → E-Mail-Gateway** nach [P8B.30](../concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) die Bereiche Übersicht, Anbieter, Postfachverwaltung, Preise & Kosten sowie Einstellungen abgleichen. Bei fehlenden Einkaufspreisen die Lücke kennzeichnen. Speicheraufpreise im Gesamtumsatz genau einmal berücksichtigen. Keine Einsicht in Passwörter oder Inhalte.
+
+Die Berechtigung am Vertrag nach [P8B.31](../concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), am Altbestand nach [P8B.35](../concept/P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs) und am gemeinsamen Notfallkontakt nach [P8B.42](../concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) getrennt prüfen. Warnungen bei drohendem Verlust nach [P8B.32](../concept/P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust) vom bestätigten Verlust nach [P8B.33](../concept/P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust) trennen. Für [P8B.34](../concept/P8B-MAGICKS-Mail.md#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain) die tatsächliche Nutzbarkeit je Postfach abgleichen. Nach [P8B.36](../concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) laufende Aufträge vor Löschung schützen und Verzögerungen sichtbar machen. Bei [P8B.37](../concept/P8B-MAGICKS-Mail.md#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung) bis [P8B.39](../concept/P8B-MAGICKS-Mail.md#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) Vertragsende, Altbestand, neue Zustellung und Buchungsmöglichkeit unterscheiden.
+
+Bei [P8B.40](../concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) und [P8B.41](../concept/P8B-MAGICKS-Mail.md#p8b41--gemeinsame-warnungen-für-mehrere-websites) Rückläufer bewerten und bei kritischem Ausfall des Meldewegs intern eskalieren. Providerzustand, veröffentlichte DNS-Werte nach [P8B.43](../concept/P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](../concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) sowie Angaben des Kunden zum Gerät nach [P8B.45](../concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) getrennt ausweisen. Eine ausstehende DNS-Verteilung erfordert eine Gegenprüfung. Fremde Einstellungen nicht ungeprüft überschreiben.
 
 ---
 

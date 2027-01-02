@@ -162,6 +162,8 @@ Die vollständige Kündigung eines Postfachs nach [P8B.9](../concept/P8B-MAGICKS
 
 Neuvergabe und Umbenennung von Mailadressen sowie Änderungen am Notfallkontakt erfordern den Hauptbenutzer und eine erneute starke Bestätigung nach [P8B.20](../concept/P8B-MAGICKS-Mail.md#p8b20--frühere-adressen-erneut-nutzen), [P8B.21](../concept/P8B-MAGICKS-Mail.md#p8b21--ein-postfach-innerhalb-der-domain-umbenennen) und [P8B.27](../concept/P8B-MAGICKS-Mail.md#p8b27--unabhängige-notfallkontaktadresse). Die unabhängige Adresse empfängt Warnungen, sie verleiht keine Rechte. Für Passwörter gilt [P8B.23](../concept/P8B-MAGICKS-Mail.md#p8b23--passwort-ändern-und-zurücksetzen). Das Unternehmen organisiert Personalwechsel selbst nach [P8B.22](../concept/P8B-MAGICKS-Mail.md#p8b22--kein-eigener-mitarbeiterwechsel-für-postfächer).
 
+Die Verwaltung des Mailvertrags nach [P8B.31](../concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) gewährt keine automatische Einsicht in Postfächer. Die Exportberechtigung folgt [P8B.35](../concept/P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs). Für die gemeinsame Notfalladresse ist die gesondert zugeordnete Person nach [P8B.42](../concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) zuständig. Keine zusätzliche Kundenrolle.
+
 Der eigene Workstream [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) konkretisiert Verfahren und Wiederherstellung. Ein E-Mail-Code allein reicht für kritische Aktionen nicht aus. Weder MIA noch der spätere Grok-Bot dürfen diese Prüfung umgehen.
 
 Administrative Einsicht begrenzen; erweiterter Zugriff nur begründet, zeitlich begrenzt, erneut bestätigt, protokolliert. Notfallzugriff gesondert. **Kein** regulärer Zugriff auf persönliche Mailinhalte.
@@ -271,6 +273,8 @@ Plattformbetrieb, Vertragsbeziehung und Kundenwebsite **getrennt**. Vorgesehene 
 
 Beschlossene Produktfenster (P1.7, P3.8/P4.7.1) bleiben. Designvorgaben beauftragter Projekte von kurzlebigen Vorschaudateien unterscheiden. Backups und aktive Mailverträge bei Website-Ende: **P8B/P9/P12**.
 
+Bei MAGICKS Mail laufen 30 Tage ab bestätigtem Domainverlust nach [P8B.33](../concept/P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust) oder ab bezahltem Ende eines regulär gekündigten Postfachs nach [P8B.37](../concept/P8B-MAGICKS-Mail.md#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung). Für rechtzeitig beantragte Rettungsvorgänge gilt [P8B.36](../concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen). Bei Neuvergabe Altbestand und neue Zustellung nach [P8B.38](../concept/P8B-MAGICKS-Mail.md#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden) trennen. Die abschließenden Lösch- und Archivierungsregeln bleiben P12 vorbehalten.
+
 Die Übergangsfrist von zunächst 30 Tagen nach einer wirksamen Kontingentverkleinerung nach [P8.90](../concept/P8-Hosting-und-Domains.md#p890--kündigung-und-verkleinerung-von-medienpaketen) ist keine Löschfrist. Für gespeicherte Originale und ausschließlich historische Bilder gelten die Zählregeln aus [P8.85](../concept/P8-Hosting-und-Domains.md#p885--berechnung-des-kundenspeichers) und [P8.92](../concept/P8-Hosting-und-Domains.md#p892--zählung-des-bilderkontingents).
 
 ---
@@ -336,11 +340,13 @@ Künftige CI **schrittweise** nach Änderungstyp (in diesem PR **nur dokumentier
 
 ## P0B.16 · Konsolidierung und Abschlussprüfung (dieser PR)
 
-**Stand vom 02.01.2027** · `MAGICKS_P8B_30_CHECKPOINT` · **Zur Owner-Prüfung**
+**Stand vom 02.01.2027** · `MAGICKS_P8B_45_CHECKPOINT` · **Zur Owner-Prüfung**
 
-P7A ist seit dem 29.12.2026 fachlich abgeschlossen. P7B.1–P7B.27 (PR #15) ist dokumentiert. P8.1–P8.124 ist mit PR #23 fachlich abgeschlossen. [P8B.1–P8B.30](../concept/P8B-MAGICKS-Mail.md) liegen als Zwischenstand zur Owner-Prüfung vor. [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ergänzen PR #22. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. OQ-24 (Content Specialist) bleibt offen. P8B bleibt offen. Kein automatischer Start von P9, Implementierung oder kostenpflichtigen Tests.
+P7A ist seit dem 29.12.2026 fachlich abgeschlossen. P7B.1–P7B.27 (PR #15) ist dokumentiert. P8.1–P8.124 ist mit PR #23 fachlich abgeschlossen. [P8B.1–P8B.45](../concept/P8B-MAGICKS-Mail.md) liegen als Zwischenstand zur Owner-Prüfung vor. [P8.113](../concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) bis [P8.124](../concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) ergänzen PR #22. [P8.75](../concept/P8-Hosting-und-Domains.md#p875--austauschbare-speicheranbindung) legt den Produktionsstart für den externen Objektspeicher fest. Die unabhängige Sicherung nach [P8.26](../concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) bleibt erforderlich. P7B-Vergleiche, Provider-Nachweise, Beschaffung und Betriebsfreigabe stehen aus. OQ-24 (Content Specialist) bleibt offen. P8B bleibt offen. Kein automatischer Start von P9, Implementierung oder kostenpflichtigen Tests.
 
-Auf PR #24 folgen [P8B.16](../concept/P8B-MAGICKS-Mail.md#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.30](../concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) als weitere Konzeptbeschlüsse. Anmeldung, Kostenbeginn und Website-Veröffentlichung bleiben getrennt. Das E-Mail-Gateway greift für Auswertungen auf [P7A.11.1](../concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse) zurück. P8B bleibt offen.
+Auf PR #24 folgten [P8B.16](../concept/P8B-MAGICKS-Mail.md#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.30](../concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) als weitere Konzeptbeschlüsse. Anmeldung, Kostenbeginn und Website-Veröffentlichung bleiben getrennt. Das E-Mail-Gateway greift für Auswertungen auf [P7A.11.1](../concept/P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse) zurück. P8B bleibt offen.
+
+Nach PR #25 ergänzt dieser Stand [P8B.31](../concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) bis [P8B.45](../concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen). Die 15 neuen Beschlüsse behandeln Vertragsverwaltung und Rettung, den gemeinsamen Notfallkontakt, DNS und die Diagnose durch MIA. P8B bleibt in Planung.
 
 Geplante **Beispielfälle** (keine Implementierung behaupten):
 
