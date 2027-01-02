@@ -140,6 +140,8 @@ Bei der ersten Buchung die verifizierte unabhängige Notfallkontaktadresse nach 
 
 Bei der Buchung die Vertragszuständigkeit nach [P8B.31](P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) und bei der ersten Buchung des Unternehmens die gemeinsame Notfallzuständigkeit nach [P8B.42](P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) zuordnen. Bei externer DNS-Verwaltung die Werte nach [P8B.43](P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) anzeigen und die Veröffentlichung prüfen. Bei Problemen führt MIA durch die Diagnose nach [P8B.45](P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen). Beim letzten Postfach die verbleibende Zeit für Export und Rückkehr nach [P8B.39](P8B-MAGICKS-Mail.md#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) erklären.
 
+Nach der Einrichtung kann jeder Nutzer die enthaltene Mailhilfe nach [P8B.48](P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) und [P8B.49](P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) auch ohne Website-Platz aufrufen. Erst nach Prüfung persönliche Angaben zum eigenen Postfach zeigen. Bei einer Speicheranfrage nach [P8B.50](P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) den Status bis zur Entscheidung und Freischaltung anzeigen. Bei Abwesenheit und Weiterleitung nur die für den Anbieter belegten Wege nach [P8B.60](P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) erklären.
+
 ## P3.12 · Veröffentlichung und Übergabe
 
 **BESCHLOSSEN:** Standard = manuelle Kundenfreigabe; optional automatische Veröffentlichung nach bestandener Qualitätsprüfung, wenn der Kunde dies ausdrücklich wählt.

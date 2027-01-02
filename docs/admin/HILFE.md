@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.45** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.60** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -148,7 +148,7 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ## MAGICKS Mail im Kundenportal und im Master Admin
 
-Geplanter Hilfetext für [P8B.1–P8B.45](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+Geplanter Hilfetext für [P8B.1–P8B.60](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
 
 ### Welche Adresse brauche ich?
 
@@ -220,6 +220,32 @@ Verwaltet MAGICKS die DNS-Einträge deiner Domain, richten wir sie im freigegebe
 
 Wenn zum Beispiel Outlook auf dem iPhone keine E-Mails anzeigt, nenne MIA dein Gerät, das Programm und ob Versand oder Empfang betroffen ist. MIA kann die verfügbaren technischen Meldungen prüfen und dich durch die Einstellungen führen. MIA kann dein Gerät nicht auslesen. Teile keine Passwörter oder E-Mail-Inhalte.
 
+### Bekomme ich Hilfe ohne Zugang zur Website?
+
+Ja. Die Mailhilfe ist im Preis enthalten. MIA erklärt dir die Einrichtung auf dem Smartphone oder Computer. Für Auskünfte über dein Postfach prüfen wir zuerst, ob du es nutzen darfst. Du brauchst dafür keinen zusätzlichen Website-Platz. MIA kann dein Gerät weder fernsteuern noch reparieren.
+
+Wenn das Problem offen bleibt, übergibt MIA die technischen Prüfergebnisse zur Klärung. Du kannst den Stand deines Falls im geschützten Bereich verfolgen. Private Chatpassagen, E-Mail-Inhalte und Passwörter gehören nicht in diesen Vorgang.
+
+### Kann ich selbst mehr Speicher anfragen?
+
+Ja. Lass MIA zuerst prüfen, wie viel Platz du noch hast und was du kostenlos aufräumen kannst. Wenn etwa 24,3 von 25 GB belegt sind, kannst du insgesamt 50 GB anfragen. In der aktuellen Preisstaffel kosten sie monatlich 2,99 € netto mehr. Maßgeblich ist der Preis für deinen Vertrag. Der zuständige Hauptbenutzer erhält deine Anfrage per E-Mail und im Portal. Erst nach seiner Zustimmung und ab nutzbarer Erweiterung fallen anteilige Kosten an.
+
+Ist dein Postfach voll, können Nachrichten abgewiesen werden. Auch wenn wieder Platz frei ist, sind frühere Nachrichten möglicherweise ausgeblieben. Bitte bei wichtigen Nachrichten um erneuten Versand.
+
+### Was passiert mit Anfragen über mein Kontaktformular?
+
+Bei 95 Prozent Belegung eines erkannten Empfängerpostfachs warnen wir vor möglichen Ausfällen. Bei 100 Prozent prüfen wir zusätzlich, ob die Zustellung fehlgeschlagen ist. Für diesen Fall kannst du eine zweite Adresse bestätigen und ausdrücklich freigeben. Wähle möglichst ein unabhängiges Postfach. Ein Alias, der im selben vollen Postfach landet, hilft dir nicht.
+
+Die Ersatzadresse kommt nur bei bestätigtem Fehlschlag infrage und solange die Anfrage noch vorliegt. Nach der Übergabe an den Maildienst löschen wir den Text, ohne Übergabe spätestens nach der vorgesehenen Frist von 72 Stunden ab Eingang. Wenn künftig jemand anderes die Anfragen empfängt, muss der betroffene Weg neu geprüft und freigegeben werden.
+
+### Wie organisiere ich meine Urlaubsvertretung?
+
+Wenn dein Mailanbieter die Funktion unterstützt, kannst du eine kostenlose Abwesenheitsnotiz mit Beginn und Ende einrichten. MIA kann dir einen Text vorschlagen. Prüfe die Vorschau und bestätige sie. Die Notiz endet automatisch. Deine Vertretung erhält dadurch keine Kopien.
+
+Für Kopien neuer Nachrichten brauchst du eine eigene Weiterleitung. Sofern verfügbar, kannst du sie kostenlos für einen Zeitraum oder dauerhaft einrichten. Wähle eine geprüfte Adresse derselben Unternehmensdomain und bestätige deine Identität erneut. Die Originale bleiben bei dir. Nur du kannst die Weiterleitung für dein Postfach einrichten. Du kannst sie jederzeit abschalten. Wechselt die Person hinter dem Ziel, setzen wir die von uns verwaltete Regel aus und informieren dich. Für den Neustart musst du das geprüfte Ziel erneut bestätigen.
+
+Je nach Anbieter kann MIA die freigegebene Änderung nach deiner Bestätigung ausführen oder dir die Schritte beim Anbieter erklären. MIA hat keinen Zugriff auf lokale Regeln in Outlook.
+
 ### Interne Prüfung vor einer Freigabe
 
 Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
@@ -233,6 +259,10 @@ Unter **Masterdaten → E-Mail-Gateway** nach [P8B.30](../concept/P8B-MAGICKS-Ma
 Die Berechtigung am Vertrag nach [P8B.31](../concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), am Altbestand nach [P8B.35](../concept/P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs) und am gemeinsamen Notfallkontakt nach [P8B.42](../concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) getrennt prüfen. Warnungen bei drohendem Verlust nach [P8B.32](../concept/P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust) vom bestätigten Verlust nach [P8B.33](../concept/P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust) trennen. Für [P8B.34](../concept/P8B-MAGICKS-Mail.md#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain) die tatsächliche Nutzbarkeit je Postfach abgleichen. Nach [P8B.36](../concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) laufende Aufträge vor Löschung schützen und Verzögerungen sichtbar machen. Bei [P8B.37](../concept/P8B-MAGICKS-Mail.md#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung) bis [P8B.39](../concept/P8B-MAGICKS-Mail.md#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) Vertragsende, Altbestand, neue Zustellung und Buchungsmöglichkeit unterscheiden.
 
 Bei [P8B.40](../concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) und [P8B.41](../concept/P8B-MAGICKS-Mail.md#p8b41--gemeinsame-warnungen-für-mehrere-websites) Rückläufer bewerten und bei kritischem Ausfall des Meldewegs intern eskalieren. Providerzustand, veröffentlichte DNS-Werte nach [P8B.43](../concept/P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](../concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) sowie Angaben des Kunden zum Gerät nach [P8B.45](../concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) getrennt ausweisen. Eine ausstehende DNS-Verteilung erfordert eine Gegenprüfung. Fremde Einstellungen nicht ungeprüft überschreiben.
+
+Im Filter „Handlungsbedarf“ nach [P8B.46](../concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) nur die erforderlichen technischen Angaben bearbeiten. Bei einer gemeinsamen Störung nach [P8B.47](../concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) vor einer Entwarnung offene Einzelfälle prüfen. Bei vollem Postfach die Warnungen nach [P8B.51](../concept/P8B-MAGICKS-Mail.md#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher) und [P8B.52](../concept/P8B-MAGICKS-Mail.md#p8b52--vollständig-belegtes-postfach) von der Formularzustellung nach [P8B.53](../concept/P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) trennen. Die Notfalladresse allein ist kein Formularziel.
+
+Unter Masterdaten → E-Mail-Gateway → Anbieter die jeweilige Funktion nach [P8B.60](../concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) belegen. Bei unzureichender Pflichtleistung den Anbieter ausschließen. Bei einer optionalen Funktion ohne belegten Weg keine Verfügbarkeit zusagen. Auch bei einer Anleitung die Berechtigungen nach [P8B.58](../concept/P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) und den Zielschutz nach [P8B.59](../concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) prüfen.
 
 ---
 

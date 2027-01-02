@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · **P8B.1–P8B.45** Zwischenstand · Insights-Workstream **OFFEN** · Snapshot **2027-01-02** (`MAGICKS_P8B_45_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · **P8B.1–P8B.60** Zwischenstand · Insights-Workstream **OFFEN** · Snapshot **2027-01-02** (`MAGICKS_P8B_60_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. PR #23 bis PR #25 sind übernommen. [P8B.1–P8B.45](concept/P8B-MAGICKS-Mail.md) sind als Konzept bestätigt, die [Mail-Nachweise](#p8b--offene-nachweise-für-magicks-mail) stehen aus. Owner-Prüfung des Zwischenstands, keine automatische Folgephase.
+**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. PR #23 bis PR #26 sind übernommen. [P8B.1–P8B.60](concept/P8B-MAGICKS-Mail.md) sind als Konzept bestätigt, die [Mail-Nachweise](#p8b--offene-nachweise-für-magicks-mail) stehen aus. Owner-Prüfung des Zwischenstands, keine automatische Folgephase.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ P8.1–P8.124 ist fachlich abgeschlossen. Die folgenden Punkte sind offene Nachw
 
 ## P8B · Offene Nachweise für MAGICKS Mail
 
-Der Zwischenstand enthält 45 geplante Prüffälle. Die folgenden Fragen sind vor der jeweiligen Freigabe zu klären. Sie verändern keine bestehenden OQ-IDs.
+Der Zwischenstand enthält 60 geplante Prüffälle. Die folgenden Fragen sind vor der jeweiligen Freigabe zu klären. Sie verändern keine bestehenden OQ-IDs.
 
 | Bezug | Risiko und offene Frage | Klärung |
 | --- | --- | --- |
@@ -122,6 +122,14 @@ Der Zwischenstand enthält 45 geplante Prüffälle. Die folgenden Fragen sind vo
 | [P8B.41](concept/P8B-MAGICKS-Mail.md#p8b41--gemeinsame-warnungen-für-mehrere-websites) und [P8B.42](concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) | Zuständigkeit bei Erstbuchung und geschütztem Wechsel durchspielen. Was geschieht bei verlorenem Zugang oder Ausscheiden? Benachrichtigung ohne Fremdeinblick, Verzögerung oder unnötige Duplikate nachweisen. | Kontosicherheit, P8B, P9, P10, P12 |
 | [P8B.43](concept/P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) | Welche Werte und Einrichtungsverfahren unterstützt der Dienst? Mehrere zulässige Absender, externe DNS-Verwaltung, Zwischenspeicherung, unabhängige Zustellprüfung, bekannte Änderungen, freigegebene Reparaturen, Rücknahme und Kosten verifizieren. | P8B, P9, P10, P13 |
 | [P8B.45](concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) | Welche Statusdaten und inhaltsfreien Zustellmeldungen sind wirklich verfügbar? Befugnisse je Vertrag, Wissenslücken, widersprüchliche Hinweise und passende Anleitungen für die jeweiligen Mailprogramme prüfen. | P6, P8B, P9, P10, P12 |
+| [P8B.46](concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) | Übergabe ohne private Inhalte, bestätigte gemeinsame Ursache, isolierte Kundensichten und fortbestehende Einzelfehler prüfen. Welche technischen Angaben benötigt der Anbieter? | P9, P10, P12 |
+| [P8B.48](concept/P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) und [P8B.49](concept/P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) | Wie wird die Berechtigung am eigenen Postfach ohne Website-Platz nachgewiesen, auch bei gesperrtem Zugang? Allgemeine Hilfe, persönliche Auskunft und Vertragsrechte trennen. Aufwand für Mailhilfe belegen. | Kontosicherheit, P9, P10, P13 |
+| [P8B.50](concept/P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) und [P8B.51](concept/P8B-MAGICKS-Mail.md#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher) | Antrag, doppelte Anfrage, Ablehnung, geänderten Bedarf, parallele Freigaben, aktuellen Preis, Nutzbarkeitsnachweis und anteilige Abrechnung prüfen. Bei 100 Prozent den unabhängigen Notfallkontakt erreichen. | P9, P11–P11C, P13 |
+| [P8B.52](concept/P8B-MAGICKS-Mail.md#p8b52--vollständig-belegtes-postfach) und [P8B.53](concept/P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) | Verhalten bei vollem Speicher für Versand, Empfang, Rückmeldung und Erholung belegen. Welche Belege gibt es für die Übergabe einer Formularanfrage? Frist, verspätete Rückmeldung und Entwarnung prüfen. | Anbieter, P10, P12 |
+| [P8B.54](concept/P8B-MAGICKS-Mail.md#p8b54--unabhängigkeit-der-ersatzadresse-prüfen) und [P8B.55](concept/P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) | Erkennt der Dienst identische Ziele hinter Aliasadressen und Änderungen vor ihrer Wirkung? Unklare externe Ziele, echte Empfängerwechsel, Sperre und erneute Freigabe mit Haupt- und Ersatzadresse prüfen. | Anbieter, P9, P12 |
+| [P8B.56](concept/P8B-MAGICKS-Mail.md#p8b56--abwesenheitsnotizen-über-den-mailanbieter) | Notiz mit Vorschau und Bestätigung, Zeitraum, Abschaltung zum Enddatum und Bedienung ohne Website-Platz je Anbieter nachweisen. Welcher Weg steht ohne API offen? | Anbieter, P9 |
+| [P8B.57](concept/P8B-MAGICKS-Mail.md#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain) bis [P8B.59](concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) | Verifizierung, starke Bestätigung, internen Zielkreis, Originalerhalt, Schleifen, Fristende, Benachrichtigung, Protokoll und Deaktivierung prüfen. Lassen sich Weiterleitungen vor der Neuvergabe eines Ziels sicher aussetzen? | Anbieter, Kontosicherheit, P10, P12 |
+| [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) | Je Kandidat Pflichtumfang, API, belegte Anleitungen und fehlende optionale Funktionen abgleichen. Wer hält Nachweise und Freigaben aktuell? MIA, Portal und Master Admin bei geänderter Verfügbarkeit gemeinsam prüfen. | Anbieter, P9, P10, P13 |
 
 ## Bekannte Konfliktprüfung
 

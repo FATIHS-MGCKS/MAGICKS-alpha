@@ -545,6 +545,8 @@ Vor Veröffentlichung ist die Hauptadresse des jeweiligen Kontaktformulars zu ve
 
 Bei Zustellproblemen wird der Kunde über das Portal und die separate Vertragskontaktadresse informiert. Bei dauerhaftem Fehler erfolgt die Benachrichtigung sofort. Anhaltende Probleme lösen eine Warnung im Master Admin aus. Die Vertragskontaktadresse dient der Benachrichtigung und wird dadurch nicht zum freigegebenen Empfänger von Besucheranfragen. Bei sensiblen Anfragen gelten die zusätzlichen Prüfvorbehalte aus [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb). Statusabgleich, Schlusswarnung und Eskalation richten sich nach [P8.123](#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen).
 
+Bei MAGICKS Mail nach [P8B.53](P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) die Belegung betroffener Formularziele beachten. Eine zweite Adresse für dasselbe Postfach ist als Ersatz ungeeignet. Ziel und Freigabe nach [P8B.54](P8B-MAGICKS-Mail.md#p8b54--unabhängigkeit-der-ersatzadresse-prüfen) und [P8B.55](P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) auch bei Aliasänderungen prüfen. Zustellfrist, Löschung und Schutz vor Doppelversand bleiben bestehen.
+
 ---
 
 ## P8.37 · Zustellfrist und Löschung des Nachrichtentextes
@@ -1610,6 +1612,8 @@ Je Website gibt es einen Hauptbenutzer und weitere Benutzer mit einheitlichen Be
 
 Braucht ein Mitarbeiter eine kostenpflichtige Leistung, legt MIA dem Hauptbenutzer die konkrete Leistung und die Kosten zur Entscheidung vor. Ohne ausdrückliche Bestätigung entsteht kein Kauf. Diese Grenze gilt auch für Medienpakete und zusätzliche Benutzer. Die Abstimmung erfordert keinen selbst eingerichteten Genehmigungsprozess.
 
+Die enthaltene Hilfe nach [P8B.49](P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) erfordert keinen Website-Platz. Für eine Anfrage nach [P8B.50](P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) gilt die Zuständigkeit des Mailvertrags. Eine persönliche Postfachweiterleitung nach [P8B.58](P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) kann der Hauptbenutzer nicht für einen anderen Nutzer einrichten.
+
 Das Backend prüft die Befugnis für die jeweilige Person, Website und Aktion auch bei direkten Aufrufen. Die Trennung der Unternehmen, die Bestätigung kritischer Aktionen nach [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), die KI-Befugnisse nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und interne Betriebsrechte bleiben bestehen. Die Vereinfachung betrifft das Kundenportal. Die Benutzerzahlen und Preise aus [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert. Für den Wechsel des Hauptbenutzers je Website gilt [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website).
 
 ---
@@ -1827,6 +1831,8 @@ Dies erweitert den [Planungsworkstream für den Betriebsassistenten](../MASTERPL
 Der Assistent wertet nur freigegebene Ist-Werte und Verläufe aus [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau) regelmäßig und bei Ereignissen aus. Er soll Ursachen eingrenzen, früh vor Kapazitätsgrenzen warnen und passende Maßnahmen samt Kosten empfehlen. Reale Einzelkosten je Website nach [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse) mit Kundenwachstum, Umsatz, Infrastrukturkosten je Kunde, Margen, saisonalen Effekten und Einsparmöglichkeiten zusammenführen. Annahmen, Datenlücken und Unsicherheit kenntlich machen. Ohne belastbare Daten keine Hochrechnung. P13 bleibt für die wirtschaftliche Prüfung zuständig.
 
 Für MAGICKS Mail gelten [P8B.28](P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanbieters) und [P8B.30](P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin). Störungen und tatsächliche Kosten aus dem E-Mail-Gateway einbeziehen. Keine zusätzliche Befugnis und kein Zugriff auf Passwörter oder Korrespondenz.
+
+Bei Störungsmeldungen gelten die getrennten Kundensichten aus [P8B.47](P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen). Eine zentrale Betriebsübersicht erteilt dem Betriebsassistenten keine Befugnis über persönliche Mailfunktionen nach [P8B.58](P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen).
 
 Freigegebene Informationen über drohenden Domainverlust nach [P8B.32](P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust), fehlgeschlagene oder ungewöhnlich lange Rettungsaufträge nach [P8B.36](P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und DNS-Prüfungen nach [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) in der späteren Betriebsübersicht berücksichtigen. Keine zusätzlichen Eingriffsrechte.
 
