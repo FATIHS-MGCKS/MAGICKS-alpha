@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8B.30 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.30** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8B.45 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.45** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -5734,6 +5734,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Nur erforderliche technische und wirtschaftliche Daten. Kein regulärer Zugriff auf Passwörter, Nachrichten, Anhänge oder Korrespondenz. Der künftige Grok-Bot darf mit freigegebenen Ist-Daten auf Kostenanstiege, Margenrückgang, auffällige Ausfälle und Optimierungsmöglichkeiten hinweisen. Keine erweiterten Rechte. |
 | **Offene Details** | P9 und P10 prüfen Datenquellen, Aktualität, Zugriffsgrenzen und Darstellung. P11–P11C und P13 gleichen Erlöse, Einkauf, Kostenverteilung und Deckungsbeitrag mit der zentralen Rechnung ab. |
 | **Quelle** | [P8B.30](../concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-31-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-31-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei der Erstbuchung übernimmt der Hauptbenutzer der betreffenden Website automatisch die Verwaltung des Mailvertrags. Dieser bleibt dem Unternehmen und der jeweiligen Domain zugeordnet. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.31) |
+| **Geltungsbereich** | Zuständigkeit für den eigenständigen Mailvertrag |
+| **Grund** | Eine Website kann entfallen, obwohl das Unternehmen seine Geschäftsadressen weiter nutzt. |
+| **Konsequenz** | Bei fortbestehendem Mailvertrag behält die zuständige Person den kostenlosen eingeschränkten Portalzugang nach P8B.10. Sie kann Postfächer und Speicher verwalten, Rechnungen einsehen und MIA nutzen. Andere Hauptbenutzer desselben Unternehmens erhalten dadurch keine Rechte am Mailvertrag. Prüffall **PF-P8B-31** ist **GEPLANT**. |
+| **Relevante Alternativen** | Mit der Website den Mailzugang beenden oder allen Hauptbenutzern des Unternehmens automatisch Zugriff geben. |
+| **Abgrenzungen** | Ein Wechsel für den Mailvertrag erfordert einen ausdrücklichen Auftrag mit den Schutzmaßnahmen aus P8.124, einschließlich starker Bestätigung, Annahme durch den Nachfolger und 24 Stunden widerrufbarer Wartezeit. Keine neue Kundenrolle, kein automatischer Wechsel mit der Website und kein Zugriff auf fremde Korrespondenz. |
+| **Offene Details** | P9 und P10 prüfen getrennte Verträge, Zugriff nach Website-Ende, Vertretung bei verlorenem Zugang und den Entzug bisheriger Rechte beim Wechsel. Den Sicherheitsworkstream einbeziehen. |
+| **Quelle** | [P8B.31](../concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-32-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-32-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Fehlt nach der Website-Kündigung die Entscheidung über die Domain, erinnert MAGICKS nach P8.18 und warnt zusätzlich über den unabhängigen Notfallkontakt. Erst bei bestätigtem Domainverlust setzt die Berechnung der betroffenen Postfächer und ihrer Speichererweiterungen aus. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.32) |
+| **Geltungsbereich** | Offene Domainwahl und bestätigter Domainverlust |
+| **Grund** | Eine ausstehende Entscheidung, eine deaktivierte Verlängerung und der tatsächliche Verlust einer Domain haben unterschiedliche Folgen. |
+| **Konsequenz** | MIA zeigt betroffene Adressen, Fristen und die Wahl zwischen Weiterführung, Transfer und bewusstem Auslaufen. Den drohenden Verlust im Master Admin und später dem Grok-Bot im freigegebenen Umfang anzeigen. Keine neue kostenpflichtige Domainverlängerung ohne ausdrückliche Zustimmung. Ab bestätigtem Verlust die E-Mails nach P8B.33 sichern. Prüffall **PF-P8B-32** ist **GEPLANT**. |
+| **Relevante Alternativen** | Schon bei ausbleibender Antwort abrechnungsfrei stellen, eine neue kostenpflichtige Verlängerung auslösen oder bei belegtem Verlust weiterberechnen. |
+| **Abgrenzungen** | Bezahlte Laufzeiten, bestehende unabhängige Verträge und die Überbrückung nach P8.115 bleiben gewahrt. Eine kurzzeitige DNS-Störung oder ein Transfer mit gesichertem Mailbetrieb lösen keine Rettungsfrist aus. |
+| **Offene Details** | P8B und P9 benötigen einen belastbaren Nachweis für Verlust und Zeitpunkt je Domain. P11–P11C klären bereits abgerechnete Beträge, Zeitanteile und Korrekturen. P13 prüft die tatsächlichen Folgekosten. |
+| **Quelle** | [P8B.32](../concept/P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-33-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-33-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei bestätigtem Domainverlust beginnt für die betroffenen Postfächer eine kostenlose Rettungsfrist von 30 Tagen. Vorhandene Nachrichten bleiben in dieser Zeit geschützt beim Mailanbieter. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.33) |
+| **Geltungsbereich** | 30 Tage Rettungsfrist bei Domainverlust |
+| **Grund** | Das Unternehmen braucht Zeit für den Export oder die Rückgewinnung der Domain, ohne dass unbefristet Kosten für die Aufbewahrung entstehen. |
+| **Konsequenz** | Keine Postfach- oder Speichergebühren während der Rettung. Berechtigten den geschützten Export ermöglichen. Bei Rückgewinnung die Wiederaktivierung anbieten. MIA begleitet den Vorgang. Sieben Tage und 24 Stunden vor Fristablauf erinnern. Danach enden die betroffenen Mailverträge ohne erfolgreiche Fortführung. Für die Löschung gelten P8B.36 und P12. Prüffall **PF-P8B-33** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortige Löschung oder dauerhafte kostenlose Archivierung auf eigener Infrastruktur. |
+| **Abgrenzungen** | Ein neuer Domaininhaber erhält niemals Zugriff auf frühere Postfächer oder deren Inhalte. Die Kontrolle der Domain allein berechtigt weder zum Export noch zur Übernahme. Die Rettungsfrist ist keine Zusage laufender Zustellung. |
+| **Offene Details** | Vor Anbieterentscheidung geschützte Aufbewahrung trotz Domainverlust, Nachweis früherer Berechtigungen, Export und Abgrenzung zu neuen Inhabern prüfen. P12 regelt die Löschung, P13 die Einkaufskosten. |
+| **Quelle** | [P8B.33](../concept/P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-34-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-34-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Rückgewinnung innerhalb der Rettungsfrist prüft MAGICKS erneut Domainberechtigung und technische Konfiguration. Der zuständige Hauptbenutzer bestätigt die Wiederaktivierung mit einer starken Identitätsprüfung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.34) |
+| **Geltungsbereich** | Wiederaktivierung nach Rückgewinnung der Domain |
+| **Grund** | Die Rückkehr einer Domain allein belegt weder die Berechtigung am Altbestand noch die Nutzbarkeit des Maildienstes. |
+| **Konsequenz** | Nach Freigabe frühere Postfächer, Aliasse, Ordner, Nachrichten und Speicherpakete im technisch möglichen Umfang automatisiert wieder bereitstellen. MIA begleitet den Kunden. Pro Postfach erst ab tatsächlicher Nutzbarkeit wieder abrechnen. Keine Einrichtungs- oder Reaktivierungsgebühr und keine Nachberechnung der Ausfallzeit. Prüffall **PF-P8B-34** ist **GEPLANT**. |
+| **Relevante Alternativen** | Abrechnung bereits ab Rückgewinnung oder automatische Rückgabe aller Inhalte allein anhand der Domain. |
+| **Abgrenzungen** | Keine Garantie für Nachrichten, die während des Ausfalls nicht zugestellt wurden. Zugriffsrechte auf frühere Inhalte gesondert beachten. Rechtzeitige offene Aufträge sind nach P8B.36 geschützt. |
+| **Offene Details** | Unterstützte Wiederherstellung je Anbieter, Teilerfolg, eindeutige Nutzerzuordnung, Prüfung von Versand und Empfang und korrekte Wiederaufnahme der Abrechnung in P9 und P11–P11C belegen. |
+| **Quelle** | [P8B.34](../concept/P8B-MAGICKS-Mail.md#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-35-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-35-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Berechtigte können ihr eigenes Postfach vollständig und kostenlos einschließlich Ordnerstruktur und Anhängen exportieren. Die Exportmöglichkeit ist eine Anforderung an die Anbieterauswahl. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.35) |
+| **Geltungsbereich** | Geschützter Export des eigenen Postfachs |
+| **Grund** | Ein Kunde soll seine Geschäftsdaten eigenständig sichern können, auch wenn ein Vertrag ausläuft. |
+| **Konsequenz** | Die Funktionen des Anbieters oder des Mailprogramms nutzen. Möglichst gängige Formate wie MBOX oder EML vorsehen. MIA erklärt die Schritte passend zum Programm. Während der Rettungsfrist vor dem Export Identität und bisherige Berechtigung erneut prüfen. Prüffall **PF-P8B-35** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigene Exportsoftware, dauerhafte Exportablage bei MAGICKS oder pauschaler Zugriff der Unternehmensverwaltung. |
+| **Abgrenzungen** | Die Verwaltung eines Mailvertrags berechtigt nicht automatisch zum Export fremder Postfächer. Keine eigene Exportsoftware und keine dauerhafte Speicherung der exportierten Nachrichten bei MAGICKS. Keine Übergabe von Korrespondenz an Nachfolger. |
+| **Offene Details** | Vollständigkeit einschließlich Unterordnern und Anhängen sowie einen autorisierten Weg auch bei gesperrtem Normalzugang oder verlorener Domain nachweisen. Unterstützte Formate und Abläufe mit dem Anbieter prüfen. |
+| **Quelle** | [P8B.35](../concept/P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-36-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-36-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ein rechtzeitig und berechtigt beantragter Export oder eine Wiederherstellung schützt die betroffenen Daten bis zum Abschluss des Vorgangs vor automatischer Löschung. Die Rettungsfrist verlängert sich nur für diesen Vorgang. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.36) |
+| **Geltungsbereich** | Laufende Rettungsaufträge vor Löschung schützen |
+| **Grund** | Die Bearbeitungsdauer bei MAGICKS oder dem Anbieter darf einen rechtzeitig gestellten Auftrag nicht vereiteln. |
+| **Konsequenz** | Die bestehende Auftragsüberwachung nutzen. Verzögerungen durch MAGICKS oder den Anbieter verursachen während der Bearbeitung keine zusätzlichen Gebühren. Fehlgeschlagene oder ungewöhnlich lange Aufträge im Master Admin und später für den Grok-Bot im zulässigen Umfang sichtbar machen. Prüffall **PF-P8B-36** ist **GEPLANT**. |
+| **Relevante Alternativen** | Starre Löschung am Stichtag oder Neustart der vollen Rettungsfrist mit jedem Antrag. |
+| **Abgrenzungen** | Wiederholte Anträge schaffen keine unbegrenzte kostenlose Aufbewahrung. Ein laufender Auftrag begründet weder einen allgemeinen Gratisbetrieb noch eine pauschale Verlängerung von Zugriffs- und Buchungsrechten. Rechnungsbeginn bei Wiederaktivierung nach P8B.34. |
+| **Offene Details** | P9 und P12 klären den belegten Antragseingang, die Sicherung bei paralleler Löschung, Abbruch, Fehlschlag, Wiederholung, Abschluss und Freigabe der Daten zur Löschung. Anbieterunterstützung nachweisen. |
+| **Quelle** | [P8B.36](../concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-37-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-37-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nach dem bezahlten Vertragsende eines regulär gekündigten Postfachs gilt ebenfalls eine kostenlose Rettungsfrist von 30 Tagen. Versand und Empfang des gekündigten Postfachs enden mit der bezahlten Laufzeit. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.37) |
+| **Geltungsbereich** | 30 Tage Rettungsfrist bei regulärer Kündigung |
+| **Grund** | Bei einer freiwilligen Kündigung sollen die Kunden denselben Zeitraum zur Sicherung ihrer Daten erhalten wie bei einem Domainverlust. |
+| **Konsequenz** | Geschützte Aufbewahrung beim Anbieter, kostenloser Export für Berechtigte und Möglichkeit einer kostenpflichtigen Reaktivierung nach ausdrücklicher Bestätigung. Sieben Tage und 24 Stunden vor der vorgesehenen endgültigen Löschung erinnern. Laufende Aufträge nach P8B.36 schützen. Anschließend gilt die Löschregelung aus P12. Prüffall **PF-P8B-37** ist **GEPLANT**. |
+| **Relevante Alternativen** | Sofortige Löschung beim Vertragsende oder Weiterberechnung des Postfachs während der Aufbewahrung. |
+| **Abgrenzungen** | Die Kündigungserinnerungen aus P8B.9 betreffen das Vertragsende. Die Löschhinweise betreffen das Ende der Datenaufbewahrung. Kein doppeltes Rettungsfenster allein durch mehrere Meldungen. Die gesonderte Aliasumwandlung nach P8B.8 behält ihren vorgesehenen Zustellweg. |
+| **Offene Details** | P12 klärt überlappende Fristen, Löschzeitpunkt und Erinnerungen bei laufenden Aufträgen. Verfügbarkeit ohne regulären Betrieb und reale Anbieterkosten in P13 prüfen. |
+| **Quelle** | [P8B.37](../concept/P8B-MAGICKS-Mail.md#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-38-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-38-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer kann nach erneuter starker Identitätsbestätigung die bisherige Adresse für die berechtigte Reaktivierung, ein leeres neues Postfach oder einen kostenlosen Alias eines vorhandenen Postfachs verwenden. MIA erklärt die Unterschiede und empfiehlt die günstigste passende Lösung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.38) |
+| **Geltungsbereich** | Eine Adresse während der Rettungsfrist wiederverwenden |
+| **Grund** | Die gleiche Adresse kann erneut benötigt werden, während eine andere Person noch zum Export früherer Nachrichten berechtigt ist. |
+| **Konsequenz** | Vor Reaktivierung Rechte an den Inhalten prüfen. Bei Neuvergabe die Freigabe der Adresse nachweisen und alte und neue Daten strikt trennen. Frühere Passwörter, Zugriffsrechte, Sitzungen, Links und Weiterleitungsregeln nicht übernehmen. Alte Exportrechte und die ursprüngliche Rettungsfrist bleiben bei Neuvergabe bestehen. Prüffall **PF-P8B-38** ist **GEPLANT**. |
+| **Relevante Alternativen** | Adresse pauschal 30 Tage blockieren oder das alte Postfach ungeprüft an die neue Person übergeben. |
+| **Abgrenzungen** | Kann der Anbieter die sichere Trennung nicht gewährleisten, ist die Neuvergabe erst nach sicherer Freigabe möglich. Eine bestehende Neuzuordnung weder überschreiben noch mit alten Nachrichten vermischen. Die Kostenbestätigung für kostenpflichtige Vorgänge und P8B.22 bleiben verbindlich. |
+| **Offene Details** | Technische Trennung von Adresse, bisherigem Datenbestand und neuer Zustellung, gleichzeitige Aufträge sowie spätere Löschung ausschließlich des Altbestands beim Anbieter prüfen. |
+| **Quelle** | [P8B.38](../concept/P8B-MAGICKS-Mail.md#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-39-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-39-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nach Ende des letzten Postfachs bleibt dem Unternehmen während der 30-tägigen Rettungsfrist der kostenlose eingeschränkte Portalzugang samt Mail-Bestandskundenstatus erhalten. Es kann in diesem Zeitraum Postfächer reaktivieren oder neu buchen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.39) |
+| **Geltungsbereich** | Letztes Postfach und Rückkehr als Mailkunde |
+| **Grund** | Der Kunde braucht eine Möglichkeit zur Rückkehr, auch wenn er bereits keine Website mehr mietet. |
+| **Konsequenz** | Nach Fristende ohne weiteren Mailvertrag endet der Mail-Bestandskundenstatus. Ohne aktive Website und ohne Mailvertrag ist zum Marktstart eine neue Mailbuchung erst wieder mit einer Website möglich. Die Einschränkung entfällt bei zentraler Freigabe des eigenständigen Mailvertriebs nach P8B.11. Prüffall **PF-P8B-39** ist **GEPLANT**. |
+| **Relevante Alternativen** | Mit der letzten Kündigung sofort den Portalzugang sperren oder jeden früheren Kunden dauerhaft zum Einzelkauf zulassen. |
+| **Abgrenzungen** | Eigenständige Domainverträge bleiben unberührt. Rechnungen und Vertragsunterlagen bleiben im Rahmen der späteren Aufbewahrungsregeln zugänglich. Rechtzeitig laufende Aufträge nach P8B.36 abschließen. Der bloße Schutz eines Exports verlängert keine allgemeine Buchungsberechtigung. |
+| **Offene Details** | P9 und P10 prüfen Status bei mehreren Verträgen und gleichzeitig eintreffenden Buchungen, insbesondere am Fristende. P11–P12 klären den Zugang zu Vertragsunterlagen und Rechnungen nach Vertragsende. |
+| **Quelle** | [P8B.39](../concept/P8B-MAGICKS-Mail.md#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-40-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-40-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei bestätigter dauerhafter Unzustellbarkeit die unabhängige Notfallkontaktadresse als ungültig markieren. Bei vorübergehenden Zustellproblemen zunächst erneut versuchen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.40) |
+| **Geltungsbereich** | Nicht erreichbarer Notfallkontakt |
+| **Grund** | Der Hauptbenutzer soll einen ausgefallenen Warnweg erkennen und korrigieren können, ohne dass seine funktionierenden Postfächer ausfallen. |
+| **Konsequenz** | Die Zustellmeldungen der Plattform-E-Mails verwenden. Den Zustand im Portal deutlich und im Master Admin sichtbar machen. MIA fordert den zuständigen Hauptbenutzer zur Aktualisierung auf. Die Ersatzadresse verifizieren. Bei einem gleichzeitig kritischen Ereignis intern eskalieren. Prüffall **PF-P8B-40** ist **GEPLANT**. |
+| **Relevante Alternativen** | Regelmäßige Testmails, eine zweite Pflichtadresse, kostenpflichtige Ersatz-SMS an Kunden oder vorsorgliche Sperrung der Postfächer. |
+| **Abgrenzungen** | Kein regelmäßiger Testversand, keine zweite Pflichtadresse und keine kostenpflichtigen Kunden-SMS als Ersatz. Funktionierende Postfächer bleiben aktiv. Die eigenständige Alarmierung des Owners aus P8 bleibt bestehen. |
+| **Offene Details** | Anbieter der Plattformmails auf auswertbare Rückmeldungen prüfen. Vorübergehende Ablehnung, dauerhaft ungültige Adresse, abgewiesene Einzelmail und verspätete Rückmeldung zur früheren Adresse sicher unterscheiden. |
+| **Quelle** | [P8B.40](../concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-41-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-41-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Pro Unternehmen genügt eine unabhängige Notfallkontaktadresse. Bei einer Störung wird der zuständige Hauptbenutzer informiert. Bei kritischen Ereignissen erhält zusätzlich der gemeinsame Notfallkontakt eine Warnung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.41) |
+| **Geltungsbereich** | Gemeinsame Warnungen für mehrere Websites |
+| **Grund** | Bei einer gemeinsamen Ursache braucht das Unternehmen einen Überblick. Die Hauptbenutzer der einzelnen Websites benötigen nur die jeweils für sie bestimmten Informationen. |
+| **Konsequenz** | Meldungen zu derselben Störung für mehrere Websites eines Unternehmens zusammenfassen. Die Ansicht je Empfänger auf dessen Zuständigkeit begrenzen. Auch nach Ende einer Website die Zuständigkeit des fortlaufenden Mailvertrags beachten. Prüffall **PF-P8B-41** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einzelne Kopien jeder Warnung für das gesamte Unternehmen oder ein eigener Pflichtkontakt je Website. |
+| **Abgrenzungen** | Eine Zusammenfassung darf eine sofort erforderliche Warnung nicht verzögern. Keine Postfachinhalte, Passwörter oder Zugangsdaten übermitteln. Keine Einsicht in fremde Zuständigkeiten und keine neue Rollenverwaltung. Besondere Warnpflichten aus P8B.26 bis P8B.28 bleiben bestehen. |
+| **Offene Details** | P9 und P10 prüfen die Abgrenzung von Unternehmen, Zuständigkeiten, mehreren betroffenen Websites, überlappenden Empfängern und Entwarnungen bei nur teilweiser Wiederherstellung. |
+| **Quelle** | [P8B.41](../concept/P8B-MAGICKS-Mail.md#p8b41--gemeinsame-warnungen-für-mehrere-websites) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-42-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-42-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer, der erstmals MAGICKS Mail für das Unternehmen bucht, übernimmt automatisch die Zuständigkeit für die gemeinsame Notfallkontaktadresse. Diese einzelne Aufgabe lässt sich geschützt an einen anderen Hauptbenutzer desselben Unternehmens übertragen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.42) |
+| **Geltungsbereich** | Zuständigkeit für den gemeinsamen Notfallkontakt |
+| **Grund** | Unterschiedliche Hauptbenutzer sollen wissen, wer die einzige gemeinsame Warnadresse ändern darf. |
+| **Konsequenz** | Jede Änderung mit erneuter starker Identitätsbestätigung absichern und protokollieren. Die neue Adresse verifizieren. Über eine Änderung die bisherige Adresse und alle betroffenen Hauptbenutzer informieren. Bei verlorenem Zugang gilt der Workstream für Authentifizierung und Kontosicherheit. Prüffall **PF-P8B-42** ist **GEPLANT**. |
+| **Relevante Alternativen** | Allen Hauptbenutzern ein gleichzeitiges Änderungsrecht geben oder eine neue Kundenrolle einführen. |
+| **Abgrenzungen** | Die Zuständigkeit verleiht keine zusätzlichen Rechte an Websites, Verträgen oder Postfachinhalten. Ein Wechsel des Verwalters eines einzelnen Mailvertrags ist keine automatische Übertragung dieser unternehmensweiten Aufgabe. Der Empfang einer Warnung selbst verleiht keine Rechte. |
+| **Offene Details** | Übergabe, Ausscheiden der zuständigen Person, verlorener Zugriff, nicht erreichbare Altadresse, Meldungsnachweis und Gültigkeit während eines Wechsels mit dem Sicherheitsworkstream klären. |
+| **Quelle** | [P8B.42](../concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-43-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-43-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei von MAGICKS verwalteter DNS-Konfiguration richtet MAGICKS die erforderlichen Mail-Einträge im freigegebenen Auftrag automatisch ein. Bei externer DNS-Verwaltung die benötigten Werte zum Kopieren bereitstellen, mit MIA anleiten und die veröffentlichten Ergebnisse automatisch prüfen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.43) |
+| **Geltungsbereich** | Einrichtung der Maildomain und DNS-Prüfung |
+| **Grund** | Der Kunde soll die benötigten Werte auch bei einem externen DNS-Anbieter zuverlässig eintragen können. |
+| **Konsequenz** | Domain-Gateway und E-Mail-Gateway gemeinsam nutzen. MX, SPF, DKIM und DMARC gemäß Anbieter und freigegebener Konfiguration berücksichtigen. Autodiscover und Autoconfig einbeziehen, soweit unterstützt. Vorherigen Stand vor Änderungen sichern, vorhandene Maildienste schützen und das Ergebnis anschließend prüfen. Prüffall **PF-P8B-43** ist **GEPLANT**. |
+| **Relevante Alternativen** | DNS-Einträge pauschal ersetzen oder für jede Einrichtung Zugangsdaten eines externen Dienstes verlangen. |
+| **Abgrenzungen** | Bestehende Einträge nie ungeprüft überschreiben. Nur eigene autorisierte Änderungen kontrolliert zurücknehmen. Kein Mailumzug zum Start, kein Schreibzugriff bei rein externer Verwaltung. Bei unklarer Lage vor dem Eingriff klären. Berechnung erst bei nachgewiesener Nutzbarkeit nach P8B.16. |
+| **Offene Details** | Je Anbieter mögliche Einträge, Kombination mit vorhandenen Absendern, Berechtigungen, automatische Erkennung, Nachweis der Veröffentlichung und sichere Rücknahme ohne Überschreiben zwischenzeitlicher Änderungen prüfen. |
+| **Quelle** | [P8B.43](../concept/P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-44-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-44-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die kostenlose DNS-Überwachung von MAGICKS Mail prüft täglich im Hintergrund, unmittelbar nach bekannten DNS-Änderungen, bei erkannten Zustellungsproblemen und nach einem Domaintransfer die öffentlich sichtbare Mailkonfiguration. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.44) |
+| **Geltungsbereich** | Laufende Überwachung der Maildomain |
+| **Grund** | Auch nach erfolgreicher Einrichtung können spätere Änderungen die Zustellung oder Absenderprüfung beeinträchtigen. |
+| **Konsequenz** | Über das vorhandene Monitoring die freigegebenen Sollwerte je Domain mit den veröffentlichten DNS-Einträgen vergleichen. Zuständige Nameserver und mögliche Zwischenspeicherung beachten. Kundenportal und Master Admin zeigen den aktuellen Stand. Der künftige Grok-Bot sieht ausschließlich freigegebene Zustände. Prüffall **PF-P8B-44** ist **GEPLANT**. |
+| **Relevante Alternativen** | Endgeräte überwachen, jede Abweichung automatisch zurücksetzen oder aus korrekten DNS-Werten eine funktionierende Zustellung ableiten. |
+| **Abgrenzungen** | Nur eindeutig eigene technische Fehler im freigegebenen Rahmen kontrolliert automatisch beheben. Bei Kundenänderungen warnen und Reparatur nach Bestätigung anbieten. Bei externer Verwaltung erklärt MIA die Korrektur. Kritischen Ausfall sofort gemäß P8B.28 melden. DNS, tatsächlicher Mailbetrieb und Gerätekonfiguration getrennt beurteilen. |
+| **Offene Details** | Prüfen, wie sich relevante Abweichungen, legitime Zusatzwerte, zwischengespeicherte Antworten und unbekannte Ursachen unterscheiden lassen. Grenzen der Selbstheilung, Freigaben, Zustellnachweise und Meldewege vor Betrieb belegen. |
+| **Quelle** | [P8B.44](../concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-45-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-45-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei einer gemeldeten Mailstörung prüft MIA automatisch die verfügbaren, für die anfragende Person freigegebenen Zustände. Anschließend erklärt sie den Befund und leitet die Person Schritt für Schritt durch die passende Fehlerbehebung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.45) |
+| **Geltungsbereich** | MIA hilft bei E-Mail-Problemen |
+| **Grund** | Eine Störung kann die Domain, den Anbieter, nur ein bestimmtes Postfach oder ausschließlich ein Mailprogramm betreffen. |
+| **Konsequenz** | DNS-Konfiguration, Postfachstatus und Sperren, Speicherbelegung, bekannte Anbieterstörungen, Domainstatus und Laufzeit sowie verfügbare technische Zustellfehler über bestehende Schnittstellen und das Monitoring prüfen. Bei Bedarf Gerät und Programm erfragen. Fehlende Informationen als ungeklärt kennzeichnen. Prüffall **PF-P8B-45** ist **GEPLANT**. |
+| **Relevante Alternativen** | Fernwartung, eigene Gerätesoftware oder eine Diagnose durch Lesen von Kundenkorrespondenz. |
+| **Abgrenzungen** | Kein Zugriff auf Passwörter, E-Mail-Inhalte, Anhänge oder lokale Einstellungen. MIA steuert keine Endgeräte fern. Unauffällige Statuswerte beweisen weder die Zustellung einer Nachricht noch eine falsche Geräteeinstellung. Keine zusätzlichen Rechte und kein automatischer Eingriff allein durch die Diagnose. |
+| **Offene Details** | Für jeden Dienst verfügbare und aktuelle Statusdaten, sichere Begrenzung auf berechtigte Nutzer, inhaltsfreie Fehlerangaben, freigegebene Geräteanleitungen sowie Verhalten bei unvollständigen oder widersprüchlichen Signalen prüfen. |
+| **Quelle** | [P8B.45](../concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 

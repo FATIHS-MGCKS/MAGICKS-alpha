@@ -1,6 +1,6 @@
 # MAGICKS · P8B · MAGICKS Mail
 
-**Planungsstand 02.01.2027** · P8B.1–P8B.30 beschlossen (Konzept) · Zwischenstand zur Owner-Prüfung · P8B bleibt offen.
+**Planungsstand 02.01.2027** · P8B.1–P8B.45 beschlossen (Konzept) · Zwischenstand zur Owner-Prüfung · P8B bleibt offen.
 
 MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das monatlich kündbare Zusatzprodukt startet im Zusammenhang mit einer Website. Ein bestehender Mailvertrag kann eigenständig weiterlaufen. Die aktuellen Beschlüsse ersetzen die Vorschläge für einen Umzugsservice und einen Webmail-Start. Sie lösen weder eine Bestellung noch eine technische Umsetzung aus.
 
@@ -19,6 +19,10 @@ MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das mona
 | Wer hilft bei Zugangsproblemen und Sperren? | [P8B.23](#p8b23--passwort-ändern-und-zurücksetzen) bis [P8B.27](#p8b27--unabhängige-notfallkontaktadresse) |
 | Wie reagiert MAGICKS bei Störungen und Datenverlust? | [P8B.28](#p8b28--ausfall-des-mailanbieters) und [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails) |
 | Wo sieht der Owner Betrieb und Kosten? | [P8B.30](#p8b30--e-mail-gateway-im-master-admin) |
+| Wer verwaltet Mail nach Website-Ende und was passiert bei Domainverlust? | [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) bis [P8B.34](#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain) |
+| Welche Frist gilt für Export, Kündigung und Rückkehr? | [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs) bis [P8B.39](#p8b39--letztes-postfach-und-rückkehr-als-mailkunde) |
+| Wer erhält Warnungen und wer ändert den Notfallkontakt? | [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt) bis [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) |
+| Wer richtet DNS ein und was kann MIA bei einer Störung prüfen? | [P8B.43](#p8b43--einrichtung-der-maildomain-und-dns-prüfung) bis [P8B.45](#p8b45--mia-hilft-bei-e-mail-problemen) |
 
 ---
 
@@ -162,6 +166,8 @@ Vor dem Auftrag Formularziele, Rechnungs- und Vertragsadressen, Sicherheitsmeldu
 
 Sofortige Zugangssperre bleibt unabhängig möglich. Website-Änderungen brauchen die üblichen Freigaben. Endgültige Löschung folgt P12. Bei Wegfall des ersten Postfachs rückt ein verbleibendes zum Grundpreis nach.
 
+Für den geschützten Export gilt [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs). Ab bezahltem Vertragsende gelten [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung) und bei einem laufenden Auftrag [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen). Für die Neuvergabe siehe [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden).
+
 **Offener Nachweis.** Abhängigkeiten außerhalb von MAGICKS sind nicht vollständig erkennbar. Ersatzwege bei alleiniger Wiederherstellungsadresse, Fristen, Sperren, Widerruf, Export und automatische Verlängerung beim Anbieter klären.
 
 ---
@@ -178,6 +184,8 @@ Die notwendige Überbrückung der enthaltenen Standarddomain bis zum bezahlten W
 
 Für weiterlaufende Verträge bleibt ein kostenloser, eingeschränkter Portalzugang mit Mail, gegebenenfalls Domains, Rechnungen, Zahlungsmethoden, Verträgen, MIA und erneuter Website-Buchung. Website-Rechte und private Chats bleiben abgegrenzt.
 
+Die Zuständigkeit nach Ende der Website regelt [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag). Zwischen ausstehender Domainwahl und bestätigtem Verlust nach [P8B.32](#p8b32--offene-domainwahl-und-bestätigter-domainverlust) unterscheiden.
+
 **Offener Nachweis.** Zuständiger Hauptbenutzer und sichere Vertretung nach Website-Ende, mehrere Websites, getrennte Abrechnung, ungeklärte Domainversorgung und Zustellbarkeit beim Transfer nachweisen.
 
 ---
@@ -189,6 +197,8 @@ Für weiterlaufende Verträge bleibt ein kostenloser, eingeschränkter Portalzug
 Zum Marktstart kann der Kunde MAGICKS Mail mit einer Website oder später zu einer bestehenden Website buchen. Reine Mail-Neukunden können zunächst keinen Vertrag abschließen.
 
 Bestehende Mailkunden dürfen nach Website-Ende weitere Postfächer und Speicher buchen. Eigenständige Registrierung, Domainregistrierung oder Verbindung, Mailverwaltung und MIA mit späterem Website-Angebot als Erweiterung vorsehen. Der Master Admin soll diesen Vertrieb zentral freischalten können.
+
+Den Bestandskundenstatus nach Ende des letzten Postfachs regelt [P8B.39](#p8b39--letztes-postfach-und-rückkehr-als-mailkunde).
 
 ERSETZT die frühere pauschale Einordnung von Geschäftsmail als spätere Option in P1. Offen bleibt der Termin für den Einzelvertrieb. Die bestehende Mailnutzung hängt nicht von dessen Freischaltung ab.
 
@@ -350,6 +360,8 @@ MIA weist vorher auf frühere Adressnutzung sowie die Prüfung von Kundenkontakt
 
 Die erneute Vergabe verleiht keinen Zugriff auf alte Inhalte. Technische oder rechtlich erforderliche Sperrfristen bleiben vorbehalten. Keine pauschale mehrmonatige Sperrfrist beschlossen. Die Wahl eines kostenpflichtigen Postfachs erfordert die Kostenfreigabe.
 
+Für die Wiederverwendung einer Adresse während der Rettungsfrist gelten zusätzlich die Bedingungen aus [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden).
+
 **Offener Nachweis.** P12 prüft Aufbewahrung, Zugriffsgrenzen und notwendige Fristen. Die Trennung vom Altbestand und die wirkliche Freigabe der Adresse beim Dienst nachweisen.
 
 ---
@@ -450,6 +462,8 @@ Die Adresse für Sperren, unberechtigte Zugriffe oder entsprechenden Verdacht, k
 
 Die Pflicht ergänzt P8B.3 und ersetzt die bisherige Freiwilligkeit für kritische Warnungen. Die Adresse dient nur der Benachrichtigung. Sie gibt weder Einsicht noch Verwaltungsrechte und reicht allein weder zur Rücksetzung noch zur Kontoübernahme.
 
+Für Zustellfehler, die Zusammenfassung von Meldungen und die eindeutige Zuständigkeit bei mehreren Websites gelten [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt) bis [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt).
+
 **Offener Nachweis.** P8B, P10 und P12 klären Unabhängigkeit, Verifikation, Unzustellbarkeit, Wechsel, Datenschutz und Zuständigkeit bei mehreren Websites mit verschiedenen Hauptbenutzern.
 
 ---
@@ -471,6 +485,8 @@ Offene Aufträge sichern und nach Abgleich des Anbieterstands ohne doppelte Ausf
 | Dienst wieder erreichbar | Zuvor betroffene Funktionen einzeln prüfen. Für weiter gestörte Bereiche die Warnung aufrechterhalten. |
 
 Die Website bleibt technisch unabhängig. Keine Garantie für Annahme oder Nachlieferung einzelner Nachrichten. Website-Fristen nicht pauschal auf Mail übertragen. Der künftige Grok-Bot sieht nur freigegebene Betriebsdaten.
+
+Die Prüfung der veröffentlichten Mail-Einträge in [P8B.44](#p8b44--laufende-überwachung-der-maildomain) ergänzt die Funktionsprüfung. Für die Kundendiagnose gilt [P8B.45](#p8b45--mia-hilft-bei-e-mail-problemen).
 
 **Offener Nachweis.** Verfügbarkeit, Redundanz, Sicherung, Support, Erkennung je Teilfunktion, unabhängigen Meldeweg, Auftragsabgleich und belastbare Entwarnung vor Betrieb verifizieren.
 
@@ -514,6 +530,299 @@ Nur erforderliche technische und wirtschaftliche Daten. Kein regulärer Zugriff 
 
 ---
 
+## P8B.31 · Zuständigkeit für den eigenständigen Mailvertrag
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-31-001](../decisions/REGISTER.md#dec-p8b-31-001) · **PF-P8B-31** · **GEPLANT**
+
+Bei der Erstbuchung übernimmt der Hauptbenutzer der betreffenden Website automatisch die Verwaltung des Mailvertrags. Dieser bleibt dem Unternehmen und der jeweiligen Domain zugeordnet.
+
+Bei fortbestehendem Mailvertrag behält die zuständige Person den kostenlosen eingeschränkten Portalzugang nach P8B.10. Sie kann Postfächer und Speicher verwalten, Rechnungen einsehen und MIA nutzen. Andere Hauptbenutzer desselben Unternehmens erhalten dadurch keine Rechte am Mailvertrag.
+
+| Aufgabe | Zuständig |
+| --- | --- |
+| Bestehenden Mailvertrag verwalten | Der für diesen Vertrag zuständige Hauptbenutzer, auch nach Website-Ende. |
+| Eigenes Postfach exportieren | Die am konkreten Postfach berechtigte Person nach [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs). |
+| Gemeinsame Notfalladresse ändern | Der hierfür zuständige Hauptbenutzer nach [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt). |
+
+Vor dem Wechsel Vertrag, Domain und Nachfolger eindeutig anzeigen. Während der Wartezeit bleibt die Übertragung widerrufbar. Nach [P8.124](P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) bei Vollzug die Berechtigung erneut prüfen und die abgelösten Rechte auch in offenen Sitzungen entziehen. Ein Vertragsinhaberwechsel ist gesondert zu behandeln.
+
+Ein Wechsel für den Mailvertrag erfordert einen ausdrücklichen Auftrag mit den Schutzmaßnahmen aus P8.124, einschließlich starker Bestätigung, Annahme durch den Nachfolger und 24 Stunden widerrufbarer Wartezeit. Keine neue Kundenrolle, kein automatischer Wechsel mit der Website und kein Zugriff auf fremde Korrespondenz.
+
+**Offener Nachweis.** P9 und P10 prüfen getrennte Verträge, Zugriff nach Website-Ende, Vertretung bei verlorenem Zugang und den Entzug bisheriger Rechte beim Wechsel. Den Sicherheitsworkstream einbeziehen.
+
+---
+
+## P8B.32 · Offene Domainwahl und bestätigter Domainverlust
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-32-001](../decisions/REGISTER.md#dec-p8b-32-001) · **PF-P8B-32** · **GEPLANT**
+
+Fehlt nach der Website-Kündigung die Entscheidung über die Domain, erinnert MAGICKS nach P8.18 und warnt zusätzlich über den unabhängigen Notfallkontakt. Erst bei bestätigtem Domainverlust setzt die Berechnung der betroffenen Postfächer und ihrer Speichererweiterungen aus.
+
+MIA zeigt betroffene Adressen, Fristen und die Wahl zwischen Weiterführung, Transfer und bewusstem Auslaufen. Den drohenden Verlust im Master Admin und später dem Grok-Bot im freigegebenen Umfang anzeigen. Keine neue kostenpflichtige Domainverlängerung ohne ausdrückliche Zustimmung. Ab bestätigtem Verlust die E-Mails nach P8B.33 sichern.
+
+| Situation | Folge für MAGICKS Mail |
+| --- | --- |
+| Website gekündigt, Wahl zur Domain noch offen | Erreichbarkeit prüfen, an die Entscheidung erinnern und rechtzeitig eskalieren. |
+| Domain wird ausdrücklich weitergeführt oder erfolgreich transferiert | Bei gesichertem Mailrouting bleibt der Mailvertrag nutzbar. |
+| Mailanbieter gestört, Domain weiter unter Kontrolle | Störung nach [P8B.28](#p8b28--ausfall-des-mailanbieters) behandeln. |
+| Domainverlust bestätigt | Entgelte für betroffene Postfächer und deren Speicheraufpreise aussetzen. [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust) beginnt. |
+
+Die konfigurierbare Folge aus [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust) richtet sich nach dem letzten sicheren Handlungszeitpunkt des tatsächlichen Anbieters. Startwerte sind 60, 30, 14 und 7 Tage sowie 48 Stunden vorher. Zuletzt intern eskalieren. Bei später Kündigung nur noch sinnvolle Hinweise senden. Für die Überbrückung bis zum bezahlten Website-Ende gilt [P8.115](P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende).
+
+Bezahlte Laufzeiten, bestehende unabhängige Verträge und die Überbrückung nach P8.115 bleiben gewahrt. Eine kurzzeitige DNS-Störung oder ein Transfer mit gesichertem Mailbetrieb lösen keine Rettungsfrist aus.
+
+**Offener Nachweis.** P8B und P9 benötigen einen belastbaren Nachweis für Verlust und Zeitpunkt je Domain. P11–P11C klären bereits abgerechnete Beträge, Zeitanteile und Korrekturen. P13 prüft die tatsächlichen Folgekosten.
+
+---
+
+## P8B.33 · 30 Tage Rettungsfrist bei Domainverlust
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-33-001](../decisions/REGISTER.md#dec-p8b-33-001) · **PF-P8B-33** · **GEPLANT**
+
+Bei bestätigtem Domainverlust beginnt für die betroffenen Postfächer eine kostenlose Rettungsfrist von 30 Tagen. Vorhandene Nachrichten bleiben in dieser Zeit geschützt beim Mailanbieter.
+
+Keine Postfach- oder Speichergebühren während der Rettung. Berechtigten den geschützten Export ermöglichen. Bei Rückgewinnung die Wiederaktivierung anbieten. MIA begleitet den Vorgang. Sieben Tage und 24 Stunden vor Fristablauf erinnern. Danach enden die betroffenen Mailverträge ohne erfolgreiche Fortführung. Für die Löschung gelten P8B.36 und P12.
+
+Die 30 Tage beginnen mit dem bestätigten Verlust der Domain. Weder der Tag der Website-Kündigung noch eine erste Fehlermeldung setzt diese Frist in Gang. Für rechtzeitige Rettungsaufträge hat [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) Vorrang. Die technische Datensicherung beim Anbieter nach [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails) bleibt ein gesonderter Nachweis.
+
+Ein neuer Domaininhaber erhält niemals Zugriff auf frühere Postfächer oder deren Inhalte. Die Kontrolle der Domain allein berechtigt weder zum Export noch zur Übernahme. Die Rettungsfrist ist keine Zusage laufender Zustellung.
+
+**Offener Nachweis.** Vor Anbieterentscheidung geschützte Aufbewahrung trotz Domainverlust, Nachweis früherer Berechtigungen, Export und Abgrenzung zu neuen Inhabern prüfen. P12 regelt die Löschung, P13 die Einkaufskosten.
+
+---
+
+## P8B.34 · Wiederaktivierung nach Rückgewinnung der Domain
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-34-001](../decisions/REGISTER.md#dec-p8b-34-001) · **PF-P8B-34** · **GEPLANT**
+
+Bei Rückgewinnung innerhalb der Rettungsfrist prüft MAGICKS erneut Domainberechtigung und technische Konfiguration. Der zuständige Hauptbenutzer bestätigt die Wiederaktivierung mit einer starken Identitätsprüfung.
+
+Nach Freigabe frühere Postfächer, Aliasse, Ordner, Nachrichten und Speicherpakete im technisch möglichen Umfang automatisiert wieder bereitstellen. MIA begleitet den Kunden. Pro Postfach erst ab tatsächlicher Nutzbarkeit wieder abrechnen. Keine Einrichtungs- oder Reaktivierungsgebühr und keine Nachberechnung der Ausfallzeit.
+
+**Beispiel.** Am 1. März geht die Domain verloren. Am 12. März erhält das Unternehmen sie zurück. Erst am 13. März ist das bestätigte Postfach wieder nutzbar. Der Preis läuft ab dem 13. März. Für den Zeitraum vom 1. bis einschließlich 12. März fällt keine nachträgliche Postfach- oder Speichergebühr an.
+
+Keine Garantie für Nachrichten, die während des Ausfalls nicht zugestellt wurden. Zugriffsrechte auf frühere Inhalte gesondert beachten. Rechtzeitige offene Aufträge sind nach P8B.36 geschützt.
+
+**Offener Nachweis.** Unterstützte Wiederherstellung je Anbieter, Teilerfolg, eindeutige Nutzerzuordnung, Prüfung von Versand und Empfang und korrekte Wiederaufnahme der Abrechnung in P9 und P11–P11C belegen.
+
+---
+
+## P8B.35 · Geschützter Export des eigenen Postfachs
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-35-001](../decisions/REGISTER.md#dec-p8b-35-001) · **PF-P8B-35** · **GEPLANT**
+
+Berechtigte können ihr eigenes Postfach vollständig und kostenlos einschließlich Ordnerstruktur und Anhängen exportieren. Die Exportmöglichkeit ist eine Anforderung an die Anbieterauswahl.
+
+Die Funktionen des Anbieters oder des Mailprogramms nutzen. Möglichst gängige Formate wie MBOX oder EML vorsehen. MIA erklärt die Schritte passend zum Programm. Während der Rettungsfrist vor dem Export Identität und bisherige Berechtigung erneut prüfen.
+
+Ein reiner Export aus einem Programm mit unvollständiger lokaler Kopie belegt noch keinen vollständigen Export. Vor Anbieterwahl deshalb auch einen Fall mit älteren Nachrichten, Unterordnern und Anhängen außerhalb der lokalen Kopie prüfen. Die Vorgabe gilt unabhängig von einem kostenpflichtigen Website-Platz.
+
+Die Verwaltung eines Mailvertrags berechtigt nicht automatisch zum Export fremder Postfächer. Keine eigene Exportsoftware und keine dauerhafte Speicherung der exportierten Nachrichten bei MAGICKS. Keine Übergabe von Korrespondenz an Nachfolger.
+
+**Offener Nachweis.** Vollständigkeit einschließlich Unterordnern und Anhängen sowie einen autorisierten Weg auch bei gesperrtem Normalzugang oder verlorener Domain nachweisen. Unterstützte Formate und Abläufe mit dem Anbieter prüfen.
+
+---
+
+## P8B.36 · Laufende Rettungsaufträge vor Löschung schützen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-36-001](../decisions/REGISTER.md#dec-p8b-36-001) · **PF-P8B-36** · **GEPLANT**
+
+Ein rechtzeitig und berechtigt beantragter Export oder eine Wiederherstellung schützt die betroffenen Daten bis zum Abschluss des Vorgangs vor automatischer Löschung. Die Rettungsfrist verlängert sich nur für diesen Vorgang.
+
+Die bestehende Auftragsüberwachung nutzen. Verzögerungen durch MAGICKS oder den Anbieter verursachen während der Bearbeitung keine zusätzlichen Gebühren. Fehlgeschlagene oder ungewöhnlich lange Aufträge im Master Admin und später für den Grok-Bot im zulässigen Umfang sichtbar machen.
+
+Ein Auftrag am 29. Tag mit drei Tagen Bearbeitungszeit bleibt über den 30. Tag hinaus geschützt. Den Auftrag unter der bestehenden Zuordnung weiterführen. Den Schutz auf die benötigten Daten und den jeweiligen Vorgang begrenzen. Solange der Vorgang offen ist, dürfen die geschützten Daten weder gelöscht noch für einen neuen Nutzer freigegeben werden.
+
+Wiederholte Anträge schaffen keine unbegrenzte kostenlose Aufbewahrung. Ein laufender Auftrag begründet weder einen allgemeinen Gratisbetrieb noch eine pauschale Verlängerung von Zugriffs- und Buchungsrechten. Rechnungsbeginn bei Wiederaktivierung nach P8B.34.
+
+**Offener Nachweis.** P9 und P12 klären den belegten Antragseingang, die Sicherung bei paralleler Löschung, Abbruch, Fehlschlag, Wiederholung, Abschluss und Freigabe der Daten zur Löschung. Anbieterunterstützung nachweisen.
+
+---
+
+## P8B.37 · 30 Tage Rettungsfrist bei regulärer Kündigung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-37-001](../decisions/REGISTER.md#dec-p8b-37-001) · **PF-P8B-37** · **GEPLANT**
+
+Nach dem bezahlten Vertragsende eines regulär gekündigten Postfachs gilt ebenfalls eine kostenlose Rettungsfrist von 30 Tagen. Versand und Empfang des gekündigten Postfachs enden mit der bezahlten Laufzeit.
+
+Geschützte Aufbewahrung beim Anbieter, kostenloser Export für Berechtigte und Möglichkeit einer kostenpflichtigen Reaktivierung nach ausdrücklicher Bestätigung. Sieben Tage und 24 Stunden vor der vorgesehenen endgültigen Löschung erinnern. Laufende Aufträge nach P8B.36 schützen. Anschließend gilt die Löschregelung aus P12.
+
+| Auslöser | Beginn der 30 Tage | Erinnerung | Was geschützt bleibt |
+| --- | --- | --- | --- |
+| Bestätigter Domainverlust nach [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust) | Zeitpunkt des bestätigten Verlusts | Sieben Tage und 24 Stunden vor Fristablauf | Berechtigter Export und Wiederaktivierung nach Rückgewinnung |
+| Reguläre Kündigung nach [P8B.9](#p8b9--ein-postfach-vollständig-kündigen) | Bezahltes Ende des Postfachs | Sieben Tage und 24 Stunden vor vorgesehener Löschung | Berechtigter Export und ausdrücklich bestätigte kostenpflichtige Reaktivierung |
+
+Bis zum bezahlten Ende gilt der bestehende Vertrag einschließlich eines möglichen Widerrufs nach [P8B.9](#p8b9--ein-postfach-vollständig-kündigen). Eine dort vorgesehene separate Zugangssperre bleibt möglich. Die 30 Tage verlängern weder das Website-Abo noch die Laufzeit anderer Produkte. Die Entscheidung über kollidierende Fristen bleibt in P12 offen.
+
+Die Kündigungserinnerungen aus P8B.9 betreffen das Vertragsende. Die Löschhinweise betreffen das Ende der Datenaufbewahrung. Kein doppeltes Rettungsfenster allein durch mehrere Meldungen. Die gesonderte Aliasumwandlung nach P8B.8 behält ihren vorgesehenen Zustellweg.
+
+**Offener Nachweis.** P12 klärt überlappende Fristen, Löschzeitpunkt und Erinnerungen bei laufenden Aufträgen. Verfügbarkeit ohne regulären Betrieb und reale Anbieterkosten in P13 prüfen.
+
+---
+
+## P8B.38 · Eine Adresse während der Rettungsfrist wiederverwenden
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-38-001](../decisions/REGISTER.md#dec-p8b-38-001) · **PF-P8B-38** · **GEPLANT**
+
+Der Hauptbenutzer kann nach erneuter starker Identitätsbestätigung die bisherige Adresse für die berechtigte Reaktivierung, ein leeres neues Postfach oder einen kostenlosen Alias eines vorhandenen Postfachs verwenden. MIA erklärt die Unterschiede und empfiehlt die günstigste passende Lösung.
+
+Vor Reaktivierung Rechte an den Inhalten prüfen. Bei Neuvergabe die Freigabe der Adresse nachweisen und alte und neue Daten strikt trennen. Frühere Passwörter, Zugriffsrechte, Sitzungen, Links und Weiterleitungsregeln nicht übernehmen. Alte Exportrechte und die ursprüngliche Rettungsfrist bleiben bei Neuvergabe bestehen.
+
+| Wahl | Neue Nachrichten | Bisherige Daten |
+| --- | --- | --- |
+| Altes Postfach reaktivieren | Nach bestätigter Wiederfreigabe in das reaktivierte Postfach | Nur nach gesonderter Berechtigungsprüfung zugänglich |
+| Neues Postfach mit derselben Adresse | In das neue, anfangs leere Postfach | Getrennt und nur für bisher Berechtigte exportierbar |
+| Kostenlosen Alias einrichten | In das gewählte vorhandene Zielpostfach | Kein Altbestand am Aliasziel |
+
+Die letzte Option verlangt ein geeignetes vorhandenes Ziel gemäß [P8B.6](#p8b6--kostenlose-aliasse-und-eigene-postfächer). Für alle drei Wege bleibt die Berechtigung an der Domain Voraussetzung. Eine Neuvergabe nach [P8B.20](#p8b20--frühere-adressen-erneut-nutzen) hebt niemals die Trennung von alten und neuen Inhalten auf.
+
+Kann der Anbieter die sichere Trennung nicht gewährleisten, ist die Neuvergabe erst nach sicherer Freigabe möglich. Eine bestehende Neuzuordnung weder überschreiben noch mit alten Nachrichten vermischen. Die Kostenbestätigung für kostenpflichtige Vorgänge und P8B.22 bleiben verbindlich.
+
+**Offener Nachweis.** Technische Trennung von Adresse, bisherigem Datenbestand und neuer Zustellung, gleichzeitige Aufträge sowie spätere Löschung ausschließlich des Altbestands beim Anbieter prüfen.
+
+---
+
+## P8B.39 · Letztes Postfach und Rückkehr als Mailkunde
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-39-001](../decisions/REGISTER.md#dec-p8b-39-001) · **PF-P8B-39** · **GEPLANT**
+
+Nach Ende des letzten Postfachs bleibt dem Unternehmen während der 30-tägigen Rettungsfrist der kostenlose eingeschränkte Portalzugang samt Mail-Bestandskundenstatus erhalten. Es kann in diesem Zeitraum Postfächer reaktivieren oder neu buchen.
+
+Nach Fristende ohne weiteren Mailvertrag endet der Mail-Bestandskundenstatus. Ohne aktive Website und ohne Mailvertrag ist zum Marktstart eine neue Mailbuchung erst wieder mit einer Website möglich. Die Einschränkung entfällt bei zentraler Freigabe des eigenständigen Mailvertriebs nach P8B.11.
+
+Die Frist aus [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung) ist zugleich das Zeitfenster für die Rückkehr als Bestandskunde. Sie startet durch den Wegfall des letzten Postfachs kein zweites Mal. Aus einer Fristverlängerung für einen rechtzeitigen Antrag nach [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) entsteht kein davon unabhängiges Recht auf neue Buchungen.
+
+Eigenständige Domainverträge bleiben unberührt. Rechnungen und Vertragsunterlagen bleiben im Rahmen der späteren Aufbewahrungsregeln zugänglich. Rechtzeitig laufende Aufträge nach P8B.36 abschließen. Der bloße Schutz eines Exports verlängert keine allgemeine Buchungsberechtigung.
+
+**Offener Nachweis.** P9 und P10 prüfen Status bei mehreren Verträgen und gleichzeitig eintreffenden Buchungen, insbesondere am Fristende. P11–P12 klären den Zugang zu Vertragsunterlagen und Rechnungen nach Vertragsende.
+
+---
+
+## P8B.40 · Nicht erreichbarer Notfallkontakt
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-40-001](../decisions/REGISTER.md#dec-p8b-40-001) · **PF-P8B-40** · **GEPLANT**
+
+Bei bestätigter dauerhafter Unzustellbarkeit die unabhängige Notfallkontaktadresse als ungültig markieren. Bei vorübergehenden Zustellproblemen zunächst erneut versuchen.
+
+Die Zustellmeldungen der Plattform-E-Mails verwenden. Den Zustand im Portal deutlich und im Master Admin sichtbar machen. MIA fordert den zuständigen Hauptbenutzer zur Aktualisierung auf. Die Ersatzadresse verifizieren. Bei einem gleichzeitig kritischen Ereignis intern eskalieren.
+
+Wenn die bisherige Adresse nicht erreichbar ist, bleibt der Hinweis im Portal wichtig. Der Ausfall des Meldewegs und der Zustand des betroffenen Maildienstes sind getrennt zu zeigen. Für den Adresswechsel gilt [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt).
+
+Kein regelmäßiger Testversand, keine zweite Pflichtadresse und keine kostenpflichtigen Kunden-SMS als Ersatz. Funktionierende Postfächer bleiben aktiv. Die eigenständige Alarmierung des Owners aus P8 bleibt bestehen.
+
+**Offener Nachweis.** Anbieter der Plattformmails auf auswertbare Rückmeldungen prüfen. Vorübergehende Ablehnung, dauerhaft ungültige Adresse, abgewiesene Einzelmail und verspätete Rückmeldung zur früheren Adresse sicher unterscheiden.
+
+---
+
+## P8B.41 · Gemeinsame Warnungen für mehrere Websites
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-41-001](../decisions/REGISTER.md#dec-p8b-41-001) · **PF-P8B-41** · **GEPLANT**
+
+Pro Unternehmen genügt eine unabhängige Notfallkontaktadresse. Bei einer Störung wird der zuständige Hauptbenutzer informiert. Bei kritischen Ereignissen erhält zusätzlich der gemeinsame Notfallkontakt eine Warnung.
+
+Meldungen zu derselben Störung für mehrere Websites eines Unternehmens zusammenfassen. Die Ansicht je Empfänger auf dessen Zuständigkeit begrenzen. Auch nach Ende einer Website die Zuständigkeit des fortlaufenden Mailvertrags beachten.
+
+Bei einem gemeinsamen Ausfall für drei Websites erhält der gemeinsame Kontakt die zusammengefasste Warnung. Jeder zuständige Hauptbenutzer sieht die eigenen betroffenen Verträge. Den individuellen Meldeweg nach [P8B.26](#p8b26--gesperrte-oder-kompromittierte-postfächer) auch bei einer Sammelmeldung erhalten.
+
+Eine Zusammenfassung darf eine sofort erforderliche Warnung nicht verzögern. Keine Postfachinhalte, Passwörter oder Zugangsdaten übermitteln. Keine Einsicht in fremde Zuständigkeiten und keine neue Rollenverwaltung. Besondere Warnpflichten aus P8B.26 bis P8B.28 bleiben bestehen.
+
+**Offener Nachweis.** P9 und P10 prüfen die Abgrenzung von Unternehmen, Zuständigkeiten, mehreren betroffenen Websites, überlappenden Empfängern und Entwarnungen bei nur teilweiser Wiederherstellung.
+
+---
+
+## P8B.42 · Zuständigkeit für den gemeinsamen Notfallkontakt
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-42-001](../decisions/REGISTER.md#dec-p8b-42-001) · **PF-P8B-42** · **GEPLANT**
+
+Der Hauptbenutzer, der erstmals MAGICKS Mail für das Unternehmen bucht, übernimmt automatisch die Zuständigkeit für die gemeinsame Notfallkontaktadresse. Diese einzelne Aufgabe lässt sich geschützt an einen anderen Hauptbenutzer desselben Unternehmens übertragen.
+
+Jede Änderung mit erneuter starker Identitätsbestätigung absichern und protokollieren. Die neue Adresse verifizieren. Über eine Änderung die bisherige Adresse und alle betroffenen Hauptbenutzer informieren. Bei verlorenem Zugang gilt der Workstream für Authentifizierung und Kontosicherheit.
+
+Für einen verlorenen Zugang den Workstream [Authentifizierung und Kontosicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) heranziehen. Die bloße Kenntnis einer Warnadresse und der Empfang einer Warnung genügen nie zur Übernahme des Kontos.
+
+Die Zuständigkeit verleiht keine zusätzlichen Rechte an Websites, Verträgen oder Postfachinhalten. Ein Wechsel des Verwalters eines einzelnen Mailvertrags ist keine automatische Übertragung dieser unternehmensweiten Aufgabe. Der Empfang einer Warnung selbst verleiht keine Rechte.
+
+**Offener Nachweis.** Übergabe, Ausscheiden der zuständigen Person, verlorener Zugriff, nicht erreichbare Altadresse, Meldungsnachweis und Gültigkeit während eines Wechsels mit dem Sicherheitsworkstream klären.
+
+---
+
+## P8B.43 · Einrichtung der Maildomain und DNS-Prüfung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-43-001](../decisions/REGISTER.md#dec-p8b-43-001) · **PF-P8B-43** · **GEPLANT**
+
+Bei von MAGICKS verwalteter DNS-Konfiguration richtet MAGICKS die erforderlichen Mail-Einträge im freigegebenen Auftrag automatisch ein. Bei externer DNS-Verwaltung die benötigten Werte zum Kopieren bereitstellen, mit MIA anleiten und die veröffentlichten Ergebnisse automatisch prüfen.
+
+Domain-Gateway und E-Mail-Gateway gemeinsam nutzen. MX, SPF, DKIM und DMARC gemäß Anbieter und freigegebener Konfiguration berücksichtigen. Autodiscover und Autoconfig einbeziehen, soweit unterstützt. Vorherigen Stand vor Änderungen sichern, vorhandene Maildienste schützen und das Ergebnis anschließend prüfen.
+
+| Eintrag oder Verfahren | Was MAGICKS je nach Anbieter vorbereitet und prüft |
+| --- | --- |
+| MX | Ziele und Prioritäten für eingehende E-Mails |
+| SPF | Freigegebene Absenderdienste unter Berücksichtigung bereits genutzter Versandwege |
+| DKIM | Vom Anbieter vorgesehene öffentliche Schlüssel oder Verweise für die jeweiligen Selektoren |
+| DMARC | Vereinbarte Richtlinie für die Domain unter Berücksichtigung der bestehenden Versandwege |
+| Autodiscover und Autoconfig | Angaben zur automatischen Einrichtung unterstützter Mailprogramme |
+
+Die bei der Einrichtung bestätigten Werte sind die Vergleichsgrundlage für [P8B.44](#p8b44--laufende-überwachung-der-maildomain). Keine universellen Servernamen oder pauschale DMARC-Vorgabe übernehmen. Die Kontrolle der Website allein belegt keine Berechtigung zur DNS-Verwaltung. Bei autorisierter Domainumstellung die Grenzen von [P8.116](P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) beachten.
+
+Bestehende Einträge nie ungeprüft überschreiben. Nur eigene autorisierte Änderungen kontrolliert zurücknehmen. Kein Mailumzug zum Start, kein Schreibzugriff bei rein externer Verwaltung. Bei unklarer Lage vor dem Eingriff klären. Berechnung erst bei nachgewiesener Nutzbarkeit nach P8B.16.
+
+**Offener Nachweis.** Je Anbieter mögliche Einträge, Kombination mit vorhandenen Absendern, Berechtigungen, automatische Erkennung, Nachweis der Veröffentlichung und sichere Rücknahme ohne Überschreiben zwischenzeitlicher Änderungen prüfen.
+
+---
+
+## P8B.44 · Laufende Überwachung der Maildomain
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-44-001](../decisions/REGISTER.md#dec-p8b-44-001) · **PF-P8B-44** · **GEPLANT**
+
+Die kostenlose DNS-Überwachung von MAGICKS Mail prüft täglich im Hintergrund, unmittelbar nach bekannten DNS-Änderungen, bei erkannten Zustellungsproblemen und nach einem Domaintransfer die öffentlich sichtbare Mailkonfiguration.
+
+Über das vorhandene Monitoring die freigegebenen Sollwerte je Domain mit den veröffentlichten DNS-Einträgen vergleichen. Zuständige Nameserver und mögliche Zwischenspeicherung beachten. Kundenportal und Master Admin zeigen den aktuellen Stand. Der künftige Grok-Bot sieht ausschließlich freigegebene Zustände.
+
+| Befund | Vorgehen |
+| --- | --- |
+| Eindeutig eigener technischer Fehler | Nur im autorisierten Umfang und innerhalb der Reparaturgrenzen aus [P8.66](P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung) und [P8.68](P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen) beheben. |
+| Bestätigte Kundenänderung bei verwaltetem DNS | Auswirkungen erklären, Reparatur anbieten und Bestätigung nach [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) einholen. |
+| Externe DNS-Verwaltung | Konkrete Abweichung erklären und durch MIA anleiten. Veröffentlichung erneut prüfen. |
+| Unterschiedliche Antworten oder unklare Ursache | Zuständigen Nameserver, zwischengespeicherte Ergebnisse und bekannte Änderungen abgleichen. Keine fremden Werte überschreiben. |
+| Kritischer Ausfall des Mailverkehrs | Sofort nach [P8B.28](#p8b28--ausfall-des-mailanbieters) alarmieren, auch bei unauffälligen DNS-Werten. |
+
+Der öffentliche Abruf erfordert keinen Zugriff auf Outlook. Ändert jemand dort einen Port, das Kennwort oder entfernt das Konto vom Gerät, erscheint dies nicht als Änderung der öffentlichen DNS-Einträge. Den Zeitpunkt einer externen Änderung kennt MAGICKS nur, soweit er gemeldet oder bei einer Prüfung erkennbar wird.
+
+Nur eindeutig eigene technische Fehler im freigegebenen Rahmen kontrolliert automatisch beheben. Bei Kundenänderungen warnen und Reparatur nach Bestätigung anbieten. Bei externer Verwaltung erklärt MIA die Korrektur. Kritischen Ausfall sofort gemäß P8B.28 melden. DNS, tatsächlicher Mailbetrieb und Gerätekonfiguration getrennt beurteilen.
+
+**Offener Nachweis.** Prüfen, wie sich relevante Abweichungen, legitime Zusatzwerte, zwischengespeicherte Antworten und unbekannte Ursachen unterscheiden lassen. Grenzen der Selbstheilung, Freigaben, Zustellnachweise und Meldewege vor Betrieb belegen.
+
+---
+
+## P8B.45 · MIA hilft bei E-Mail-Problemen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-45-001](../decisions/REGISTER.md#dec-p8b-45-001) · **PF-P8B-45** · **GEPLANT**
+
+Bei einer gemeldeten Mailstörung prüft MIA automatisch die verfügbaren, für die anfragende Person freigegebenen Zustände. Anschließend erklärt sie den Befund und leitet die Person Schritt für Schritt durch die passende Fehlerbehebung.
+
+DNS-Konfiguration, Postfachstatus und Sperren, Speicherbelegung, bekannte Anbieterstörungen, Domainstatus und Laufzeit sowie verfügbare technische Zustellfehler über bestehende Schnittstellen und das Monitoring prüfen. Bei Bedarf Gerät und Programm erfragen. Fehlende Informationen als ungeklärt kennzeichnen.
+
+| MIA prüft im erlaubten Umfang | Grenze der Aussage |
+| --- | --- |
+| Öffentliche Mail-Einträge | Zeigen den DNS-Stand. Sie belegen keine erfolgreiche Zustellung. |
+| Postfachstatus und Sperre | Zeigen den bekannten Anbieterstand. Eine unklare Ursache bleibt offen. |
+| Speicherbelegung | Zeigt bekannte Grenzen und Handlungsbedarf, ohne Nachrichten zu lesen. |
+| Bekannte Anbieterstörung | Versand, Empfang und Verwaltung getrennt beurteilen. |
+| Domainstatus und Laufzeit | Bei drohendem Verlust rechtzeitig die vorgesehenen Optionen erklären. |
+| Verfügbare technische Zustellfehler | Nur freigegebene, inhaltsfreie Hinweise nutzen. Fehlende Daten sind keine Entwarnung. |
+
+**Beispiel für eine Kundenantwort**
+
+> Die Mail-Einträge deiner Domain stimmen mit den erwarteten Werten überein. Dein Anbieter meldet gerade keine Sperre. Ob die vermisste Nachricht angekommen ist, kann ich hier nicht feststellen. Welches Mailprogramm und welches Gerät verwendest du?
+
+Nach der Antwort die passende freigegebene Anleitung aus [der Kundenhilfe](../admin/HILFE.md) verwenden. Für Outlook auf einem Gerät kann MIA etwa beim Abgleich der Servernamen, Ports und Verschlüsselung mit den Anbieterangaben helfen, soweit das Programm diese Einstellungen anbietet. MIA fordert weder Kennwörter noch Nachrichteninhalte an.
+
+Kein Zugriff auf Passwörter, E-Mail-Inhalte, Anhänge oder lokale Einstellungen. MIA steuert keine Endgeräte fern. Unauffällige Statuswerte beweisen weder die Zustellung einer Nachricht noch eine falsche Geräteeinstellung. Keine zusätzlichen Rechte und kein automatischer Eingriff allein durch die Diagnose.
+
+**Offener Nachweis.** Für jeden Dienst verfügbare und aktuelle Statusdaten, sichere Begrenzung auf berechtigte Nutzer, inhaltsfreie Fehlerangaben, freigegebene Geräteanleitungen sowie Verhalten bei unvollständigen oder widersprüchlichen Signalen prüfen.
+
+---
+
 ## Zuordnung Register und geplante Prüffälle
 
 Alle Beispiele beschreiben das erwartete Verhalten. Es wurden keine Kunden- oder Anbietervorgänge ausgeführt.
@@ -550,3 +859,18 @@ Alle Beispiele beschreiben das erwartete Verhalten. Es wurden keine Kunden- oder
 | P8B.28 | [DEC-P8B-28-001](../decisions/REGISTER.md#dec-p8b-28-001) | **PF-P8B-28** | **GEPLANT** | [P8B.17](#p8b17--verzögerte-oder-fehlgeschlagene-einrichtung), [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8.24](P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit) | Die API ist nicht erreichbar, Versand und Empfang funktionieren. Ein neuer Auftrag bleibt verzögert. Nach Rückkehr den tatsächlichen Bestand abgleichen und höchstens einmal freischalten. Bei isoliertem Empfangsausfall stattdessen kritisch warnen. |
 | P8B.29 | [DEC-P8B-29-001](../decisions/REGISTER.md#dec-p8b-29-001) | **PF-P8B-29** | **GEPLANT** | [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Eine Nachricht wurde aus dem Papierkorb entfernt. Ohne bestätigte Anbieterfunktion gibt es keine Zusage zur Rettung. Ein fehlender technischer Wiederanlauf nach Serververlust steht der Anbieterfreigabe entgegen. |
 | P8B.30 | [DEC-P8B-30-001](../decisions/REGISTER.md#dec-p8b-30-001) | **PF-P8B-30** | **GEPLANT** | [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten--domain-gateway), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P7.9](P7-Modelle-und-Kosten.md#p79--deckungsbeitrag), [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.28](#p8b28--ausfall-des-mailanbieters) | Eine Speichererweiterung erhöht den Mailumsatz genau einmal. Fehlende Einkaufskosten sind erkennbar, ein unbelegter Deckungsbeitrag wird nicht als Ist-Wert gezeigt. Die Suche zeigt den Auftragsstatus ohne Inhalte oder Passwörter. |
+| P8B.31 | [DEC-P8B-31-001](../decisions/REGISTER.md#dec-p8b-31-001) | **PF-P8B-31** | **GEPLANT** | [P8B.10](#p8b10--mail-nach-ende-der-website-weiterführen), [P8B.11](#p8b11--vertriebsstart-und-spätere-einzelvermarktung), [P8.101](P8-Hosting-und-Domains.md#p8101--einfache-benutzerverwaltung-je-website), [P8.106](P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites), [P8.124](P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Für zwei Websites desselben Unternehmens sind verschiedene Personen zuständig. Website A endet. Bei gesicherter Domain verwaltet deren bisheriger Hauptbenutzer die fünf verbliebenen Postfächer weiter. Der Hauptbenutzer von B sieht sie nicht. Ein reiner Wechsel bei B verändert den Mailvertrag von A nicht. |
+| P8B.32 | [DEC-P8B-32-001](../decisions/REGISTER.md#dec-p8b-32-001) | **PF-P8B-32** | **GEPLANT** | [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website), [P8.17](P8-Hosting-und-Domains.md#p817--bezahlte-restlaufzeit-und-kündigung), [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust), [P8.115](P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende), [P8B.10](#p8b10--mail-nach-ende-der-website-weiterführen), [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust) | Fünf Postfächer auf Domain A und eines auf B. Fehlende Antwort löst Warnungen aus. Erst mit bestätigtem Verlust von A stoppen dort alle fünf Postfachpreise und Speicheraufpreise. B läuft unverändert weiter. |
+| P8B.33 | [DEC-P8B-33-001](../decisions/REGISTER.md#dec-p8b-33-001) | **PF-P8B-33** | **GEPLANT** | [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails), [P8B.32](#p8b32--offene-domainwahl-und-bestätigter-domainverlust), [P8B.34](#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Nach Domainverlust übernimmt ein Dritter die Domain. Seine erfolgreiche Domainprüfung eröffnet keinen Zugriff auf frühere Nachrichten. Die bisher berechtigte Person kann innerhalb der Frist nach erneuter Prüfung exportieren. |
+| P8B.34 | [DEC-P8B-34-001](../decisions/REGISTER.md#dec-p8b-34-001) | **PF-P8B-34** | **GEPLANT** | [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Domainverlust am 1. März, Rückgewinnung am 12. März, bestätigt nutzbar am 13. März. Abrechnung ab 13. März ohne Nachbelastung für den Ausfall und ohne neue Einrichtungsgebühr. |
+| P8B.35 | [DEC-P8B-35-001](../decisions/REGISTER.md#dec-p8b-35-001) | **PF-P8B-35** | **GEPLANT** | [P8B.8](#p8b8--ein-postfach-in-einen-alias-umwandeln), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.14](#p8b14--zugriff-über-smartphone-und-computer), [P8B.22](#p8b22--kein-eigener-mitarbeiterwechsel-für-postfächer), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Eine Beschäftigte ohne Website-Platz exportiert nach erneuter Prüfung ihr eigenes Postfach samt Unterordnern und Anhängen. Der Hauptbenutzer kann dasselbe Postfach allein mit seiner Vertragsbefugnis nicht exportieren. |
+| P8B.36 | [DEC-P8B-36-001](../decisions/REGISTER.md#dec-p8b-36-001) | **PF-P8B-36** | **GEPLANT** | [P8B.17](#p8b17--verzögerte-oder-fehlgeschlagene-einrichtung), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.34](#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit) | Am 29. Tag liegt der berechtigte Wiederherstellungsauftrag vor. Der Dienst benötigt drei Tage. Am 30. Tag bleiben die betroffenen Daten erhalten. Eine doppelte Einreichung startet keine weiteren 30 Tage. |
+| P8B.37 | [DEC-P8B-37-001](../decisions/REGISTER.md#dec-p8b-37-001) | **PF-P8B-37** | **GEPLANT** | [P8B.8](#p8b8--ein-postfach-in-einen-alias-umwandeln), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P8B.39](#p8b39--letztes-postfach-und-rückkehr-als-mailkunde), [P0B.11](../foundation/GRUNDLAGEN.md#p0b11--aufbewahrung) | Eine Kündigung wird drei Wochen vor dem bezahlten Ende erklärt. Bis zum Ende bleibt die vereinbarte Leistung erhalten. Erst am bezahlten Ende beginnen 30 kostenlose Tage für die Rettung ohne Versand oder Empfang des gekündigten Postfachs. |
+| P8B.38 | [DEC-P8B-38-001](../decisions/REGISTER.md#dec-p8b-38-001) | **PF-P8B-38** | **GEPLANT** | [P8B.6](#p8b6--kostenlose-aliasse-und-eigene-postfächer), [P8B.19](#p8b19--doppelte-und-bereits-belegte-adressen), [P8B.20](#p8b20--frühere-adressen-erneut-nutzen), [P8B.22](#p8b22--kein-eigener-mitarbeiterwechsel-für-postfächer), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Zehn Tage nach Vertragsende wird die Adresse als Alias vergeben. Neue Post geht ans neue Ziel. Der bisher Berechtigte kann ausschließlich den Altbestand exportieren. Der neue Empfänger sieht keine alten Nachrichten. Bei fehlender Trennung wartet die Neuvergabe. |
+| P8B.39 | [DEC-P8B-39-001](../decisions/REGISTER.md#dec-p8b-39-001) | **PF-P8B-39** | **GEPLANT** | [P8B.10](#p8b10--mail-nach-ende-der-website-weiterführen), [P8B.11](#p8b11--vertriebsstart-und-spätere-einzelvermarktung), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden), [P8.16](P8-Hosting-und-Domains.md#p816--endgültige-domain-startpreise-und-zahlungsrhythmus) | Ein Kunde ohne Website kann am 20. Tag nach Ende seines letzten Postfachs erneut buchen. Nach Fristablauf ohne weiteren Mailvertrag genügt eine separat verwaltete Domain zum Marktstart nicht für den Einzelkauf. Eine bereits rechtzeitig beantragte Wiederherstellung bleibt geschützt. |
+| P8B.40 | [DEC-P8B-40-001](../decisions/REGISTER.md#dec-p8b-40-001) | **PF-P8B-40** | **GEPLANT** | [P8B.26](#p8b26--gesperrte-oder-kompromittierte-postfächer), [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.41](#p8b41--gemeinsame-warnungen-für-mehrere-websites), [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt), [P8.118](P8-Hosting-und-Domains.md#p8118--alarmstufen-und-kanäle-für-den-owner) | Eine vorübergehend abgewiesene Warnung wird erneut versucht. Ein bestätigter dauerhafter Adressfehler löst den Portalhinweis aus. Bei gleichzeitigem Empfangsausfall folgt eine interne Eskalation. Die intakten Postfächer anderer Domains bleiben nutzbar. |
+| P8B.41 | [DEC-P8B-41-001](../decisions/REGISTER.md#dec-p8b-41-001) | **PF-P8B-41** | **GEPLANT** | [P8B.26](#p8b26--gesperrte-oder-kompromittierte-postfächer), [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt), [P8.106](P8-Hosting-und-Domains.md#p8106--ein-konto-für-mehrere-unternehmen-und-websites) | Ein Ausfall betrifft drei Websites desselben Unternehmens. Der gemeinsame Kontakt erhält eine zusammengefasste Warnung. Jeder Hauptbenutzer sieht nur seinen Bereich. Eine vierte Website eines anderen Unternehmens bleibt getrennt. |
+| P8B.42 | [DEC-P8B-42-001](../decisions/REGISTER.md#dec-p8b-42-001) | **PF-P8B-42** | **GEPLANT** | [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt), [P8B.41](#p8b41--gemeinsame-warnungen-für-mehrere-websites), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [Sicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) | A hat zuerst gebucht, B verwaltet die zweite Website. B darf die gemeinsame Adresse erst nach geschützter Übertragung ändern. Die neue Adresse wird verifiziert, die frühere Adresse und beide betroffenen Hauptbenutzer werden informiert. B erhält keinen Einblick in die Postfächer von A. |
+| P8B.43 | [DEC-P8B-43-001](../decisions/REGISTER.md#dec-p8b-43-001) | **PF-P8B-43** | **GEPLANT** | [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten--domain-gateway), [P8.22](P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal), [P8.116](P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung), [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer), [P8B.12](#p8b12--bestehende-maildienste-beim-websitewechsel-schützen), [P8B.13](#p8b13--marktstart-ohne-mailumzug), [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.30](#p8b30--e-mail-gateway-im-master-admin) | Die Website liegt bei MAGICKS, DNS bleibt extern. MIA zeigt die konkreten Werte. MAGICKS prüft die Veröffentlichung ohne fremde Zugangsdaten. Ein vorhandener Maildienst bleibt geschützt. Ein gespeicherter DNS-Wert allein startet keine Abrechnung. |
+| P8B.44 | [DEC-P8B-44-001](../decisions/REGISTER.md#dec-p8b-44-001) | **PF-P8B-44** | **GEPLANT** | [P8.22](P8-Hosting-und-Domains.md#p822--dns-verwaltung-im-kundenportal), [P8.24](P8-Hosting-und-Domains.md#p824--überwachung-und-alarmierung), [P8.66](P8-Hosting-und-Domains.md#p866--kontrollierte-selbstheilung), [P8.68](P8-Hosting-und-Domains.md#p868--schutz-vor-wiederholten-automatischen-reparaturen), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.43](#p8b43--einrichtung-der-maildomain-und-dns-prüfung), [P8B.45](#p8b45--mia-hilft-bei-e-mail-problemen) | Ein Nameserver liefert den neuen Sollwert, ein öffentlicher Resolver noch den früheren Wert. Den Zwischenstand prüfen, keine blinde Reparatur. Fällt trotz korrektem DNS der Empfang aus, gilt P8B.28. Ein in Outlook geänderter Port verändert den DNS-Befund nicht. |
+| P8B.45 | [DEC-P8B-45-001](../decisions/REGISTER.md#dec-p8b-45-001) | **PF-P8B-45** | **GEPLANT** | [P6.2](P6-KI-Rollen.md#p62--mia-als-zentrale-ansprechpartnerin), [P8B.14](#p8b14--zugriff-über-smartphone-und-computer), [P8B.23](#p8b23--passwort-ändern-und-zurücksetzen), [P8B.26](#p8b26--gesperrte-oder-kompromittierte-postfächer), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8B.44](#p8b44--laufende-überwachung-der-maildomain), [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz) | Ein Kunde meldet fehlenden Empfang in Outlook auf dem iPhone. Ist der Dienst unauffällig, fragt MIA nach dem betroffenen Programm und hilft bei der Prüfung der Einstellungen. Ohne Daten zur Zustellung bleibt diese offen. Bei bestätigter Anbieterstörung erklärt MIA zuerst deren Auswirkungen. |

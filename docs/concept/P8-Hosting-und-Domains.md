@@ -204,6 +204,8 @@ Beim Kündigen die Folgen für jede betroffene Domain und verbundene Postfächer
 
 Schweigen ist keine kostenpflichtige Beauftragung. Bei fehlender Entscheidung rechtzeitig erinnern und eskalieren. Die Deaktivierung der Verlängerung nach P8.17 und die tatsächliche Entscheidung zum Auslaufen getrennt zeigen. Keine automatische Tarifumstellung. Ein eigenständiger Mailvertrag kann fortbestehen, braucht jedoch weiterhin funktionierendes Domainrouting. Eine Pause ist keine Kündigung. Die Pausenregeln aus P2.8 und P5.19 gelten fort. Kundenportal und Master Admin zeigen gewählte Option, Frist, Vertragsstand und offene Schritte.
 
+Für die ausstehende Wahl und den bestätigten Domainverlust gelten [P8B.32](P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust) und [P8B.33](P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust). Zuständigkeit nach Website-Ende und Rückkehr zum Maildienst siehe [P8B.31](P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) und [P8B.34](P8B-MAGICKS-Mail.md#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain).
+
 ---
 
 ## P8.16 · Endgültige Domain-Startpreise und Zahlungsrhythmus
@@ -293,6 +295,8 @@ Konkrete Kulanzbeträge, Kriterien, Mahnfristen, Eskalations- und Vertragsfolgen
 Im einfachen Modus externe Dienste verbinden, Weiterleitungen und Subdomains einrichten, Verifizierungseinträge hinzufügen und über MIA Hilfe erhalten. Den Expertenmodus mit vollständiger DNS-Verwaltung im Kundenportal nur dem Hauptbenutzer der Website zugänglich machen. Änderungen vorab technisch prüfen, Auswirkungen auf Website, Verifizierung und bestehende Maildienste verständlich anzeigen, kritische Änderungen gemäß P0B.4 durch erneute Identitätsbestätigung schützen. Änderungshistorie und kontrollierte Wiederherstellung vorheriger Einstellungen vorsehen. Nach einer Änderung das Ergebnis prüfen.
 
 Der Master Admin unterstützt zentral bei den von MAGICKS betreuten Domains, sieht Änderungen und Fehler im Rahmen seiner Rechte und kann kontrolliert eingreifen. Rechte und Zuständigkeit bei externen Domains nach P8.13 einhalten. MIA erteilt keine Berechtigung und erhält keine Geheimnisse. Die konkrete Oberfläche bleibt P10. Für beide Ansichten gelten [P8.116](#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](#p8117--domainänderungen-durch-den-hauptbenutzer).
+
+Für Mail-DNS gelten [P8B.43](P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain). Externe Einstellungen nur prüfen und erklären. Bei autorisierter Domainumstellung nur eigene Änderungen im gesteckten Rahmen zurücknehmen. Eine Abweichung ist keine neue Änderungsbefugnis. Die Hilfe für lokale Mailprogramme regelt [P8B.45](P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen).
 
 ---
 
@@ -1823,6 +1827,8 @@ Dies erweitert den [Planungsworkstream für den Betriebsassistenten](../MASTERPL
 Der Assistent wertet nur freigegebene Ist-Werte und Verläufe aus [P8.113](#p8113--systemstatus-und-bedarfsgerechter-ausbau) regelmäßig und bei Ereignissen aus. Er soll Ursachen eingrenzen, früh vor Kapazitätsgrenzen warnen und passende Maßnahmen samt Kosten empfehlen. Reale Einzelkosten je Website nach [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse) mit Kundenwachstum, Umsatz, Infrastrukturkosten je Kunde, Margen, saisonalen Effekten und Einsparmöglichkeiten zusammenführen. Annahmen, Datenlücken und Unsicherheit kenntlich machen. Ohne belastbare Daten keine Hochrechnung. P13 bleibt für die wirtschaftliche Prüfung zuständig.
 
 Für MAGICKS Mail gelten [P8B.28](P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanbieters) und [P8B.30](P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin). Störungen und tatsächliche Kosten aus dem E-Mail-Gateway einbeziehen. Keine zusätzliche Befugnis und kein Zugriff auf Passwörter oder Korrespondenz.
+
+Freigegebene Informationen über drohenden Domainverlust nach [P8B.32](P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust), fehlgeschlagene oder ungewöhnlich lange Rettungsaufträge nach [P8B.36](P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und DNS-Prüfungen nach [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) in der späteren Betriebsübersicht berücksichtigen. Keine zusätzlichen Eingriffsrechte.
 
 Aktionen je Vorgang nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und [P8.67](#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent) prüfen und protokollieren. Beraten, Unterstützen und Autonom bleiben innerhalb von A0–A4. A4 braucht menschliche Freigabe. Der Assistent darf weder selbst Kapazität kaufen noch weitere Reparaturversuche auslösen, Alarme quittieren oder Kundenfristen verändern. Kritische Meldungen erreichen den Owner auch ohne KI.
 
