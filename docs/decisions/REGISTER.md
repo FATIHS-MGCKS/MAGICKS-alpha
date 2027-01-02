@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8B.45 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.45** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8B.60 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.60** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -6004,6 +6004,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Kein Zugriff auf Passwörter, E-Mail-Inhalte, Anhänge oder lokale Einstellungen. MIA steuert keine Endgeräte fern. Unauffällige Statuswerte beweisen weder die Zustellung einer Nachricht noch eine falsche Geräteeinstellung. Keine zusätzlichen Rechte und kein automatischer Eingriff allein durch die Diagnose. |
 | **Offene Details** | Für jeden Dienst verfügbare und aktuelle Statusdaten, sichere Begrenzung auf berechtigte Nutzer, inhaltsfreie Fehlerangaben, freigegebene Geräteanleitungen sowie Verhalten bei unvollständigen oder widersprüchlichen Signalen prüfen. |
 | **Quelle** | [P8B.45](../concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-46-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-46-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Kann MIA ein Mailproblem nicht lösen und ist weitere Klärung erforderlich, legt sie automatisch einen internen Supportvorgang in der bestehenden Auftragsverwaltung an. MAGICKS koordiniert die Bearbeitung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.46) |
+| **Geltungsbereich** | Offene Mailprobleme an den Support übergeben |
+| **Grund** | Der Kunde soll den Fehler und die bereits versuchten Schritte nur einmal beschreiben müssen. |
+| **Konsequenz** | Unternehmen, betroffenes Postfach, Fehlerbild, Prüfungen, bisherige Lösungsversuche, technische Auffälligkeiten, Dringlichkeit und empfohlenen nächsten Schritt festhalten. Den berechtigten Kunden über Fortschritte informieren und den Bearbeitungsstand im Portal beziehungsweise im geschützten Mail-Support anzeigen. Prüffall **PF-P8B-46** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jeden Kontakt an einen Menschen leiten, den gesamten Chat kopieren oder einen zweiten Helpdesk aufbauen. |
+| **Abgrenzungen** | Keine privaten Chatverläufe, Passwörter oder E-Mail-Inhalte übernehmen. Bei kritischen Sicherheitsproblemen sofort eskalieren. Automatische Maßnahmen und der spätere Grok-Bot bleiben auf freigegebene Befugnisse begrenzt. Keine frei anforderbare menschliche Prüfung. |
+| **Offene Details** | P9 und P10 prüfen Zugriff, Fortführung ohne ursprünglichen Chat, Information des Kunden und die Übergabe an den Anbieter mit ausschließlich erforderlichen technischen Angaben. |
+| **Quelle** | [P8B.46](../concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-47-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-47-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Gleichartige Meldungen automatisch erkennen. Erst bei bestätigter gemeinsamer Ursache die betroffenen Kundenvorgänge mit einem zentralen technischen Störungsvorgang verknüpfen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.47) |
+| **Geltungsbereich** | Gemeinsame Ursache mehrerer Supportmeldungen |
+| **Grund** | Ein Ausfall beim Anbieter kann viele Unternehmen gleichzeitig betreffen. Die gemeinsame Ursache soll nur einmal untersucht werden. |
+| **Konsequenz** | Der Master Admin zeigt die Anzahl betroffener Unternehmen und Postfächer sowie den Bearbeitungsstand. MIA informiert Betroffene einzeln im jeweils zulässigen Umfang. Der künftige Grok-Bot darf den zentralen Vorgang im freigegebenen Rahmen überwachen. Nach geprüfter Wiederherstellung automatisch informieren. Prüffall **PF-P8B-47** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jede Meldung separat technisch untersuchen oder allein wegen gleicher Symptome alle Fälle schließen. |
+| **Abgrenzungen** | Die Mandantentrennung bleibt bestehen. Kein Kunde erfährt, welche anderen Unternehmen betroffen sind. Verbleibende Einzelprobleme bleiben offen. Die Verknüpfung verzögert keine kritische Warnung. |
+| **Offene Details** | Gemeinsame Ursache, korrekte Zählung, getrennte Sichten, geänderte Zuordnung, Teilentwarnung und Fortsetzung einzelner Fälle in P9 und P10 prüfen. |
+| **Quelle** | [P8B.47](../concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-48-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-48-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Reguläre Unterstützung durch MIA rund um MAGICKS Mail ist im Postfachpreis enthalten und verbraucht kein kostenpflichtiges Website-Änderungskontingent. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.48) |
+| **Geltungsbereich** | Leistungsumfang des enthaltenen Mail-Supports |
+| **Grund** | Unternehmen sollen ihre Postfächer ohne zusätzliche Supportrechnung nutzen können. Der Aufwand für das Mailprodukt soll separat nachvollziehbar sein. |
+| **Konsequenz** | Einrichtungshilfe, Anleitungen für Smartphones und Computer, automatische Diagnose, Hilfe bei Passwortproblemen, Korrektur eigener Infrastrukturfehler, Anbieterkommunikation, DNS-Hilfe, Exporthilfe sowie Sicherheits- und Störungsmeldungen abdecken. Tatsächliche KI- und Supportkosten intern für P13 erfassen. Prüffall **PF-P8B-48** ist **GEPLANT**. |
+| **Relevante Alternativen** | Support als Website-Änderung berechnen oder allgemeine IT-Betreuung in den Postfachpreis einschließen. |
+| **Abgrenzungen** | Ausgeschlossen sind Fernwartung, Reparatur fremder Programme wie Outlook, allgemeine Computer- und Netzwerkreparaturen, persönliche Geräteeinrichtung, individuelle IT-Beratung und der Umzug bestehender Postfächer. Kostenpflichtige Zusatzleistungen bleiben ausdrücklich bestätigungspflichtig. |
+| **Offene Details** | P2, P10 und P13 gleichen Leistungsbeschreibung, Kostenart und einmalige interne Kostenerfassung mit der zentralen Wirtschaftlichkeitsrechnung ab. |
+| **Quelle** | [P8B.48](../concept/P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-49-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-49-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Postfachnutzer erhalten Mail-Support ohne zusätzlichen kostenpflichtigen Portalplatz und ohne weitere Supportgebühr. Persönliche Informationen erfordern eine erfolgreiche Prüfung der Identität und der Berechtigung am konkreten Postfach. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.49) |
+| **Geltungsbereich** | Mail-Support ohne kostenpflichtigen Portalplatz |
+| **Grund** | Ein Unternehmen kann mehr Postfächer als Website-Benutzer haben. Die Beschäftigten sollen alltägliche Fragen selbst klären können. |
+| **Konsequenz** | Ohne Prüfung allgemeine Einrichtungshilfe, Outlook-Anleitungen und allgemeine Störungshinweise geben. Nach Prüfung zusätzlich die eigene Belegung, die eigene Postfachdiagnose und die eigenen Supportvorgänge zugänglich machen. Dafür die Anbieterfunktionen oder den Workstream für Authentifizierung und Kontosicherheit nutzen. Prüffall **PF-P8B-49** ist **GEPLANT**. |
+| **Relevante Alternativen** | Pro Postfach einen Website-Platz verlangen oder persönliche Diagnosen allein nach Nennung einer Adresse anzeigen. |
+| **Abgrenzungen** | Aus dem Mail-Support folgen weder Zugang zum Unternehmensportal noch Einblick in andere Postfächer, Verwaltungsbefugnisse oder Kaufrechte. Keine neue Benutzerrolle. Bei verlorenem Postfachzugang ist ein sicherer alternativer Prüfweg nötig. Die Notfalladresse allein genügt nicht. |
+| **Offene Details** | Vor Anbieterentscheidung den eingeschränkten Supportzugang, den alternativen Prüfweg bei verlorenem Zugang und den Rechteentzug nach einer Neuvergabe prüfen. Das konkrete Verfahren bleibt dem Sicherheitsworkstream vorbehalten. |
+| **Quelle** | [P8B.49](../concept/P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-50-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-50-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ein geprüfter Postfachnutzer kann über MIA mehr Speicher für sein eigenes Postfach anfragen. Nur der für den Mailvertrag zuständige Hauptbenutzer darf die Mehrkosten ausdrücklich bestätigen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.50) |
+| **Geltungsbereich** | Speichererweiterung als Mitarbeiter anfragen |
+| **Grund** | Wer das Postfach täglich nutzt, erkennt einen Engpass früh. Die Vertragsentscheidung bleibt beim Verantwortlichen. |
+| **Konsequenz** | MIA prüft die tatsächliche Belegung, erklärt kostenlose Bereinigungsmöglichkeiten und empfiehlt die günstigste passende Stufe. Auf Wunsch die Anfrage per E-Mail und im Kundenportal zur Genehmigung oder Ablehnung vorlegen. Nach Freigabe und erneuter Prüfung die Erweiterung automatisch anstoßen. Den Antragsteller über das Ergebnis informieren. Prüffall **PF-P8B-50** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den Mitarbeiter unmittelbar buchen lassen, automatisch erweitern oder den Verantwortlichen den Antrag neu erfassen lassen. |
+| **Abgrenzungen** | Den bestehenden Freigabeweg aus P8.101 nutzen. Nur betroffene Adresse, Belegung, beantragte Stufe, Mehrpreis und Abrechnungsweise übermitteln. Der persönliche Dialog bleibt privat. Keine Berechnung bei Ablehnung oder fehlgeschlagener Freischaltung. Der anteilige Mehrpreis beginnt erst ab nachgewiesener Nutzbarkeit. |
+| **Offene Details** | P9 bis P11C prüfen Bindung an Postfach und Vertragsversion, tatsächlichen Anbieterstand, unveränderte Preisfolge, Wiederholungen und die Mitteilung des tatsächlichen Ergebnisses. |
+| **Quelle** | [P8B.50](../concept/P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-51-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-51-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für offene Speicheranfragen die vorhandenen Warnungen bei 80, 90, 95 und 100 Prozent nutzen. Dem zuständigen Hauptbenutzer in der Warnung die offene Anfrage direkt zugänglich machen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.51) |
+| **Geltungsbereich** | Ausstehende Genehmigung bei knappem Postfachspeicher |
+| **Grund** | Eine zweite Erinnerungsfolge und mehrere identische Anfragen würden die Entscheidung erschweren. |
+| **Konsequenz** | Identische Anfragen zusammenführen. Dem Antragsteller den Bearbeitungsstand anzeigen. MIA bietet weiterhin kostenlose Bereinigungshilfe an. Unmittelbar vor der Freischaltung den aktuellen Speicherbedarf erneut prüfen. Bei 100 Prozent auch den unabhängigen Notfallkontakt warnen. Prüffall **PF-P8B-51** ist **GEPLANT**. |
+| **Relevante Alternativen** | Zusätzliche Erinnerungsserie, wiederholte identische Genehmigungen oder automatische Zusatzbuchung bei ausbleibender Antwort. |
+| **Abgrenzungen** | Keine automatische kostenpflichtige Erweiterung und keine automatische Löschung. Ein Hinweis oder Link überträgt keine Entscheidungsrechte. Eine veränderte Stufe oder ein anderer Preis ist von der alten Bestätigung nicht gedeckt. |
+| **Offene Details** | Parallele Anfragen, Bereinigung vor Freischaltung, Änderung der gebuchten Stufe, veraltete Links, Vertretungswechsel und aktuelle Anbieterwerte in P9 und P10 prüfen. |
+| **Quelle** | [P8B.51](../concept/P8B-MAGICKS-Mail.md#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-52-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-52-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei vollem Postfach die Betroffenen sofort kritisch warnen, den unabhängigen Notfallkontakt einbeziehen und den Zustand im Kundenportal deutlich anzeigen. MIA bietet Bereinigung oder eine bestätigungspflichtige Erweiterung an. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.52) |
+| **Geltungsbereich** | Vollständig belegtes Postfach |
+| **Grund** | Eine unbemerkte Zustellstörung kann wichtige Anfragen betreffen. Die tatsächliche Annahme durch den Mailanbieter muss nachvollziehbar bleiben. |
+| **Konsequenz** | Bei der Anbieterauswahl eine möglichst vorübergehende Zurückweisung mit Gelegenheit zum erneuten Zustellversuch durch den sendenden Server bevorzugen. Keine stille Löschung eingehender Nachrichten. Bei endgültiger Nichtzustellung eine Fehlermeldung an den Absender vorsehen. Der Versand soll möglichst verfügbar bleiben. Bei ausreichendem Platz Einschränkungen automatisch aufheben und erst nach bestätigter Wiederherstellung automatisch entwarnen. Prüffall **PF-P8B-52** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigene Zwischenspeicherung eingehender Postfachmails oder pauschale Zusage einer späteren Zustellung. |
+| **Abgrenzungen** | Keine eigene Zwischenspeicherung eingehender Kunden-E-Mails bei MAGICKS. Keine Garantie für Zustellwiederholungen oder Nachlieferung. Die Behandlung von Nachrichten aus MAGICKS-Kontaktformularen folgt gesondert P8B.53. |
+| **Offene Details** | Vor Auswahl für jeden Kandidaten das Verhalten bei voller Quote belegen. Temporäre und endgültige Ablehnung, Rückmeldung an den Absender, Versand, Aktualisierung der Belegung und bestätigte Wiederfreigabe getrennt untersuchen. |
+| **Quelle** | [P8B.52](../concept/P8B-MAGICKS-Mail.md#p8b52--vollständig-belegtes-postfach) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-53-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-53-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | MAGICKS erkennt, welche Kontaktformulare direkt oder über einen bekannten Alias an ein betroffenes Postfach zustellen. Bei 95 Prozent vor möglichen Ausfällen warnen. Bei 100 Prozent kritisch warnen und den tatsächlichen Zustellungsstand prüfen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.53) |
+| **Geltungsbereich** | Kontaktformulare bei vollem Empfängerpostfach |
+| **Grund** | Ein einziges volles Postfach kann die Geschäftsanfragen mehrerer Formulare betreffen. |
+| **Konsequenz** | Die vorhandene Zustelllogik aus P8.35 bis P8.37 und P8.123 nutzen. Nach Wiederverfügbarkeit noch offene Vorgänge prüfen und bei belegter Erholung entwarnen. Bei bestätigt fehlgeschlagener Hauptzustellung nur mit noch zulässig vorhandener Nachricht und ausdrücklich freigegebener, verifizierter Ersatzadresse ausweichen. Prüffall **PF-P8B-53** ist **GEPLANT**. |
+| **Relevante Alternativen** | Schon bei hoher Belegung jede Anfrage parallel versenden, Inhalte erneut speichern oder an die Warnadresse zustellen. |
+| **Abgrenzungen** | Die Quote allein belegt keinen Zustellfehler. Keine blinde Wiederholung, keine parallele Weiterleitung und kein Neuversand nach Inhaltslöschung. Notfall- und Vertragskontakt sind nur für Meldungen bestimmt, sofern sie nicht separat als Formularziel verifiziert und freigegeben wurden. |
+| **Offene Details** | P9 und P10 prüfen die Abhängigkeiten über Aliasse, Rechte je Website, verzögerte Fehlermeldungen, unklare Ergebnisse, Fristende, Inhaltslöschung und einen verifizierten Ersatzweg ohne doppelte Zustellung. |
+| **Quelle** | [P8B.53](../concept/P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-54-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-54-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Beim Einrichten und bei späteren Änderungen prüfen, ob Haupt- und Ersatzadresse des Kontaktformulars tatsächlich verschiedene Postfächer erreichen, soweit dies technisch erkennbar ist. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.54) |
+| **Geltungsbereich** | Unabhängigkeit der Ersatzadresse prüfen |
+| **Grund** | Zwei verschiedene Adressen können dasselbe volle Postfach als Ziel haben. Ein solcher Ausweichversand hilft bei einer Störung nicht. |
+| **Konsequenz** | Identische Adressen und bekannte Aliasse desselben Postfachs als Ersatz ablehnen. Ein getrenntes Postfach derselben Domain mit Hinweis auf gemeinsame Ausfallrisiken zulassen. Einen unabhängigen externen Eingang empfehlen. Ist die Zuordnung unbekannt, die Adresse verifizieren und die verbleibende Unsicherheit erklären. MIA unterstützt bei der Auswahl. Prüffall **PF-P8B-54** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur die Schreibweise vergleichen oder jedem Unternehmen ein zusätzliches kostenpflichtiges Postfach vorschreiben. |
+| **Abgrenzungen** | Die Ersatzadresse bleibt freiwillig und kostenlos. Verifizierung einer Adresse belegt allein keine technische Unabhängigkeit. Für den Ausweichversand gelten weiterhin die ausdrückliche Freigabe und alle Bedingungen aus P8.36. Der externe Formularersatz ist von der Postfachweiterleitung nach P8B.57 getrennt. |
+| **Offene Details** | Kenntnis der Aliasziele und Grenzen bei externen Adressen, nachträglich zusammenfallende Ziele und erneute Prüfung ohne Offenlegung fremder Zuordnungen belegen. |
+| **Quelle** | [P8B.54](../concept/P8B-MAGICKS-Mail.md#p8b54--unabhängigkeit-der-ersatzadresse-prüfen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-55-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-55-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor erkennbaren Änderungen einer Empfangsadresse prüft MAGICKS automatisch die betroffenen Kontaktformulare. MIA weist vorab auf die Folgen hin. Bei tatsächlichem Empfängerwechsel den betroffenen Zustellweg bis zur erneuten Verifizierung und ausdrücklichen Freigabe aussetzen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.55) |
+| **Geltungsbereich** | Formularzustellung bei geändertem Empfänger |
+| **Grund** | Eine gleich gebliebene Adresse kann nach einer Änderung Anfragen an einen anderen Empfänger liefern. |
+| **Konsequenz** | Zielwechsel eines Alias, Umbenennung, Kündigung, Löschung und Neuvergabe sowie Umwandlung von Postfach zu Alias und umgekehrt einbeziehen. Haupt- und Ersatzweg prüfen. Wenn der tatsächliche Empfänger nachweislich unverändert bleibt, unnötige erneute Bestätigungen vermeiden. Prüffall **PF-P8B-55** ist **GEPLANT**. |
+| **Relevante Alternativen** | Alte Freigaben ungeprüft auf eine neue Person übertragen oder jedes erreichbare Formular unabhängig von der Änderung deaktivieren. |
+| **Abgrenzungen** | Keine automatische Weitergabe an einen neuen Empfänger. Für offene Vorgänge gelten die bisherigen Zustell- und Löschfristen ohne Neustart. Bei unklarer Zuordnung keine ungeprüfte Zustellung. Erforderliche Freigaben für Website-Änderungen bleiben bestehen. |
+| **Offene Details** | P9 und P10 prüfen Änderungen vor und während einer Zustellung, alte Freigaben, gesperrte Ersatzwege und Nachweis eines unveränderten Empfängers. Bei externer Verwaltung die Erkennbarkeit abgrenzen. |
+| **Quelle** | [P8B.55](../concept/P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-56-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-56-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Eine automatische Abwesenheitsnotiz ist als kostenlose Funktion je Postfach vorgesehen. Dafür ausschließlich vorhandene Funktionen des Mailanbieters nutzen. Bei geeigneter API erfolgt die Einrichtung über MIA oder die Postfachverwaltung. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.56) |
+| **Geltungsbereich** | Abwesenheitsnotizen über den Mailanbieter |
+| **Grund** | Der Postfachnutzer soll eine zeitlich begrenzte Abwesenheit mit einer verständlichen Nachricht ankündigen können. |
+| **Konsequenz** | Start- und Enddatum, eigenen Text, optionalen KI-Textvorschlag von MIA und optionalen Hinweis auf eine Vertretung anbieten. Vorschau zeigen und vor Aktivierung bestätigen lassen. Die Notiz muss sich deaktivieren lassen und zum gewählten Ende automatisch auslaufen. Der geprüfte Nutzer verwaltet das eigene Postfach auch ohne kostenpflichtigen Portalplatz. Prüffall **PF-P8B-56** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigene Antwortsoftware entwickeln oder aus der Nennung einer Vertretung eine Weiterleitungsregel ableiten. |
+| **Abgrenzungen** | Keine automatische Weiterleitung an die Vertretung. Ohne geeignete API nur bei einem unterstützten Anbieterweg eine Anleitung durch MIA vorsehen. Keine eigene Antwortsoftware, keine Fernbedienung lokaler Regeln und keine Zusage ohne Nachweis nach P8B.60. |
+| **Offene Details** | Beim Anbieter die zeitgesteuerte serverseitige Aktivierung und Deaktivierung, Benutzerprüfung, Bedienung ohne Website-Platz, Textvorschau, Rückmeldung und den möglichen Einrichtungsweg ohne verpflichtenden Webmail-Start prüfen. |
+| **Quelle** | [P8B.56](../concept/P8B-MAGICKS-Mail.md#p8b56--abwesenheitsnotizen-über-den-mailanbieter) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-57-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-57-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Automatische Postfachweiterleitungen sind bei geeigneter Anbieterunterstützung kostenlos vorgesehen. Zum Marktstart nur verifizierte Zieladressen innerhalb derselben Unternehmensdomain zulassen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.57) |
+| **Geltungsbereich** | Automatische Weiterleitung innerhalb der Unternehmensdomain |
+| **Grund** | Eine zeitweilige oder dauerhafte Vertretung soll neue Nachrichten erhalten können, ohne die bisherige Korrespondenz zu übernehmen. |
+| **Konsequenz** | Zeitlich begrenzte oder dauerhafte Weiterleitung über MIA oder die Postfachverwaltung bei geeigneter API. Vor Aktivierung erneut stark bestätigen. Neue Nachrichten zusätzlich zustellen, Originale im bisherigen Postfach belassen, Schleifen verhindern und befristete Regeln zum Enddatum automatisch deaktivieren. Ohne geeignete API nur durch einen unterstützten Anbieterweg führen. Prüffall **PF-P8B-57** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eigener Weiterleitungsdienst, automatische Weiterleitung alter Nachrichten oder beliebige externe Ziele. |
+| **Abgrenzungen** | Keine externen Ziele im MAGICKS-Angebot zum Start. Keine Weiterleitung vorhandener Nachrichten und keine eigene Weiterleitungstechnik. Die Berechtigungen und Zielprüfungen nach P8B.58 und P8B.59 gelten auch für den angeleiteten Anbieterweg. Eine Ersatzadresse für ein Kontaktformular folgt P8B.54. |
+| **Offene Details** | Vor Freigabe die Möglichkeiten für Verifizierung, Domainbegrenzung, Originalerhalt, zeitliche Steuerung, Schleifenschutz, Zielwechsel und Deaktivierung je Anbieter prüfen. Grenzen bei lokalen oder außerhalb von MAGICKS eingerichteten Regeln klar darstellen. |
+| **Quelle** | [P8B.57](../concept/P8B-MAGICKS-Mail.md#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-58-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-58-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Nur der verifizierte Nutzer des eigenen Postfachs darf dessen Weiterleitung einrichten. Vor der Aktivierung ist eine erneute starke Identitätsbestätigung erforderlich. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.58) |
+| **Geltungsbereich** | Berechtigungen für Postfachweiterleitungen |
+| **Grund** | Die Befugnis zur Verwaltung eines Vertrags soll niemandem heimlichen Zugriff auf die Korrespondenz anderer Personen ermöglichen. |
+| **Konsequenz** | Bestehende Weiterleitungen in der unterstützten Postfachverwaltung sichtbar machen. Den Postfachnutzer bei Änderungen informieren, ihm jederzeit die Deaktivierung ermöglichen und über MAGICKS vorgenommene Änderungen protokollieren. MIA darf nach der erforderlichen Bestätigung nur über eine geeignete API ausführen. Prüffall **PF-P8B-58** ist **GEPLANT**. |
+| **Relevante Alternativen** | Allein aufgrund von Website-, Vertrags- oder Administrationsrechten Weiterleitungen für andere Postfächer einrichten. |
+| **Abgrenzungen** | Keine heimliche Einrichtung durch Hauptbenutzer, Master Admin oder KI. Keine Einsicht in Nachrichteninhalte zur Verwaltung der Regel. Der Schutz gilt für die durch MAGICKS verwalteten Funktionen. Lokale Outlook-Regeln kann MAGICKS weder auslesen noch kontrollieren. |
+| **Offene Details** | Mit dem Sicherheitsworkstream Bindung an Person, Postfach und Ziel, Bestätigung, Anzeige, Benachrichtigung, Änderungsprotokoll und jederzeitige Deaktivierung beim Anbieter nachweisen. |
+| **Quelle** | [P8B.58](../concept/P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-59-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-59-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei erkennbaren Änderungen am Zielpostfach bestehende Weiterleitungen anhand der Adressabhängigkeiten prüfen. Nur bei eindeutig unverändertem Empfänger die Zustellung unverändert fortsetzen. Bei Empfängerwechsel die Weiterleitung aussetzen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.59) |
+| **Geltungsbereich** | Weiterleitungen bei Änderungen am Zielpostfach |
+| **Grund** | Ein früher verifiziertes Ziel kann inzwischen einer anderen Person zugeordnet sein. Die alte Freigabe deckt diesen Wechsel nicht ab. |
+| **Konsequenz** | Kündigung, Löschung, Neuvergabe, Änderung eines Aliasziels, Umbenennung und Umwandlung eines Zielpostfachs in einen Alias berücksichtigen. Den Nutzer des ursprünglichen Postfachs über die Aussetzung informieren. Vor erneuter Aktivierung Ziel und Berechtigung prüfen und den Nutzer erneut ausdrücklich und stark bestätigen lassen. Prüffall **PF-P8B-59** ist **GEPLANT**. |
+| **Relevante Alternativen** | Weiterleiten allein aufgrund des gleich gebliebenen Adresstextes oder nach einer Neuvergabe stillschweigend neu aktivieren. |
+| **Abgrenzungen** | Originalnachrichten verbleiben im ursprünglichen Postfach. Keine ungeprüfte Weitergabe bei ungeklärtem Ziel. Die Prüfung nach P8B.54 und P8B.55 soweit unterstützt wiederverwenden. Keine eigene Weiterleitungssoftware und keine Überwachung lokaler Outlook-Regeln. |
+| **Offene Details** | Prüfen, wie rechtzeitig der Anbieter Änderungen meldet oder vorab prüfen lässt, wie die Aussetzung greift und wie ein tatsächlich gleich gebliebener Empfänger belegt wird. Bei fehlendem Nachweis die Grenzen nach P8B.60 beachten. |
+| **Quelle** | [P8B.59](../concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-60-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-60-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Im Master Admin unter Masterdaten → E-Mail-Gateway → Anbieter die Unterstützung je Funktion zentral hinterlegen und anzeigen. Drei Stufen gelten für die Bedienung durch MAGICKS und MIA. Verbindliche Mindestanforderungen bleiben bestehen. Wer sie nicht erfüllt, scheidet für den Marktstart aus. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.60) |
+| **Geltungsbereich** | Unterstützte Funktionen im E-Mail-Gateway |
+| **Grund** | Ein verlässliches Angebot muss zu den tatsächlich verfügbaren Funktionen des Maildienstes passen. MIA und die Verwaltung benötigen dafür dieselbe Grundlage. |
+| **Konsequenz** | Vollständig integriert bedeutet direkte Verwaltung über MAGICKS und MIA im erlaubten Umfang. Eingeschränkt unterstützt bedeutet Anleitung durch MIA über einen belegten Anbieterweg. Nicht verfügbar bedeutet, dass die Leistung nicht angeboten wird. Neue nachgewiesene Funktionen lassen sich zentral freischalten. Bei Anbieterwechsel denselben Abgleich nutzen. Prüffall **PF-P8B-60** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine API für alle Funktionen unterstellen, fehlende Funktionen selbst nachbauen oder die Unterstützung an mehreren Stellen unabhängig voneinander festlegen. |
+| **Abgrenzungen** | Pflichtumfang und Bedienweg getrennt prüfen. Eine Anleitung hebt keine Sicherheits- oder Leistungsanforderung auf. Ungeprüfte Funktionen nicht als verfügbar zusagen. Konkrete Anbieterzuordnung, Beschaffung und Betriebsfreigabe bleiben offen. Die drei Stufen sind keine Benutzerrollen. |
+| **Offene Details** | Je Kandidat und Funktion Nachweis, mögliche Bedienwege, Rechte, Einschränkungen, erforderliche Freigaben und Änderbarkeit prüfen. P9 und P10 gleichen Anbieterstand, Kundensicht und MIA ab. P13 prüft die Wirtschaftlichkeit. |
+| **Quelle** | [P8B.60](../concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 

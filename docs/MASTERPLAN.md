@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.45** Zwischenstand · **2027-01-02** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.60** Zwischenstand · **2027-01-02** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -23,7 +23,7 @@
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.124** fachlich abgeschlossen ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)) · Betrieb/Beschaffung **ausstehend** |
 | **KI-Betriebsassistent** | [Persönlicher Assistent des Owners](#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Eigener künftiger Planungsworkstream gemäß [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). Der Grok-Bot nutzt später freigegebene Ist-Werte aus [P8.113](concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) und [P8.114](concept/P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit). Umsetzung später. |
 | **Kontosicherheit** | [Authentifizierung und Kontosicherheit](#authentifizierung-und-kontosicherheit) | Eigener Planungsworkstream für Zwei-Faktor-Authentifizierung und sichere Wiederherstellung nach P0B.4 und [P8.124](concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website). |
-| **P8B** | E-Mail-Gateway · MAGICKS Mail | [P8B.1–P8B.45](concept/P8B-MAGICKS-Mail.md) fachlich beschlossen, Planung läuft. Anbieterfestlegung, Beschaffung und Umsetzung ausstehend. |
+| **P8B** | E-Mail-Gateway · MAGICKS Mail | [P8B.1–P8B.60](concept/P8B-MAGICKS-Mail.md) fachlich beschlossen, Planung läuft. Anbieterfestlegung, Beschaffung und Umsetzung ausstehend. |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
 | **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
 | **P10B** | Kundenmanagement / CRM | Planung |
@@ -54,7 +54,7 @@
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
 | [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.124 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung, Verfügbarkeit, Störungsprüfung, Selbstheilung, Alarmierung, Laststeuerung, Medienspeicher, Uploads, Medienpakete, Abrechnung, Benutzerzugänge, private Anhänge und Aufträge, Ausbau, Ausfallvorsorge, Hauptbenutzerwechsel, PF-P8-01–124 |
-| [concept/P8B-MAGICKS-Mail.md](concept/P8B-MAGICKS-Mail.md) | P8B.1–P8B.45 · Kundenpostfächer und Mailverträge · PF-P8B-01–45 |
+| [concept/P8B-MAGICKS-Mail.md](concept/P8B-MAGICKS-Mail.md) | P8B.1–P8B.60 · Kundenpostfächer und Mailverträge · PF-P8B-01–60 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -244,7 +244,7 @@ P9, P10, P12 und P14 berücksichtigen die Schnittstellen. Vor Produktivnutzung S
 
 ## P8B · MAGICKS Mail zum Marktstart (Planung)
 
-**Zwischenstand** · [Fachkapitel P8B.1–P8B.45](concept/P8B-MAGICKS-Mail.md) · [DEC-P8B-1-001](decisions/REGISTER.md#dec-p8b-1-001) bis [DEC-P8B-45-001](decisions/REGISTER.md#dec-p8b-45-001) · **PF-P8B-01–45 GEPLANT** · [Offene Nachweise](OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail). Weitere Planung und endgültige Anbieterauswahl bleiben offen.
+**Zwischenstand** · [Fachkapitel P8B.1–P8B.60](concept/P8B-MAGICKS-Mail.md) · [DEC-P8B-1-001](decisions/REGISTER.md#dec-p8b-1-001) bis [DEC-P8B-60-001](decisions/REGISTER.md#dec-p8b-60-001) · **PF-P8B-01–60 GEPLANT** · [Offene Nachweise](OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail). Weitere Planung und endgültige Anbieterauswahl bleiben offen.
 
 **Marktstart.** Eigenständiges, monatlich kündbares Zusatzprodukt unter eigener Marke. Ein externer Dienst hinter dem E-Mail-Gateway, kein eigener Mailserver. Gemäß [P8B.1](concept/P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail) zuerst Openprovider prüfen, danach bei Bedarf Qboxmail. OVHcloud ist der Preisvergleich. Bestellungen und Verwaltung über das Kundenportal, Beratung durch MIA. Plattformmails, Kontaktformulare nach [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) und Kundenpostfächer bleiben getrennt. [P0B.8](foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit) behandelt Barrierefreiheit.
 
@@ -268,6 +268,13 @@ P9, P10, P12 und P14 berücksichtigen die Schnittstellen. Vor Produktivnutzung S
 | [P8B.40](concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) bis [P8B.42](concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) | Zustellprobleme beim gemeinsamen Notfallkontakt behandeln. Kritische Warnungen je Unternehmen bündeln. Die Zuständigkeit folgt der ersten Buchung und ist geschützt übertragbar. |
 | [P8B.43](concept/P8B-MAGICKS-Mail.md#p8b43--einrichtung-der-maildomain-und-dns-prüfung) und [P8B.44](concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) | Mail-DNS abhängig von der Verwaltung einrichten und kostenlos täglich sowie anlassbezogen prüfen. Bei externen Einträgen anleiten. Vorhandene Maildienste und bestätigte Kundenänderungen schützen. |
 | [P8B.45](concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) | MIA prüft freigegebene technische Zustände und leitet am Gerät an. Kein Zugriff auf lokale Einstellungen, Anmeldedaten oder Korrespondenz. |
+| [P8B.46](concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) | MIA übergibt offene Fälle mit technischen Angaben. Bei bestätigter gemeinsamer Ursache zentral bearbeiten. Kundenvorgänge und verbleibende Einzelfehler getrennt halten. |
+| [P8B.48](concept/P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) und [P8B.49](concept/P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) | Mailhilfe ist enthalten. Persönliche Auskünfte nur nach Prüfung des eigenen Postfachs. Kein zusätzlicher Portalplatz erforderlich. |
+| [P8B.50](concept/P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) und [P8B.51](concept/P8B-MAGICKS-Mail.md#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher) | Geprüfte Nutzer fragen Speicher an. Der zuständige Hauptbenutzer bestätigt die Kosten. Vorhandene Warnstufen nutzen und Doppelbuchungen vermeiden. |
+| [P8B.52](concept/P8B-MAGICKS-Mail.md#p8b52--vollständig-belegtes-postfach) | Bei vollem Postfach die Reaktion des Anbieters prüfen. Keine eigene Zwischenablage für gewöhnliche E-Mails und keine Garantie einer Nachlieferung. |
+| [P8B.53](concept/P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) bis [P8B.55](concept/P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) | Betroffene Kontaktformulare erkennen, bei 95 und 100 Prozent warnen, Ersatzadressen prüfen und geänderte Empfänger erneut freigeben. |
+| [P8B.56](concept/P8B-MAGICKS-Mail.md#p8b56--abwesenheitsnotizen-über-den-mailanbieter) bis [P8B.59](concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) | Abwesenheitsnotiz und Weiterleitung über den Anbieter. Für Weiterleitungen nur geprüfte Ziele derselben Unternehmensdomain. Persönlich stark bestätigen, Originale erhalten und Zielwechsel prüfen. |
+| [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) | Je Funktion im E-Mail-Gateway unterscheiden, ob MAGICKS sie ausführen, MIA zu einem Anbieterweg anleiten oder MAGICKS sie nicht anbieten kann. Pflichtanforderungen separat prüfen. |
 
 Ein separates Marketing- oder Newsletter-Modul bleibt eine mögliche spätere Produktidee ohne eigenen Planungsauftrag.
 
@@ -307,6 +314,8 @@ Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](c
 ## P10 · Master Admin & Kundenportal (Planung)
 
 Für [P8B.30](concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) die fünf Ansichten des E-Mail-Gateways und den begrenzten Datenzugriff planen. Die Zuständigkeiten aus [P8B.31](concept/P8B-MAGICKS-Mail.md#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) und [P8B.42](concept/P8B-MAGICKS-Mail.md#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt) getrennt darstellen. Bei [P8B.36](concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und [P8B.40](concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkontakt) offene Vorgänge und ungültige Warnadressen anzeigen. Die Herkunft und Aussagekraft von technischen Befunden aus [P8B.44](concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) und [P8B.45](concept/P8B-MAGICKS-Mail.md#p8b45--mia-hilft-bei-e-mail-problemen) verständlich erläutern.
+
+In der Auftragsverwaltung die technischen Störungen aus [P8B.46](concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) mit getrennten Kundensichten abbilden. Die in [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) belegten Bedienwege für Kundenportal, Mailhilfe und MIA aufeinander abstimmen. Bei Änderungen der Empfänger die Abhängigkeiten aus [P8B.55](concept/P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) und [P8B.59](concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) berücksichtigen.
 
 **Status:** Planung — Oberfläche und Auslieferung **OFFEN**.
 
@@ -351,6 +360,8 @@ Mailerlöse und Speicheraufpreise mit echten Anbieter- und Supportkosten abgleic
 
 Die Anbieterkosten der gebührenfreien Zeiträume aus [P8B.33](concept/P8B-MAGICKS-Mail.md#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.36](concept/P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und [P8B.37](concept/P8B-MAGICKS-Mail.md#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), des Exports nach [P8B.35](concept/P8B-MAGICKS-Mail.md#p8b35--geschützter-export-des-eigenen-postfachs) und der laufenden Überwachung nach [P8B.44](concept/P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) prüfen. Kostenentscheidungen und Betrieb bleiben offen.
 
+Die tatsächlichen Aufwände für die enthaltene Mailhilfe aus [P8B.48](concept/P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) erfassen. Bei einer gemeinsamen Störung nach [P8B.47](concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) den zentralen Aufwand nur einmal ansetzen. Kosten der Anbieterfunktionen aus [P8B.56](concept/P8B-MAGICKS-Mail.md#p8b56--abwesenheitsnotizen-über-den-mailanbieter) bis [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) und Erlöse aus freigeschalteten Erweiterungen gesondert beurteilen.
+
 **Status:** Planung — **keine** pauschale Hochrechnung aus diesem Stand.
 
 Die erste Monatsrate und das Risiko einer Frühkündigung werden je Auftrag gemäß [P8.11](concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) betrachtet. Für [P8.20](concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung) sind Guthabenaufladung und tatsächlicher Domainverbrauch getrennt zu führen. Die zusätzlichen Speicherkosten nach [P8.26](concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) sind Planwerte.
@@ -393,7 +404,7 @@ P0 Bestand → P0B Grundlagen
   → P7A Evaluierung
   → P7B Benchmarking
   → P8 Hosting / Veröffentlichung / Domains / Deployment inkl. Domain-Gateway · fachlich abgeschlossen (P8.1–P8.124)
-  → P8B E-Mail-Gateway · MAGICKS Mail (P8B.1–P8B.45, Planung läuft)
+  → P8B E-Mail-Gateway · MAGICKS Mail (P8B.1–P8B.60, Planung läuft)
   → P9 Backend / Daten / Hintergrundbetrieb
   → P10 Master Admin & Kundenportal (inkl. durchsuchbare Hilfe) · P10B Kundenmanagement/CRM (Planung)
   → P11 Billing & Zahlungsmanagement · P11B Rechnungen/Gutschriften/Mahnwesen · P11C Vertrag/Abonnement (Planung)
@@ -426,11 +437,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P8B_45_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8B_60_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
 | Entscheidungs-Snapshot | 2027-01-02 |
-| Vorgänger | PR **#25** / `MAGICKS_P8B_30_CHECKPOINT` · Merge verifiziert [`1ec1eb4`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/25) |
+| Vorgänger | PR **#26** / `MAGICKS_P8B_45_CHECKPOINT` · Merge verifiziert [`976b949`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/26) |
 
-**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`) · `MAGICKS_P8_82_CHECKPOINT` · PR #20 (`ceefbc8`) · `MAGICKS_P8_97_CHECKPOINT` · PR #21 (`e47c39c`) · `MAGICKS_P8_112_CHECKPOINT` · PR #22 (`f18f52b`) · `MAGICKS_P8_124_CHECKPOINT` · PR #23 (`ef473ec`) · `MAGICKS_P8B_15_CHECKPOINT` · PR #24 (`6eff6eb`).
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`) · `MAGICKS_P8_82_CHECKPOINT` · PR #20 (`ceefbc8`) · `MAGICKS_P8_97_CHECKPOINT` · PR #21 (`e47c39c`) · `MAGICKS_P8_112_CHECKPOINT` · PR #22 (`f18f52b`) · `MAGICKS_P8_124_CHECKPOINT` · PR #23 (`ef473ec`) · `MAGICKS_P8B_15_CHECKPOINT` · PR #24 (`6eff6eb`) · `MAGICKS_P8B_30_CHECKPOINT` · PR #25 (`1ec1eb4`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*
