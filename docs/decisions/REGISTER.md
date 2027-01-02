@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8B.75 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.75** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8B.80 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.80** fachlich abgeschlossen (Konzept, **2027-01-02**) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -6544,6 +6544,96 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Je Vorgangsart gelten die bisherigen Befugnisse und Bestätigungen. Unbekannten Status zunächst klären. Erfolgreiche, widerrufene oder stornierte Positionen nicht erneut ausführen. Ein offener Vorgang ist kein vollständiger Erfolg. Individuelle Fristen und kritische Warnungen bleiben bestehen. |
 | **Offene Details** | P9 und P10 prüfen Statusabgleich, Wiederaufnahme, Teilfehler, geänderte Berechtigung, Stornierung während der Bearbeitung, Support und Abschlussmeldung. P11–P11C prüfen die einmalige Abrechnung je wirksamer Position. |
 | **Quelle** | [P8B.75](../concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-76-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-76-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor der technischen Umsetzung jeden Kandidaten anhand derselben Pflichtanforderungen und Wünsche prüfen. Fehlt eine Pflichtanforderung, scheidet der Kandidat aus. Ein offener Nachweis reicht für eine Freigabe nicht aus. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.76) |
+| **Geltungsbereich** | Verbindlicher Anforderungskatalog für den Postfachanbieter |
+| **Grund** | MAGICKS muss die zugesagten Leistungen beim ausgewählten Dienst nachweisen können. Zusatzfunktionen sollen nur dort angeboten werden, wo der Anbieter sie tatsächlich unterstützt. |
+| **Konsequenz** | Für den Marktstart genau einen externen Postfachdienst vorsehen. Zuerst Openprovider prüfen, danach bei Bedarf Qboxmail. OVHcloud dient dem Preisvergleich. Die Ergebnisse im vorhandenen E-Mail-Gateway festhalten. Endgültige Auswahl und Beschaffung erfordern die ausdrückliche Freigabe des Owners. Prüffall **PF-P8B-76** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den günstigsten Kandidaten ohne Funktionsprüfung auswählen oder jede optionale API zur Voraussetzung machen. |
+| **Abgrenzungen** | Eine API für die automatisierte Postfachverwaltung ist Pflicht. Die Unterstützung einzelner Zusatzfunktionen über diese API ist gesondert zu prüfen. Die drei Bedienwege aus P8B.60 bleiben bestehen. Die Rangfolge ist keine Eignungszusage. |
+| **Offene Details** | Vertragsbedingungen, Wiederverkauf, Kosten, Datenschutz, tatsächliche Schnittstellen und sämtliche Pflichtleistungen je Kandidat belegen. P9 prüft die technische Eignung, P12 Vertrag und Datenschutz und P13 die Wirtschaftlichkeit. |
+| **Quelle** | [P8B.76](../concept/P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-77-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-77-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei drohendem oder dauerhaftem Ausfall des Postfachdienstes einen dokumentierten Wechselplan nutzen. Einen geeigneten Ersatzanbieter vorab identifizieren und dokumentieren. Zum Start bleibt nur ein Dienst aktiv. Keine kostenpflichtige parallele Infrastruktur vorhalten. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.77) |
+| **Geltungsbereich** | Notfallplan für den internen Anbieterwechsel |
+| **Grund** | Ein Dienst kann seinen Betrieb einstellen oder dauerhaft unzuverlässig werden. MAGICKS muss die Betroffenen informieren und auch ohne vollständigen Zugriff auf den bisherigen Dienst handlungsfähig bleiben. |
+| **Konsequenz** | Das E-Mail-Gateway anbieterunabhängig planen. Sichere Exporte bei erkennbarem Risiko frühzeitig vorbereiten. Betroffene rechtzeitig informieren. Nur nach ausdrücklicher Owner-Freigabe wechseln. Postfächer, Aliasse und DNS-Konfigurationen im technisch und vertraglich möglichen Umfang übernehmen. Anschließend Versand, Empfang und Datenvollständigkeit prüfen. Prüffall **PF-P8B-77** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine zweite bezahlte Mailplattform parallel betreiben, bei jeder API-Störung automatisch wechseln oder ungeprüft eine vollständige Rettung zusichern. |
+| **Abgrenzungen** | Der interne Wechsel betrifft bereits betreute MAGICKS-Mail-Bestände. P8B.13 schließt den Umzugsservice für fremde Kundenpostfächer zum Marktstart weiterhin aus. Der Grok-Bot darf Risiken analysieren, Alternativen bewerten und den Wechsel vorbereiten. Ohne Datenzugriff ist keine vollständige Wiederherstellung garantiert. |
+| **Offene Details** | Vor Anbieterwahl Ausstiegsrechte, Datenverfügbarkeit und Export prüfen. P9 und P12 klären berechtigte Übertragung, Zugriffsgrenzen, Abgleich und Löschung temporärer Daten. P13 prüft die Kosten. Anbieter, Wechsel und Betrieb bleiben unfreigegeben. |
+| **Quelle** | [P8B.77](../concept/P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-78-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-78-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für Systemmails der Plattform und für Kontaktformulare getrennte Versandwege vorsehen. Resend ist für beide der bevorzugte Versanddienst, vorbehaltlich der technischen und wirtschaftlichen Prüfung. Kundenpostfächer von MAGICKS Mail laufen über den separat auszuwählenden Postfachanbieter. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.78) |
+| **Geltungsbereich** | Absender und Zustellung für Systemmails und Kontaktformulare |
+| **Grund** | Absender, Antworten, Zustellfehler und Kosten müssen zum jeweiligen Zweck und zur zuständigen Website passen. Der Website-Betrieb braucht auch ohne verkaufte Kundenpostfächer funktionierende Versandwege. |
+| **Konsequenz** | Für die vorgesehenen Versanddomains SPF, DKIM und DMARC einplanen. Erreichbare Antwortadressen über Reply-To verwenden. Zustellstatus und Fehlermeldungen zentral überwachen. Vorübergehende Fehler kontrolliert wiederholen und Doppelversand vermeiden. Versandkosten und Zustellquoten im Master Admin zeigen. Den künftigen Grok-Bot über auffällige Zustellprobleme informieren. Prüffall **PF-P8B-78** ist **GEPLANT**. |
+| **Relevante Alternativen** | Systemmails, Formularnachrichten und Kundenkorrespondenz zusammenführen oder unter unverifizierten Besucheradressen versenden. |
+| **Abgrenzungen** | P8.40 bleibt für Anzeigename, Antwortweg und die optionale verifizierte Kundendomain maßgeblich. Dieser Beschluss konkretisiert die bisherige P9-Vormerkung. Die Notfallkommunikation bei VPS-Ausfall nach P8.52 benötigt einen eigenen Nachweis. Keine DNS-Änderung, Buchung oder Testmail durch diesen Beschluss. |
+| **Offene Details** | P9 und P10 prüfen getrennte Konfiguration, Zustellmeldungen, Verifizierung, Wiederanlauf und Auswertung. P11 und P11B prüfen Wiederholungen ohne erneute Abrechnung. P12 und P13 prüfen Datenschutz, Bedingungen, Zustellgrenzen und Kosten für beide Wege. |
+| **Quelle** | [P8B.78](../concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-79-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-79-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Vor dem Verkauf von MAGICKS Mail im Master Admin die zwölf Pflichtbereiche mit aktuellem Prüfstatus führen. Sinnvolle Qualitätsprüfungen automatisieren. Fehlt ein Pflichtnachweis, bleibt der Verkauf gesperrt. Ausschließlich der Owner erteilt die endgültige Produktionsfreigabe. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.79) |
+| **Geltungsbereich** | Voraussetzungen für die Betriebsfreigabe von MAGICKS Mail |
+| **Grund** | Das Website-Geschäft soll auch dann starten können, wenn das Zusatzprodukt MAGICKS Mail noch nicht verkaufsbereit ist. Dafür müssen die benötigten Systemmails und Kontaktformulare unabhängig funktionieren. |
+| **Konsequenz** | Nachweise je Bereich auswerten. Optionale Funktionen können später nach gesonderter Prüfung freigeschaltet werden. Der künftige Grok-Bot darf den Stand auswerten und eine Freigabe empfehlen. Eine vollständige Checkliste ersetzt keine Owner-Entscheidung. Prüffall **PF-P8B-79** ist **GEPLANT**. |
+| **Relevante Alternativen** | Beide Produkte gemeinsam blockieren oder das Zusatzprodukt nach dem letzten automatischen Prüfergebnis selbsttätig verkaufen. |
+| **Abgrenzungen** | Die Erstbuchung aus P8B.11 gilt erst nach gesonderter Mailfreigabe. Die Website behält ihre eigenen Voraussetzungen. Eine betriebsbereite Website gibt weder MAGICKS Mail noch die spätere Einzelvermarktung an reine Mail-Neukunden frei. |
+| **Offene Details** | P9 bis P13 liefern später die technischen, betrieblichen, kaufmännischen und rechtlichen Nachweise. Für keinen der zwölf Bereiche wird mit diesem Dokument ein erfolgreicher Produktivtest oder eine Freigabe behauptet. |
+| **Quelle** | [P8B.79](../concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-80-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-80-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Die Konzeptplanung von MAGICKS Mail ist mit P8B.1 bis P8B.80 fachlich abgeschlossen. Alle 80 Beschlüsse sind einem Registereintrag und einem geplanten Prüffall zugeordnet. Die Nachweise für Umsetzung, Beschaffung und Betrieb bleiben offen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.80) |
+| **Geltungsbereich** | Fachlicher Abschluss und Übergabe der offenen Nachweise |
+| **Grund** | Ein gemeinsamer Abschlussstand hält fest, was entschieden ist, welche Abgrenzungen für Website und Mail gelten und welche Fragen später belegt werden müssen. |
+| **Konsequenz** | Anbieteranforderungen, internen Notfallwechsel, getrennte Versandwege und die eigenständige Mailfreigabe mit dem Bestand abgleichen. Bisherige Nachweise erhalten und um die Abschlussgruppe ergänzen. Die Folgearbeiten für P9, P10, P11 bis P11C, P12 und P13 im Masterplan zuordnen. Prüffall **PF-P8B-80** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den Planungsabschluss bis zur Beschaffung verschieben oder die Dokumentationsprüfung als Produktivfreigabe behandeln. |
+| **Abgrenzungen** | P8 bleibt mit 124 Punkten fachlich abgeschlossen. Zusammen umfassen P8 und P8B 204 Konzeptpunkte. Alle Produktprüffälle bleiben geplant. Keine Anbieterfestlegung, Beschaffung, Umsetzung, kostenpflichtigen Tests, Infrastrukturänderung, Verkaufs- oder Betriebsfreigabe. P9 startet nicht automatisch. |
+| **Offene Details** | Die im Masterplan zugeordneten Folgeschritte, die offenen Nachweise und die zwölf Pflichtbereiche aus P8B.79 bleiben Gegenstand späterer freigegebener Arbeiten. Der Dokumentations-PR geht zunächst zur Owner-Prüfung. |
+| **Quelle** | [P8B.80](../concept/P8B-MAGICKS-Mail.md#p8b80--fachlicher-abschluss-und-übergabe-der-offenen-nachweise) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 

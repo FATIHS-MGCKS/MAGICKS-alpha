@@ -79,7 +79,7 @@ Die [Pausenregel in P2.8](P2-Pricebook.md#p28--pause-und-reaktivierung) sieht ei
 - Die **90 Tage** sind eine **Wiederherstellungsfrist** für den Website-**Projektstand** — **keine** Kündigungsfrist und **kein** Ersatz für die **Pause** (siehe P2.8).
 - Die Frist beginnt **nach Vertragsende** (Kündigung), nicht während einer aktiven Mietperiode.
 
-Für Domainwahl, Restlaufzeit und Verlängerung gelten [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) bis [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). Zahlungsausfälle werden gemäß [P8.21](P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) behandelt. Laufende [Maildienste](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung) und [technische Sicherungen](P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) haben eigene Regeln. Vertragsdetails und Löschkonzept sind noch offen.
+Für Domainwahl, Restlaufzeit und Verlängerung gelten [P8.15](P8-Hosting-und-Domains.md#p815--kundenwahl-bei-kündigung-der-website) bis [P8.18](P8-Hosting-und-Domains.md#p818--reguläre-verlängerung-oder-drohender-domainverlust). Zahlungsausfälle werden gemäß [P8.21](P8-Hosting-und-Domains.md#p821--zahlungsausfall-des-kunden-und-kontrollierte-kulanz) behandelt. Laufende [Maildienste](../MASTERPLAN.md#p8b--magicks-mail-fachlich-abgeschlossen) und [technische Sicherungen](P8-Hosting-und-Domains.md#p827--änderbare-sicherungs--und-aufbewahrungsintervalle) haben eigene Regeln. Vertragsdetails und Löschkonzept sind noch offen.
 
 ## P1.8 · Support und Automatisierung
 
@@ -98,6 +98,8 @@ Leitversprechen (Arbeitsformulierung):
 ## P1.10 · Langfristige Entwicklung
 
 **BESCHLOSSEN:** Langfristig autonome, modulare Digitalagentur; Dienste einzeln oder gebündelt über gemeinsames Konto. Zum Marktstart steht die Website im Mittelpunkt. [P8B.11](P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) ergänzt MAGICKS Mail als separat bezahltes Zusatzprodukt für Website-Kunden. Gemäß [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) kann der Mailvertrag nach Website-Ende weiterlaufen.
+
+Der Erstverkauf von MAGICKS Mail nach [P8B.11](P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) setzt die eigenständige Freigabe aus [P8B.79](P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) voraus. Das Website-Angebot kann bei erfüllten eigenen Voraussetzungen und funktionierenden unabhängigen Systemmails und Formularen vorher starten. Der interne Notfallweg aus [P8B.77](P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) ist kein Umzugsangebot für Kunden.
 
 **SPÄTER (denkbar):** Branding, eigenständiger Vertrieb von MAGICKS Mail an reine Mail-Neukunden, SEO-Betreuung, Profile, Social, Werbung, Telefonassistenten, Shops, Privatkunden — Reihenfolge offen.
 

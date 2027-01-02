@@ -1,6 +1,6 @@
 # MAGICKS · Masterplan (Konzeptübersicht)
 
-**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.75** Zwischenstand · **2027-01-02** · **zur Owner-Prüfung**
+**Stand:** P0B–P7.20 · **P7A fachlich abgeschlossen** · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.80** fachlich abgeschlossen (Konzept) · **2027-01-02** · **zur Owner-Prüfung**
 **Typ:** Planungs- und Entscheidungsstand — **kein** ausführbarer Implementierungsplan
 
 ## Status auf einen Blick
@@ -23,7 +23,7 @@
 | **P8** | Hosting, Veröffentlichung, Domains, Deployment (inkl. Domain-Gateway) | Planung **P8.1–P8.124** fachlich abgeschlossen ([P8-Hosting-und-Domains](concept/P8-Hosting-und-Domains.md)) · Betrieb/Beschaffung **ausstehend** |
 | **KI-Betriebsassistent** | [Persönlicher Assistent des Owners](#persönlicher-ki-betriebsassistent--künftiger-planungsworkstream) | Eigener künftiger Planungsworkstream gemäß [P8.67](concept/P8-Hosting-und-Domains.md#p867--intelligente-alarmierung-und-zukünftiger-ki-betriebsassistent). Der Grok-Bot nutzt später freigegebene Ist-Werte aus [P8.113](concept/P8-Hosting-und-Domains.md#p8113--systemstatus-und-bedarfsgerechter-ausbau) und [P8.114](concept/P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit). Umsetzung später. |
 | **Kontosicherheit** | [Authentifizierung und Kontosicherheit](#authentifizierung-und-kontosicherheit) | Eigener Planungsworkstream für Zwei-Faktor-Authentifizierung und sichere Wiederherstellung nach P0B.4 und [P8.124](concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website). |
-| **P8B** | E-Mail-Gateway · MAGICKS Mail | [P8B.1–P8B.75](concept/P8B-MAGICKS-Mail.md) fachlich beschlossen, Planung läuft. Anbieterfestlegung, Beschaffung und Umsetzung ausstehend. |
+| **P8B** | E-Mail-Gateway · MAGICKS Mail | [P8B.1–P8B.80](concept/P8B-MAGICKS-Mail.md) fachlich abgeschlossen. Auswahl, Beschaffung, Umsetzung und Freigabe nach [P8B.79](concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) stehen aus. |
 | **P9** | Backend, Daten, Hintergrundbetrieb | Planung |
 | **P10** | Master Admin & Kundenportal (inkl. Hilfe) | Planung |
 | **P10B** | Kundenmanagement / CRM | Planung |
@@ -34,7 +34,7 @@
 | **P12B** | Rechtstexte | Planung — siehe unten |
 | **P13–P16** | siehe Roadmap unten | SPÄTER / teilweise Planung |
 
-**Nächster Gesprächspunkt** ist die Owner-Prüfung des Zwischenstands [MAGICKS Mail](concept/P8B-MAGICKS-Mail.md). Der [fachliche P8-Abschluss](#abschlussabgleich-p8) ist mit PR #23 übernommen. P8B bleibt offen.
+**Nächster Gesprächspunkt** ist die Owner-Prüfung des [fachlichen P8B-Abschlusses](#abschlussabgleich-p8b). Der [fachliche P8-Abschluss](#abschlussabgleich-p8) ist mit PR #23 übernommen. P9 setzt einen eigenen Auftrag voraus.
 **Nicht automatisch starten:** **P7B-Ausführung**, Implementierung, Beschaffung, Deploy, **P9**, den Workstream zur Kontosicherheit, MAGICKS Insights oder den KI-Betriebsassistenten ohne gesonderte Owner-Freigabe.
 
 ## Dokumentenindex
@@ -54,7 +54,7 @@
 | [concept/P7A-Evaluierung.md](concept/P7A-Evaluierung.md) | P7A.1–P7A.8, P7A.9 (22), P7A.10–P7A.14 (Empfohlene Tests, Stilberatung), Inventar 01–53 plus Z, PF-P7A |
 | [concept/P7B-Testlabor.md](concept/P7B-Testlabor.md) | P7B.1–P7B.27 Testlabor, Wirtschaftlichkeit, Ergebnisse & Empfehlungen, PF-P7B-01–27 |
 | [concept/P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md) | P8.1–P8.124 Hosting, Domain-Gateway, Veröffentlichung, Monitoring, Backups, Notbetrieb, Kontaktformulare, Wartung, Verfügbarkeit, Störungsprüfung, Selbstheilung, Alarmierung, Laststeuerung, Medienspeicher, Uploads, Medienpakete, Abrechnung, Benutzerzugänge, private Anhänge und Aufträge, Ausbau, Ausfallvorsorge, Hauptbenutzerwechsel, PF-P8-01–124 |
-| [concept/P8B-MAGICKS-Mail.md](concept/P8B-MAGICKS-Mail.md) | P8B.1–P8B.75 · Kundenpostfächer und Mailverträge · PF-P8B-01–75 |
+| [concept/P8B-MAGICKS-Mail.md](concept/P8B-MAGICKS-Mail.md) | P8B.1–P8B.80 · Kundenpostfächer und Mailverträge · PF-P8B-01–80 |
 | [decisions/REGISTER.md](decisions/REGISTER.md) | Entscheidungsregister |
 | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Offene Fragen |
 | [admin/HILFE.md](admin/HILFE.md) | Master-Admin-Hilfe (Entwurf, gehört zu **P10**) |
@@ -242,18 +242,18 @@ A4 bleibt an ausdrückliche menschliche Freigabe gebunden. Der Assistent darf we
 
 P9, P10, P12 und P14 berücksichtigen die Schnittstellen. Vor Produktivnutzung Sicherheitsprüfung und unabhängige Gegenprüfung nach P0B.15 vorsehen. Die 24 Stunden sind eine MAGICKS-Entscheidung. Prüfhilfen für die spätere Ausarbeitung sind [NIST SP 800-63B](https://pages.nist.gov/800-63-4/sp800-63b.html), [OWASP zu MFA](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html) und [OWASP zur Freigabe einzelner Vorgänge](https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html). Keine Anbieterwahl oder Umsetzungsfreigabe durch diesen Eintrag.
 
-## P8B · MAGICKS Mail zum Marktstart (Planung)
+## P8B · MAGICKS Mail (fachlich abgeschlossen)
 
-**Zwischenstand** · [Fachkapitel P8B.1–P8B.75](concept/P8B-MAGICKS-Mail.md) · [DEC-P8B-1-001](decisions/REGISTER.md#dec-p8b-1-001) bis [DEC-P8B-75-001](decisions/REGISTER.md#dec-p8b-75-001) · **PF-P8B-01–75 GEPLANT** · [Offene Nachweise](OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail). Weitere Planung und endgültige Anbieterauswahl bleiben offen.
+**Konzept abgeschlossen** · [Fachkapitel P8B.1–P8B.80](concept/P8B-MAGICKS-Mail.md) · [DEC-P8B-1-001](decisions/REGISTER.md#dec-p8b-1-001) bis [DEC-P8B-80-001](decisions/REGISTER.md#dec-p8b-80-001) · **PF-P8B-01–80 GEPLANT** · [Offene Nachweise](OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail). Auswahl und Betrieb des Maildienstes stehen aus.
 
-**Marktstart.** Eigenständiges, monatlich kündbares Zusatzprodukt unter eigener Marke. Ein externer Dienst hinter dem E-Mail-Gateway, kein eigener Mailserver. Gemäß [P8B.1](concept/P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail) zuerst Openprovider prüfen, danach bei Bedarf Qboxmail. OVHcloud ist der Preisvergleich. Bestellungen und Verwaltung über das Kundenportal, Beratung durch MIA. Plattformmails, Kontaktformulare nach [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) und Kundenpostfächer bleiben getrennt. [P0B.8](foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit) behandelt Barrierefreiheit.
+**Zum gesondert freizugebenden Mailstart.** Eigenständiges, monatlich kündbares Zusatzprodukt unter eigener Marke. Ein externer Dienst hinter dem E-Mail-Gateway, kein eigener Mailserver. Gemäß [P8B.1](concept/P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail) zuerst Openprovider prüfen, danach bei Bedarf Qboxmail. OVHcloud ist der Preisvergleich. Bestellungen und Verwaltung über das Kundenportal, Beratung durch MIA. Plattformmails, Kontaktformulare nach [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) und Kundenpostfächer bleiben getrennt. [P0B.8](foundation/GRUNDLAGEN.md#p0b8--barrierefreiheit) behandelt Barrierefreiheit.
 
 | Gegenstand | Beschluss und Folgearbeit |
 | --- | --- |
 | [P8B.2](concept/P8B-MAGICKS-Mail.md#p8b2--speicherstufen-je-postfach) bis [P8B.5](concept/P8B-MAGICKS-Mail.md#p8b5--freischaltung-und-abrechnung-einer-erweiterung) | 25 GB je Postfach, Erweiterung auf 50 oder 100 GB gemäß [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail). Warnungen bei 80, 90, 95 und 100 %. Reduzierung am Periodenende, Kulanz unter technischem Vorbehalt. P11–P11C für Zeitanteile, Rundung und Neuzuordnung. |
 | [P8B.6](concept/P8B-MAGICKS-Mail.md#p8b6--kostenlose-aliasse-und-eigene-postfächer) bis [P8B.9](concept/P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) | Kostenlose Aliasse und eigene Eingänge. Keine automatische Offenlegung alter Nachrichten. Vor Kündigung Abhängigkeiten prüfen, stark bestätigen, Export und Widerruf vorsehen. P12 für Aufbewahrung und Löschung. |
 | [P8B.10](concept/P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) und [P8B.11](concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) | Erstverkauf mit einer oder zu einer bestehenden Website. Bei Pause, Kündigung, Ablöse oder Hostingwechsel kann Mail bei gesicherter Domain und Zustellung separat weiterlaufen. Eingeschränkter Portalzugang bleibt kostenlos. Eigenständiger Vertrieb an reine Mail-Neukunden erst später nach eigener Freigabe über den Master Admin. |
-| [P8B.12](concept/P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) und [P8B.13](concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) | Bestehende Maildienste beim Websitewechsel schützen. Kein Anbieterwechsel für Mail und kein Migrationsangebot zum Marktstart. Bei ausreichender Nachfrage später neu bewerten, ohne eigenen Workstream. Domaintransfer nach [P8.14](concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer), [P8.116](concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) bleibt möglich. |
+| [P8B.12](concept/P8B-MAGICKS-Mail.md#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) und [P8B.13](concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug) | Bestehende Maildienste beim Websitewechsel schützen. Kein Mailumzug von fremden Diensten zum Marktstart. Den internen Notfallwechsel regelt [P8B.77](concept/P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel). Bei ausreichender Nachfrage später neu bewerten, ohne eigenen Workstream. Domaintransfer nach [P8.14](concept/P8-Hosting-und-Domains.md#p814--freiwilliger-vollständiger-domaintransfer), [P8.116](concept/P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung) und [P8.117](concept/P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) bleibt möglich. |
 | [P8B.14](concept/P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) und [P8B.15](concept/P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) | Smartphone-Apps und Computerprogramme. Webmail ausschließlich als spätere Option. Geschützter Einrichtungslink für eine Verwendung innerhalb von 24 Stunden, widerrufbar und neu erstellbar. Anbindung an [Authentifizierung und Kontosicherheit](#authentifizierung-und-kontosicherheit) prüfen. |
 | [P8B.16](concept/P8B-MAGICKS-Mail.md#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.18](concept/P8B-MAGICKS-Mail.md#p8b18--sammelbestellung-und-getrennte-freischaltung) | Preis ab nutzbarer Bereitstellung je Postfach. Bei Sammelaufträgen die Gesamtkosten bestätigen und nur nutzbare Positionen berechnen. Grundpreis genau einmal pro Unternehmensdomain. |
 | [P8B.19](concept/P8B-MAGICKS-Mail.md#p8b19--doppelte-und-bereits-belegte-adressen) bis [P8B.22](concept/P8B-MAGICKS-Mail.md#p8b22--kein-eigener-mitarbeiterwechsel-für-postfächer) | Adressen zweimal prüfen, vor Neuvergabe freigeben, Umbenennung unter derselben Domain kostenlos. Kein Mitarbeiterwechsel als Mailfunktion. Das Unternehmen organisiert Änderungen der Zugangsdaten selbst. |
@@ -281,12 +281,29 @@ P9, P10, P12 und P14 berücksichtigen die Schnittstellen. Vor Produktivnutzung S
 | [P8B.67](concept/P8B-MAGICKS-Mail.md#p8b67--dauerhafte-preissenkungen-für-bestandskunden) bis [P8B.69](concept/P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) | Dauerhafte Senkung für identische Leistungen automatisch anwenden. Günstigere Konditionen wahren. Änderungen je Unternehmen und Zuständigkeit bündeln. Positionen und Fristen einzeln führen. |
 | [P8B.70](concept/P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) und [P8B.71](concept/P8B-MAGICKS-Mail.md#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) | Je Domain bestimmt die durchgehende Aktivzeit das Nachrücken, bei Gleichstand die Bestellreihenfolge. Widerruf vor Ende und kostenpflichtige Reaktivierung danach unterscheiden. |
 | [P8B.72](concept/P8B-MAGICKS-Mail.md#p8b72--mehrere-postfächer-gemeinsam-kündigen) bis [P8B.75](concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Bestellung, Kündigung und Anpassung des Speichers gemeinsam vorbereiten und bestätigen. Status, Abhängigkeiten, Fristen, Nutzbarkeit, Fehler und Kosten je Postfach prüfen. |
+| [P8B.76](concept/P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) | 13 Pflichtanforderungen und sechs Wünsche je Kandidat prüfen. Genau einen aktiven Postfachdienst vorsehen. |
+| [P8B.77](concept/P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) | Ersatzanbieter und Ausstieg dokumentieren. Interner Wechsel nur nach ausdrücklicher Owner-Freigabe. Keine kostenpflichtige parallele Infrastruktur. |
+| [P8B.78](concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) | Systemmails und Formularversand getrennt planen. Resend für beide bevorzugt prüfen. Kundenpostfächer, Antwortwege und Notfallversand abgrenzen. |
+| [P8B.79](concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) | Zwölf Pflichtbereiche im Master Admin prüfen. Eigenständige Produktionsentscheidung des Owners. Website-Start bei erfüllten eigenen Voraussetzungen vor dem Mailverkauf möglich. |
+| [P8B.80](concept/P8B-MAGICKS-Mail.md#p8b80--fachlicher-abschluss-und-übergabe-der-offenen-nachweise) | Fachlicher Abschluss mit 80 Entscheidungen, 80 geplanten Prüffällen und Übergabe der offenen Nachweise. |
 
 **Preisänderungen für alle Produkte.** [P2.11](concept/P2-Pricebook.md#p211--master-admin-und-pricebook) führt die Regeln aus [P8B.63](concept/P8B-MAGICKS-Mail.md#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) bis [P8B.69](concept/P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) zentral. P11–P11C prüfen Termine, Abrechnung und Vertragsstände. P12 prüft Form, Nachweis, Fristen, Zustimmung und zulässige Vertragsfolgen je Markt. Die 60 Tage sind der beschlossene MAGICKS-Standard. Die rechtliche Prüfung steht aus. Die Preiszuordnung je Maildomain bleibt in [P2.12](concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail).
 
 Ein separates Marketing- oder Newsletter-Modul bleibt eine mögliche spätere Produktidee ohne eigenen Planungsauftrag.
 
-**Abhängigkeiten.** P9 prüft Mandantentrennung, den tatsächlichen Anbieterstatus und sichere Wiederaufnahme. P10 plant die getrennten Ansichten für Mail, Portalplätze und Rechnungen. P13 prüft Einkaufsbedingungen, Supportaufwand und Wirtschaftlichkeit. Weder ein Vertrag mit einem Anbieter noch ein Betriebsstart ist freigegeben.
+### Abschlussabgleich P8B
+
+**80 fachliche Entscheidungen.** Die fünf bisherigen Gruppen mit je 15 Punkten reichen bis [P8B.75](concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge). Die fünf Abschlussbeschlüsse [P8B.76](concept/P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) bis [P8B.80](concept/P8B-MAGICKS-Mail.md#p8b80--fachlicher-abschluss-und-übergabe-der-offenen-nachweise) ergänzen den Bestand. Die [45 Nachweisgruppen](OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) bündeln offene Prüfungen. Die zwölf Pflichtbereiche nach [P8B.79](concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) beschreiben die spätere Betriebsentscheidung. Eine erfolgreiche Dokumentationsprüfung belegt keine Betriebsbereitschaft.
+
+| Folgeplanung | Zu klärende Punkte |
+| --- | --- |
+| P9 · Backend und Betrieb | Mandantentrennung, Verwaltungs-API, Abgleich des Anbieterstands, sichere Wiederaufnahme, Export, Wechsel und getrennte Zustellwege. |
+| P10 · Master Admin und Kundenportal | Vertragszuständigkeit, Anbieterfunktionen, Freigabecheckliste, Status je Postfach, Zustellquoten, Mailkosten und getrennte Portalplätze. |
+| P11, P11B, P11C · Abrechnung und Verträge | Nutzbarkeit, Preisversionen, Anteilsbeträge, Kündigung, Rettungsfristen, Rechnungsversand und Vermeidung doppelter Belastung. |
+| P12 · Datenschutz, Recht und Sicherheit | Vertrag, Verarbeitungsorte, Zugriff, Exporte, Übergabe und Löschung, Preisankündigungen und Kundeninformationen. |
+| P13 · Wirtschaftlichkeit | Kandidaten, Einkauf, Supportkosten, Margen und Kosten je Versandweg. Endgültige Auswahl und Beschaffung bleiben beim Owner. |
+
+Der Workstream [Sicherheit](#authentifizierung-und-kontosicherheit) berücksichtigt die Postfachübergabe und die Wiederherstellung von Zugängen. P8 und P8B enthalten zusammen 124 + 80 = 204 Konzeptpunkte. Die spätere Arbeit an den Nachweisen und P9 beginnt erst auf gesonderten Auftrag.
 
 ## P9 · Backend, Daten, Hintergrundbetrieb (Planung)
 
@@ -308,14 +325,14 @@ Für [P8.98](concept/P8-Hosting-und-Domains.md#p898--vollständige-freischaltung
 
 Für [P8.115](concept/P8-Hosting-und-Domains.md#p8115--inklusivdomain-bis-zum-bezahlten-website-ende) bis [P8.124](concept/P8-Hosting-und-Domains.md#p8124--geschützter-wechsel-des-hauptbenutzers-je-website) den Auftragsstatus vor externen Änderungen abgleichen, Wiederholungen begrenzen und Fristabläufe auch nach einem Neustart durchsetzen. Statusdaten ohne Nachrichtentexte und Geheimnisse führen. Freigaben an Website, Person und konkrete Aktion binden.
 
-### Planungsnotiz · Transaktionsmails der MAGICKS-Plattform (Vormerkung)
+### Systemmails und Formularversand nach P8B.78
 
-**Kein** neuer Planungspunkt, **kein** Register-Beschluss, **keine** Buchung oder Testmail.
+Die frühere Vormerkung ist durch [P8B.78](concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) und [DEC-P8B-78-001](decisions/REGISTER.md#dec-p8b-78-001) fachlich konkretisiert. Technische Umsetzung, Anbieterprüfung und Freigabe stehen aus. Keine Buchung oder Testmail.
 
-- **Resend** ist der vom Owner **bevorzugte Startanbieter** für **Transaktionsmails der MAGICKS-Plattform** (Owner-Erfahrung mit SYNQDRIVE — **keine** Übernahme von Zugängen, Schlüsseln, Konten oder Infrastruktur aus SYNQDRIVE; MAGICKS bleibt eigenständig).
+- **Resend** ist für Systemmails über `system.magicks.de` und den zentralen Formularversand über `forms.magicks.de` bevorzugt. Eignung und Wirtschaftlichkeit beider Wege getrennt prüfen. MAGICKS bleibt eigenständig. Keine Übernahme von Zugängen, Schlüsseln, Konten oder Infrastruktur aus SYNQDRIVE.
 - Beispiele: Registrierungs- und Auftragsbestätigungen, Passwortzurücksetzung, Rechnungsversand, Zahlungsbestätigungen, Hinweise zu Veröffentlichung oder Vertrag. Rechnungsstellung und Zahlungsstatus bleiben bei der Abrechnung (**P11** / **P11B**, Planung); **keine** zweite Rechnung oder Belastung durch Mail-Wiederholung. Wiederholungen und Zustellstatus: [P7A.9.2](concept/P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf).
-- **[MAGICKS Mail in P8B](#p8b--magicks-mail-zum-marktstart-planung)** bleibt das **gesonderte** Angebot für Kundenpostfächer unter eigener Domain; Postfachanbieter **offen**. Kontaktformular-Versand auf vermieteten Websites = eigener Datenweg [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb) — diese Vormerkung legt dafür **keinen** Versanddienst fest.
-- Technische Anbindung, Absenderdomain, Zustellfehler, Datenschutz, Kosten und betriebliche Freigabe später in **P8B**, **P9**, **P10**, **P11** inkl. **P11B** und **P12** prüfen.
+- **[MAGICKS Mail in P8B](#p8b--magicks-mail-fachlich-abgeschlossen)** bleibt das gesonderte Angebot für Kundenpostfächer unter eigener Domain. Der Postfachanbieter ist offen. Für den Formularversand gelten [P0B.3](foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb), [P8.40](concept/P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen) und [P8B.78](concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare). Der Versand bei VPS-Ausfall folgt separat [P8.52](concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall).
+- In P9, P10, P11 einschließlich P11B, P12 und P13 die Absender verifizieren, Rückläufer und Wiederanlauf prüfen sowie Kosten- und Betriebsnachweise führen. Keine automatische Kopplung an den Verkaufsstart von MAGICKS Mail.
 
 Planungsbeispiel Wartbarkeit ohne zweite produktive Mailanbindung: [PF-P7A-44](concept/P7A-Evaluierung.md#geplante-prüffälle-konzept--nicht-implementiert) (P7A.10.4).
 
@@ -326,6 +343,8 @@ Für [P8B.30](concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin)
 In der Auftragsverwaltung die technischen Störungen aus [P8B.46](concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) mit getrennten Kundensichten abbilden. Die in [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) belegten Bedienwege für Kundenportal, Mailhilfe und MIA aufeinander abstimmen. Bei Änderungen der Empfänger die Abhängigkeiten aus [P8B.55](concept/P8B-MAGICKS-Mail.md#p8b55--formularzustellung-bei-geändertem-empfänger) und [P8B.59](concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) berücksichtigen.
 
 Im Portal nach [P8B.68](concept/P8B-MAGICKS-Mail.md#p8b68--gebündelte-preisankündigungen) und [P8B.69](concept/P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) die für den jeweiligen Verantwortlichen zulässige Übersicht mit aktuellen Kosten und Wirksamkeitsdaten zeigen. Unter „Handlungsbedarf“ die Fälle aus [P8B.64](concept/P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) und [P8B.75](concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) prüfen. Den gemeinsamen Fortschritt von den Ergebnissen der einzelnen Postfächer trennen.
+
+Im Master Admin die Zustellquoten, Rückläufer und Kosten nach [P8B.78](concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) getrennt zeigen. Prüfstatus und offene Nachweise der zwölf Pflichtbereiche aus [P8B.79](concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) von der abschließenden Entscheidung des Owners trennen.
 
 **Status:** Planung — Oberfläche und Auslieferung **OFFEN**.
 
@@ -374,6 +393,8 @@ Die tatsächlichen Aufwände für die enthaltene Mailhilfe aus [P8B.48](concept/
 
 Bei [P8B.62](concept/P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) Einkaufspreise mit Stichtag, Auswirkung je Speicherstufe und Mindestmargen prüfen. Die Wirtschaftlichkeit fortgeführter Altverträge nach [P8B.65](concept/P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) ausweisen. Grok-Bot-Empfehlungen bewirken keine Änderung und keine Kündigung.
 
+Die Kandidaten nach [P8B.76](concept/P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) und die Bedingungen für einen geordneten Ausstieg nach [P8B.77](concept/P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) prüfen. Die Wirtschaftlichkeit von Resend für beide Versandwege nach [P8B.78](concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) getrennt bewerten und gemeinsame Kosten nur einmal ansetzen.
+
 **Status:** Planung — **keine** pauschale Hochrechnung aus diesem Stand.
 
 Die erste Monatsrate und das Risiko einer Frühkündigung werden je Auftrag gemäß [P8.11](concept/P8-Hosting-und-Domains.md#p811--monatliche-website-miete-und-deckung-der-domainkosten-im-ersten-monat) betrachtet. Für [P8.20](concept/P8-Hosting-und-Domains.md#p820--bedarfsgerechte-guthabenüberwachung) sind Guthabenaufladung und tatsächlicher Domainverbrauch getrennt zu führen. Die zusätzlichen Speicherkosten nach [P8.26](concept/P8-Hosting-und-Domains.md#p826--getrennter-backup-speicher-und-restic) sind Planwerte.
@@ -416,7 +437,7 @@ P0 Bestand → P0B Grundlagen
   → P7A Evaluierung
   → P7B Benchmarking
   → P8 Hosting / Veröffentlichung / Domains / Deployment inkl. Domain-Gateway · fachlich abgeschlossen (P8.1–P8.124)
-  → P8B E-Mail-Gateway · MAGICKS Mail (P8B.1–P8B.75, Planung läuft)
+  → P8B E-Mail-Gateway · MAGICKS Mail (P8B.1–P8B.80, Konzept abgeschlossen, Betrieb offen)
   → P9 Backend / Daten / Hintergrundbetrieb
   → P10 Master Admin & Kundenportal (inkl. durchsuchbare Hilfe) · P10B Kundenmanagement/CRM (Planung)
   → P11 Billing & Zahlungsmanagement · P11B Rechnungen/Gutschriften/Mahnwesen · P11C Vertrag/Abonnement (Planung)
@@ -449,11 +470,11 @@ P0 Bestand → P0B Grundlagen
 
 | Feld | Wert |
 | --- | --- |
-| Dokumentations-Operation | `MAGICKS_P8B_75_CHECKPOINT` |
+| Dokumentations-Operation | `MAGICKS_P8B_80_CHECKPOINT` |
 | Basis-Repository | `FATIHS-MGCKS/MAGICKS-alpha` |
 | Entscheidungs-Snapshot | 2027-01-02 |
-| Vorgänger | PR **#27** / `MAGICKS_P8B_60_CHECKPOINT` · Merge verifiziert [`0c46234`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/27) |
+| Vorgänger | PR **#28** / `MAGICKS_P8B_75_CHECKPOINT` · Merge verifiziert [`51a479d`](https://github.com/FATIHS-MGCKS/MAGICKS-alpha/pull/28) |
 
-**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`) · `MAGICKS_P8_82_CHECKPOINT` · PR #20 (`ceefbc8`) · `MAGICKS_P8_97_CHECKPOINT` · PR #21 (`e47c39c`) · `MAGICKS_P8_112_CHECKPOINT` · PR #22 (`f18f52b`) · `MAGICKS_P8_124_CHECKPOINT` · PR #23 (`ef473ec`) · `MAGICKS_P8B_15_CHECKPOINT` · PR #24 (`6eff6eb`) · `MAGICKS_P8B_30_CHECKPOINT` · PR #25 (`1ec1eb4`) · `MAGICKS_P8B_45_CHECKPOINT` · PR #26 (`976b949`).
+**Historie (nicht aktueller Nachweis):** `MAGICKS_P7A_11_CHECKPOINT` · PR #10 (`5c57743`) · `MAGICKS_P7B_27_CHECKPOINT` · PR #15 (`3b43976`) · `MAGICKS_P8_28_CHECKPOINT` · PR #16 (`7dc4a80`) · `MAGICKS_P8_43_CHECKPOINT` · PR #17 (`5c70495`) · `MAGICKS_P8_58_CHECKPOINT` · PR #18 (`f50ce28`) · `MAGICKS_P8_67_CHECKPOINT` · PR #19 (`0fba846`) · `MAGICKS_P8_82_CHECKPOINT` · PR #20 (`ceefbc8`) · `MAGICKS_P8_97_CHECKPOINT` · PR #21 (`e47c39c`) · `MAGICKS_P8_112_CHECKPOINT` · PR #22 (`f18f52b`) · `MAGICKS_P8_124_CHECKPOINT` · PR #23 (`ef473ec`) · `MAGICKS_P8B_15_CHECKPOINT` · PR #24 (`6eff6eb`) · `MAGICKS_P8B_30_CHECKPOINT` · PR #25 (`1ec1eb4`) · `MAGICKS_P8B_45_CHECKPOINT` · PR #26 (`976b949`) · `MAGICKS_P8B_60_CHECKPOINT` · PR #27 (`0c46234`).
 
 *Implementierung, autonomer Merge und Deploy aus diesem Stand: **NEIN**.*

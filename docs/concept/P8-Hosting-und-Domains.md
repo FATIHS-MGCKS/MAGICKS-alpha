@@ -598,7 +598,7 @@ Als Standard ist eine zentrale MAGICKS-Versanddomain vorgesehen. Der Anzeigename
 | Weitergeleitete Anfrage | Verifiziertes Unternehmen beziehungsweise dessen freigegebene Ersatzadresse | Die Antwort der Firma geht direkt an die angegebene Besucheradresse. |
 | Optionale Eingangsbestätigung | Besucher | Die Antwort des Besuchers geht an das Unternehmen. |
 
-Absenderdomain und Antwortadresse erfüllen unterschiedliche Aufgaben. Eine im Formular eingegebene Adresse berechtigt nicht zum Versand unter der Domain des Besuchers. Konkrete Versanddomain, Anbieter, technische Prüfungen und Fehlerbehandlung bleiben offen. Die Resend-Vormerkung für Plattformmails in P9 und das Kundenpostfachprodukt P8B bleiben eigenständige Planungen.
+Absenderdomain und Antwortadresse erfüllen unterschiedliche Aufgaben. Eine im Formular eingegebene Adresse berechtigt nicht zum Versand unter der Domain des Besuchers. [P8B.78](P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) konkretisiert den zentralen Formularabsender `kontakt@forms.magicks.de` und den bevorzugten Dienst Resend. Plattformmails nutzen den eigenen Versandweg über `system.magicks.de`. Beide Wege benötigen getrennte technische und wirtschaftliche Nachweise. Anbieterfreigabe und Einrichtung stehen aus. Die optionale verifizierte Kundendomain und die beiden Antwortwege bleiben erhalten.
 
 ---
 
@@ -802,6 +802,8 @@ Vorlagen sind mehrsprachig und individuell anpassbar. Pro betroffener Kundenbezi
 **BESCHLOSSEN (Konzept)** · [DEC-P8-52-001](../decisions/REGISTER.md#dec-p8-52-001) · **PF-P8-52** · **GEPLANT**
 
 Wenn der gesamte MAGICKS-VPS ausfällt, soll ein unabhängiger Dienst auf Abruf die Kommunikation aus [P8.51](#p851--zeitplan-für-kundenmeldungen-bei-website-ausfällen) übernehmen. Cloudflare Workers und Resend sind dafür **Prüfkandidaten**. Die Vormerkung für Plattformmails in P9 und die Auswahl für diesen Notfallweg sind getrennt zu prüfen. Für diesen Zweck ist zunächst kein zweiter eigener VPS eingeplant.
+
+Die Präferenz für Resend nach [P8B.78](P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) entscheidet nicht über den hier beschriebenen Notfallweg. Dessen Verfügbarkeit und unabhängige Auslösung sind gesondert nachzuweisen.
 
 1. Das externe Monitoring meldet die Störung direkt an den unabhängigen Dienst. Der persönliche Alarm nach [P8.50](#p850--persönliche-alarmierung-des-owners) bleibt eigenständig.
 2. Der Dienst ermittelt anhand einer außerhalb des VPS verfügbaren Zuordnung, welche Kunden betroffen sind. Nur die für Zuordnung, Kontakt, Sprache und Versandabgleich nötigen Informationen vorsehen. Die Daten müssen bereits vor einem möglichen Ausfall verfügbar sein. Keine Formularinhalte, Anhänge oder vollständigen Kundenakten übertragen.
@@ -1837,6 +1839,8 @@ Für MAGICKS Mail gelten [P8B.28](P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanb
 Bei Störungsmeldungen gelten die getrennten Kundensichten aus [P8B.47](P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen). Eine zentrale Betriebsübersicht erteilt dem Betriebsassistenten keine Befugnis über persönliche Mailfunktionen nach [P8B.58](P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen).
 
 Der künftige Grok-Bot darf nach [P8B.61](P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und [P8B.62](P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) Einschränkungen beim Mailanbieter, Einkaufspreise und Margen mit den freigegebenen Ist-Daten beurteilen. Bei wirtschaftlich auffälligen Verträgen nach [P8B.65](P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) darf er Maßnahmen vorschlagen. Verkaufspreise und eine etwaige Kündigung durch MAGICKS bedürfen jeweils der ausdrücklichen Freigabe des Owners.
+
+Nach [P8B.77](P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) bis [P8B.79](P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) kann der Grok-Bot einen internen Anbieterwechsel vorbereiten, Zustellprobleme melden und den Prüfstand der Mailfreigabe auswerten. Er darf weder die Umstellung noch den Verkauf eigenständig freigeben.
 
 Freigegebene Informationen über drohenden Domainverlust nach [P8B.32](P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust), fehlgeschlagene oder ungewöhnlich lange Rettungsaufträge nach [P8B.36](P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und DNS-Prüfungen nach [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) in der späteren Betriebsübersicht berücksichtigen. Keine zusätzlichen Eingriffsrechte.
 
