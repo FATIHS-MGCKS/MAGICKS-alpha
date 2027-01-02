@@ -142,6 +142,8 @@ Bei der Buchung die Vertragszuständigkeit nach [P8B.31](P8B-MAGICKS-Mail.md#p8b
 
 Nach der Einrichtung kann jeder Nutzer die enthaltene Mailhilfe nach [P8B.48](P8B-MAGICKS-Mail.md#p8b48--leistungsumfang-des-enthaltenen-mail-supports) und [P8B.49](P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) auch ohne Website-Platz aufrufen. Erst nach Prüfung persönliche Angaben zum eigenen Postfach zeigen. Bei einer Speicheranfrage nach [P8B.50](P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) den Status bis zur Entscheidung und Freischaltung anzeigen. Bei Abwesenheit und Weiterleitung nur die für den Anbieter belegten Wege nach [P8B.60](P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) erklären.
 
+Bei Änderungen der laufenden Kosten die zuständige Person über [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook) und die im Portal nachvollziehbare Aufstellung nach [P8B.68](P8B-MAGICKS-Mail.md#p8b68--gebündelte-preisankündigungen) und [P8B.69](P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) informieren. Bei mehreren Postfächern zeigt [P8B.75](P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) Auswahl, Preisfolgen, Fortschritt und Einzelstatus. Für die Berechnung zählt die nachgewiesene Nutzbarkeit je Position.
+
 ## P3.12 · Veröffentlichung und Übergabe
 
 **BESCHLOSSEN:** Standard = manuelle Kundenfreigabe; optional automatische Veröffentlichung nach bestandener Qualitätsprüfung, wenn der Kunde dies ausdrücklich wählt.

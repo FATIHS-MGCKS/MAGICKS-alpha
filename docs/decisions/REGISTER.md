@@ -1,6 +1,6 @@
 # Entscheidungsregister (REGISTER)
 
-**Stand:** Konzept bis P8B.60 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.60** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
+**Stand:** Konzept bis P8B.75 · **P7B.1–P7B.27** dokumentiert · **P8.1–P8.124** beschlossen (Konzept, **2027-01-01**) · **P8B.1–P8B.75** beschlossen (Zwischenstand) · Ausführung/Betrieb **ausstehend**
 Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 
 **Status-Legende:** BESCHLOSSEN · ERSETZT · PLANWERT · OFFEN · SPÄTER
@@ -6274,6 +6274,276 @@ Stabile IDs für Verweise aus Konzeptkapiteln und Agenten-Anweisungen.
 | **Abgrenzungen** | Pflichtumfang und Bedienweg getrennt prüfen. Eine Anleitung hebt keine Sicherheits- oder Leistungsanforderung auf. Ungeprüfte Funktionen nicht als verfügbar zusagen. Konkrete Anbieterzuordnung, Beschaffung und Betriebsfreigabe bleiben offen. Die drei Stufen sind keine Benutzerrollen. |
 | **Offene Details** | Je Kandidat und Funktion Nachweis, mögliche Bedienwege, Rechte, Einschränkungen, erforderliche Freigaben und Änderbarkeit prüfen. P9 und P10 gleichen Anbieterstand, Kundensicht und MIA ab. P13 prüft die Wirtschaftlichkeit. |
 | **Quelle** | [P8B.60](../concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-61-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-61-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ändert oder beendet der Anbieter eine Funktion, gleicht MAGICKS den belegten Umfang im E-Mail-Gateway ab. Änderungen und betroffene Verträge, Postfächer und Einstellungen möglichst automatisch ermitteln. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.61) |
+| **Geltungsbereich** | Änderungen am Funktionsumfang des Mailanbieters |
+| **Grund** | Eine nicht mehr verfügbare Funktion darf nicht weiter zugesagt werden. Laufende Nutzungen brauchen eine eigene Prüfung. |
+| **Konsequenz** | Den Owner im Master Admin und später den Grok-Bot im freigegebenen Umfang informieren. Neue Buchungen oder Aktivierungen im betroffenen Umfang verhindern. Bestehende Regeln auf ihre tatsächliche Funktion prüfen. Betroffene rechtzeitig informieren und über MIA belegte Alternativen erläutern. Prüffall **PF-P8B-61** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den gesamten Maildienst sperren oder einen entfallenen Bedienweg weiter anbieten. |
+| **Abgrenzungen** | Die bestehende Anbieterübersicht genügt. Vorübergehende Störungen nach P8B.28 behandeln. Wegfall einer API und Einstellung der Leistung unterscheiden. Keine eigenmächtige Preis- oder Vertragsänderung. Bei Wegfall einer Pflichtleistung die Eignung erneut prüfen. |
+| **Offene Details** | Anbieterhinweise, erkennbare Bestandsregeln und Änderungen an Bedienwegen nachweisen. Den Umgang mit unbekanntem Status und weggefallenen Pflichtleistungen in P9 und P10 prüfen. |
+| **Quelle** | [P8B.61](../concept/P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-62-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-62-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Einkaufspreise im E-Mail-Gateway mit Gültigkeitsdatum führen. Änderungen möglichst automatisch erkennen, andernfalls manuell hinterlegen. Mindestmargen im Master Admin konfigurierbar machen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.62) |
+| **Geltungsbereich** | Einkaufspreise und Mindestmargen für MAGICKS Mail |
+| **Grund** | Steigende Einkaufskosten können die Marge eines einzelnen Speicherangebots schmälern, obwohl das gesamte Mailgeschäft noch rentabel ist. |
+| **Konsequenz** | Auswirkungen je Postfach, je Speicherstufe und insgesamt zeigen. Bei Unterschreitung den Owner und später den Grok-Bot informieren. Der Bot darf Maßnahmen empfehlen. Jede Änderung der Verkaufspreise erfordert die ausdrückliche Freigabe des Owners im zentralen Pricebook. Prüffall **PF-P8B-62** ist **GEPLANT**. |
+| **Relevante Alternativen** | Einkaufserhöhungen pauschal weitergeben oder nur den Gesamtumsatz überwachen. |
+| **Abgrenzungen** | Keine automatische Weitergabe an Kunden. Vorschau und tatsächliche Kosten trennen. Kosten nur einmal erfassen. Vertragsversionen nach P2.11 wahren. Erst eine Änderung des Kundenpreises löst die zugehörige Kundenkommunikation aus. |
+| **Offene Details** | P13 prüft Einkaufskonditionen, Schwellenwerte und Berechnungsgrundlage der Marge. P10 prüft Datenquelle, Stichtag, fehlende Einkaufspreise und Warnungen. Kein fester Mindestwert beschlossen. |
+| **Quelle** | [P8B.62](../concept/P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-63-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-63-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für alle MAGICKS-Produkte gilt bei einer geplanten Erhöhung für bestehende Verträge ein Vorlauf von mindestens 60 Tagen. Betroffene per E-Mail und im Kundenportal informieren. 14 Tage vor dem jeweiligen Wirksamkeitsdatum erinnern. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.63) |
+| **Geltungsbereich** | Ankündigung von Preiserhöhungen für Bestandskunden |
+| **Grund** | Jeder betroffene Kunde soll die Auswirkungen vor einer Entscheidung nachvollziehen und rechtzeitig reagieren können. |
+| **Konsequenz** | Bisherigen und neuen Preis, Grund, monatliche Mehrkosten sowie den vorgesehenen Termin nennen. Kündigung und gegebenenfalls Zustimmung zugänglich machen. Versand, Nachweis und erforderliche Zustimmung getrennt protokollieren. MIA beantwortet Rückfragen. Prüffall **PF-P8B-63** ist **GEPLANT**. |
+| **Relevante Alternativen** | Nur die öffentliche Preisseite ändern oder die Erhöhung erst mit der Rechnung mitteilen. |
+| **Abgrenzungen** | Der Vorlauf ist ein MAGICKS-Standard. Eine Ankündigung allein ändert keinen Vertrag. Bei reinen Neukundenpreisen bleiben bestehende Verträge unberührt. Für eine Erhöhung zusätzlich P8B.64 bis P8B.66 beachten. |
+| **Offene Details** | P12 prüft je Markt und Vertrag Zulässigkeit, längere Fristen, Form, Zugang, Zustimmung und Kündigungsmöglichkeiten. Die Prüfung umfasst auch die Mitteilungstexte. P11–P11C prüfen Termine und Abrechnung. Keine rechtliche Freigabe. |
+| **Quelle** | [P8B.63](../concept/P8B-MAGICKS-Mail.md#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-64-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-64-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei vorübergehendem Fehler die Ankündigung erneut zustellen. Bei dauerhaftem Fehler im Portal deutlich warnen. Die betroffene Erhöhung bis zur nachweisbaren Benachrichtigung zurückstellen. Ab diesem Nachweis die 60 Tage neu zählen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.64) |
+| **Geltungsbereich** | Nicht zustellbare Preisankündigungen |
+| **Grund** | Ein Versandversuch bietet keine belastbare Grundlage für die Umstellung, wenn die Ankündigung den Kunden nicht erreicht hat. |
+| **Konsequenz** | MIA bittet den zuständigen Kunden um Aktualisierung der Adresse. Dem unabhängigen Notfallkontakt ausschließlich das Erreichbarkeitsproblem melden. Ungelöste Fälle unter „Handlungsbedarf“ vorlegen. Den bisherigen Preis bis zur wirksamen Umstellung beibehalten und Erinnerung sowie Termin neu bestimmen. Prüffall **PF-P8B-64** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ab dem ersten erfolglosen Versand rechnen oder Vertragsdaten an den Notfallkontakt weitergeben. |
+| **Abgrenzungen** | Benachrichtigung und Zustimmung getrennt behandeln. Der Notfallkontakt erhält weder Preise noch Vertragsdetails noch Rechte. Für den Meldestatus die bestehende Logik aus P8B.40 nutzen. Die Meldung an den Notfallkontakt startet keine Frist. |
+| **Offene Details** | P12 prüft die anerkannten Nachweise je Kanal einschließlich Portal. P9 und P10 prüfen Rückläufer, ausbleibende Meldungen, verspätete Rückmeldungen und Fälle ohne erreichbaren Notfallkontakt. P11C prüft den neuen Termin. |
+| **Quelle** | [P8B.64](../concept/P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-65-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-65-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei ausdrücklicher Ablehnung oder ausbleibender erforderlicher Zustimmung gilt der bisherige Vertrag zunächst weiter. Schweigen nicht als automatische Zustimmung werten. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.65) |
+| **Geltungsbereich** | Ablehnung einer Preiserhöhung und fehlende Zustimmung |
+| **Grund** | Eine ausstehende Entscheidung darf weder eine unbestätigte Belastung noch eine automatische Kündigung auslösen. |
+| **Konsequenz** | MIA erklärt den Grund, nennt gegebenenfalls günstigere Alternativen und ermöglicht die gesonderte Kündigung betroffener Zusatzleistungen nach den jeweiligen Bedingungen. Unwirtschaftliche Bestandsverträge im Master Admin kennzeichnen. Der künftige Grok-Bot darf analysieren und Maßnahmen empfehlen. Prüffall **PF-P8B-65** ist **GEPLANT**. |
+| **Relevante Alternativen** | Bei ausbleibender Antwort den Preis erhöhen oder einen unwirtschaftlichen Vertrag automatisch beenden. |
+| **Abgrenzungen** | Eine ordentliche Kündigung durch MAGICKS ist nur nach ausdrücklicher Freigabe des Owners und im Rahmen der jeweiligen Vertragsbedingungen und zulässigen Fristen vorgesehen. Eine Kennzeichnung erteilt keine Kündigungsbefugnis. |
+| **Offene Details** | P11C und P12 klären, wann eine Zustimmung erforderlich ist, welche Änderungs- und Kündigungswege zulässig sind und wie Ablehnung, Fristen und Fortführung dokumentiert werden. P13 prüft die Wirtschaftlichkeit. |
+| **Quelle** | [P8B.65](../concept/P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-66-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-66-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Eine zulässige Preiserhöhung wird bei allen MAGICKS-Produkten frühestens zum nächsten regulären Abrechnungsbeginn nach Ablauf der Ankündigungsfrist wirksam. Alle erforderlichen Zustimmungen müssen vorliegen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.66) |
+| **Geltungsbereich** | Wirksamkeitsdatum einer Preiserhöhung |
+| **Grund** | Bereits bezahlte Zeiträume bleiben geschützt. Kunden sollen den ersten tatsächlich betroffenen Abrechnungszeitraum erkennen können. |
+| **Konsequenz** | Den bisherigen Preis bis zum Ende der bezahlten Periode erhalten. Bei Jahreszahlung gilt das bis zum Ende der bezahlten Jahresperiode. Im Portal den zukünftigen Preis und das genaue Wirksamkeitsdatum anzeigen. Bei Verschiebung die Anzeige und die Erinnerung aktualisieren. Prüffall **PF-P8B-66** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den Mehrpreis mitten in der Periode aufteilen oder rückwirkend nachberechnen. |
+| **Abgrenzungen** | Keine rückwirkende Belastung. Die anteilige Abrechnung einer ausdrücklich bestellten neuen Leistung ab Nutzbarkeit bleibt eigenständig. Ein Termin allein ersetzt weder Benachrichtigung noch erforderliche Zustimmung. |
+| **Offene Details** | P11–P11C und P12 prüfen Stichtagsgrenzen, spätere Zustimmung, längere Vorläufe, Pausen, Jahreszahlung und den Umgang mit verschobenen Terminen. Keine Entscheidung über ein neues Jahreszahlungsangebot. |
+| **Quelle** | [P8B.66](../concept/P8B-MAGICKS-Mail.md#p8b66--wirksamkeitsdatum-einer-preiserhöhung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-67-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-67-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei identischem Leistungsumfang erhalten berechtigte Bestandskunden aller MAGICKS-Produkte eine dauerhaft freigegebene reguläre Preissenkung automatisch ab dem nächsten regulären Abrechnungszeitraum. Günstigere Sonderkonditionen bleiben erhalten. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.67) |
+| **Geltungsbereich** | Dauerhafte Preissenkungen für Bestandskunden |
+| **Grund** | Ein Kunde soll für denselben Umfang keinen Tarifwechsel beantragen müssen, um vom günstigeren regulären Preis zu profitieren. |
+| **Konsequenz** | Den wirksamen Kundenpreis mit dem neuen regulären Preis für dieselbe Leistung vergleichen. Den günstigeren Preis bei gleichem Umfang nachvollziehbar in der Vertragsversion abbilden. Betroffene automatisch per E-Mail und im Portal informieren. Keine Wartefrist von 60 Tagen. Prüffall **PF-P8B-67** ist **GEPLANT**. |
+| **Relevante Alternativen** | Die Senkung nur Neukunden gewähren oder alle Verträge ungeprüft auf den neuen Listenpreis setzen. |
+| **Abgrenzungen** | Zeitlich begrenzte Neukundenaktionen und Rabattkampagnen ausnehmen. Keine rückwirkenden Erstattungen bereits bezahlter Zeiträume. Die automatische Anwendung setzt eine freigegebene Preissenkung voraus. Ein gesunkener Einkaufspreis allein genügt nicht. |
+| **Offene Details** | P2.11 und P11–P11C gleichen identische Leistungen, Sonderkonditionen, Märkte, Währungen und Vertragsversionen ab. Die Prüfung bestehender Rabatte darf keinen Preisnachteil erzeugen. |
+| **Quelle** | [P8B.67](../concept/P8B-MAGICKS-Mail.md#p8b67--dauerhafte-preissenkungen-für-bestandskunden) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-68-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-68-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Preisänderungen produktübergreifend je Unternehmen und zuständigem Vertragsverantwortlichen in einer verständlichen Mitteilung bündeln. Nur Leistungen zusammenfassen, für die diese Person zuständig ist. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.68) |
+| **Geltungsbereich** | Gebündelte Preisankündigungen |
+| **Grund** | Auch bei vielen Postfächern soll der Kunde die Gesamtwirkung erkennen und über jede betroffene Position entscheiden können. |
+| **Konsequenz** | Leistungen einzeln aufführen, bisherige und neue Gesamtkosten sowie monatliche und jährliche Differenz zeigen. Einzelheiten im Portal zugänglich machen. Unterschiedliche Wirksamkeitsdaten und erforderliche Zustimmungen je Position getrennt führen. Prüffall **PF-P8B-68** ist **GEPLANT**. |
+| **Relevante Alternativen** | Für jedes Postfach eine eigene E-Mail senden oder alle Vertragsdaten eines Unternehmens jeder Kontaktperson offenlegen. |
+| **Abgrenzungen** | Bündelung darf keine Frist verzögern, keine Zuständigkeiten vermischen und keine pauschale Zustimmung erzeugen. Bei versetzten Terminen den zeitlichen Verlauf kenntlich machen. Eine auf zwölf Monate bezogene Differenz ist keine zugesagte Jahresrechnung. |
+| **Offene Details** | P9 und P10 prüfen getrennte Sichten, mehrere Unternehmen, Zuständigkeitswechsel und zeitversetzte Änderungen. P11–P11C prüfen die Summen bei unterschiedlichen Perioden, Währungen, Rabatten und Fristen. |
+| **Quelle** | [P8B.68](../concept/P8B-MAGICKS-Mail.md#p8b68--gebündelte-preisankündigungen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-69-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-69-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bei Änderungen während der Ankündigungsfrist die Kostenübersicht produktübergreifend automatisch neu berechnen. Wirksam gekündigte Leistungen ab Vertragsende herausnehmen. Neubuchungen zu den bei der Bestellung ausdrücklich bestätigten Konditionen führen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.69) |
+| **Geltungsbereich** | Vertragsänderungen während der Ankündigungsfrist |
+| **Grund** | Der angekündigte Bestand kann sich bis zur nächsten Rechnung ändern. Kunde, MIA und Abrechnung brauchen dieselbe aktuelle Grundlage. |
+| **Konsequenz** | Für unveränderte Leistungen die ursprüngliche Frist beibehalten. Wird ein angekündigter Preis nachträglich erhöht, für die betroffenen Positionen neu ankündigen und die Frist neu starten. Den angepassten Verlauf im Portal zeigen. MIA erläutert Unterschiede zur ursprünglichen Mitteilung. Prüffall **PF-P8B-69** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jede Mengenänderung als neue Preiserhöhung für alle Positionen behandeln oder den ursprünglichen Gesamtbetrag unverändert berechnen. |
+| **Abgrenzungen** | Eine geänderte Gesamtsumme durch eine bestätigte Bestellung oder Kündigung erhöht für sich genommen keinen angekündigten Einzelpreis. Die Preiszuordnung beim Wegfall des ersten Postfachs folgt P8B.70. Eine Zustimmung für einen bisherigen Preis deckt keinen höheren Preis automatisch ab. |
+| **Offene Details** | P11–P11C prüfen zeitgleiche Buchungen, Kündigungen, geänderte Preisversionen, verschobene Stichtage und die eindeutige Zuordnung der Nachweise. P12 prüft die erneute Ankündigung. |
+| **Quelle** | [P8B.69](../concept/P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-70-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-70-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Endet das bisherige Postfach zum Grundpreis, rückt je Unternehmensdomain automatisch das am längsten durchgehend aktive verbleibende Postfach nach. Bei gleichzeitiger Aktivierung entscheidet die ursprüngliche Bestellreihenfolge. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.70) |
+| **Geltungsbereich** | Reihenfolge beim Nachrücken zum Grundpreis |
+| **Grund** | Für eine Domain soll der Grundpreis genau einmal anfallen. Der Hauptbenutzer soll keine zusätzliche Auswahl treffen müssen. |
+| **Konsequenz** | Erst zum wirksamen Vertragsende umstellen. MIA zeigt vor der Kündigungsbestätigung das nachrückende Postfach und die zukünftigen Gesamtkosten. Speichererweiterungen der verbleibenden Postfächer bleiben jeweils zugeordnet. Die Erweiterungen des gekündigten Postfachs enden mit ihm. Prüffall **PF-P8B-70** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den Kunden einen Nachfolger bestimmen lassen oder nach Name, Speichergröße oder Bearbeitungszeit der Kündigung sortieren. |
+| **Abgrenzungen** | Bei mehreren zeitgleichen Abgängen nur die verbleibenden aktiven Postfächer derselben Domain betrachten. Ohne verbleibendes Postfach gibt es keinen Nachfolger. Die Preiszuordnung überträgt weder Rechte noch Nachrichten. |
+| **Offene Details** | P9 und P11–P11C prüfen unterbrechungsfreie Aktivzeiten, gleichzeitige Aktivierungen auch aus parallelen Bestellungen, stabile Bestellreihenfolge, Sperrzeiten, Widerrufe und gleichzeitige Vertragsenden. |
+| **Quelle** | [P8B.70](../concept/P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-71-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-71-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Ein rechtzeitiger Widerruf vor dem wirksamen Ende erhält die Preiszuordnung. Bei einer Reaktivierung nach dem Ende innerhalb der Rettungsfrist behält das nachgerückte Postfach den Grundpreis. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.71) |
+| **Geltungsbereich** | Preiszuordnung bei Widerruf und Reaktivierung |
+| **Grund** | Die Rückkehr eines früheren Postfachs soll die bereits wirksame Reihenfolge anderer Postfächer nicht erneut verändern. |
+| **Konsequenz** | Bei bestehendem aktivem Postfach derselben Domain das zurückkehrende als weiteres Postfach führen. Andernfalls gilt der Grundpreis. Vor der Reaktivierung die Kosten ausdrücklich bestätigen lassen und die bisherige Berechtigung prüfen. Erst ab nachgewiesener Nutzbarkeit abrechnen. Prüffall **PF-P8B-71** ist **GEPLANT**. |
+| **Relevante Alternativen** | Den ursprünglichen Rang rückwirkend wiederherstellen oder vom Datum der Kündigung an durchberechnen. |
+| **Abgrenzungen** | Keine Reaktivierungsgebühr und keine Nachberechnung für die inaktive Zeit. Bei regulärer Kündigung gilt die 30-tägige Rettungsfrist aus P8B.37. Wiedergewinnung nach Domainverlust, Neuvergabe und Alias getrennt behandeln. Keine automatische Rückkehr früherer Zugriffsrechte. |
+| **Offene Details** | P9 und P11–P11C prüfen die zeitliche Grenze zwischen Widerruf und Reaktivierung, aktive Verträge, Preisvorschau, Kostenbestätigung und parallele Wiederfreigaben. P12 prüft die Berechtigungen. |
+| **Quelle** | [P8B.71](../concept/P8B-MAGICKS-Mail.md#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-72-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-72-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer kann mehrere Postfächer auswählen und die geprüfte Auswahl mit einer gemeinsamen starken Identitätsbestätigung kündigen. MIA kann die Auswahl und die Vorschau vorbereiten. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.72) |
+| **Geltungsbereich** | Mehrere Postfächer gemeinsam kündigen |
+| **Grund** | Unternehmen brauchen auch bei mehreren Abgängen eine nachvollziehbare Entscheidung und Schutz vor unbeabsichtigten Folgen je Adresse. |
+| **Konsequenz** | Vorab alle bekannten Abhängigkeiten prüfen, insbesondere Aliasse, Weiterleitungen und Kontaktformulare. Je Postfach Kündigungstermin und Folgen sowie insgesamt die künftigen Kosten zeigen. Jede Kündigung bleibt bis zu ihrem Wirksamwerden separat widerrufbar. Die 30-tägige Rettungsfrist beginnt je Postfach mit dessen bezahltem Ende. Prüffall **PF-P8B-72** ist **GEPLANT**. |
+| **Relevante Alternativen** | Jede Adresse einzeln bestätigen lassen oder alle Kündigungen ungeachtet der jeweiligen Laufzeit gleichzeitig wirksam setzen. |
+| **Abgrenzungen** | Die gemeinsame Bestätigung gilt nur für die geprüfte Auswahl. Gesonderte Freigaben für Ersatzempfänger, Weiterleitungen oder Website-Änderungen bleiben erforderlich. Fehlgeschlagene Positionen einzeln anzeigen. Keine ungeprüfte Übertragung von Daten oder Rechten. |
+| **Offene Details** | P9, P10 und P12 prüfen Abhängigkeiten innerhalb der Auswahl, geänderte Ziele, einzelne Widerrufe, Fristen, rechtzeitig beantragte Exporte und Teilerfolge. P11–P11C prüfen den Grundpreis nach jedem wirksamen Abgang. |
+| **Quelle** | [P8B.72](../concept/P8B-MAGICKS-Mail.md#p8b72--mehrere-postfächer-gemeinsam-kündigen) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-73-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-73-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Für mehrere ausgewählte Postfächer jeweils eine eigene Gesamtgröße festlegen. MIA prüft auf Wunsch die Belegung und empfiehlt je Postfach die günstigste passende Erweiterung. Der Hauptbenutzer bestätigt die ausgewiesenen Mehrkosten gemeinsam. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.73) |
+| **Geltungsbereich** | Speicher mehrerer Postfächer gemeinsam erweitern |
+| **Grund** | Ein Unternehmen kann mehrere knappe Postfächer in einem Schritt erweitern, ohne unnötige Kapazität für die übrigen zu kaufen. |
+| **Konsequenz** | Vorhandene Aufpreise einrechnen. Bisherige und gewünschte Größe, Preisunterschied je Position und gesamte Mehrkosten zeigen. Erweiterungen einzeln freischalten und erst ab nachgewiesener Nutzbarkeit anteilig abrechnen. Fehlschläge separat behandeln. Prüffall **PF-P8B-73** ist **GEPLANT**. |
+| **Relevante Alternativen** | Eine einheitliche Stufe für alle wählen oder den vollen Aufpreis zusätzlich zum bisherigen berechnen. |
+| **Abgrenzungen** | Keine automatische Buchung auf Empfehlung. Die eigene Speicheranfrage eines Mitarbeiters nach P8B.50 verleiht keine Freigaberechte für die Gruppe. Bestehende Kontingente bei Fehlschlag erhalten. Keine Belastung für eine fehlgeschlagene Erweiterung. |
+| **Offene Details** | P9 und P11–P11C gleichen bereits gebuchte Stufen, geänderte Belegung, Teilerfolg, zeitanteilige Beträge, Rundung und parallele Anfragen ab. P10 prüft die verständliche Vorschau. |
+| **Quelle** | [P8B.73](../concept/P8B-MAGICKS-Mail.md#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-74-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-74-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Der Hauptbenutzer kann Erweiterungen mehrerer Postfächer in einer gemeinsamen Auswahl verkleinern oder kündigen. Jedes Postfach bleibt aktiv. Für jede Position gilt ihr eigenes bezahltes Periodenende. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.74) |
+| **Geltungsbereich** | Speicher mehrerer Postfächer gemeinsam verkleinern |
+| **Grund** | Unternehmen sollen ihre Speicherkosten bei Bedarf prüfen und mehrere Anpassungen gemeinsam bestätigen können. |
+| **Konsequenz** | Belegung vor der Bestätigung und je Position vor dem Wechsel prüfen. MIA zeigt auf Kundenwunsch mögliche Verkleinerungen und Einsparungen. Eine gemeinsame Bestätigung des Hauptbenutzers einholen. Bei Überschreitung die bestehenden Regeln aus P8B.4 anwenden. Prüffall **PF-P8B-74** ist **GEPLANT**. |
+| **Relevante Alternativen** | Ungefragt regelmäßig zu Kündigungen raten, Postfächer löschen oder alle Verkleinerungen wegen eines einzigen vollen Postfachs blockieren. |
+| **Abgrenzungen** | Keine regelmäßigen unaufgeforderten Kündigungsempfehlungen. Keine automatische Löschung von E-Mails. Bei Überschreitung einmalig 30 Tage kostenlose Kulanz ab geplantem Wechsel, sofern technisch möglich. Bei anhaltender Überschreitung persönlich klären. Keine ungefragte Weiterberechnung des gekündigten Aufpreises. Reguläre Speicherwarnungen bleiben erhalten. |
+| **Offene Details** | Anbieterfähigkeit zur Kulanz und Verfahren bei fehlender Unterstützung offen prüfen. P9 und P11–P11C prüfen unterschiedliche Periodenenden, erneute Belegungsprüfung und Abweichungen zwischen technischer Größe und wirksamem Preis. |
+| **Quelle** | [P8B.74](../concept/P8B-MAGICKS-Mail.md#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
+
+---
+
+## DEC-P8B-75-001
+
+| Feld | Inhalt |
+| --- | --- |
+| **ID** | DEC-P8B-75-001 |
+| **Status** | **BESCHLOSSEN** (Konzept) |
+| **Entscheidung** | Bestellung, Kündigung, Speichererweiterung und Speicherverkleinerung nutzen dieselbe Auswahl, Vorschau, Bestätigung und Fortschrittsanzeige. Ein Sammelvorgang enthält einzeln nachvollziehbare Positionen. |
+| **Datum** | 2027-01-02 (Zusammenführung P8B.75) |
+| **Geltungsbereich** | Gemeinsamer Ablauf für Sammelvorgänge |
+| **Grund** | Ein verständlicher Ablauf erleichtert die Bedienung und verhindert wiederholte Ausführung oder Abrechnung bei Teilerfolgen. |
+| **Konsequenz** | Kosten und Termine vor der Bestätigung zeigen. Bearbeitungsstand je Postfach im Kundenportal führen. Vorübergehend fehlgeschlagene Positionen erst nach Prüfung des Anbieterstands automatisch erneut versuchen. Doppelte Buchungen und Belastungen verhindern. Ungelöste Fälle automatisch an den bestehenden Support übergeben und den Abschluss zusammengefasst melden. Prüffall **PF-P8B-75** ist **GEPLANT**. |
+| **Relevante Alternativen** | Vier getrennte Verwaltungsabläufe entwickeln oder bei einer Störung die gesamte Auswahl erneut ausführen. |
+| **Abgrenzungen** | Je Vorgangsart gelten die bisherigen Befugnisse und Bestätigungen. Unbekannten Status zunächst klären. Erfolgreiche, widerrufene oder stornierte Positionen nicht erneut ausführen. Ein offener Vorgang ist kein vollständiger Erfolg. Individuelle Fristen und kritische Warnungen bleiben bestehen. |
+| **Offene Details** | P9 und P10 prüfen Statusabgleich, Wiederaufnahme, Teilfehler, geänderte Berechtigung, Stornierung während der Bearbeitung, Support und Abschlussmeldung. P11–P11C prüfen die einmalige Abrechnung je wirksamer Position. |
+| **Quelle** | [P8B.75](../concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) · [Prüffälle](../concept/P8B-MAGICKS-Mail.md#zuordnung-register-und-geplante-prüffälle) · [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 

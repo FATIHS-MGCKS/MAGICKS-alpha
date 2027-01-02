@@ -1614,6 +1614,8 @@ Braucht ein Mitarbeiter eine kostenpflichtige Leistung, legt MIA dem Hauptbenutz
 
 Die enthaltene Hilfe nach [P8B.49](P8B-MAGICKS-Mail.md#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz) erfordert keinen Website-Platz. Für eine Anfrage nach [P8B.50](P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mitarbeiter-anfragen) gilt die Zuständigkeit des Mailvertrags. Eine persönliche Postfachweiterleitung nach [P8B.58](P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) kann der Hauptbenutzer nicht für einen anderen Nutzer einrichten.
 
+Bei Sammelvorgängen nach [P8B.75](P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) gilt die Befugnis des zuständigen Hauptbenutzers je Vertrag. Der Grundpreis nach [P8B.70](P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) ist eine Abrechnungsposition. Das Nachrücken ändert keine Benutzerrechte.
+
 Das Backend prüft die Befugnis für die jeweilige Person, Website und Aktion auch bei direkten Aufrufen. Die Trennung der Unternehmen, die Bestätigung kritischer Aktionen nach [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), die KI-Befugnisse nach [P6.14](P6-KI-Rollen.md#p614--berechtigungsmatrix) und interne Betriebsrechte bleiben bestehen. Die Vereinfachung betrifft das Kundenportal. Die Benutzerzahlen und Preise aus [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert. Für den Wechsel des Hauptbenutzers je Website gilt [P8.124](#p8124--geschützter-wechsel-des-hauptbenutzers-je-website).
 
 ---
@@ -1833,6 +1835,8 @@ Der Assistent wertet nur freigegebene Ist-Werte und Verläufe aus [P8.113](#p811
 Für MAGICKS Mail gelten [P8B.28](P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanbieters) und [P8B.30](P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin). Störungen und tatsächliche Kosten aus dem E-Mail-Gateway einbeziehen. Keine zusätzliche Befugnis und kein Zugriff auf Passwörter oder Korrespondenz.
 
 Bei Störungsmeldungen gelten die getrennten Kundensichten aus [P8B.47](P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen). Eine zentrale Betriebsübersicht erteilt dem Betriebsassistenten keine Befugnis über persönliche Mailfunktionen nach [P8B.58](P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen).
+
+Der künftige Grok-Bot darf nach [P8B.61](P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und [P8B.62](P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) Einschränkungen beim Mailanbieter, Einkaufspreise und Margen mit den freigegebenen Ist-Daten beurteilen. Bei wirtschaftlich auffälligen Verträgen nach [P8B.65](P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) darf er Maßnahmen vorschlagen. Verkaufspreise und eine etwaige Kündigung durch MAGICKS bedürfen jeweils der ausdrücklichen Freigabe des Owners.
 
 Freigegebene Informationen über drohenden Domainverlust nach [P8B.32](P8B-MAGICKS-Mail.md#p8b32--offene-domainwahl-und-bestätigter-domainverlust), fehlgeschlagene oder ungewöhnlich lange Rettungsaufträge nach [P8B.36](P8B-MAGICKS-Mail.md#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) und DNS-Prüfungen nach [P8B.44](P8B-MAGICKS-Mail.md#p8b44--laufende-überwachung-der-maildomain) in der späteren Betriebsübersicht berücksichtigen. Keine zusätzlichen Eingriffsrechte.
 

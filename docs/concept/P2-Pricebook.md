@@ -288,6 +288,24 @@ Medienkontingente nach [P8.88](P8-Hosting-und-Domains.md#p888--kombinierte-medie
 - Portal, Abrechnung und KI verwenden die **wirksame Vertragsversion** des Kunden.
 - **Bestandsverträge** wechseln bei Angebotsänderungen **nur** über eine gezielte, zulässige **Migration** — keine stillschweigende Verschlechterung oder automatische Preiserhöhung auf laufende Perioden.
 
+### Preisänderungen für bestehende Verträge
+
+**BESCHLOSSEN für alle MAGICKS-Produkte.** Die Beschlüsse [P8B.63](P8B-MAGICKS-Mail.md#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) bis [P8B.69](P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) gelten für Website, Hosting, Domains, Mail und weitere Leistungen. Der Owner gibt Verkaufspreise ausdrücklich frei. Eine Änderung der Einkaufskosten nach [P8B.62](P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) löst keine Kundenpreisanpassung aus. Ein geändertes Neukundenangebot lässt laufende Verträge unberührt. Für eine zulässige Umstellung die wirksame Vertragsversion samt Zusatzleistungen und Sonderkonditionen fortschreiben.
+
+| Fall | Regel im zentralen Pricebook |
+| --- | --- |
+| Geplante Erhöhung nach [P8B.63](P8B-MAGICKS-Mail.md#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) | Mindestens 60 Tage im Voraus per E-Mail und im Kundenportal ankündigen. Bisherigen und neuen Preis, Grund, monatliche Mehrkosten, Termin und Optionen für Kündigung sowie gegebenenfalls Zustimmung zeigen. MIA erklärt die Änderung. 14 Tage vor Wirksamkeit erinnern. |
+| Zustellfehler nach [P8B.64](P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) | Vorübergehende Fehler erneut versuchen. Bei dauerhaftem Fehler im Portal warnen, Adresse über MIA aktualisieren lassen und offene Fälle intern vorlegen. Dem Notfallkontakt nur das Erreichbarkeitsproblem melden. Ab nachweisbarer Benachrichtigung die 60 Tage neu zählen. Bis zur wirksamen Änderung den bisherigen Preis beibehalten. |
+| Ablehnung oder fehlende erforderliche Zustimmung nach [P8B.65](P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) | Schweigen nicht als automatische Zustimmung behandeln. Bisherigen Vertrag zunächst fortführen, Alternativen und die gesonderte Kündigung betroffener Zusatzleistungen erläutern. Unwirtschaftliche Verträge kennzeichnen. Ordentliche Kündigung durch MAGICKS nur nach gesonderter Owner-Freigabe im zulässigen Rahmen. |
+| Wirksamkeit nach [P8B.66](P8B-MAGICKS-Mail.md#p8b66--wirksamkeitsdatum-einer-preiserhöhung) | Frühestens zum nächsten regulären Abrechnungsbeginn nach Fristablauf und mit den erforderlichen Zustimmungen. Bezahlte Zeiträume einschließlich Jahresperioden schützen. Keine rückwirkende Belastung. Preis und genaues Datum im Portal zeigen. |
+| Dauerhafte Preissenkung nach [P8B.67](P8B-MAGICKS-Mail.md#p8b67--dauerhafte-preissenkungen-für-bestandskunden) | Bei gleichem Umfang automatisch den günstigeren Preis ab nächster regulärer Periode übernehmen. Bessere Sonderkonditionen erhalten. Per E-Mail und im Portal informieren. Keine 60 Tage Wartezeit und keine Erstattung vergangener oder bereits bezahlter Zeiträume. Befristete Neukundenaktionen und Rabattkampagnen ausnehmen. |
+| Gemeinsame Mitteilung nach [P8B.68](P8B-MAGICKS-Mail.md#p8b68--gebündelte-preisankündigungen) | Nach Unternehmen und zuständigem Vertragsverantwortlichen bündeln. Positionen, alte und neue Gesamtkosten sowie monatliche und jährliche Differenz zeigen. Termine und Zustimmungen einzeln führen. Details im Portal anzeigen. |
+| Geänderter Bestand nach [P8B.69](P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) | Kostenverlauf im Portal neu berechnen. Gekündigte Leistungen ab Vertragsende entfernen und Neubuchungen zu bestätigten Bedingungen aufnehmen. Bei nachträglich höherem Einzelpreis für diese Position neu ankündigen. Andere Fristen bleiben unverändert. |
+
+Beim Abgleich Freigabe des Owners, Versand, Nachweis der Benachrichtigung, erforderliche Kundenzustimmung und tatsächlich wirksame Vertragsversion getrennt dokumentieren. Eine anteilige Berechnung ausdrücklich neu gebuchter Leistungen ab Nutzbarkeit bleibt möglich. Die Beispiele zur Preissenkung in [P8B.67](P8B-MAGICKS-Mail.md#p8b67--dauerhafte-preissenkungen-für-bestandskunden) und [P8B.68](P8B-MAGICKS-Mail.md#p8b68--gebündelte-preisankündigungen) ändern keine Listenpreise.
+
+**OFFEN.** P11–P11C prüfen Abrechnung, Stichtage, Pausen und die Ausgestaltung einer Jahreszahlung. P12 prüft je Markt und Vertrag die Zulässigkeit, Mitteilungstexte, Nachweise, Fristen und Kündigungsbedingungen. Der MAGICKS-Standard von 60 Tagen lässt weitergehende Anforderungen unberührt.
+
 ### Veröffentlichungsprozess einer Pricebook-Änderung
 
 1. **Entwurf** anlegen; Felder, Übersetzungen, Reihenfolge, Sichtbarkeit sowie technische Berechtigungen prüfen.
@@ -365,6 +383,10 @@ Eine Anfrage nach [P8B.50](P8B-MAGICKS-Mail.md#p8b50--speichererweiterung-als-mi
 Aliasse und Einrichtung **inklusive**. Kontaktformular-Weiterleitung **inklusive** (Grundangebot Website). **Portalzugänge** und **Mailboxen** getrennt berechnen.
 
 **BESCHLOSSEN — Preislogik:** Bei Wegfall des ersten Postfachs einer Domain rückt eines der verbleibenden zum **Grundpreis** (9,99 €) nach. Vor jeder Änderung Preisfolge transparent zeigen.
+
+Nach [P8B.70](P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) rückt erst zum wirksamen Ende das am längsten durchgehend aktive verbleibende Postfach derselben Domain nach. Bei Gleichstand zählt die ursprüngliche Bestellreihenfolge. Verbleibende Speicheraufpreise bleiben am jeweiligen Postfach. Ein Widerruf vor Vertragsende bewahrt die Zuordnung. Nach [P8B.71](P8B-MAGICKS-Mail.md#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) zählt eine spätere Reaktivierung nach regulärer Kündigung als weiteres Postfach, solange ein anderes aktiv ist. Sonst gilt der Grundpreis. Ausdrückliche Kostenbestätigung, keine Reaktivierungsgebühr und keine Nachzahlung für inaktive Zeit.
+
+Bei [P8B.72](P8B-MAGICKS-Mail.md#p8b72--mehrere-postfächer-gemeinsam-kündigen) bis [P8B.75](P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) Gesamtkosten für die Auswahl zeigen. Bei Kündigungen jeden wirksamen Abgang berücksichtigen. Neue Postfächer und größere Speicherstufen erst ab jeweiliger Nutzbarkeit berechnen. Bei Verkleinerungen die Periodenenden und mögliche technische Kulanz getrennt abgleichen. Zehn aktive Postfächer einer Domain ohne Speicheraufpreise kosten monatlich netto 54,90 €. Nach sechs wirksamen Kündigungen sind es 24,96 € für vier Postfächer.
 
 **Beispiele (Abnahme P0B.16):** Drei Postfächer einer Domain → 19,97 € monatlich; nach Wegfall des ersten zwei verbleibende → 14,98 €. Zwei Domains mit je einem Postfach → zusammen 19,98 € monatlich.
 
