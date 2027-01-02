@@ -1,6 +1,6 @@
 # Offene Fragen (OPEN-QUESTIONS)
 
-**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · **P8B.1–P8B.60** Zwischenstand · Insights-Workstream **OFFEN** · Snapshot **2027-01-02** (`MAGICKS_P8B_60_CHECKPOINT`)
+**Stand:** P0B–P7.20 **dokumentiert** · **P7A** Planung **abgeschlossen** · **P7B.1–P7B.27** dokumentiert, **Ausführung ausstehend** · **P8.1–P8.124** fachlich abgeschlossen (Konzept), **Betrieb ausstehend** · **P8B.1–P8B.75** Zwischenstand · Insights-Workstream **OFFEN** · Snapshot **2027-01-02** (`MAGICKS_P8B_75_CHECKPOINT`)
 
 Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss — keine Umsetzung ableiten.
 
@@ -14,7 +14,7 @@ Jeder Eintrag: Frage, Risiko, vorgesehene Klärungsphase. Kein Owner-Beschluss �
 
 ## P8 · Fortschritt
 
-**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. PR #23 bis PR #26 sind übernommen. [P8B.1–P8B.60](concept/P8B-MAGICKS-Mail.md) sind als Konzept bestätigt, die [Mail-Nachweise](#p8b--offene-nachweise-für-magicks-mail) stehen aus. Owner-Prüfung des Zwischenstands, keine automatische Folgephase.
+**P8.1–P8.124** fachlich abgeschlossen — [P8-Hosting-und-Domains.md](concept/P8-Hosting-und-Domains.md), Register [DEC-P8-1-001](decisions/REGISTER.md#dec-p8-1-001) … [DEC-P8-124-001](decisions/REGISTER.md#dec-p8-124-001), **PF-P8-01**–**124** **GEPLANT**. Beschaffung, Provider-Nachweise, Deploy und Betriebsfreigabe **ausstehend**. PR #23 bis PR #27 sind übernommen. [P8B.1–P8B.75](concept/P8B-MAGICKS-Mail.md) sind als Konzept bestätigt, die [Mail-Nachweise](#p8b--offene-nachweise-für-magicks-mail) stehen aus. Owner-Prüfung des Zwischenstands, keine automatische Folgephase.
 
 | ID | Frage | Risiko | Klärung |
 | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ P8.1–P8.124 ist fachlich abgeschlossen. Die folgenden Punkte sind offene Nachw
 
 ## P8B · Offene Nachweise für MAGICKS Mail
 
-Der Zwischenstand enthält 60 geplante Prüffälle. Die folgenden Fragen sind vor der jeweiligen Freigabe zu klären. Sie verändern keine bestehenden OQ-IDs.
+Der Zwischenstand enthält 75 geplante Prüffälle. Die folgenden Fragen sind vor der jeweiligen Freigabe zu klären. Sie verändern keine bestehenden OQ-IDs.
 
 | Bezug | Risiko und offene Frage | Klärung |
 | --- | --- | --- |
@@ -130,6 +130,14 @@ Der Zwischenstand enthält 60 geplante Prüffälle. Die folgenden Fragen sind vo
 | [P8B.56](concept/P8B-MAGICKS-Mail.md#p8b56--abwesenheitsnotizen-über-den-mailanbieter) | Notiz mit Vorschau und Bestätigung, Zeitraum, Abschaltung zum Enddatum und Bedienung ohne Website-Platz je Anbieter nachweisen. Welcher Weg steht ohne API offen? | Anbieter, P9 |
 | [P8B.57](concept/P8B-MAGICKS-Mail.md#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain) bis [P8B.59](concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) | Verifizierung, starke Bestätigung, internen Zielkreis, Originalerhalt, Schleifen, Fristende, Benachrichtigung, Protokoll und Deaktivierung prüfen. Lassen sich Weiterleitungen vor der Neuvergabe eines Ziels sicher aussetzen? | Anbieter, Kontosicherheit, P10, P12 |
 | [P8B.60](concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) | Je Kandidat Pflichtumfang, API, belegte Anleitungen und fehlende optionale Funktionen abgleichen. Wer hält Nachweise und Freigaben aktuell? MIA, Portal und Master Admin bei geänderter Verfügbarkeit gemeinsam prüfen. | Anbieter, P9, P10, P13 |
+| [P8B.61](concept/P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und [P8B.62](concept/P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) | Wie meldet der Anbieter entfallende Funktionen, bestehende Regeln und neue Einkaufskonditionen? Stichtag, manuelle Pflege, Pflichtumfang, Preisvorschau, Kostenabgrenzung und Margenwarnung je Stufe prüfen. | Anbieter, P9, P10, P13 |
+| [P8B.63](concept/P8B-MAGICKS-Mail.md#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) und [P8B.64](concept/P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) | Welche Form, Fristen und Nachweise gelten je Markt und Vertrag? E-Mail und Portal, Rückläufer, Neuzustellung, Notfallkontakt ohne Vertragsdetails und Neuberechnung der 60 Tage sowie der Erinnerung 14 Tage vor Wirksamkeit prüfen. | P9, P10, P11C, P12 |
+| [P8B.65](concept/P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) und [P8B.66](concept/P8B-MAGICKS-Mail.md#p8b66--wirksamkeitsdatum-einer-preiserhöhung) | Zustimmungspflicht, Ablehnung, spätere Reaktion, Teilkündigung und ordentliche Kündigung durch MAGICKS prüfen. Welche reguläre Periode ist bei taggleichem Fristende, Pause, Jahreszahlung oder längeren Fristen zulässig? | P11–P11C, P12, P13 |
+| [P8B.67](concept/P8B-MAGICKS-Mail.md#p8b67--dauerhafte-preissenkungen-für-bestandskunden) bis [P8B.69](concept/P8B-MAGICKS-Mail.md#p8b69--vertragsänderungen-während-der-ankündigungsfrist) | Identische Leistungen, bessere Sonderkonditionen, Märkte und Preisversionen abgleichen. Getrennte Vertragsverantwortliche, zeitversetzte Preiswechsel, Neubuchung, Wegfall und erneute Erhöhung nur einzelner Positionen prüfen. | P9, P10, P11–P11C, P12 |
+| [P8B.70](concept/P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) und [P8B.71](concept/P8B-MAGICKS-Mail.md#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) | Ist die ursprüngliche Bestellreihenfolge bei parallelen Erstaktivierungen belegt? Wie wirken Sperrzeiten auf die Aktivdauer? Genau einen Grundpreis bei gleichzeitigem Ende, Widerruf, Rettung oder Rückkehr je Domain nachweisen. | P9, P11–P11C |
+| [P8B.72](concept/P8B-MAGICKS-Mail.md#p8b72--mehrere-postfächer-gemeinsam-kündigen) | Genaue Auswahl und starke Bestätigung, Abhängigkeiten innerhalb der Auswahl, mehrere Termine, Teilwiderruf, fehlgeschlagene Kündigung und Schutz rechtzeitiger Exportaufträge je Postfach prüfen. | Anbieter, P9, P10, P12 |
+| [P8B.73](concept/P8B-MAGICKS-Mail.md#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern) und [P8B.74](concept/P8B-MAGICKS-Mail.md#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern) | Je Position aktuelle Belegung und Aufpreis, bestehende Erweiterung, Nutzbarkeitsnachweis, Rundung, Periodenende und Kulanz prüfen. Vorgehen bei fehlender technischer Kulanzmöglichkeit und verzögerter Verkleinerung nachweisen. | Anbieter, P9, P11–P11C |
+| [P8B.75](concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Wie lassen sich unbekannter Status, Teilerfolg, versetzte Rückmeldungen, Widerruf während einer Wiederholung und ein Wechsel der Berechtigung sicher abgleichen? Einzelabrechnung, Fortschritt, Supportübergabe und Abschlussmeldung prüfen. | Anbieter, P9, P10, P11–P11C |
 
 ## Bekannte Konfliktprüfung
 

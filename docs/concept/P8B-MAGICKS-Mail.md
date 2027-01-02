@@ -1,6 +1,6 @@
 # MAGICKS · P8B · MAGICKS Mail
 
-**Planungsstand 02.01.2027** · P8B.1–P8B.60 beschlossen (Konzept) · Zwischenstand zur Owner-Prüfung · P8B bleibt offen.
+**Planungsstand 02.01.2027** · P8B.1–P8B.75 beschlossen (Konzept) · Zwischenstand zur Owner-Prüfung · P8B bleibt offen.
 
 MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das monatlich kündbare Zusatzprodukt startet im Zusammenhang mit einer Website. Ein bestehender Mailvertrag kann eigenständig weiterlaufen. Die aktuellen Beschlüsse ersetzen die Vorschläge für einen Umzugsservice und einen Webmail-Start. Sie lösen weder eine Bestellung noch eine technische Umsetzung aus.
 
@@ -28,6 +28,11 @@ MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das mona
 | Wie bleiben die Empfänger von Kontaktanfragen aktuell? | [P8B.53](#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) bis [P8B.55](#p8b55--formularzustellung-bei-geändertem-empfänger) |
 | Wie richte ich eine Abwesenheitsnotiz oder Weiterleitung ein? | [P8B.56](#p8b56--abwesenheitsnotizen-über-den-mailanbieter) bis [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) |
 | Was kann MAGICKS beim jeweiligen Anbieter übernehmen? | [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) |
+| Was passiert, wenn der Anbieter Leistungen oder Preise ändert? | [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) |
+| Welche Fristen und Optionen gelten bei Preiserhöhungen? | [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) bis [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung) |
+| Wann sinkt der Preis und wie bleibt die Kostenübersicht aktuell? | [P8B.67](#p8b67--dauerhafte-preissenkungen-für-bestandskunden) bis [P8B.69](#p8b69--vertragsänderungen-während-der-ankündigungsfrist) |
+| Welches Postfach trägt nach Kündigung oder Rückkehr den Grundpreis? | [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) und [P8B.71](#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) |
+| Wie ändere ich mehrere Postfächer gemeinsam? | [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen) bis [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) |
 
 ---
 
@@ -99,6 +104,8 @@ Bei Überschreitung einmalig 30 Tage kostenlose Kulanz ab dem geplanten Wechsel 
 
 Die Kündigung der Erweiterung lässt das Postfach selbst aktiv. Bei verspäteter Bearbeitung durch den Dienst die vereinbarte Preisänderung und die noch verfügbare technische Größe getrennt anzeigen. Die Kulanz ist kein zusätzlich buchbarer Tarif.
 
+Bei mehreren Verkleinerungen gelten diese Regeln je Position nach [P8B.74](#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern).
+
 Keine automatische Löschung, keine ungefragte Weiterberechnung des gekündigten Aufpreises. Postfach und Website bleiben bestehen. Die Kulanz ist vom Website-Medienmodell unabhängig.
 
 **Offener Nachweis.** Manuelle Reduzierung, Zustellung und Kosten in der Kulanz sowie das Vorgehen bei fehlender technischer Kulanz oder ausbleibender Einigung klären. Der Kunde darf keine technisch ungesicherte Zusage erhalten.
@@ -114,6 +121,8 @@ Nach ausdrücklicher Kostenbestätigung des Hauptbenutzers die Freischaltung sof
 Die gemeinsame Abrechnungslogik der Medienpakete wiederverwenden. Vor einer automatischen Wiederholung den tatsächlichen Anbieterstand abgleichen. Doppelbuchungen abfangen. Im Portal beantragte und verfügbare Größe sowie Bearbeitungsstand zeigen. MIA informiert über Erfolg oder Fehlschlag.
 
 Den vorhandenen Abrechnungsstichtag beibehalten. Eine bestätigte Erweiterung von 25 auf 50 GB bei 15 von 30 verbleibenden Tagen ergibt rechnerisch 2,99 € × 15 / 30 = 1,495 € vor Rundung. Das Beispiel greift der späteren Rundungsentscheidung nicht vor.
+
+Für die gemeinsame Freigabe und getrennte Abrechnung mehrerer Erweiterungen gelten [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern) und [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge).
 
 Bei Fehlschlag keine Berechnung. Für den Wechsel von 50 auf 100 GB beträgt der monatliche Unterschied 7,99 € − 2,99 € = 5,00 €. Die gemeinsame Logik vermischt keine Kontingente.
 
@@ -176,6 +185,8 @@ Nur der Hauptbenutzer darf nach erneuter starker Identitätsbestätigung zum End
 MIA erklärt je nach Bedarf Verkleinerung, Alias oder vollständige Kündigung. Vorher MAGICKS-Verwendungen prüfen, Aliasse neu zuordnen oder ausdrücklich aufgeben. Ein geschützter Export ist vorzusehen. Sieben Tage und 24 Stunden vor Ende erinnern. Alle zugehörigen Speichererweiterungen enden mit dem Postfach.
 
 Vor dem Auftrag Formularziele, Rechnungs- und Vertragsadressen, Sicherheitsmeldungen, Wiederherstellungsadressen, veröffentlichte Kontaktdaten und gegebenenfalls spätere Buchungsanfragen prüfen. MIA zeigt die Fundstellen und schlägt eine Ersatzadresse vor. Die Freigaben aus [P5.9](P5-Aenderungen.md#p59--veröffentlichung-laufender-änderungen) und die Verifizierung aus [P8.36](P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse) bleiben erforderlich. Abhängigkeiten nach Möglichkeit vor dem Abschalten klären. Der Kunde darf eine Warnung zum drohenden Verlust des Zugangs nicht mit einer bereits erfolgten Umleitung verwechseln.
+
+Bei mehreren Kündigungen nach [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen) diese Prüfung je Adresse durchführen. Grundpreis, Widerruf und Rückkehr nach [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) und [P8B.71](#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) berücksichtigen.
 
 Sofortige Zugangssperre bleibt unabhängig möglich. Website-Änderungen brauchen die üblichen Freigaben. Endgültige Löschung folgt P12. Bei Wegfall des ersten Postfachs rückt ein verbleibendes zum Grundpreis nach.
 
@@ -326,6 +337,8 @@ Bereits vorhandene Nachrichten schützen. Der Master Admin sieht betroffene Vorg
 Mehrere Postfächer lassen sich innerhalb der Anbietergrenzen in einem Auftrag über das Portal oder mit MIA bestellen. Der Hauptbenutzer bestätigt einmal die Gesamtkosten einschließlich der möglichen Preisfolge bei Teilerfolg.
 
 Je Postfach die Speicherstufe wählen und einen eigenen Einrichtungslink bereitstellen. Jede Position unabhängig nach P8B.16 freischalten und abrechnen. Pro Unternehmensdomain gilt der Grundpreis genau einmal für das erste erfolgreich bereitgestellte Postfach. Bei bereits aktiven Postfächern derselben Domain fällt er kein zweites Mal an.
+
+Den gemeinsamen Ablauf aus [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) nutzen. Die erste Bereitstellung bestimmt den anfänglichen Grundpreis. Das spätere Nachrücken regelt [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis).
 
 **Beispiel für eine neue Domain.** Drei Postfächer mit 25 GB, eines mit 50 GB und eines mit 100 GB. Monatliche Nettowerte vor zeitanteiliger Abrechnung nach [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail).
 
@@ -541,6 +554,8 @@ Die Ansicht folgt [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten--domain-gate
 
 Die Ansicht „Anbieter“ enthält die Funktionsübersicht aus [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway). Die Bearbeitung offener Störungen nach [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) nutzt die bestehende Auftragsverwaltung.
 
+Funktionsänderungen nach [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und Einkaufspreise mit Mindestmargen nach [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) in den vorhandenen Ansichten ausweisen. Die Freigabe von Verkaufspreisen bleibt bei [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook).
+
 Nur erforderliche technische und wirtschaftliche Daten. Kein regulärer Zugriff auf Passwörter, Nachrichten, Anhänge oder Korrespondenz. Der künftige Grok-Bot darf mit freigegebenen Ist-Daten auf Kostenanstiege, Margenrückgang, auffällige Ausfälle und Optimierungsmöglichkeiten hinweisen. Keine erweiterten Rechte.
 
 **Offener Nachweis.** P9 und P10 prüfen Datenquellen, Aktualität, Zugriffsgrenzen und Darstellung. P11–P11C und P13 gleichen Erlöse, Einkauf, Kostenverteilung und Deckungsbeitrag mit der zentralen Rechnung ab.
@@ -683,6 +698,8 @@ Die Kündigungserinnerungen aus P8B.9 betreffen das Vertragsende. Die Löschhinw
 
 Der Hauptbenutzer kann nach erneuter starker Identitätsbestätigung die bisherige Adresse für die berechtigte Reaktivierung, ein leeres neues Postfach oder einen kostenlosen Alias eines vorhandenen Postfachs verwenden. MIA erklärt die Unterschiede und empfiehlt die günstigste passende Lösung.
 
+Bei einer Rückkehr nach regulärem Vertragsende den Preis nach [P8B.71](#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) vor der Bestätigung ausweisen.
+
 Vor Reaktivierung Rechte an den Inhalten prüfen. Bei Neuvergabe die Freigabe der Adresse nachweisen und alte und neue Daten strikt trennen. Frühere Passwörter, Zugriffsrechte, Sitzungen, Links und Weiterleitungsregeln nicht übernehmen. Alte Exportrechte und die ursprüngliche Rettungsfrist bleiben bei Neuvergabe bestehen.
 
 | Wahl | Neue Nachrichten | Bisherige Daten |
@@ -720,6 +737,8 @@ Eigenständige Domainverträge bleiben unberührt. Rechnungen und Vertragsunterl
 **BESCHLOSSEN (Konzept)** · [DEC-P8B-40-001](../decisions/REGISTER.md#dec-p8b-40-001) · **PF-P8B-40** · **GEPLANT**
 
 Bei bestätigter dauerhafter Unzustellbarkeit die unabhängige Notfallkontaktadresse als ungültig markieren. Bei vorübergehenden Zustellproblemen zunächst erneut versuchen.
+
+Bei einer unzustellbaren Preisankündigung gilt zusätzlich [P8B.64](#p8b64--nicht-zustellbare-preisankündigungen). Eine nicht erreichbare Vertragsadresse macht die unabhängige Notfalladresse nicht automatisch ungültig.
 
 Die Zustellmeldungen der Plattform-E-Mails verwenden. Den Zustand im Portal deutlich und im Master Admin sichtbar machen. MIA fordert den zuständigen Hauptbenutzer zur Aktualisierung auf. Die Ersatzadresse verifizieren. Bei einem gleichzeitig kritischen Ereignis intern eskalieren.
 
@@ -1144,9 +1163,339 @@ Vollständig integriert bedeutet direkte Verwaltung über MAGICKS und MIA im erl
 
 Die Übersicht gehört in den Bereich „Anbieter“ des bestehenden Gateways nach [P8B.30](#p8b30--e-mail-gateway-im-master-admin). Getrennt feststellen, was der Anbieter grundsätzlich kann, was in MAGICKS freigegeben ist und wozu der einzelne Nutzer berechtigt ist. Eine neue Anbieterfunktion allein ändert weder Preise noch Rechte noch bestehende Verträge.
 
+Für spätere Änderungen des belegten Umfangs gilt [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters).
+
 Pflichtumfang und Bedienweg getrennt prüfen. Eine Anleitung hebt keine Sicherheits- oder Leistungsanforderung auf. Ungeprüfte Funktionen nicht als verfügbar zusagen. Konkrete Anbieterzuordnung, Beschaffung und Betriebsfreigabe bleiben offen. Die drei Stufen sind keine Benutzerrollen.
 
 **Offener Nachweis.** Je Kandidat und Funktion Nachweis, mögliche Bedienwege, Rechte, Einschränkungen, erforderliche Freigaben und Änderbarkeit prüfen. P9 und P10 gleichen Anbieterstand, Kundensicht und MIA ab. P13 prüft die Wirtschaftlichkeit.
+
+---
+
+## P8B.61 · Änderungen am Funktionsumfang des Mailanbieters
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-61-001](../decisions/REGISTER.md#dec-p8b-61-001) · **PF-P8B-61** · **GEPLANT**
+
+Ändert oder beendet der Anbieter eine Funktion, gleicht MAGICKS den belegten Umfang im E-Mail-Gateway ab. Änderungen und betroffene Verträge, Postfächer und Einstellungen möglichst automatisch ermitteln.
+
+Den Owner im Master Admin und später den Grok-Bot im freigegebenen Umfang informieren. Neue Buchungen oder Aktivierungen im betroffenen Umfang verhindern. Bestehende Regeln auf ihre tatsächliche Funktion prüfen. Betroffene rechtzeitig informieren und über MIA belegte Alternativen erläutern.
+
+| Beobachtung | Reaktion |
+| --- | --- |
+| Verwaltung kurzzeitig nicht erreichbar | [P8B.28](#p8b28--ausfall-des-mailanbieters) anwenden. Den Status offener Aufträge klären. |
+| Der Anbieter stellt die API für eine Funktion ein | Den bisherigen Bedienweg sperren. Einen belegten alternativen Weg nach [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) erst nach Prüfung der Rechte und Schutzregeln zeigen. |
+| Der Anbieter stellt die Leistung ein | Betroffene Nutzung prüfen, neue Aktivierungen verhindern und rechtzeitig über Folgen und Möglichkeiten informieren. |
+
+Beispiel für Weiterleitungen. Die Anzeige „nicht mehr einrichtbar“ sagt nichts darüber aus, ob noch Kopien aus einer vorhandenen Regel versendet werden. Vor einer Aussage zum Zustand die betreffende Regel prüfen. Bei Unklarheit nach [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben) klären.
+
+Die bestehende Anbieterübersicht genügt. Vorübergehende Störungen nach P8B.28 behandeln. Wegfall einer API und Einstellung der Leistung unterscheiden. Keine eigenmächtige Preis- oder Vertragsänderung. Bei Wegfall einer Pflichtleistung die Eignung erneut prüfen.
+
+**Offener Nachweis.** Anbieterhinweise, erkennbare Bestandsregeln und Änderungen an Bedienwegen nachweisen. Den Umgang mit unbekanntem Status und weggefallenen Pflichtleistungen in P9 und P10 prüfen.
+
+---
+
+## P8B.62 · Einkaufspreise und Mindestmargen für MAGICKS Mail
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-62-001](../decisions/REGISTER.md#dec-p8b-62-001) · **PF-P8B-62** · **GEPLANT**
+
+Einkaufspreise im E-Mail-Gateway mit Gültigkeitsdatum führen. Änderungen möglichst automatisch erkennen, andernfalls manuell hinterlegen. Mindestmargen im Master Admin konfigurierbar machen.
+
+Auswirkungen je Postfach, je Speicherstufe und insgesamt zeigen. Bei Unterschreitung den Owner und später den Grok-Bot informieren. Der Bot darf Maßnahmen empfehlen. Jede Änderung der Verkaufspreise erfordert die ausdrückliche Freigabe des Owners im zentralen Pricebook.
+
+**Rechenbeispiel mit fiktiven Einkaufspreisen.** Bei 500 gleich betroffenen Postfächern steigt der Einkauf von 1,50 € auf 1,80 € je Postfach und Monat. Die Steigerung um 20 % ergibt für diesen Bestand 500 × 0,30 € = 150,00 € zusätzliche Monatskosten ab dem Stichtag. Die Rechnung ist keine Anbieterangabe.
+
+Im bestehenden Bereich „Preise & Kosten“ nach [P8B.30](#p8b30--e-mail-gateway-im-master-admin) den Margeneffekt der neuen Konditionen für denselben Bestand prüfen. Selbst wenn der Grok-Bot beispielhaft 0,50 € Aufschlag für Neukunden empfiehlt, ändert sich kein Verkaufspreis ohne Owner-Freigabe. Ein nur für Neukunden geändertes Angebot löst keine Erhöhung bestehender Rechnungen aus.
+
+Keine automatische Weitergabe an Kunden. Vorschau und tatsächliche Kosten trennen. Kosten nur einmal erfassen. Vertragsversionen nach P2.11 wahren. Erst eine Änderung des Kundenpreises löst die zugehörige Kundenkommunikation aus.
+
+**Offener Nachweis.** P13 prüft Einkaufskonditionen, Schwellenwerte und Berechnungsgrundlage der Marge. P10 prüft Datenquelle, Stichtag, fehlende Einkaufspreise und Warnungen. Kein fester Mindestwert beschlossen.
+
+---
+
+## P8B.63 · Ankündigung von Preiserhöhungen für Bestandskunden
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-63-001](../decisions/REGISTER.md#dec-p8b-63-001) · **PF-P8B-63** · **GEPLANT**
+
+Für alle MAGICKS-Produkte gilt bei einer geplanten Erhöhung für bestehende Verträge ein Vorlauf von mindestens 60 Tagen. Betroffene per E-Mail und im Kundenportal informieren. 14 Tage vor dem jeweiligen Wirksamkeitsdatum erinnern.
+
+Bisherigen und neuen Preis, Grund, monatliche Mehrkosten sowie den vorgesehenen Termin nennen. Kündigung und gegebenenfalls Zustimmung zugänglich machen. Versand, Nachweis und erforderliche Zustimmung getrennt protokollieren. MIA beantwortet Rückfragen.
+
+**Produktübergreifende Regel.** [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook) führt den Prozess zentral für MAGICKS Mail, Website-Tarife, Hosting, Domains und weitere Leistungen. Die folgenden Beschlüsse bis [P8B.69](#p8b69--vertragsänderungen-während-der-ankündigungsfrist) legen die Regeln für Preisänderungen fest. Preise einer ausdrücklich neu bestellten Leistung bleiben davon getrennt.
+
+| Zeitpunkt | Vorgang |
+| --- | --- |
+| Vor Ankündigung | Betroffene Vertragsversionen und Konditionen prüfen. Die Freigabe des Owners gilt für die ausgewählte Zielgruppe. |
+| Mindestens 60 Tage vorher | E-Mail senden und Mitteilung im Portal bereitstellen. Nachweise je Vertrag und Position festhalten. |
+| 14 Tage vor Wirksamkeit | An die anstehende Erhöhung und noch offene Entscheidungen erinnern. |
+| Vor Berechnung | Termin, wirksame Vertragsversion, Nachweis und erforderliche Zustimmung für die jeweilige Position abgleichen. |
+
+Die Benachrichtigung einer zuständigen Person darf keine fremden Vertragsdaten enthalten. Die Folgen eines Zustellfehlers regelt [P8B.64](#p8b64--nicht-zustellbare-preisankündigungen).
+
+Der Vorlauf ist ein MAGICKS-Standard. Eine Ankündigung allein ändert keinen Vertrag. Bei reinen Neukundenpreisen bleiben bestehende Verträge unberührt. Für eine Erhöhung zusätzlich P8B.64 bis P8B.66 beachten.
+
+**Offener Nachweis.** P12 prüft je Markt und Vertrag Zulässigkeit, längere Fristen, Form, Zugang, Zustimmung und Kündigungsmöglichkeiten. Die Prüfung umfasst auch die Mitteilungstexte. P11–P11C prüfen Termine und Abrechnung. Keine rechtliche Freigabe.
+
+---
+
+## P8B.64 · Nicht zustellbare Preisankündigungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-64-001](../decisions/REGISTER.md#dec-p8b-64-001) · **PF-P8B-64** · **GEPLANT**
+
+Bei vorübergehendem Fehler die Ankündigung erneut zustellen. Bei dauerhaftem Fehler im Portal deutlich warnen. Die betroffene Erhöhung bis zur nachweisbaren Benachrichtigung zurückstellen. Ab diesem Nachweis die 60 Tage neu zählen.
+
+MIA bittet den zuständigen Kunden um Aktualisierung der Adresse. Dem unabhängigen Notfallkontakt ausschließlich das Erreichbarkeitsproblem melden. Ungelöste Fälle unter „Handlungsbedarf“ vorlegen. Den bisherigen Preis bis zur wirksamen Umstellung beibehalten und Erinnerung sowie Termin neu bestimmen.
+
+**Beispiel für den Neustart der Frist.** Die Ankündigung vom 10. Januar 2027 ist dauerhaft unzustellbar. Die Benachrichtigung gelingt nachweislich erst am 20. Februar. 60 Tage später ist der 21. April. Bei monatlicher Abrechnung zum Ersten wäre der nächste Termin am 1. Mai und die Erinnerung am 17. April. Das Beispiel setzt erfüllte Vertragsvoraussetzungen voraus.
+
+Den alten Termin im Verlauf nachvollziehbar lassen. Der ursprüngliche Versand, der Warnhinweis im Portal und die Mitteilung an den Notfallkontakt belegen für sich allein keine erfolgreiche erneute Benachrichtigung.
+
+Benachrichtigung und Zustimmung getrennt behandeln. Der Notfallkontakt erhält weder Preise noch Vertragsdetails noch Rechte. Für den Meldestatus die bestehende Logik aus P8B.40 nutzen. Die Meldung an den Notfallkontakt startet keine Frist.
+
+**Offener Nachweis.** P12 prüft die anerkannten Nachweise je Kanal einschließlich Portal. P9 und P10 prüfen Rückläufer, ausbleibende Meldungen, verspätete Rückmeldungen und Fälle ohne erreichbaren Notfallkontakt. P11C prüft den neuen Termin.
+
+---
+
+## P8B.65 · Ablehnung einer Preiserhöhung und fehlende Zustimmung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-65-001](../decisions/REGISTER.md#dec-p8b-65-001) · **PF-P8B-65** · **GEPLANT**
+
+Bei ausdrücklicher Ablehnung oder ausbleibender erforderlicher Zustimmung gilt der bisherige Vertrag zunächst weiter. Schweigen nicht als automatische Zustimmung werten.
+
+MIA erklärt den Grund, nennt gegebenenfalls günstigere Alternativen und ermöglicht die gesonderte Kündigung betroffener Zusatzleistungen nach den jeweiligen Bedingungen. Unwirtschaftliche Bestandsverträge im Master Admin kennzeichnen. Der künftige Grok-Bot darf analysieren und Maßnahmen empfehlen.
+
+| Situation | Folge für die betroffene Position |
+| --- | --- |
+| Ausdrückliche Ablehnung | Bisherigen Vertrag zunächst fortführen, Optionen erläutern und Entscheidung festhalten. |
+| Erforderliche Zustimmung fehlt | Auf bisheriger Grundlage abrechnen und offene Entscheidung kenntlich machen. |
+| Voraussetzungen erfüllt | Den regulären Termin nach [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung) prüfen. |
+
+Der Owner entscheidet über das Preisangebot und gegebenenfalls gesondert über eine ordentliche Kündigung durch MAGICKS. Die kundenseitige Zustimmung bleibt eine eigenständige Entscheidung. Bei Mail gilt die Zuständigkeit nach [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag).
+
+Eine ordentliche Kündigung durch MAGICKS ist nur nach ausdrücklicher Freigabe des Owners und im Rahmen der jeweiligen Vertragsbedingungen und zulässigen Fristen vorgesehen. Eine Kennzeichnung erteilt keine Kündigungsbefugnis.
+
+**Offener Nachweis.** P11C und P12 klären, wann eine Zustimmung erforderlich ist, welche Änderungs- und Kündigungswege zulässig sind und wie Ablehnung, Fristen und Fortführung dokumentiert werden. P13 prüft die Wirtschaftlichkeit.
+
+---
+
+## P8B.66 · Wirksamkeitsdatum einer Preiserhöhung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-66-001](../decisions/REGISTER.md#dec-p8b-66-001) · **PF-P8B-66** · **GEPLANT**
+
+Eine zulässige Preiserhöhung wird bei allen MAGICKS-Produkten frühestens zum nächsten regulären Abrechnungsbeginn nach Ablauf der Ankündigungsfrist wirksam. Alle erforderlichen Zustimmungen müssen vorliegen.
+
+Den bisherigen Preis bis zum Ende der bezahlten Periode erhalten. Bei Jahreszahlung gilt das bis zum Ende der bezahlten Jahresperiode. Im Portal den zukünftigen Preis und das genaue Wirksamkeitsdatum anzeigen. Bei Verschiebung die Anzeige und die Erinnerung aktualisieren.
+
+**Beispiel für Monatszahlung.** Bei belegter Ankündigung am 10. Januar 2027 ist der 11. März der Tag 60 Tage später. Für den 1. April als ersten geeigneten Abrechnungsbeginn erfolgt die Erinnerung am 18. März. Der März bleibt vollständig beim bisherigen Preis.
+
+**Beispiel für eine bereits bezahlte Jahresperiode.** Ist dieselbe Leistung bis einschließlich 31. Dezember 2027 bezahlt, kommt der höhere Preis frühestens ab 1. Januar 2028 in Betracht. Die Erinnerung für diesen Termin fällt auf den 18. Dezember 2027. Die offenen Fragen zur Jahreszahlung in [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung) bleiben bestehen.
+
+Keine rückwirkende Belastung. Die anteilige Abrechnung einer ausdrücklich bestellten neuen Leistung ab Nutzbarkeit bleibt eigenständig. Ein Termin allein ersetzt weder Benachrichtigung noch erforderliche Zustimmung.
+
+**Offener Nachweis.** P11–P11C und P12 prüfen Stichtagsgrenzen, spätere Zustimmung, längere Vorläufe, Pausen, Jahreszahlung und den Umgang mit verschobenen Terminen. Keine Entscheidung über ein neues Jahreszahlungsangebot.
+
+---
+
+## P8B.67 · Dauerhafte Preissenkungen für Bestandskunden
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-67-001](../decisions/REGISTER.md#dec-p8b-67-001) · **PF-P8B-67** · **GEPLANT**
+
+Bei identischem Leistungsumfang erhalten berechtigte Bestandskunden aller MAGICKS-Produkte eine dauerhaft freigegebene reguläre Preissenkung automatisch ab dem nächsten regulären Abrechnungszeitraum. Günstigere Sonderkonditionen bleiben erhalten.
+
+Den wirksamen Kundenpreis mit dem neuen regulären Preis für dieselbe Leistung vergleichen. Den günstigeren Preis bei gleichem Umfang nachvollziehbar in der Vertragsversion abbilden. Betroffene automatisch per E-Mail und im Portal informieren. Keine Wartefrist von 60 Tagen.
+
+Der Owner gibt die dauerhafte reguläre Preissenkung frei. Die Anwendung auf die berechtigten Verträge erfolgt anschließend über den dokumentierten Versionswechsel nach [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook). Zusatzleistungen, Berechtigungen und günstigere Konditionen erhalten.
+
+| Monatspreis im Beispiel | Neuer regulärer Preis | Ergebnis bei gleichem Umfang |
+| --- | --- | --- |
+| 4,99 € | 3,99 € dauerhaft | Künftig 3,99 € ab nächster Periode |
+| 3,49 € Sonderpreis | 3,99 € dauerhaft | 3,49 € bleiben erhalten |
+| 4,99 € | 3,99 € nur als Werbeaktion | 4,99 € bleiben im bestehenden Vertrag |
+
+Die Werte dienen der Gegenprobe. Die beschlossenen Startpreise in [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) bleiben unverändert.
+
+Zeitlich begrenzte Neukundenaktionen und Rabattkampagnen ausnehmen. Keine rückwirkenden Erstattungen bereits bezahlter Zeiträume. Die automatische Anwendung setzt eine freigegebene Preissenkung voraus. Ein gesunkener Einkaufspreis allein genügt nicht.
+
+**Offener Nachweis.** P2.11 und P11–P11C gleichen identische Leistungen, Sonderkonditionen, Märkte, Währungen und Vertragsversionen ab. Die Prüfung bestehender Rabatte darf keinen Preisnachteil erzeugen.
+
+---
+
+## P8B.68 · Gebündelte Preisankündigungen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-68-001](../decisions/REGISTER.md#dec-p8b-68-001) · **PF-P8B-68** · **GEPLANT**
+
+Preisänderungen produktübergreifend je Unternehmen und zuständigem Vertragsverantwortlichen in einer verständlichen Mitteilung bündeln. Nur Leistungen zusammenfassen, für die diese Person zuständig ist.
+
+Leistungen einzeln aufführen, bisherige und neue Gesamtkosten sowie monatliche und jährliche Differenz zeigen. Einzelheiten im Portal zugänglich machen. Unterschiedliche Wirksamkeitsdaten und erforderliche Zustimmungen je Position getrennt führen.
+
+**Beispiel einer gebündelten Mitteilung.** Fünf Postfächer derselben Domain ohne Speicheraufpreise. Nur der Preis weiterer Postfächer sinkt in diesem Beispiel dauerhaft. Alle Beträge netto.
+
+| Position | Bisher pro Monat | Künftig pro Monat |
+| --- | ---: | ---: |
+| Erstes Postfach | 9,99 € | 9,99 € |
+| Vier weitere Postfächer | 4 × 4,99 € = 19,96 € | 4 × 3,99 € = 15,96 € |
+| Summe | 29,95 € | 25,95 € |
+
+Die monatliche Ersparnis beträgt 4,00 €. Bei zwölf gleichen Monaten sind das 48,00 €. Die Vertragszuständigkeit aus [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) ist entscheidend. Die gemeinsame Notfalladresse aus [P8B.41](#p8b41--gemeinsame-warnungen-für-mehrere-websites) ist kein Verteiler für diese Kostenübersicht.
+
+Bündelung darf keine Frist verzögern, keine Zuständigkeiten vermischen und keine pauschale Zustimmung erzeugen. Bei versetzten Terminen den zeitlichen Verlauf kenntlich machen. Eine auf zwölf Monate bezogene Differenz ist keine zugesagte Jahresrechnung.
+
+**Offener Nachweis.** P9 und P10 prüfen getrennte Sichten, mehrere Unternehmen, Zuständigkeitswechsel und zeitversetzte Änderungen. P11–P11C prüfen die Summen bei unterschiedlichen Perioden, Währungen, Rabatten und Fristen.
+
+---
+
+## P8B.69 · Vertragsänderungen während der Ankündigungsfrist
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-69-001](../decisions/REGISTER.md#dec-p8b-69-001) · **PF-P8B-69** · **GEPLANT**
+
+Bei Änderungen während der Ankündigungsfrist die Kostenübersicht produktübergreifend automatisch neu berechnen. Wirksam gekündigte Leistungen ab Vertragsende herausnehmen. Neubuchungen zu den bei der Bestellung ausdrücklich bestätigten Konditionen führen.
+
+Für unveränderte Leistungen die ursprüngliche Frist beibehalten. Wird ein angekündigter Preis nachträglich erhöht, für die betroffenen Positionen neu ankündigen und die Frist neu starten. Den angepassten Verlauf im Portal zeigen. MIA erläutert Unterschiede zur ursprünglichen Mitteilung.
+
+| Änderung innerhalb des Vorlaufs | Auswirkung auf die Übersicht |
+| --- | --- |
+| Zwei Postfächer gekündigt | Bis zum jeweiligen Ende mitführen. Danach Grundpreis und verbleibende Postfächer nach [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) ausweisen. |
+| Speicher hinzugebucht | Bestätigten Mehrpreis mit tatsächlichem Nutzungsbeginn nach [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung) berücksichtigen. |
+| Ein angekündigter Preis wird nochmals erhöht | Betroffene Position erneut ankündigen, Frist und Termin neu ermitteln. Die übrigen Termine bleiben erhalten. |
+
+Eine korrigierte Gesamtsumme darf eine bereits erteilte Bestätigung nicht auf weitere kostenpflichtige Leistungen ausdehnen.
+
+Eine geänderte Gesamtsumme durch eine bestätigte Bestellung oder Kündigung erhöht für sich genommen keinen angekündigten Einzelpreis. Die Preiszuordnung beim Wegfall des ersten Postfachs folgt P8B.70. Eine Zustimmung für einen bisherigen Preis deckt keinen höheren Preis automatisch ab.
+
+**Offener Nachweis.** P11–P11C prüfen zeitgleiche Buchungen, Kündigungen, geänderte Preisversionen, verschobene Stichtage und die eindeutige Zuordnung der Nachweise. P12 prüft die erneute Ankündigung.
+
+---
+
+## P8B.70 · Reihenfolge beim Nachrücken zum Grundpreis
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-70-001](../decisions/REGISTER.md#dec-p8b-70-001) · **PF-P8B-70** · **GEPLANT**
+
+Endet das bisherige Postfach zum Grundpreis, rückt je Unternehmensdomain automatisch das am längsten durchgehend aktive verbleibende Postfach nach. Bei gleichzeitiger Aktivierung entscheidet die ursprüngliche Bestellreihenfolge.
+
+Erst zum wirksamen Vertragsende umstellen. MIA zeigt vor der Kündigungsbestätigung das nachrückende Postfach und die zukünftigen Gesamtkosten. Speichererweiterungen der verbleibenden Postfächer bleiben jeweils zugeordnet. Die Erweiterungen des gekündigten Postfachs enden mit ihm.
+
+**Beispiel für drei Postfächer derselben Domain.** Alle Werte sind monatliche Nettopreise ohne Aufpreise nach [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail). Das zweite Postfach ist länger aktiv als das dritte.
+
+| Adresse | Vor Ende | Nach Ende |
+| --- | ---: | ---: |
+| info@example.org | 9,99 € | beendet |
+| kontakt@example.org | 4,99 € | 9,99 € |
+| buchhaltung@example.org | 4,99 € | 4,99 € |
+| Gesamt | 19,97 € | 14,98 € |
+
+Das Nachrücken setzt die bereits vereinbarte Preisstaffel bei geänderter Menge um. Es ändert weder den vereinbarten Grundpreis noch den Preis eines weiteren Postfachs. Eine tatsächliche Änderung dieser Sätze folgt [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook).
+
+Bei mehreren zeitgleichen Abgängen nur die verbleibenden aktiven Postfächer derselben Domain betrachten. Ohne verbleibendes Postfach gibt es keinen Nachfolger. Die Preiszuordnung überträgt weder Rechte noch Nachrichten.
+
+**Offener Nachweis.** P9 und P11–P11C prüfen unterbrechungsfreie Aktivzeiten, gleichzeitige Aktivierungen auch aus parallelen Bestellungen, stabile Bestellreihenfolge, Sperrzeiten, Widerrufe und gleichzeitige Vertragsenden.
+
+---
+
+## P8B.71 · Preiszuordnung bei Widerruf und Reaktivierung
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-71-001](../decisions/REGISTER.md#dec-p8b-71-001) · **PF-P8B-71** · **GEPLANT**
+
+Ein rechtzeitiger Widerruf vor dem wirksamen Ende erhält die Preiszuordnung. Bei einer Reaktivierung nach dem Ende innerhalb der Rettungsfrist behält das nachgerückte Postfach den Grundpreis.
+
+Bei bestehendem aktivem Postfach derselben Domain das zurückkehrende als weiteres Postfach führen. Andernfalls gilt der Grundpreis. Vor der Reaktivierung die Kosten ausdrücklich bestätigen lassen und die bisherige Berechtigung prüfen. Erst ab nachgewiesener Nutzbarkeit abrechnen.
+
+**Beispiel für zwei Postfächer derselben Domain.** Monatliche Nettowerte nach [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) ohne Speicheraufpreise. Der Hauptbenutzer reaktiviert das frühere Postfach innerhalb der Rettungsfrist nach regulärer Kündigung.
+
+| Adresse | Vor Ende | Nach Ende | Nach Rückkehr |
+| --- | ---: | ---: | ---: |
+| info@example.org | 9,99 € | inaktiv | 4,99 € |
+| kontakt@example.org | 4,99 € | 9,99 € | 9,99 € |
+| Gesamt | 14,98 € | 9,99 € | 14,98 € |
+
+Die Tabelle zeigt Monatswerte. Den anteiligen Beginn bei erneuter Nutzbarkeit getrennt ausweisen. Die Aktivierung ist nach [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden) stark zu bestätigen. Eine neue, leere Belegung derselben Adresse gibt keinen Zugriff auf den früheren Inhalt.
+
+Keine Reaktivierungsgebühr und keine Nachberechnung für die inaktive Zeit. Bei regulärer Kündigung gilt die 30-tägige Rettungsfrist aus P8B.37. Wiedergewinnung nach Domainverlust, Neuvergabe und Alias getrennt behandeln. Keine automatische Rückkehr früherer Zugriffsrechte.
+
+**Offener Nachweis.** P9 und P11–P11C prüfen die zeitliche Grenze zwischen Widerruf und Reaktivierung, aktive Verträge, Preisvorschau, Kostenbestätigung und parallele Wiederfreigaben. P12 prüft die Berechtigungen.
+
+---
+
+## P8B.72 · Mehrere Postfächer gemeinsam kündigen
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-72-001](../decisions/REGISTER.md#dec-p8b-72-001) · **PF-P8B-72** · **GEPLANT**
+
+Der Hauptbenutzer kann mehrere Postfächer auswählen und die geprüfte Auswahl mit einer gemeinsamen starken Identitätsbestätigung kündigen. MIA kann die Auswahl und die Vorschau vorbereiten.
+
+Vorab alle bekannten Abhängigkeiten prüfen, insbesondere Aliasse, Weiterleitungen und Kontaktformulare. Je Postfach Kündigungstermin und Folgen sowie insgesamt die künftigen Kosten zeigen. Jede Kündigung bleibt bis zu ihrem Wirksamwerden separat widerrufbar. Die 30-tägige Rettungsfrist beginnt je Postfach mit dessen bezahltem Ende.
+
+Vor der Bestätigung die Prüfungen nach [P8B.9](#p8b9--ein-postfach-vollständig-kündigen) für die gesamte Auswahl durchführen. Wenn etwa ein Alias auf ein ebenfalls gekündigtes Ziel verweist, ist die Zustellung damit nicht gesichert. Erforderliche Ersatzwege nach [P8B.55](#p8b55--formularzustellung-bei-geändertem-empfänger) und bestehende Weiterleitungen nach [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) gesondert behandeln. Die Erinnerungen vor Ende und vor Löschung sowie der Schutz laufender Rettungsaufträge nach [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) bleiben je Position bestehen.
+
+**Rechenbeispiel ohne Zusatzspeicher.** Zehn Postfächer derselben Domain kosten 9,99 € + 9 × 4,99 € = 54,90 € netto monatlich. Nach sechs wirksamen Kündigungen kosten vier Postfächer 9,99 € + 3 × 4,99 € = 24,96 €. Die Differenz beträgt 29,94 € pro Monat und 359,28 € bei zwölf gleichen Monaten.
+
+Die gemeinsame Bestätigung gilt nur für die geprüfte Auswahl. Gesonderte Freigaben für Ersatzempfänger, Weiterleitungen oder Website-Änderungen bleiben erforderlich. Fehlgeschlagene Positionen einzeln anzeigen. Keine ungeprüfte Übertragung von Daten oder Rechten.
+
+**Offener Nachweis.** P9, P10 und P12 prüfen Abhängigkeiten innerhalb der Auswahl, geänderte Ziele, einzelne Widerrufe, Fristen, rechtzeitig beantragte Exporte und Teilerfolge. P11–P11C prüfen den Grundpreis nach jedem wirksamen Abgang.
+
+---
+
+## P8B.73 · Speicher mehrerer Postfächer gemeinsam erweitern
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-73-001](../decisions/REGISTER.md#dec-p8b-73-001) · **PF-P8B-73** · **GEPLANT**
+
+Für mehrere ausgewählte Postfächer jeweils eine eigene Gesamtgröße festlegen. MIA prüft auf Wunsch die Belegung und empfiehlt je Postfach die günstigste passende Erweiterung. Der Hauptbenutzer bestätigt die ausgewiesenen Mehrkosten gemeinsam.
+
+Vorhandene Aufpreise einrechnen. Bisherige und gewünschte Größe, Preisunterschied je Position und gesamte Mehrkosten zeigen. Erweiterungen einzeln freischalten und erst ab nachgewiesener Nutzbarkeit anteilig abrechnen. Fehlschläge separat behandeln.
+
+**Beispiel für eine angeforderte Empfehlung.** Drei Postfächer mit je 25 GB. Die Belegung dient hier nur als Beispiel, sie löst keine Bestellung aus.
+
+| Postfach | Belegung | Vorschlag | Monatlicher Mehrpreis netto |
+| --- | ---: | --- | ---: |
+| info@example.org | 96 % | 50 GB gesamt | 2,99 € |
+| vertrieb@example.org | 98 % | 50 GB gesamt | 2,99 € |
+| buchhaltung@example.org | 42 % | 25 GB beibehalten | 0,00 € |
+| Summe | | | 5,98 € |
+
+Bei unterschiedlichen Zeitpunkten der Freischaltung den Mehrpreis für jedes geänderte Postfach einzeln ab Nutzbarkeit berechnen. Die Vorschau zeigt daneben die Gesamtwirkung nach vollständiger Freischaltung.
+
+Keine automatische Buchung auf Empfehlung. Die eigene Speicheranfrage eines Mitarbeiters nach P8B.50 verleiht keine Freigaberechte für die Gruppe. Bestehende Kontingente bei Fehlschlag erhalten. Keine Belastung für eine fehlgeschlagene Erweiterung.
+
+**Offener Nachweis.** P9 und P11–P11C gleichen bereits gebuchte Stufen, geänderte Belegung, Teilerfolg, zeitanteilige Beträge, Rundung und parallele Anfragen ab. P10 prüft die verständliche Vorschau.
+
+---
+
+## P8B.74 · Speicher mehrerer Postfächer gemeinsam verkleinern
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-74-001](../decisions/REGISTER.md#dec-p8b-74-001) · **PF-P8B-74** · **GEPLANT**
+
+Der Hauptbenutzer kann Erweiterungen mehrerer Postfächer in einer gemeinsamen Auswahl verkleinern oder kündigen. Jedes Postfach bleibt aktiv. Für jede Position gilt ihr eigenes bezahltes Periodenende.
+
+Belegung vor der Bestätigung und je Position vor dem Wechsel prüfen. MIA zeigt auf Kundenwunsch mögliche Verkleinerungen und Einsparungen. Eine gemeinsame Bestätigung des Hauptbenutzers einholen. Bei Überschreitung die bestehenden Regeln aus P8B.4 anwenden.
+
+Bei einer Reduzierung von 100 auf 50 GB entfällt nach den Startpreisen ein monatlicher Nettoanteil von 5,00 €. Beim Wegfall der Erweiterung von 50 auf 25 GB entfallen 2,99 €. Das Postfach selbst bleibt kostenpflichtig.
+
+Sieben Tage und einen Tag vor dem jeweiligen Wechsel erinnern. Belegung, gewünschte Stufe, wirksamen Preis und tatsächlich verfügbaren Speicher getrennt zeigen. Bei einer offenen Überschreitung die anderen zulässigen Positionen weiterbearbeiten. Eine Reduzierung der Erweiterung löst keine Rettungsfrist für ein gekündigtes Postfach aus.
+
+Keine regelmäßigen unaufgeforderten Kündigungsempfehlungen. Keine automatische Löschung von E-Mails. Bei Überschreitung einmalig 30 Tage kostenlose Kulanz ab geplantem Wechsel, sofern technisch möglich. Bei anhaltender Überschreitung persönlich klären. Keine ungefragte Weiterberechnung des gekündigten Aufpreises. Reguläre Speicherwarnungen bleiben erhalten.
+
+**Offener Nachweis.** Anbieterfähigkeit zur Kulanz und Verfahren bei fehlender Unterstützung offen prüfen. P9 und P11–P11C prüfen unterschiedliche Periodenenden, erneute Belegungsprüfung und Abweichungen zwischen technischer Größe und wirksamem Preis.
+
+---
+
+## P8B.75 · Gemeinsamer Ablauf für Sammelvorgänge
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-75-001](../decisions/REGISTER.md#dec-p8b-75-001) · **PF-P8B-75** · **GEPLANT**
+
+Bestellung, Kündigung, Speichererweiterung und Speicherverkleinerung nutzen dieselbe Auswahl, Vorschau, Bestätigung und Fortschrittsanzeige. Ein Sammelvorgang enthält einzeln nachvollziehbare Positionen.
+
+Kosten und Termine vor der Bestätigung zeigen. Bearbeitungsstand je Postfach im Kundenportal führen. Vorübergehend fehlgeschlagene Positionen erst nach Prüfung des Anbieterstands automatisch erneut versuchen. Doppelte Buchungen und Belastungen verhindern. Ungelöste Fälle automatisch an den bestehenden Support übergeben und den Abschluss zusammengefasst melden.
+
+| Vorgang | Gemeinsame Entscheidung | Einzelner Nachweis |
+| --- | --- | --- |
+| Bestellung nach [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung) | Gesamtkosten und mögliche Teilerfolge bestätigen | Nutzbarkeit nach [P8B.16](#p8b16--abrechnungsbeginn-je-postfach) |
+| Kündigung nach [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen) | Geprüfte Auswahl stark bestätigen | Termin, Widerruf, tatsächliches Ende und Rettungsfrist |
+| Erweiterung nach [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern) | Mehrkosten bestätigen | Tatsächliche Größe, Wirksamkeit und anteiliger Mehrpreis |
+| Verkleinerung nach [P8B.74](#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern) | Änderungen und Termine bestätigen | Belegung, wirksamer Preis und gegebenenfalls Kulanz |
+
+**Beispiel für die Fortschrittsanzeige.** Acht von zehn Postfächern sind bereit. Zwei sind noch in Einrichtung. Der Kunde kann die acht nutzen. Bei einer Domain ohne Speicheraufpreise entsprechen sie 9,99 € + 7 × 4,99 € = 44,92 € netto je vollem Monat. Nach vollständiger Bereitstellung beträgt der entsprechende Monatswert 54,90 €. Die tatsächliche Rechnung berücksichtigt die jeweiligen Aktivierungszeitpunkte.
+
+Bei ausstehender Antwort zuerst den Ist-Zustand feststellen. Hat der Anbieter die Änderung bereits ausgeführt, den Status nachführen. Nur einen noch nötigen und weiterhin freigegebenen Schritt wiederholen. Offene Fehler nach [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben) mit den nötigen technischen Angaben weitergeben. MIA erklärt Fortschritt und nächste Schritte. Die Abschlussmeldung unterscheidet erfolgreiche, ausgebliebene und gegebenenfalls weiter zu klärende Ergebnisse.
+
+Je Vorgangsart gelten die bisherigen Befugnisse und Bestätigungen. Unbekannten Status zunächst klären. Erfolgreiche, widerrufene oder stornierte Positionen nicht erneut ausführen. Ein offener Vorgang ist kein vollständiger Erfolg. Individuelle Fristen und kritische Warnungen bleiben bestehen.
+
+**Offener Nachweis.** P9 und P10 prüfen Statusabgleich, Wiederaufnahme, Teilfehler, geänderte Berechtigung, Stornierung während der Bearbeitung, Support und Abschlussmeldung. P11–P11C prüfen die einmalige Abrechnung je wirksamer Position.
 
 ---
 
@@ -1216,3 +1565,18 @@ Alle Beispiele beschreiben das erwartete Verhalten. Es wurden keine Kunden- oder
 | P8B.58 | [DEC-P8B-58-001](../decisions/REGISTER.md#dec-p8b-58-001) | **PF-P8B-58** | **GEPLANT** | [P0B.4](../foundation/GRUNDLAGEN.md#p0b4--zugriffsschutz), [P8B.22](#p8b22--kein-eigener-mitarbeiterwechsel-für-postfächer), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.49](#p8b49--mail-support-ohne-kostenpflichtigen-portalplatz), [P8B.57](#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain), [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach), [Sicherheit](../MASTERPLAN.md#authentifizierung-und-kontosicherheit) | Ein Hauptbenutzer fordert über MIA die Weiterleitung eines fremden Postfachs an sich selbst. Die Vertragsbefugnis reicht nicht. Der geprüfte Postfachnutzer kann eine zulässige Regel nach starker Bestätigung einrichten, sehen und wieder deaktivieren. |
 | P8B.59 | [DEC-P8B-59-001](../decisions/REGISTER.md#dec-p8b-59-001) | **PF-P8B-59** | **GEPLANT** | [P8B.19](#p8b19--doppelte-und-bereits-belegte-adressen), [P8B.20](#p8b20--frühere-adressen-erneut-nutzen), [P8B.21](#p8b21--ein-postfach-innerhalb-der-domain-umbenennen), [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden), [P8B.54](#p8b54--unabhängigkeit-der-ersatzadresse-prüfen), [P8B.55](#p8b55--formularzustellung-bei-geändertem-empfänger), [P8B.57](#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain), [P8B.58](#p8b58--berechtigungen-für-postfachweiterleitungen), [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) | Ein Kollege erhält künftig die Adresse des bisherigen Vertreters. Die Weiterleitung bleibt ausgesetzt, der ursprüngliche Nutzer wird informiert. Erst nach geprüfter Freigabe gehen neue Nachrichten ans neue Ziel. Bei bloßer Umbenennung mit unverändertem Empfänger bleibt die zulässige Regel erhalten. |
 | P8B.60 | [DEC-P8B-60-001](../decisions/REGISTER.md#dec-p8b-60-001) | **PF-P8B-60** | **GEPLANT** | [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail), [P8B.14](#p8b14--zugriff-über-smartphone-und-computer), [P8B.23](#p8b23--passwort-ändern-und-zurücksetzen), [P8B.24](#p8b24--spam--und-virenschutz-im-grundpreis), [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.56](#p8b56--abwesenheitsnotizen-über-den-mailanbieter), [P8B.57](#p8b57--automatische-weiterleitung-innerhalb-der-unternehmensdomain), [P8B.58](#p8b58--berechtigungen-für-postfachweiterleitungen), [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) | Ein Anbieter erlaubt die Abwesenheitsnotiz über eine geeignete API, eine weitere Funktion nur per geprüfter Anleitung und eine optionale Einzelrettung gar nicht. MIA unterscheidet alle drei Wege. Fehlt auch die verpflichtende technische Wiederherstellung nach P8B.29, scheidet der Anbieter aus. |
+| P8B.61 | [DEC-P8B-61-001](../decisions/REGISTER.md#dec-p8b-61-001) | **PF-P8B-61** | **GEPLANT** | [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8B.56](#p8b56--abwesenheitsnotizen-über-den-mailanbieter), [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach), [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit) | Der Anbieter beendet Weiterleitungen. MAGICKS verhindert neue Aktivierungen, ermittelt bestehende Regeln und meldet den Betroffenen die Folgen. Eine unbekannte Bestandsregel wird nicht als beendet dargestellt. Eine unabhängige Abwesenheitsnotiz bleibt bedienbar. |
+| P8B.62 | [DEC-P8B-62-001](../decisions/REGISTER.md#dec-p8b-62-001) | **PF-P8B-62** | **GEPLANT** | [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P7.9](P7-Modelle-und-Kosten.md#p79--deckungsbeitrag), [P7A.11.1](P7A-Evaluierung.md#p7a111--hybride-kostenerfassung-und-wirtschaftlichkeitsanalyse), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden) | Im Rechenbeispiel steigt der Einstand je Postfach von 1,50 € auf 1,80 €. Bei 500 gleichen Postfächern sind das 150,00 € mehr je Monat. Vor dem Stichtag nur als Vorschau ausweisen. Die Kundenrechnung bleibt unverändert. |
+| P8B.63 | [DEC-P8B-63-001](../decisions/REGISTER.md#dec-p8b-63-001) | **PF-P8B-63** | **GEPLANT** | [P2.6](P2-Pricebook.md#p26--internationale-preise), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.64](#p8b64--nicht-zustellbare-preisankündigungen), [P8B.65](#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung), [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung), [P8B.68](#p8b68--gebündelte-preisankündigungen) | Ein neues Angebot allein ändert keine Bestandsrechnung. Bei geplanter Umstellung erscheinen alter und neuer Preis, Grund, Mehrkosten, Termin und Optionen in E-Mail und Portal. Bei Wirksamkeit am 1. April fällt die Erinnerung auf den 18. März. |
+| P8B.64 | [DEC-P8B-64-001](../decisions/REGISTER.md#dec-p8b-64-001) | **PF-P8B-64** | **GEPLANT** | [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.27](#p8b27--unabhängige-notfallkontaktadresse), [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt), [P8B.42](#p8b42--zuständigkeit-für-den-gemeinsamen-notfallkontakt), [P6.13](P6-KI-Rollen.md#p613--handlungsbedarf), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden), [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung) | Eine Nachricht kommt dauerhaft zurück. Das Portal warnt, die Notfalladresse erhält nur einen Erreichbarkeitshinweis. Nach belegter erneuter Benachrichtigung läuft der vollständige Vorlauf neu. Bis zur zulässigen Umstellung bleibt der alte Preis. |
+| P8B.65 | [DEC-P8B-65-001](../decisions/REGISTER.md#dec-p8b-65-001) | **PF-P8B-65** | **GEPLANT** | [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P8B.4](#p8b4--speichererweiterung-verkleinern-oder-kündigen), [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden), [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung) | Ein Kunde lehnt ab, ein anderer reagiert trotz erforderlicher Zustimmung nicht. Beide bleiben zunächst beim bisherigen Preis. Ein Grok-Bot-Hinweis beendet keinen Vertrag. Eine einzeln kündbare Erweiterung lässt sich unabhängig vom Postfach beenden. |
+| P8B.66 | [DEC-P8B-66-001](../decisions/REGISTER.md#dec-p8b-66-001) | **PF-P8B-66** | **GEPLANT** | [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung), [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden), [P8B.64](#p8b64--nicht-zustellbare-preisankündigungen), [P8B.65](#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) | Bei nachgewiesener Ankündigung am 10. Januar 2027 vergehen 60 Tage bis zum 11. März. Bei Abrechnung zum Monatsersten und erfüllten Voraussetzungen gilt der höhere Preis ab 1. April 2027. Für März entsteht kein anteiliger Aufschlag. |
+| P8B.67 | [DEC-P8B-67-001](../decisions/REGISTER.md#dec-p8b-67-001) | **PF-P8B-67** | **GEPLANT** | [P2.6](P2-Pricebook.md#p26--internationale-preise), [P2.7](P2-Pricebook.md#p27--rabatte-empfehlungen-jahreszahlung), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail), [P8B.68](#p8b68--gebündelte-preisankündigungen) | Nur als Beispiel sinkt der reguläre Preis eines weiteren Postfachs von 4,99 € auf 3,99 €. Ein vergleichbarer Vertrag profitiert in der nächsten Periode. Ein Sonderpreis von 3,49 € bleibt bestehen. Eine einmonatige Werbeaktion ändert keinen Altvertrag. |
+| P8B.68 | [DEC-P8B-68-001](../decisions/REGISTER.md#dec-p8b-68-001) | **PF-P8B-68** | **GEPLANT** | [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag), [P8B.41](#p8b41--gemeinsame-warnungen-für-mehrere-websites), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden), [P8B.67](#p8b67--dauerhafte-preissenkungen-für-bestandskunden), [P8B.69](#p8b69--vertragsänderungen-während-der-ankündigungsfrist) | Ein erstes Postfach zu 9,99 € und vier weitere zu je 4,99 € ergeben 29,95 €. Bei beispielhaft 3,99 € je weiterem Postfach wären es 25,95 €. Das spart 4,00 € im Monat und bei zwölf gleichen Monaten 48,00 €. Eine andere Vertragszuständigkeit erhält eine eigene Mitteilung. |
+| P8B.69 | [DEC-P8B-69-001](../decisions/REGISTER.md#dec-p8b-69-001) | **PF-P8B-69** | **GEPLANT** | [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P8B.63](#p8b63--ankündigung-von-preiserhöhungen-für-bestandskunden), [P8B.64](#p8b64--nicht-zustellbare-preisankündigungen), [P8B.66](#p8b66--wirksamkeitsdatum-einer-preiserhöhung), [P8B.68](#p8b68--gebündelte-preisankündigungen), [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) | Von fünf Postfächern enden zwei vor dem Wechsel. Die Übersicht enthält ab deren Ende noch drei. Ein neu bestellter Speicher gilt zu den bestätigten Konditionen. Nur für einen nachträglich weiter erhöhten Einzelpreis beginnt der Vorlauf neu. |
+| P8B.70 | [DEC-P8B-70-001](../decisions/REGISTER.md#dec-p8b-70-001) | **PF-P8B-70** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.2](#p8b2--speicherstufen-je-postfach), [P8B.8](#p8b8--ein-postfach-in-einen-alias-umwandeln), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung), [P8B.71](#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung), [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen) | Drei Postfächer ohne Aufpreis kosten zusammen 19,97 € monatlich netto. Nach Wegfall des ersten rückt das am längsten aktive verbleibende Postfach nach. Die beiden kosten zusammen 14,98 €. Bei zeitgleicher Aktivierung entscheidet die frühere Bestellposition. |
+| P8B.71 | [DEC-P8B-71-001](../decisions/REGISTER.md#dec-p8b-71-001) | **PF-P8B-71** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.34](#p8b34--wiederaktivierung-nach-rückgewinnung-der-domain), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P8B.38](#p8b38--eine-adresse-während-der-rettungsfrist-wiederverwenden), [P8B.39](#p8b39--letztes-postfach-und-rückkehr-als-mailkunde), [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) | Zwei Postfächer kosten 14,98 €. Nach dem Ende des ersten zahlt der Kunde für das verbleibende 9,99 €. Das frühere erste kehrt zu 4,99 € zurück. Ohne weiteres aktives Postfach wären es 9,99 €. Ein Widerruf vor dem Ende tauscht die Zuordnung nicht. |
+| P8B.72 | [DEC-P8B-72-001](../decisions/REGISTER.md#dec-p8b-72-001) | **PF-P8B-72** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P8B.55](#p8b55--formularzustellung-bei-geändertem-empfänger), [P8B.59](#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach), [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Zehn Postfächer derselben Domain kosten ohne Aufpreise 54,90 € monatlich netto. Enden sechs, kosten vier 24,96 €. Das spart 29,94 € pro Monat und bei zwölf gleichen Monaten 359,28 €. Bei Einzelwiderruf oder Fehlschlag die betroffene Position neu bewerten. |
+| P8B.73 | [DEC-P8B-73-001](../decisions/REGISTER.md#dec-p8b-73-001) | **PF-P8B-73** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.2](#p8b2--speicherstufen-je-postfach), [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung), [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung), [P8B.50](#p8b50--speichererweiterung-als-mitarbeiter-anfragen), [P8B.51](#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Zwei von drei Postfächern mit jeweils 25 GB wechseln auf je 50 GB. Die monatlichen Mehrkosten betragen zusammen 5,98 €. Wird zunächst nur eines erweitert, gilt vorerst nur dessen anteiliger Mehrpreis auf Basis von 2,99 €. Beim Wechsel von 50 auf 100 GB beträgt die Differenz 5,00 €. |
+| P8B.74 | [DEC-P8B-74-001](../decisions/REGISTER.md#dec-p8b-74-001) | **PF-P8B-74** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.3](#p8b3--warnungen-bei-knappem-postfachspeicher), [P8B.4](#p8b4--speichererweiterung-verkleinern-oder-kündigen), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.51](#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher), [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen), [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Zwei Postfächer wechseln von 50 auf 25 GB. Bei 20 GB Belegung gelingt die Verkleinerung. Bei 28 GB greift die gesonderte Prüfung nach P8B.4. Beide Postfächer bleiben bestehen, keine Mail wird automatisch gelöscht. MIA schlägt solche Einsparungen nur auf Wunsch vor. |
+| P8B.75 | [DEC-P8B-75-001](../decisions/REGISTER.md#dec-p8b-75-001) | **PF-P8B-75** | **GEPLANT** | [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung), [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.17](#p8b17--verzögerte-oder-fehlgeschlagene-einrichtung), [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben), [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen), [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern), [P8B.74](#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern) | Von zehn neuen Postfächern einer Domain sind acht nachweislich nutzbar und zwei offen. Ohne Speicheraufpreise entsprechen acht einem Monatswert von 44,92 €. Die zwei offenen verursachen noch keine Kosten. Nach Abgleich nur fehlende Schritte nachholen und den Gesamtausgang melden. |

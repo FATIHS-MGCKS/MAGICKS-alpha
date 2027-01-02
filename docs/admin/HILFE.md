@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.60** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.75** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -148,7 +148,7 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ## MAGICKS Mail im Kundenportal und im Master Admin
 
-Geplanter Hilfetext für [P8B.1–P8B.60](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+Geplanter Hilfetext für [P8B.1–P8B.75](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
 
 ### Welche Adresse brauche ich?
 
@@ -246,6 +246,36 @@ Für Kopien neuer Nachrichten brauchst du eine eigene Weiterleitung. Sofern verf
 
 Je nach Anbieter kann MIA die freigegebene Änderung nach deiner Bestätigung ausführen oder dir die Schritte beim Anbieter erklären. MIA hat keinen Zugriff auf lokale Regeln in Outlook.
 
+### Wie erfahre ich von einer Preisänderung?
+
+Für alle MAGICKS-Produkte gilt derselbe Ablauf. Wenn dein bestehender Vertrag teurer werden soll, informieren wir dich mindestens 60 Tage vorher per E-Mail und im Kundenportal. Du siehst den Grund, die bisherigen und die neuen Kosten, die monatliche Differenz und den geplanten Beginn. 14 Tage vor der Umstellung erinnern wir dich. Im Portal findest du deine Möglichkeiten zur Kündigung und gegebenenfalls zur Zustimmung.
+
+Mehrere Änderungen fassen wir für dein Unternehmen und deine Vertragszuständigkeit zusammen. Du siehst die monatliche und jährliche Differenz und kannst jede Position mit ihrem eigenen Termin prüfen. MIA erklärt dir, wie sich Bestellungen oder Kündigungen während dieser Zeit auswirken.
+
+### Was passiert, wenn mich die Ankündigung nicht erreicht?
+
+Bei einem vorübergehenden Problem versuchen wir es erneut. Wenn deine Vertragsadresse dauerhaft nicht erreichbar ist, zeigt das Portal eine Warnung. MIA hilft dir, die Adresse zu aktualisieren. An den unabhängigen Notfallkontakt geht nur ein Hinweis auf das Erreichbarkeitsproblem. Die 60 Tage laufen ab der nachgewiesenen erneuten Benachrichtigung neu.
+
+### Was ist, wenn ich den höheren Preis ablehne?
+
+Dein bisheriger Vertrag gilt zunächst weiter. Das gilt auch, wenn eine erforderliche Zustimmung fehlt. MIA erklärt dir mögliche Alternativen und wie du einzelne Zusatzleistungen kündigen kannst. Wir berechnen den höheren Preis frühestens zum nächsten regulären Abrechnungsbeginn nach Ablauf der Frist, sobald alle Voraussetzungen erfüllt sind. Eine bereits bezahlte Jahresperiode bleibt geschützt.
+
+Sinkt der reguläre Preis für denselben Leistungsumfang dauerhaft, erhältst du den günstigeren Preis automatisch ab der nächsten regulären Periode. Wir informieren dich per E-Mail und im Portal. Günstigere Sonderkonditionen bleiben bestehen. Befristete Aktionen sind ausgenommen.
+
+### Warum ändert sich nach einer Kündigung der Preis eines anderen Postfachs?
+
+Je Unternehmensdomain trägt ein aktives Postfach den Grundpreis. Kündigst du dieses Postfach, übernimmt das am längsten durchgehend aktive verbleibende Postfach den Grundpreis erst zum Vertragsende. Bei gleicher Aktivierungszeit zählt die ursprüngliche Bestellreihenfolge. MIA zeigt dir das Ergebnis vor deiner Bestätigung.
+
+Beispiel mit den aktuellen monatlichen Nettopreisen ohne Zusatzspeicher. Drei Postfächer kosten 19,97 €. Nach einer Kündigung kosten die beiden übrigen zusammen 14,98 €. Widerrufst du rechtzeitig, bleibt die alte Reihenfolge bestehen. Reaktivierst du das frühere Postfach erst nach dem Ende innerhalb der Rettungsfrist, kostet es bei einem weiteren aktiven Postfach derselben Domain 4,99 € im Monat. Ohne anderes aktives Postfach sind es 9,99 €. Du bestätigst die Kosten vorab. Für die inaktive Zeit zahlst du nichts.
+
+### Wie ändere ich mehrere Postfächer auf einmal?
+
+Als zuständiger Hauptbenutzer kannst du mehrere Postfächer bestellen oder kündigen. Du kannst auch ihren Speicher gemeinsam anpassen. MIA hilft bei der Auswahl. Du siehst die Kosten, Termine und betroffenen Verwendungen vor deiner gemeinsamen Bestätigung. Bei Kündigungen bestätigst du deine Identität erneut. Jede einzelne Kündigung kannst du bis zu ihrem Wirksamwerden widerrufen. Danach gilt die 30-tägige Rettungsfrist je Postfach.
+
+Du kannst auf Wunsch prüfen lassen, welcher Speicher je Postfach ausreicht. Bei einer Verkleinerung bleibt das Postfach bestehen. Wir prüfen die Belegung vor dem Wechsel erneut. Falls der Platz knapp wird, löschen wir keine E-Mails für dich.
+
+Im Portal siehst du, was bereits erledigt ist. Sind acht von zehn bestellten Postfächern bereit, kannst du diese acht nutzen. Die zwei offenen Postfächer kosten bis zur Bereitstellung nichts. MIA erklärt dir die nächsten Schritte. Am Ende erhältst du eine gemeinsame Übersicht.
+
 ### Interne Prüfung vor einer Freigabe
 
 Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
@@ -263,6 +293,10 @@ Bei [P8B.40](../concept/P8B-MAGICKS-Mail.md#p8b40--nicht-erreichbarer-notfallkon
 Im Filter „Handlungsbedarf“ nach [P8B.46](../concept/P8B-MAGICKS-Mail.md#p8b46--offene-mailprobleme-an-den-support-übergeben) nur die erforderlichen technischen Angaben bearbeiten. Bei einer gemeinsamen Störung nach [P8B.47](../concept/P8B-MAGICKS-Mail.md#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) vor einer Entwarnung offene Einzelfälle prüfen. Bei vollem Postfach die Warnungen nach [P8B.51](../concept/P8B-MAGICKS-Mail.md#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher) und [P8B.52](../concept/P8B-MAGICKS-Mail.md#p8b52--vollständig-belegtes-postfach) von der Formularzustellung nach [P8B.53](../concept/P8B-MAGICKS-Mail.md#p8b53--kontaktformulare-bei-vollem-empfängerpostfach) trennen. Die Notfalladresse allein ist kein Formularziel.
 
 Unter Masterdaten → E-Mail-Gateway → Anbieter die jeweilige Funktion nach [P8B.60](../concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) belegen. Bei unzureichender Pflichtleistung den Anbieter ausschließen. Bei einer optionalen Funktion ohne belegten Weg keine Verfügbarkeit zusagen. Auch bei einer Anleitung die Berechtigungen nach [P8B.58](../concept/P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) und den Zielschutz nach [P8B.59](../concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) prüfen.
+
+Bei [P8B.61](../concept/P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) den Status bestehender Regeln prüfen. Bei [P8B.62](../concept/P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) Einkaufspreis, Stichtag und Margenwarnung mit den tatsächlichen Kosten abgleichen. Nur der Owner gibt Verkaufspreisänderungen frei. Die getrennten Nachweise nach [P2.11](../concept/P2-Pricebook.md#p211--master-admin-und-pricebook) prüfen. Bei [P8B.64](../concept/P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) die Umstellung bis zum korrekten neuen Termin zurückstellen. Bei [P8B.65](../concept/P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) keine Kündigung aus einem Margenhinweis ableiten.
+
+Bei [P8B.70](../concept/P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) bis [P8B.75](../concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) die tatsächlich wirksame Reihenfolge je Domain, Kosten je Position und die jeweiligen Fristen kontrollieren. Vor einer Wiederholung den Anbieterstand abgleichen. Widersprüche über den vorhandenen Support klären. Offene Nachweise stehen in [OQ](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail).
 
 ---
 
