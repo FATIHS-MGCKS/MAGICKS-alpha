@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.15** Zwischenstand · **2027-01-01** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.30** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -148,7 +148,7 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ## MAGICKS Mail im Kundenportal und im Master Admin
 
-Geplanter Hilfetext für [P8B.1–P8B.15](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+Geplanter Hilfetext für [P8B.1–P8B.30](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
 
 ### Welche Adresse brauche ich?
 
@@ -172,11 +172,31 @@ Prüfe zuerst, wo die Adresse verwendet wird. Ersetze bei Bedarf Formularziele u
 
 Dein bestehender Maildienst bleibt erhalten. Der Websitewechsel beinhaltet keinen Umzugsservice für E-Mails. Bei gesicherter Domain und Zustellung kann MAGICKS Mail auch nach dem Ende deiner Website weiterlaufen. Die eingeschränkte Verwaltung bleibt kostenlos. Die Weiterführung einer Inklusivdomain gegen Entgelt erfordert deine ausdrückliche Wahl. Siehe [P8B.10](../concept/P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) bis [P8B.13](../concept/P8B-MAGICKS-Mail.md#p8b13--marktstart-ohne-mailumzug).
 
+### Wann beginnt die Abrechnung?
+
+Bei mehreren Postfächern siehst du vor der Bestätigung den Gesamtpreis und die Kosten bei teilweiser Einrichtung. Du bezahlst je Postfach ab der nutzbaren Bereitstellung mit Einrichtungslink. Der Grundpreis gilt einmal pro Domain. Bis zur Bereitstellung kannst du das betreffende Postfach kostenlos stornieren. Zeigt das Portal eine Verzögerung, öffne den bestehenden Auftrag. Eine zweite Bestellung ist unnötig.
+
+### Kann ich eine Adresse ändern oder wiederverwenden?
+
+Bei einer Namensänderung kann der Hauptbenutzer die Adresse innerhalb derselben Domain nach erneuter Bestätigung kostenlos ändern. Auf Wunsch bleibt die bisherige Adresse als Alias erhalten. Eine neu vergebene frühere Adresse hat keinen alten Postfachinhalt. Prüfe, wer noch dorthin schreibt und wo die Adresse zur Kontowiederherstellung dient. Bei einem Personalwechsel kümmert sich dein Unternehmen selbst um die Zugangsdaten.
+
+### Wie erreiche ich mein Postfach bei Problemen?
+
+Nutze für Passwortänderungen und Rücksetzungen den vorgesehenen Weg des Mailanbieters. MIA erklärt dir die Schritte. Das Unternehmen benötigt eine verifizierte, unabhängige E-Mail-Adresse für kritische Warnungen. Eine geeignete Registrierungsadresse genügt. Bei einer Sperre prüfe den Hinweis im Portal, sichere deinen Zugang und überprüfe deine Geräte. Der Support hilft bei der Klärung mit dem Anbieter.
+
+### Was ist im Preis enthalten?
+
+Spam- und Virenschutz sind enthalten. Schau bei fehlenden E-Mails auch im Spamordner nach. Für gelöschte E-Mails prüfe zuerst den Papierkorb. Weitere Möglichkeiten hängen vom Anbieter und seinen Fristen ab. Das Postfach dient der normalen Geschäftskorrespondenz. Versandgrenzen erfährst du vor der Buchung. Newsletter und Massenversand sind ausgeschlossen.
+
 ### Interne Prüfung vor einer Freigabe
 
 Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
 
 Der erstmalige Verkauf an reine Mail-Neukunden bleibt zum Start deaktiviert. Eine spätere zentrale Freigabe nach [P8B.11](../concept/P8B-MAGICKS-Mail.md#p8b11--vertriebsstart-und-spätere-einzelvermarktung) betrifft die Neuaufnahme. Bereits laufende Verträge dürfen auch bei ausgeschaltetem Einzelvertrieb erweitert werden.
+
+Bei Sperren [P8B.26](../concept/P8B-MAGICKS-Mail.md#p8b26--gesperrte-oder-kompromittierte-postfächer) beachten. Den Notfallkontakt nach [P8B.27](../concept/P8B-MAGICKS-Mail.md#p8b27--unabhängige-notfallkontaktadresse) nur zur Benachrichtigung nutzen. Bei Ausfällen nach [P8B.28](../concept/P8B-MAGICKS-Mail.md#p8b28--ausfall-des-mailanbieters) Verwaltung, Versand und Empfang gesondert beurteilen. Erst nach geprüfter Wiederherstellung entwarnen. Nach [P8B.29](../concept/P8B-MAGICKS-Mail.md#p8b29--datensicherung-und-wiederherstellung-von-e-mails) den Pflichtnachweis für technische Sicherung und Wiederanlauf getrennt von optionalen Einzelabrufen führen.
+
+Unter **Masterdaten → E-Mail-Gateway** nach [P8B.30](../concept/P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) die Bereiche Übersicht, Anbieter, Postfachverwaltung, Preise & Kosten sowie Einstellungen abgleichen. Bei fehlenden Einkaufspreisen die Lücke kennzeichnen. Speicheraufpreise im Gesamtumsatz genau einmal berücksichtigen. Keine Einsicht in Passwörter oder Inhalte.
 
 ---
 
