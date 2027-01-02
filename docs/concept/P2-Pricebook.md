@@ -390,4 +390,6 @@ Bei [P8B.72](P8B-MAGICKS-Mail.md#p8b72--mehrere-postfächer-gemeinsam-kündigen)
 
 **Beispiele (Abnahme P0B.16):** Drei Postfächer einer Domain → 19,97 € monatlich; nach Wegfall des ersten zwei verbleibende → 14,98 €. Zwei Domains mit je einem Postfach → zusammen 19,98 € monatlich.
 
-Mail bei Website-**Pause** weiter aktiv möglich; bei Kündigung, Ablöse und Hostingwechsel **separat** weiterbestehen, sofern Domain und Mailrouting sichergestellt ([P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung)).
+Mail bei Website-**Pause** weiter aktiv möglich; bei Kündigung, Ablöse und Hostingwechsel **separat** weiterbestehen, sofern Domain und Mailrouting sichergestellt ([P8B](../MASTERPLAN.md#p8b--magicks-mail-fachlich-abgeschlossen)).
+
+Für die Wirtschaftlichkeit nach [P8B.76](P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) Einkauf, Speicher, Support und Margen belegen. Kosten der getrennten Versandwege aus [P8B.78](P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) separat ausweisen und gemeinsame Beträge nur einmal berücksichtigen. Die Preise in diesem Kapitel begründen keine Verkaufsfreigabe. Für die Buchbarkeit des Zusatzprodukts gilt [P8B.79](P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail).

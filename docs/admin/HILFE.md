@@ -1,6 +1,6 @@
 # Master Admin · Hilfe & Entscheidungen (Entwurf)
 
-**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.75** Zwischenstand · **2027-01-02** · zur Owner-Prüfung
+**Stand:** P0B–P7.20 dokumentiert · **P7A** abgeschlossen · **P7B.1–P7B.27** · **P8.1–P8.124** fachlich abgeschlossen · **P8B.1–P8B.80** fachlich abgeschlossen (Konzept) · **2027-01-02** · zur Owner-Prüfung
 **Ziel (Produkt):** Durchsuchbare, kontextbezogene Hilfe im **Master Admin** ([P10](../MASTERPLAN.md) — integrierte Hilfe; **SPÄTER** vollständige Produktsuche/Kontext).
 Dieses Dokument ist der **erste verständliche Entwurf** für Menschen und Agenten — **keine UI**.
 
@@ -144,11 +144,11 @@ Preis- oder Verfügbarkeitsänderung → **erneute Kundenbestätigung**.
 
 ### Fall: Zusätzlicher Portalbenutzer oder Mail-Postfach
 
-**Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat anteilig ab Aktivierung nach vorheriger Kostenbestätigung des Hauptbenutzers ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-zum-marktstart-planung). Website-Pause: Mail kann weiterlaufen.
+**Regel:** Zusatzbenutzer Website **1,99 €** netto/Monat anteilig ab Aktivierung nach vorheriger Kostenbestätigung des Hauptbenutzers ([P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail)). Mail-Produkt getrennt (9,99 € / 4,99 €) — [P8B](../MASTERPLAN.md#p8b--magicks-mail-fachlich-abgeschlossen). Website-Pause: Mail kann weiterlaufen.
 
 ## MAGICKS Mail im Kundenportal und im Master Admin
 
-Geplanter Hilfetext für [P8B.1–P8B.75](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
+Geplanter Hilfetext für [P8B.1–P8B.80](../concept/P8B-MAGICKS-Mail.md). Die Bedienung ist noch nicht umgesetzt. MIA verwendet für Kunden nur freigegebene Kundenhilfe.
 
 ### Welche Adresse brauche ich?
 
@@ -276,6 +276,18 @@ Du kannst auf Wunsch prüfen lassen, welcher Speicher je Postfach ausreicht. Bei
 
 Im Portal siehst du, was bereits erledigt ist. Sind acht von zehn bestellten Postfächern bereit, kannst du diese acht nutzen. Die zwei offenen Postfächer kosten bis zur Bereitstellung nichts. MIA erklärt dir die nächsten Schritte. Am Ende erhältst du eine gemeinsame Übersicht.
 
+### Brauche ich ein Postfach von MAGICKS für meine Website?
+
+Nein. Die Nachrichten zur Website und die Zustellung von Kontaktanfragen funktionieren unabhängig von einem gebuchten Kundenpostfach. Dein vorhandener Maildienst bleibt bei einer Website-Anbindung geschützt. MAGICKS Mail erhältst du als Zusatzprodukt, sobald es für den Verkauf freigegeben ist.
+
+### Wer erhält eine Antwort auf eine Kontaktanfrage?
+
+Wenn du auf die weitergeleitete Anfrage antwortest, geht deine Antwort an die vom Besucher angegebene Adresse. Antwortet ein Besucher auf die optionale Eingangsbestätigung, geht die Antwort an dein Unternehmen. Eine eigene, verifizierte Versanddomain ist optional.
+
+### Was passiert bei einem dauerhaften Ausfall des Postfachdienstes?
+
+MAGICKS informiert dich über bekannte Auswirkungen und die nächsten Schritte. Falls ein interner Wechsel nötig wird, prüfen wir nach der Umstellung den Versand, den Empfang und die verfügbaren Daten getrennt. Auch wenn neue Nachrichten wieder ankommen, können ältere Nachrichten noch fehlen. Ohne Zugriff auf den bisherigen Datenbestand können wir die vollständige Wiederherstellung nicht zusichern.
+
 ### Interne Prüfung vor einer Freigabe
 
 Im Master Admin Preise und Speicherstufen aus [P2.12](../concept/P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) mit der Vertragsversion abgleichen. Eine Preisänderung ersetzt keine Kostenbestätigung. Bei unklarer Buchung zuerst den wirklichen Anbieterstatus prüfen. Eine Sperre oder einen Widerruf nicht allein aus einer erfolgreichen Anfrage ableiten. Keine Passwörter oder Nachrichteninhalte zur Fehlersuche anfordern. Bei einem Konflikt die [offenen Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) einbeziehen.
@@ -295,6 +307,10 @@ Im Filter „Handlungsbedarf“ nach [P8B.46](../concept/P8B-MAGICKS-Mail.md#p8b
 Unter Masterdaten → E-Mail-Gateway → Anbieter die jeweilige Funktion nach [P8B.60](../concept/P8B-MAGICKS-Mail.md#p8b60--unterstützte-funktionen-im-e-mail-gateway) belegen. Bei unzureichender Pflichtleistung den Anbieter ausschließen. Bei einer optionalen Funktion ohne belegten Weg keine Verfügbarkeit zusagen. Auch bei einer Anleitung die Berechtigungen nach [P8B.58](../concept/P8B-MAGICKS-Mail.md#p8b58--berechtigungen-für-postfachweiterleitungen) und den Zielschutz nach [P8B.59](../concept/P8B-MAGICKS-Mail.md#p8b59--weiterleitungen-bei-änderungen-am-zielpostfach) prüfen.
 
 Bei [P8B.61](../concept/P8B-MAGICKS-Mail.md#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) den Status bestehender Regeln prüfen. Bei [P8B.62](../concept/P8B-MAGICKS-Mail.md#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) Einkaufspreis, Stichtag und Margenwarnung mit den tatsächlichen Kosten abgleichen. Nur der Owner gibt Verkaufspreisänderungen frei. Die getrennten Nachweise nach [P2.11](../concept/P2-Pricebook.md#p211--master-admin-und-pricebook) prüfen. Bei [P8B.64](../concept/P8B-MAGICKS-Mail.md#p8b64--nicht-zustellbare-preisankündigungen) die Umstellung bis zum korrekten neuen Termin zurückstellen. Bei [P8B.65](../concept/P8B-MAGICKS-Mail.md#p8b65--ablehnung-einer-preiserhöhung-und-fehlende-zustimmung) keine Kündigung aus einem Margenhinweis ableiten.
+
+Unter Masterdaten → E-Mail-Gateway die 13 Pflichtanforderungen und sechs Wünsche aus [P8B.76](../concept/P8B-MAGICKS-Mail.md#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) getrennt prüfen. Den Ersatzweg nach [P8B.77](../concept/P8B-MAGICKS-Mail.md#p8b77--notfallplan-für-den-internen-anbieterwechsel) dokumentieren. Bevor ein Anbieterwechsel stattfindet, die ausdrückliche Freigabe des Owners und die erforderlichen Berechtigungen prüfen. An der Verkaufssperre ändert eine Empfehlung des Grok-Bots nichts.
+
+Die zwölf Bereiche aus [P8B.79](../concept/P8B-MAGICKS-Mail.md#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) im Master Admin einzeln mit dem verfügbaren Nachweisstand anzeigen. Bei fehlendem Pflichtnachweis bleibt der Mailverkauf gesperrt. Selbst bei vollständigen Nachweisen die gesonderte Owner-Entscheidung abwarten. Ein eigener Start der Website ist bei erfüllten Website-Voraussetzungen einschließlich der Versandwege möglich. [P8B.80](../concept/P8B-MAGICKS-Mail.md#p8b80--fachlicher-abschluss-und-übergabe-der-offenen-nachweise) schließt ausschließlich das Konzept ab.
 
 Bei [P8B.70](../concept/P8B-MAGICKS-Mail.md#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) bis [P8B.75](../concept/P8B-MAGICKS-Mail.md#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) die tatsächlich wirksame Reihenfolge je Domain, Kosten je Position und die jeweiligen Fristen kontrollieren. Vor einer Wiederholung den Anbieterstand abgleichen. Widersprüche über den vorhandenen Support klären. Offene Nachweise stehen in [OQ](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail).
 
@@ -596,7 +612,7 @@ Details: [P7A-Evaluierung.md](../concept/P7A-Evaluierung.md) · Register DEC-P7A
 - **Daten schützen, Gestaltung bewahren:** Logos und Markenbilder dürfen an ein Modell gehen, wenn der Weg freigegeben ist; persönliche Kontaktdaten, Kennzeichen und erkennbare Personen nur mit Prüfung, Maske oder Platzhalter — die fertige Seite zeigt danach die **freigegebenen** Werte ([P7A.10.2](../concept/P7A-Evaluierung.md#p7a102--datenschutz-und-gestalterische-qualität)).
 - **Sicherheit ≠ grüne Lizenz:** Ein Werkzeug kann lizenziell unbedenklich sein und trotzdem **hohes Risiko** haben, wenn es fremde Seiten aufruft oder Code ausführt ([P7A.10.1](../concept/P7A-Evaluierung.md#p7a101--sicherheit)).
 - **Updates:** Änderungen an gemeinsamer Technik werden versioniert und getestet; betroffene Kundenseiten lassen sich finden. Statische Dateien werden **nicht** automatisch überall sofort ersetzt ([P7A.10.4](../concept/P7A-Evaluierung.md#p7a104--wartbarkeit)).
-- **Plattform-Mails (Planung):** **Resend** ist bevorzugte **Richtung** für MAGICKS-eigene Systemmails — **keine** Einrichtung durch diesen Doku-Stand; **MAGICKS Mail** (Kundenpostfach) bleibt getrennt ([MASTERPLAN P9](../MASTERPLAN.md#p9--backend-daten-hintergrundbetrieb-planung)).
+- **Versandwege nach [P8B.78](../concept/P8B-MAGICKS-Mail.md#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare).** Resend für Systemmails und Kontaktformulare bevorzugt prüfen. Absender, Reply-To, Verifizierung, Rückläufer, Zustellquoten und Kosten je Weg abgleichen. Eine erneute Mitteilung löst keine weitere Rechnung oder Belastung aus. Die zentrale Formularadresse lässt die verifizierte Kundendomain als Option bestehen. Kundenpostfächer und der Notfallversand nach [P8.52](../concept/P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) sind getrennte Aufgaben.
 
 Register: [DEC-P7A-10-001](../decisions/REGISTER.md#dec-p7a-10-001) … **DEC-P7A-10-004**.
 

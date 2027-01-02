@@ -1,6 +1,6 @@
 # MAGICKS · P8B · MAGICKS Mail
 
-**Planungsstand 02.01.2027** · P8B.1–P8B.75 beschlossen (Konzept) · Zwischenstand zur Owner-Prüfung · P8B bleibt offen.
+**Planungsstand 02.01.2027** · P8B.1–P8B.80 fachlich abgeschlossen (Konzept) · Dokumentations-PR zur Owner-Prüfung · Alle 80 Produktprüffälle sind **GEPLANT**. Anbieterwahl, Umsetzung und Betriebsfreigabe stehen aus.
 
 MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das monatlich kündbare Zusatzprodukt startet im Zusammenhang mit einer Website. Ein bestehender Mailvertrag kann eigenständig weiterlaufen. Die aktuellen Beschlüsse ersetzen die Vorschläge für einen Umzugsservice und einen Webmail-Start. Sie lösen weder eine Bestellung noch eine technische Umsetzung aus.
 
@@ -33,6 +33,11 @@ MAGICKS Mail umfasst geschäftliche Postfächer unter der Kundendomain. Das mona
 | Wann sinkt der Preis und wie bleibt die Kostenübersicht aktuell? | [P8B.67](#p8b67--dauerhafte-preissenkungen-für-bestandskunden) bis [P8B.69](#p8b69--vertragsänderungen-während-der-ankündigungsfrist) |
 | Welches Postfach trägt nach Kündigung oder Rückkehr den Grundpreis? | [P8B.70](#p8b70--reihenfolge-beim-nachrücken-zum-grundpreis) und [P8B.71](#p8b71--preiszuordnung-bei-widerruf-und-reaktivierung) |
 | Wie ändere ich mehrere Postfächer gemeinsam? | [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen) bis [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) |
+| Welche Merkmale muss ein Anbieter belegen? | [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) |
+| Wie bereitet MAGICKS einen eigenen Anbieterwechsel im Notfall vor? | [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel) |
+| Über welche Absender laufen Systemmails und Kontaktformulare? | [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) |
+| Wann darf MAGICKS Mail verkauft werden? | [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) |
+| Was ist fachlich abgeschlossen und welche Nachweise bleiben offen? | [P8B.80](#p8b80--fachlicher-abschluss-und-übergabe-der-offenen-nachweise) und [offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) |
 
 ---
 
@@ -47,6 +52,8 @@ Das monatlich kündbare Zusatzprodukt tritt unter der Marke MAGICKS auf. Das Kun
 Die Reihenfolge ist beschlossen. Auswahl und Beschaffung bleiben offen. Plattformmails mit Resend als Vorzugsrichtung und Kontaktformulare haben eigene Versandwege. Der Markenauftritt setzt kein eigenes Webmail voraus.
 
 Die Unterstützung je Funktion wird nach [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) geprüft. Der Prüfstatus eines Kandidaten ist keine Leistungszusage.
+
+Der Pflichtkatalog aus [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) ergänzt die Funktionsprüfung. Für die spätere Auswahl ist der Ausstiegsweg aus [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel) zu berücksichtigen. [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) legt die gemeinsame Vorzugsrichtung für zwei getrennte Versandwege fest.
 
 **Offener Nachweis.** Reseller-Rechte, Vertrags- und Einkaufskonditionen, API, Anbieterstatus, Betrieb mit fremdem Registrar, Zustellgrenzen, Support, Datenschutz und sichere Beendigung nachweisen. Auch Export und Wiederherstellung einzelner Postfächer prüfen.
 
@@ -220,6 +227,8 @@ Die Zuständigkeit nach Ende der Website regelt [P8B.31](#p8b31--zuständigkeit-
 
 Zum Marktstart kann der Kunde MAGICKS Mail mit einer Website oder später zu einer bestehenden Website buchen. Reine Mail-Neukunden können zunächst keinen Vertrag abschließen.
 
+Gemeint ist der Marktstart des Mailprodukts nach [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail). Das Website-Angebot kann vorher starten. Bis zur Mailfreigabe bleibt die Buchung von Kundenpostfächern geschlossen.
+
 Bestehende Mailkunden dürfen nach Website-Ende weitere Postfächer und Speicher buchen. Eigenständige Registrierung, Domainregistrierung oder Verbindung, Mailverwaltung und MIA mit späterem Website-Angebot als Erweiterung vorsehen. Der Master Admin soll diesen Vertrieb zentral freischalten können.
 
 Den Bestandskundenstatus nach Ende des letzten Postfachs regelt [P8B.39](#p8b39--letztes-postfach-und-rückkehr-als-mailkunde).
@@ -255,6 +264,8 @@ Neue Domains und bestehende Domains ohne Maildienst kommen für MAGICKS Mail inf
 MIA erklärt den Schutz des vorhandenen Dienstes. Keine Übernahme alter Nachrichten, keine Speicherung fremder Postfachzugangsdaten, keine Migrationssoftware oder Nachsynchronisation und kein Verkauf einer Migrationsleistung. Eine spätere Neubewertung bei ausreichender Nachfrage nur im Masterplan vormerken.
 
 ERSETZT den ursprünglichen Vorschlag zum Umzugsservice und grenzt P8B.12 ein. Kein eigener Workstream. Ein autorisierter Domaintransfer, interne Aliaswechsel und ein geschützter Export bleiben eigenständige Vorgänge.
+
+Der Ausschluss betrifft den Wechsel eines Kunden von seinem bisherigen Maildienst zu MAGICKS. Den internen Notfallwechsel für bereits betreute MAGICKS-Mail-Bestände regelt [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel).
 
 **Offener Nachweis.** Erkennung tatsächlich unversorgter Domains und Abgrenzung externer Mailabhängigkeiten vor Einrichtung prüfen. Eine spätere Neubewertung begründet keine Freigabe.
 
@@ -514,6 +525,8 @@ Offene Aufträge sichern und nach Abgleich des Anbieterstands ohne doppelte Ausf
 
 Die Website bleibt technisch unabhängig. Keine Garantie für Annahme oder Nachlieferung einzelner Nachrichten. Website-Fristen nicht pauschal auf Mail übertragen. Der künftige Grok-Bot sieht nur freigegebene Betriebsdaten.
 
+Bei einem dauerhaften Ausfall oder einer angekündigten Einstellung zusätzlich [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel) anwenden. Ein vorübergehender Ausfall löst keinen automatischen Anbieterwechsel aus.
+
 Die Prüfung der veröffentlichten Mail-Einträge in [P8B.44](#p8b44--laufende-überwachung-der-maildomain) ergänzt die Funktionsprüfung. Für die Kundendiagnose gilt [P8B.45](#p8b45--mia-hilft-bei-e-mail-problemen).
 
 **Offener Nachweis.** Verfügbarkeit, Redundanz, Sicherung, Support, Erkennung je Teilfunktion, unabhängigen Meldeweg, Auftragsabgleich und belastbare Entwarnung vor Betrieb verifizieren.
@@ -555,6 +568,8 @@ Die Ansicht folgt [P8.7](P8-Hosting-und-Domains.md#p87--masterdaten--domain-gate
 Die Ansicht „Anbieter“ enthält die Funktionsübersicht aus [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway). Die Bearbeitung offener Störungen nach [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben) und [P8B.47](#p8b47--gemeinsame-ursache-mehrerer-supportmeldungen) nutzt die bestehende Auftragsverwaltung.
 
 Funktionsänderungen nach [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) und Einkaufspreise mit Mindestmargen nach [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) in den vorhandenen Ansichten ausweisen. Die Freigabe von Verkaufspreisen bleibt bei [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook).
+
+Den Anbieter anhand von [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) bewerten. System- und Formularversand nach [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) getrennt auswerten. Im Master Admin die zwölf Pflichtbereiche aus [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) mit ihrem jeweiligen Nachweisstand anzeigen.
 
 Nur erforderliche technische und wirtschaftliche Daten. Kein regulärer Zugriff auf Passwörter, Nachrichten, Anhänge oder Korrespondenz. Der künftige Grok-Bot darf mit freigegebenen Ist-Daten auf Kostenanstiege, Margenrückgang, auffällige Ausfälle und Optimierungsmöglichkeiten hinweisen. Keine erweiterten Rechte.
 
@@ -1165,6 +1180,8 @@ Die Übersicht gehört in den Bereich „Anbieter“ des bestehenden Gateways na
 
 Für spätere Änderungen des belegten Umfangs gilt [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters).
 
+Die Mindestanforderungen nach [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) gelten vor der Einordnung einzelner Bedienwege. Eine Anleitung ersetzt keine fehlende API für die Postfachverwaltung.
+
 Pflichtumfang und Bedienweg getrennt prüfen. Eine Anleitung hebt keine Sicherheits- oder Leistungsanforderung auf. Ungeprüfte Funktionen nicht als verfügbar zusagen. Konkrete Anbieterzuordnung, Beschaffung und Betriebsfreigabe bleiben offen. Die drei Stufen sind keine Benutzerrollen.
 
 **Offener Nachweis.** Je Kandidat und Funktion Nachweis, mögliche Bedienwege, Rechte, Einschränkungen, erforderliche Freigaben und Änderbarkeit prüfen. P9 und P10 gleichen Anbieterstand, Kundensicht und MIA ab. P13 prüft die Wirtschaftlichkeit.
@@ -1499,6 +1516,169 @@ Je Vorgangsart gelten die bisherigen Befugnisse und Bestätigungen. Unbekannten 
 
 ---
 
+## P8B.76 · Verbindlicher Anforderungskatalog für den Postfachanbieter
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-76-001](../decisions/REGISTER.md#dec-p8b-76-001) · **PF-P8B-76** · **GEPLANT**
+
+Vor der technischen Umsetzung jeden Kandidaten anhand derselben Pflichtanforderungen und Wünsche prüfen. Fehlt eine Pflichtanforderung, scheidet der Kandidat aus. Ein offener Nachweis reicht für eine Freigabe nicht aus.
+
+Für den Marktstart genau einen externen Postfachdienst vorsehen. Zuerst Openprovider prüfen, danach bei Bedarf Qboxmail. OVHcloud dient dem Preisvergleich. Die Ergebnisse im vorhandenen E-Mail-Gateway festhalten. Endgültige Auswahl und Beschaffung erfordern die ausdrückliche Freigabe des Owners.
+
+**Pflichtkatalog.** Für jeden Kandidaten festhalten, was belegt, offen oder nicht erfüllt ist. Die folgende Tabelle benennt die Anforderungen. Sie enthält noch keine Bewertung eines Anbieters.
+
+| Pflicht | Erwarteter Nachweis |
+| --- | --- |
+| 1. Wiederverkauf | Vertrag gestattet das Angebot unter der Marke MAGICKS und die vorgesehene Vertragsabwicklung nach [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail). |
+| 2. Verwaltungs-API | Die Postfachverwaltung lässt sich automatisieren. Aufträge, Teilerfolg und tatsächlicher Status sind nach [P8B.16](#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung) überprüfbar. |
+| 3. Domains | Eigene und extern verwaltete Domains lassen sich sicher einbinden. Bestehende Maildienste bleiben gemäß [P8B.12](#p8b12--bestehende-maildienste-beim-websitewechsel-schützen) geschützt. |
+| 4. Speicher | 25, 50 und 100 GB als jeweilige Gesamtgröße gemäß [P8B.2](#p8b2--speicherstufen-je-postfach). Die Möglichkeiten zum Wechsel der Stufe sind belegt. |
+| 5. Aliasse | Zusätzliche Empfangsadressen ohne Aufpreis für Kunden nach [P8B.6](#p8b6--kostenlose-aliasse-und-eigene-postfächer). Grenzen und Einkaufskosten offenlegen. |
+| 6. Gerätezugriff | Empfang und Versand über vorhandene Apps am Smartphone sowie Programme am Computer nach [P8B.14](#p8b14--zugriff-über-smartphone-und-computer). |
+| 7. Passwortverwaltung | Geschützte Übergabe, Änderung und Rücksetzung gemäß [P8B.15](#p8b15--geschützte-übergabe-eines-neuen-postfachs) und [P8B.23](#p8b23--passwort-ändern-und-zurücksetzen) ohne eigenes Webmail oder Offenlegung an MIA. |
+| 8. Grundschutz | Schutz vor Spam, Phishing, Viren und schädlichen Anhängen nach [P8B.24](#p8b24--spam--und-virenschutz-im-grundpreis). |
+| 9. Datensicherung | Technische Sicherung und Wiederherstellung durch den Anbieter bei Ausfall und Datenverlust nach [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails). |
+| 10. Export | Vollständiger geschützter Export einschließlich Ordnerstruktur und Anhängen für Berechtigte nach [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs). |
+| 11. Rettungsfrist | 30 Tage ab bestätigtem Domainverlust gemäß [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust) oder ab dem bezahlten Ende eines regulär gekündigten Postfachs gemäß [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung). Laufende Rettungsaufträge nach [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) schützen. |
+| 12. Datenschutz und Vertrag | Vertragsbedingungen, Ausstieg, Datenzugriff, Verarbeitungsorte und Datenschutz nachvollziehbar belegen und in P12 prüfen. |
+| 13. Wirtschaftlichkeit | Tragfähige Einkaufspreise und Margen je Speicherstufe mit Kosten für Betrieb und Support nach [P8B.30](#p8b30--e-mail-gateway-im-master-admin) und [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) in P13 prüfen. |
+
+**Wünschenswert.** Die folgenden sechs Merkmale getrennt bewerten. Ein fehlender Komfortweg hebt keine fachliche Pflicht auf.
+
+| Wunsch | Abgrenzung |
+| --- | --- |
+| Unbegrenzte Aliasse | Kostenlose Aliasse sind Pflicht. Die Anzahl ist anbieterabhängig. |
+| Versand unter Aliasadressen | Der Empfang unter einem Alias belegt keine Sendeberechtigung. |
+| Automatische Geräteeinrichtung | Die manuelle Einrichtung muss auf beiden Gerätearten möglich bleiben. |
+| Abwesenheitsnotizen und Weiterleitungen per API | Ohne geeignete API nur belegte Anbieterwege gemäß [P8B.56](#p8b56--abwesenheitsnotizen-über-den-mailanbieter) bis [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) unterstützen. Rechte und Zielschutz bleiben erforderlich. |
+| Wiederherstellung einzelner Nachrichten | Kundenwunsch zur Einzelrettung getrennt vom erforderlichen technischen Wiederanlauf prüfen. |
+| Detaillierte Störungs- und Zustellmeldungen | Zusätzliche Diagnoseinformationen sind hilfreich. Die notwendigen Nachweise für die freigegebenen Abläufe bleiben erforderlich. |
+
+**Entscheidungsbeispiel.** Fehlt nur der automatische Einrichtungsassistent, kann MIA durch eine geprüfte Anleitung führen. Fehlt der vollständige Export, scheidet der Kandidat aus. Fehlen belastbare Angaben zum Export, bleibt die Auswahl bis zur Klärung offen.
+
+Eine API für die automatisierte Postfachverwaltung ist Pflicht. Die Unterstützung einzelner Zusatzfunktionen über diese API ist gesondert zu prüfen. Die drei Bedienwege aus P8B.60 bleiben bestehen. Die Rangfolge ist keine Eignungszusage.
+
+**Offener Nachweis.** Vertragsbedingungen, Wiederverkauf, Kosten, Datenschutz, tatsächliche Schnittstellen und sämtliche Pflichtleistungen je Kandidat belegen. P9 prüft die technische Eignung, P12 Vertrag und Datenschutz und P13 die Wirtschaftlichkeit.
+
+---
+
+## P8B.77 · Notfallplan für den internen Anbieterwechsel
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-77-001](../decisions/REGISTER.md#dec-p8b-77-001) · **PF-P8B-77** · **GEPLANT**
+
+Bei drohendem oder dauerhaftem Ausfall des Postfachdienstes einen dokumentierten Wechselplan nutzen. Einen geeigneten Ersatzanbieter vorab identifizieren und dokumentieren. Zum Start bleibt nur ein Dienst aktiv. Keine kostenpflichtige parallele Infrastruktur vorhalten.
+
+Das E-Mail-Gateway anbieterunabhängig planen. Sichere Exporte bei erkennbarem Risiko frühzeitig vorbereiten. Betroffene rechtzeitig informieren. Nur nach ausdrücklicher Owner-Freigabe wechseln. Postfächer, Aliasse und DNS-Konfigurationen im technisch und vertraglich möglichen Umfang übernehmen. Anschließend Versand, Empfang und Datenvollständigkeit prüfen.
+
+| Situation | Vorgehen |
+| --- | --- |
+| Reguläre Vorbereitung | Den Ersatzkandidaten nach [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) prüfen und dokumentieren. Vertragsausstieg, Datenformate, Zugriffsfristen und Ansprechpartner festhalten. Keine parallele kostenpflichtige Bereitstellung. |
+| Vorübergehende Störung | API, Versand und Empfang gemäß [P8B.28](#p8b28--ausfall-des-mailanbieters) getrennt prüfen. Offene Schritte abgleichen und Doppelaktionen verhindern. |
+| Absehbare Einstellung, Insolvenzrisiko oder anhaltend unzuverlässiger Betrieb | Owner informieren. Folgen, Alternativen und Zugriff auf die Daten klären. Berechtigte Exporte vorbereiten. Betroffene Kunden rechtzeitig über den erwarteten Ablauf und Einschränkungen informieren. |
+| Plötzlicher Ausfall ohne Zugriff | Ausfall und erreichbare Datenquellen dokumentieren. Über den unabhängigen Meldeweg informieren. Fehlende Daten und ungeklärte Vollständigkeit offen ausweisen. |
+| Freigegebene Umstellung | Nur im autorisierten Umfang Postfächer, erreichbare Daten, Aliasse und DNS-Zuordnungen übernehmen. Die Originalkonfiguration und Möglichkeiten zur Rücknahme berücksichtigen. |
+| Nachkontrolle | Je betroffener Domain Versand und Empfang prüfen. Postfächer, Aliasse und Daten gegen den verfügbaren Bestand abgleichen. Abweichungen offen halten und Kunden über Ergebnis und verbleibende Lücken informieren. |
+
+Ein erfolgreicher Test neuer Nachrichten belegt keine vollständige Übernahme alter Nachrichten. Falls die Quelle nicht zugänglich ist, bleibt die Vollständigkeit ungeklärt. Der Plan begründet keine dauerhafte Mailkopie auf dem MAGICKS-VPS oder im Objektspeicher. Die Freigabe des Owners für den internen Wechsel ersetzt keine erforderliche Berechtigung an Kundendaten oder DNS-Einträgen. Der Schutz nach [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs) und [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen) bleibt bestehen.
+
+Der interne Wechsel betrifft bereits betreute MAGICKS-Mail-Bestände. P8B.13 schließt den Umzugsservice für fremde Kundenpostfächer zum Marktstart weiterhin aus. Der Grok-Bot darf Risiken analysieren, Alternativen bewerten und den Wechsel vorbereiten. Ohne Datenzugriff ist keine vollständige Wiederherstellung garantiert.
+
+**Offener Nachweis.** Vor Anbieterwahl Ausstiegsrechte, Datenverfügbarkeit und Export prüfen. P9 und P12 klären berechtigte Übertragung, Zugriffsgrenzen, Abgleich und Löschung temporärer Daten. P13 prüft die Kosten. Anbieter, Wechsel und Betrieb bleiben unfreigegeben.
+
+---
+
+## P8B.78 · Absender und Zustellung für Systemmails und Kontaktformulare
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-78-001](../decisions/REGISTER.md#dec-p8b-78-001) · **PF-P8B-78** · **GEPLANT**
+
+Für Systemmails der Plattform und für Kontaktformulare getrennte Versandwege vorsehen. Resend ist für beide der bevorzugte Versanddienst, vorbehaltlich der technischen und wirtschaftlichen Prüfung. Kundenpostfächer von MAGICKS Mail laufen über den separat auszuwählenden Postfachanbieter.
+
+Für die vorgesehenen Versanddomains SPF, DKIM und DMARC einplanen. Erreichbare Antwortadressen über Reply-To verwenden. Zustellstatus und Fehlermeldungen zentral überwachen. Vorübergehende Fehler kontrolliert wiederholen und Doppelversand vermeiden. Versandkosten und Zustellquoten im Master Admin zeigen. Den künftigen Grok-Bot über auffällige Zustellprobleme informieren.
+
+**Geplante Absender.** Die Adressen legen die Aufteilung fest. Einrichtung, Verifizierung und Erreichbarkeit sind noch nachzuweisen.
+
+| Zweck | Geplanter Absender | Versandweg |
+| --- | --- | --- |
+| Registrierung und Anmeldung | `account@system.magicks.de` | Plattform |
+| Rechnungen und Zahlungen | `billing@system.magicks.de` | Plattform |
+| Auftragsbestätigungen | `orders@system.magicks.de` | Plattform |
+| Sicherheitswarnungen | `security@system.magicks.de` | Plattform |
+| Allgemeine Benachrichtigungen | `info@system.magicks.de` | Plattform |
+| Kontaktformulare auf Kundenwebsites | `kontakt@forms.magicks.de` | Formulare, zentraler Standard |
+
+**Antworten.** Für Systemmeldungen pro Zweck eine passende, erreichbare Antwortadresse vorsehen. Bei einer weitergeleiteten Formularanfrage nennt der Anzeigename das Unternehmen. Dessen Antwort geht über Reply-To an die angegebene Besucheradresse. Bei einer optionalen Eingangsbestätigung geht die Antwort des Besuchers an das Unternehmen. Die Besucheradresse dient nicht als ungeprüfter Absender. Eine eigene Kundendomain bleibt nach Verifizierung gemäß [P8.40](P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen) optional, unabhängig vom Kauf eines Postfachs.
+
+**Zustellung und Kosten.** Ein gemeinsamer Versanddienst darf beide Wege bedienen. Absenderkonfiguration, Berechtigungen, Zustellereignisse und Auswertung je Weg und betroffener Website getrennt halten. Für die Plattform den bestehenden Wiederanlauf nach [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf) verwenden. Vor einem weiteren Versuch den tatsächlichen Status prüfen. Der erneute Versand einer Rechnung erzeugt weder eine zweite Rechnung noch eine weitere Belastung. Dauerhafte Rückläufer dem richtigen Vorgang zuordnen. Für Formulare gelten weiter die Übergabe-, Frist- und Löschregeln aus [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen) bis [P8.37](P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes) und [P8.123](P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen). Nach Textlöschung kein Neuversand.
+
+Im Master Admin je Weg Zustellquoten, Fehler und Versandkosten nachvollziehbar ausweisen. Übergabe an den Dienst und nachgewiesene Zustellung unterscheiden. Gemeinsame Kosten nur einmal berücksichtigen. Dem Grok-Bot nur freigegebene Betriebsdaten übermitteln. Für den Ausfall des gesamten VPS bleibt [P8.52](P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall) gesondert zu prüfen. Aus den zwei logischen Versandwegen folgt keine Zusage gegenseitiger technischer Ausfallsicherheit.
+
+P8.40 bleibt für Anzeigename, Antwortweg und die optionale verifizierte Kundendomain maßgeblich. Dieser Beschluss konkretisiert die bisherige P9-Vormerkung. Die Notfallkommunikation bei VPS-Ausfall nach P8.52 benötigt einen eigenen Nachweis. Keine DNS-Änderung, Buchung oder Testmail durch diesen Beschluss.
+
+**Offener Nachweis.** P9 und P10 prüfen getrennte Konfiguration, Zustellmeldungen, Verifizierung, Wiederanlauf und Auswertung. P11 und P11B prüfen Wiederholungen ohne erneute Abrechnung. P12 und P13 prüfen Datenschutz, Bedingungen, Zustellgrenzen und Kosten für beide Wege.
+
+---
+
+## P8B.79 · Voraussetzungen für die Betriebsfreigabe von MAGICKS Mail
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-79-001](../decisions/REGISTER.md#dec-p8b-79-001) · **PF-P8B-79** · **GEPLANT**
+
+Vor dem Verkauf von MAGICKS Mail im Master Admin die zwölf Pflichtbereiche mit aktuellem Prüfstatus führen. Sinnvolle Qualitätsprüfungen automatisieren. Fehlt ein Pflichtnachweis, bleibt der Verkauf gesperrt. Ausschließlich der Owner erteilt die endgültige Produktionsfreigabe.
+
+Nachweise je Bereich auswerten. Optionale Funktionen können später nach gesonderter Prüfung freigeschaltet werden. Der künftige Grok-Bot darf den Stand auswerten und eine Freigabe empfehlen. Eine vollständige Checkliste ersetzt keine Owner-Entscheidung.
+
+**Checkliste im Master Admin.** Der Status jedes Bereichs muss die tatsächlich vorliegenden Nachweise abbilden. Die Tabelle zeigt den Planungsstand. Die einzelnen Prüffälle bleiben im Fachkapitel als GEPLANT geführt.
+
+| Pflichtbereich | Was vor Freigabe nachzuweisen ist | Stand |
+| --- | --- | --- |
+| 1. Anbieter | Alle Pflichtanforderungen nach [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) erfüllt, Wechselplan nach [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel) dokumentiert. | Offen |
+| 2. Wirtschaftlichkeit | Einkaufspreise, Supportaufwand, Speicherstufen und Mindestmargen nach [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail) geprüft. | Offen |
+| 3. Postfächer | Erstellung, Änderung und Kündigung einschließlich Schutz vor Mehrfachausführung getestet. | Offen |
+| 4. Zustellung | Versand und Empfang für die vorgesehenen Kundenpostfächer unabhängig voneinander getestet. | Offen |
+| 5. Sicherheit | Identitätsprüfung, Zugriffsschutz, zuverlässige Kontowiederherstellung und Mandantentrennung geprüft. | Offen |
+| 6. Domains | DNS-Konfiguration, Bestandsdienste, Fehlerbehandlung und zulässige Rücknahme geprüft. | Offen |
+| 7. Datensicherung | Technische Wiederherstellung und vollständiger berechtigter Export belegt. | Offen |
+| 8. Abrechnung | Einzel- und Sammelbuchungen einschließlich Teilerfolg, Zeitanteilen und einmaliger Grundpreiszuordnung fehlerfrei getestet. | Offen |
+| 9. Recht | Datenschutz, Auftragsverarbeitung, Verträge und Kundeninformationen für die vorgesehenen Märkte geprüft. | Offen |
+| 10. Monitoring | Störungen erkennen, unabhängig alarmieren und erst nach bestätigter Erholung entwarnen. | Offen |
+| 11. MIA | Beratung, Diagnose im erlaubten Umfang und Supportübergabe ohne private Inhalte geprüft. | Offen |
+| 12. Systemmails | Absender, Antwortwege, Rückläufer und Zustellung der getrennten Versandwege aus [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) getestet. | Offen |
+
+**Zwei getrennte Startentscheidungen.** Funktionieren Systemmails und Kontaktformulare unabhängig von verkauften Kundenpostfächern und sind die übrigen Voraussetzungen der Website erfüllt, kann der Owner den Website-Start gesondert freigeben. Solange eine Mailpflicht offen ist, bleibt die Buchung des Zusatzprodukts geschlossen. Auch nach erfolgreicher Prüfung aller zwölf Bereiche muss der Owner MAGICKS Mail ausdrücklich freigeben. Die spätere Einzelvermarktung nach [P8B.11](#p8b11--vertriebsstart-und-spätere-einzelvermarktung) bleibt eine eigene Entscheidung.
+
+Die Erstbuchung aus P8B.11 gilt erst nach gesonderter Mailfreigabe. Die Website behält ihre eigenen Voraussetzungen. Eine betriebsbereite Website gibt weder MAGICKS Mail noch die spätere Einzelvermarktung an reine Mail-Neukunden frei.
+
+**Offener Nachweis.** P9 bis P13 liefern später die technischen, betrieblichen, kaufmännischen und rechtlichen Nachweise. Für keinen der zwölf Bereiche wird mit diesem Dokument ein erfolgreicher Produktivtest oder eine Freigabe behauptet.
+
+---
+
+## P8B.80 · Fachlicher Abschluss und Übergabe der offenen Nachweise
+
+**BESCHLOSSEN (Konzept)** · [DEC-P8B-80-001](../decisions/REGISTER.md#dec-p8b-80-001) · **PF-P8B-80** · **GEPLANT**
+
+Die Konzeptplanung von MAGICKS Mail ist mit P8B.1 bis P8B.80 fachlich abgeschlossen. Alle 80 Beschlüsse sind einem Registereintrag und einem geplanten Prüffall zugeordnet. Die Nachweise für Umsetzung, Beschaffung und Betrieb bleiben offen.
+
+Anbieteranforderungen, internen Notfallwechsel, getrennte Versandwege und die eigenständige Mailfreigabe mit dem Bestand abgleichen. Bisherige Nachweise erhalten und um die Abschlussgruppe ergänzen. Die Folgearbeiten für P9, P10, P11 bis P11C, P12 und P13 im Masterplan zuordnen.
+
+**Abschlussabgleich.** Jede Nummer gehört zu genau einer der folgenden Gruppen. Die Zuordnungstabelle darunter verbindet jeden Einzelpunkt mit Register, Prüffall, Verweisen und Gegenprobe.
+
+| Bereich | Umfang | Punkte |
+| --- | --- | ---: |
+| [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail) bis [P8B.15](#p8b15--geschützte-übergabe-eines-neuen-postfachs) | Anbieter, Speicher, Aliasse, Vertriebsgrenzen, Geräte und Einrichtung | 15 |
+| [P8B.16](#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.30](#p8b30--e-mail-gateway-im-master-admin) | Freischaltung, Abrechnung, Adressen, Kontoschutz, Betrieb und Gateway | 15 |
+| [P8B.31](#p8b31--zuständigkeit-für-den-eigenständigen-mailvertrag) bis [P8B.45](#p8b45--mia-hilft-bei-e-mail-problemen) | Zuständigkeiten, Rettungsfristen, Export, Notfallkontakt, DNS und Diagnose | 15 |
+| [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben) bis [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway) | Support, volle Postfächer, Formulare, Abwesenheit und Weiterleitungen | 15 |
+| [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters) bis [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Funktionsänderungen, Preisregeln, Grundpreis und Sammelvorgänge | 15 |
+| [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) bis P8B.80 | Anforderungen, Notfallwechsel, Versandwege, Betriebsfreigabe und Abschluss | 5 |
+
+**Ergebnis.** Die 75 bisherigen Einzelbeschlüsse bleiben erhalten. [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter) konkretisiert die Mindestleistung gegenüber den optionalen Bedienwegen aus [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway). Der interne Notfallwechsel aus [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel) erweitert das Kundenangebot aus [P8B.13](#p8b13--marktstart-ohne-mailumzug) nicht. [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare) ergänzt die Versandplanung zu [P8.40](P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen). [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) trennt die Verkaufsfreigabe von der fachlichen Planung und dem Website-Start.
+
+Die 40 bestehenden Nachweisgruppen und die fünf Ergänzungen stehen in [OQ](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail). Die Anbieterauswahl, konkrete Vertrags- und Rechtsprüfung, Wirtschaftlichkeit, technischen Nachweise und sämtliche Betriebsfreigaben bleiben offen. Die Zuständigkeiten sind im [Masterplan](../MASTERPLAN.md) festgehalten.
+
+P8 bleibt mit 124 Punkten fachlich abgeschlossen. Zusammen umfassen P8 und P8B 204 Konzeptpunkte. Alle Produktprüffälle bleiben geplant. Keine Anbieterfestlegung, Beschaffung, Umsetzung, kostenpflichtigen Tests, Infrastrukturänderung, Verkaufs- oder Betriebsfreigabe. P9 startet nicht automatisch.
+
+**Offener Nachweis.** Die im Masterplan zugeordneten Folgeschritte, die offenen Nachweise und die zwölf Pflichtbereiche aus P8B.79 bleiben Gegenstand späterer freigegebener Arbeiten. Der Dokumentations-PR geht zunächst zur Owner-Prüfung.
+
+---
+
 ## Zuordnung Register und geplante Prüffälle
 
 Alle Beispiele beschreiben das erwartete Verhalten. Es wurden keine Kunden- oder Anbietervorgänge ausgeführt.
@@ -1580,3 +1760,8 @@ Alle Beispiele beschreiben das erwartete Verhalten. Es wurden keine Kunden- oder
 | P8B.73 | [DEC-P8B-73-001](../decisions/REGISTER.md#dec-p8b-73-001) | **PF-P8B-73** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.2](#p8b2--speicherstufen-je-postfach), [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung), [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung), [P8B.50](#p8b50--speichererweiterung-als-mitarbeiter-anfragen), [P8B.51](#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Zwei von drei Postfächern mit jeweils 25 GB wechseln auf je 50 GB. Die monatlichen Mehrkosten betragen zusammen 5,98 €. Wird zunächst nur eines erweitert, gilt vorerst nur dessen anteiliger Mehrpreis auf Basis von 2,99 €. Beim Wechsel von 50 auf 100 GB beträgt die Differenz 5,00 €. |
 | P8B.74 | [DEC-P8B-74-001](../decisions/REGISTER.md#dec-p8b-74-001) | **PF-P8B-74** | **GEPLANT** | [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail), [P8B.3](#p8b3--warnungen-bei-knappem-postfachspeicher), [P8B.4](#p8b4--speichererweiterung-verkleinern-oder-kündigen), [P8B.9](#p8b9--ein-postfach-vollständig-kündigen), [P8B.51](#p8b51--ausstehende-genehmigung-bei-knappem-postfachspeicher), [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen), [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge) | Zwei Postfächer wechseln von 50 auf 25 GB. Bei 20 GB Belegung gelingt die Verkleinerung. Bei 28 GB greift die gesonderte Prüfung nach P8B.4. Beide Postfächer bleiben bestehen, keine Mail wird automatisch gelöscht. MIA schlägt solche Einsparungen nur auf Wunsch vor. |
 | P8B.75 | [DEC-P8B-75-001](../decisions/REGISTER.md#dec-p8b-75-001) | **PF-P8B-75** | **GEPLANT** | [P8B.5](#p8b5--freischaltung-und-abrechnung-einer-erweiterung), [P8B.16](#p8b16--abrechnungsbeginn-je-postfach), [P8B.17](#p8b17--verzögerte-oder-fehlgeschlagene-einrichtung), [P8B.18](#p8b18--sammelbestellung-und-getrennte-freischaltung), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.46](#p8b46--offene-mailprobleme-an-den-support-übergeben), [P8B.72](#p8b72--mehrere-postfächer-gemeinsam-kündigen), [P8B.73](#p8b73--speicher-mehrerer-postfächer-gemeinsam-erweitern), [P8B.74](#p8b74--speicher-mehrerer-postfächer-gemeinsam-verkleinern) | Von zehn neuen Postfächern einer Domain sind acht nachweislich nutzbar und zwei offen. Ohne Speicheraufpreise entsprechen acht einem Monatswert von 44,92 €. Die zwei offenen verursachen noch keine Kosten. Nach Abgleich nur fehlende Schritte nachholen und den Gesamtausgang melden. |
+| P8B.76 | [DEC-P8B-76-001](../decisions/REGISTER.md#dec-p8b-76-001) | **PF-P8B-76** | **GEPLANT** | [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail), [P8B.2](#p8b2--speicherstufen-je-postfach), [P8B.6](#p8b6--kostenlose-aliasse-und-eigene-postfächer), [P8B.14](#p8b14--zugriff-über-smartphone-und-computer), [P8B.23](#p8b23--passwort-ändern-und-zurücksetzen), [P8B.24](#p8b24--spam--und-virenschutz-im-grundpreis), [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails), [P8B.33](#p8b33--30-tage-rettungsfrist-bei-domainverlust), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.37](#p8b37--30-tage-rettungsfrist-bei-regulärer-kündigung), [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway), [P8B.62](#p8b62--einkaufspreise-und-mindestmargen-für-magicks-mail), [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) | Ein Dienst ohne Verwaltungs-API oder ohne vollständigen Export scheidet aus. Fehlende API-Steuerung einer Abwesenheitsnotiz allein schließt den Dienst nicht aus. Ein noch unbelegter Wiederanlauf bleibt offen. Kein Kandidat wird allein wegen seines Listenplatzes gebucht. |
+| P8B.77 | [DEC-P8B-77-001](../decisions/REGISTER.md#dec-p8b-77-001) | **PF-P8B-77** | **GEPLANT** | [P8B.12](#p8b12--bestehende-maildienste-beim-websitewechsel-schützen), [P8B.13](#p8b13--marktstart-ohne-mailumzug), [P8B.28](#p8b28--ausfall-des-mailanbieters), [P8B.29](#p8b29--datensicherung-und-wiederherstellung-von-e-mails), [P8B.35](#p8b35--geschützter-export-des-eigenen-postfachs), [P8B.36](#p8b36--laufende-rettungsaufträge-vor-löschung-schützen), [P8B.43](#p8b43--einrichtung-der-maildomain-und-dns-prüfung), [P8B.61](#p8b61--änderungen-am-funktionsumfang-des-mailanbieters), [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P8.116](P8-Hosting-und-Domains.md#p8116--sichere-rückkehr-bei-einer-dns-umstellung), [P8.117](P8-Hosting-und-Domains.md#p8117--domainänderungen-durch-den-hauptbenutzer) | Bei angekündigter Einstellung Ersatzfähigkeit und Export vorab prüfen. Ohne Freigabe bleibt die Umstellung aus. Nach freigegebenem Wechsel Versand und Empfang getrennt nachweisen. Beim plötzlichen Ausfall ohne Zugriff auf Altdaten die Lücke ausdrücklich melden. |
+| P8B.78 | [DEC-P8B-78-001](../decisions/REGISTER.md#dec-p8b-78-001) | **PF-P8B-78** | **GEPLANT** | [P8.35](P8-Hosting-und-Domains.md#p835--kontaktanfragen-bei-zustellstörungen), [P8.36](P8-Hosting-und-Domains.md#p836--verifizierte-empfänger-und-ersatzadresse), [P8.37](P8-Hosting-und-Domains.md#p837--zustellfrist-und-löschung-des-nachrichtentextes), [P8.40](P8-Hosting-und-Domains.md#p840--versanddomain-und-antwortadressen), [P8.43](P8-Hosting-und-Domains.md#p843--abruf-und-löschung-der-anhänge), [P8.52](P8-Hosting-und-Domains.md#p852--kundenversand-bei-vollständigem-serverausfall), [P8.123](P8-Hosting-und-Domains.md#p8123--einfache-eskalation-bei-unzustellbaren-kontaktanfragen), [P0B.3](../foundation/GRUNDLAGEN.md#p0b3--datenschutz-und-formularbetrieb), [P7A.9.2](P7A-Evaluierung.md#p7a92--warteschlange-und-wiederanlauf), [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail), [P8B.40](#p8b40--nicht-erreichbarer-notfallkontakt), [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail) | Eine Rechnungsmitteilung und eine Kontaktanfrage gehen über den vorgesehenen Dienst. Beide behalten ihren eigenen Absender, Antwortweg und Status. Ein verspäteter Rückläufer erzeugt weder eine zweite Rechnung noch einen erneuten Formularversand nach Textlöschung. Kundenpostfächer bleiben getrennt. |
+| P8B.79 | [DEC-P8B-79-001](../decisions/REGISTER.md#dec-p8b-79-001) | **PF-P8B-79** | **GEPLANT** | [P8B.11](#p8b11--vertriebsstart-und-spätere-einzelvermarktung), [P8B.30](#p8b30--e-mail-gateway-im-master-admin), [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway), [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter), [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel), [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare), [P8.114](P8-Hosting-und-Domains.md#p8114--grok-bot-für-betrieb-und-wirtschaftlichkeit), [P2.11](P2-Pricebook.md#p211--master-admin-und-pricebook), [P2.12](P2-Pricebook.md#p212--portalbenutzer-und-magicks-mail) | Website-Versand und alle übrigen Website-Voraussetzungen sind erfüllt, der Postfachexport ist noch ungeprüft. Ein gesonderter Website-Start bleibt möglich, der Mailverkauf gesperrt. Selbst bei zwölf belegten Bereichen bleibt vor der Owner-Freigabe der Verkauf aus. |
+| P8B.80 | [DEC-P8B-80-001](../decisions/REGISTER.md#dec-p8b-80-001) | **PF-P8B-80** | **GEPLANT** | [P8B.1](#p8b1--ein-externer-anbieter-für-magicks-mail), [P8B.11](#p8b11--vertriebsstart-und-spätere-einzelvermarktung), [P8B.13](#p8b13--marktstart-ohne-mailumzug), [P8B.60](#p8b60--unterstützte-funktionen-im-e-mail-gateway), [P8B.75](#p8b75--gemeinsamer-ablauf-für-sammelvorgänge), [P8B.76](#p8b76--verbindlicher-anforderungskatalog-für-den-postfachanbieter), [P8B.77](#p8b77--notfallplan-für-den-internen-anbieterwechsel), [P8B.78](#p8b78--absender-und-zustellung-für-systemmails-und-kontaktformulare), [P8B.79](#p8b79--voraussetzungen-für-die-betriebsfreigabe-von-magicks-mail), [OQ](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail), [MASTERPLAN](../MASTERPLAN.md) | Im Abschlussstand 80 Abschnitte, 80 eindeutige Entscheidungen und 80 geplante Prüffälle abgleichen. Die 75 bisherigen Zuordnungen bleiben erhalten. Trotz fachlichem Abschluss stehen die Betriebsnachweise aus. Der Abschluss startet weder P9 noch den Verkauf. |
