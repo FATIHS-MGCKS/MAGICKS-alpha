@@ -136,6 +136,8 @@ Die Budgetwerte dienen der **internen** Kostensteuerung (P2.3), nicht einer auto
 
 Für ein eigenes Postfach den Preis vorab zeigen. Nach der Anlage übergibt der Hauptbenutzer gemäß [P8B.15](P8B-MAGICKS-Mail.md#p8b15--geschützte-übergabe-eines-neuen-postfachs) einen geschützten Einrichtungslink. Der Empfänger setzt sein Passwort selbst und richtet die gewünschte App nach [P8B.14](P8B-MAGICKS-Mail.md#p8b14--zugriff-über-smartphone-und-computer) ein. Das begründet keinen zusätzlichen Website-Platz.
 
+Bei der ersten Buchung die verifizierte unabhängige Notfallkontaktadresse nach [P8B.27](P8B-MAGICKS-Mail.md#p8b27--unabhängige-notfallkontaktadresse) prüfen und Versandgrenzen nach [P8B.25](P8B-MAGICKS-Mail.md#p8b25--versandgrenzen-und-geschäftliche-nutzung) anzeigen. Adressen nach [P8B.19](P8B-MAGICKS-Mail.md#p8b19--doppelte-und-bereits-belegte-adressen) vor Bestellung und vor Einrichtung prüfen. Bei Sammelaufträgen Gesamtkosten und mögliche Teilbeträge vor der Bestätigung zeigen. Danach den Stand je Postfach ausweisen. Kostenbeginn und kostenfreie Stornierung vor Bereitstellung richten sich nach [P8B.16](P8B-MAGICKS-Mail.md#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.18](P8B-MAGICKS-Mail.md#p8b18--sammelbestellung-und-getrennte-freischaltung).
+
 ## P3.12 · Veröffentlichung und Übergabe
 
 **BESCHLOSSEN:** Standard = manuelle Kundenfreigabe; optional automatische Veröffentlichung nach bestandener Qualitätsprüfung, wenn der Kunde dies ausdrücklich wählt.

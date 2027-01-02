@@ -350,6 +350,10 @@ Speicherstufen und Preise sind im Master Admin konfigurierbar. [P2.11](#p211--ma
 
 Die Erweiterungen enden bei Umwandlung oder Kündigung des Postfachs gemäß [P8B.8](P8B-MAGICKS-Mail.md#p8b8--ein-postfach-in-einen-alias-umwandeln) und [P8B.9](P8B-MAGICKS-Mail.md#p8b9--ein-postfach-vollständig-kündigen) zum Periodenende. [P8B.7](P8B-MAGICKS-Mail.md#p8b7--einen-alias-in-ein-postfach-umwandeln) regelt den umgekehrten Wechsel. Die Reihenfolge der Postfachpreise je Domain bleibt erhalten. Der eingeschränkte Portalzugang aus [P8B.10](P8B-MAGICKS-Mail.md#p8b10--mail-nach-ende-der-website-weiterführen) ist bei fortgeführtem Mailvertrag kostenlos.
 
+Nach [P8B.16](P8B-MAGICKS-Mail.md#p8b16--abrechnungsbeginn-je-postfach) bis [P8B.18](P8B-MAGICKS-Mail.md#p8b18--sammelbestellung-und-getrennte-freischaltung) bestätigt der Hauptbenutzer die Gesamtkosten einschließlich möglicher Teilerfolge. Nur nachweislich bereitgestellte Postfächer berechnen. Der Grundpreis fällt genau einmal je Unternehmensdomain ab dem ersten nutzbaren Postfach an. Weitere Postfächer anteilig berechnen. Beispiel mit 25, 50, 100, 25 und 25 GB bei vollständiger Freischaltung monatlich 40,93 € netto. Fehlt noch ein 25-GB-Postfach, beträgt der Monatswert 35,94 € netto vor zeitanteiliger Abrechnung.
+
+Ersatzlink, zulässige Umbenennung, Notfallkontakt und enthaltener Spam- und Virenschutz verursachen keinen Aufpreis. Die Auswertung nach [P8B.30](P8B-MAGICKS-Mail.md#p8b30--e-mail-gateway-im-master-admin) nutzt dieselben Vertragsversionen und Einnahmen.
+
 **OFFEN** · Endgültige Auswahl unter den Kandidaten aus [P8B.1](P8B-MAGICKS-Mail.md#p8b1--ein-externer-anbieter-für-magicks-mail), Einkaufskosten und technische Umsetzung. [Offene Nachweise](../OPEN-QUESTIONS.md#p8b--offene-nachweise-für-magicks-mail) vor dem Verkauf prüfen.
 
 Aliasse und Einrichtung **inklusive**. Kontaktformular-Weiterleitung **inklusive** (Grundangebot Website). **Portalzugänge** und **Mailboxen** getrennt berechnen.
